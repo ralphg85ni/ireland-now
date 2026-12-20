@@ -2,7 +2,7 @@ name: Monthly dispatch down
 
 on:
   schedule:
-    - cron: "23 6 10 * *"   # 10th of each month, after SONI's monthly update
+    - cron: "23 6 22 * *"   # 22nd of each month; SONI updates by the 20th
   workflow_dispatch: {}
   push:
     branches: [main]

@@ -2,6 +2,15 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-20 · Monthly history from SONI's workbook, not hand-curated figures
+**Context:** The first version showed one hand-typed annual figure. EirGrid and SONI publish a monthly dispatch-down workbook (wind and solar, IE/NI/all-island, constraints vs curtailment) from 2018.
+**Decision:** A monthly GitHub Action downloads the workbook, archives it in `data/raw/`, and parses the "DD Summary" sheet into `monthly.json`. The page leads with this year's figures and a constraints-vs-curtailment split.
+**Why:** No manual updates, full provenance, and the split explains *why* NI loses more (local network constraints), which is the story.
+
+## 2026-12-20 · Blue for Ireland, orange for Northern Ireland
+**Context:** The original green/orange pair failed a colour-blindness check (protan ΔE 4.9).
+**Decision:** Blue and orange, validated in light and dark mode, plus direct line labels so colour is never the only cue.
+
 ## 2026-12-20 · Lead with Wasted Wind, not a generic grid dashboard
 **Context:** Live grid views already exist (EirGrid's own dashboard, Electricity Maps, hobby apps). GB carbon apps don't cover Northern Ireland.
 **Decision:** Make the first tile about dispatch-down, where Northern Ireland's share is nearly double Ireland's.

@@ -40,7 +40,7 @@ docs/                   Roadmap and decision log.
 ## Data and licences
 
 - Grid: EirGrid and SONI Smart Grid Dashboard. No documented API; the pipeline uses the endpoint the dashboard itself calls, so treat it as best-effort.
-- Annual dispatch-down: EirGrid and SONI Annual Renewable Constraint and Curtailment Report, curated by hand into `data/wasted-wind/annual.json`.
+- Monthly dispatch-down: EirGrid and SONI Historical Monthly & Quarterly Dispatch Down Summary Report (xlsx), downloaded on the 22nd of each month by `pipelines/dispatch_down.py`. The raw workbook is kept in `data/raw/` so git history archives every version.
 - NI open data on OpenDataNI is under the Open Government Licence.
 
 Check each source's terms before adding it, and credit it on the page.
