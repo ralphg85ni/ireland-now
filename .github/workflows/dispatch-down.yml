@@ -1,0 +1,39 @@
+name: Monthly dispatch down
+
+on:
+  schedule:
+    - cron: "23 6 10 * *"   # 10th of each month, after SONI's monthly update
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - "pipelines/dispatch_down.py"
+      - ".github/workflows/dispatch-down.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commits
+  cancel-in-progress: false
+
+jobs:
+  dispatch-down:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install openpyxl
+      - name: Fetch and process SONI dispatch-down workbook
+        run: python pipelines/dispatch_down.py
+      - name: Commit if changed
+        run: |
+          git config user.name "ireland-now-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet && exit 0
+          git commit -m "data: refresh monthly dispatch down"
+          git pull --rebase origin main
+          git push
