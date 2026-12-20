@@ -35,7 +35,7 @@ docs/                   Roadmap and decision log.
 2. Settings → Pages → deploy from branch `main`, root folder.
 3. Settings → Actions → General → allow read and write permissions for workflows.
 4. Actions → Refresh data → Run workflow, to fill the first live reading.
-5. Replace `YOUR-GITHUB-USERNAME` in `index.html` and `tiles.json`.
+5. Check the Rivers now link in `tiles.json` points at the live rivers page.
 
 ## Data and licences
 

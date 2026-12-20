@@ -18,7 +18,7 @@
       "id": "rivers",
       "title": "Rivers now",
       "summary": "Live river levels across Ireland.",
-      "path": "https://YOUR-GITHUB-USERNAME.github.io/ireland-rivers-now/",
+      "path": "https://ralphg85ni.github.io/ireland-rivers-now/",
       "status": "live",
       "coverage": ["IE"],
       "refresh": "Every 15 minutes"
