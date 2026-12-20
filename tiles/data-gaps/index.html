@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data Gaps</title>
+  <meta name="description" content="Which public datasets are open on one side of the Irish border but not the other.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="../../">Ireland Now</a>
+    </header>
+
+    <h1>Data gaps</h1>
+    <p class="lede">Building all-island views means finding where the data stops at the border. This is the running list.</p>
+
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Topic</th><th>Ireland</th><th>Northern Ireland</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <p class="note" id="updated"></p>
+
+    <footer>Spotted something wrong or newly opened? Raise an issue on the repository.</footer>
+  </div>
+
+  <script>
+    const BADGE = { open: ["Open", ""], partial: ["Partial", "planned"], missing: ["Missing", "ni"] };
+    function cell(c) {
+      const [label, cls] = BADGE[c.status] || [c.status, "planned"];
+      return `<td><span class="pill ${cls}">${label}</span><br><span class="note">${c.detail}</span></td>`;
+    }
+    fetch("../../data/data-gaps.json").then(r => r.json()).then(d => {
+      document.getElementById("rows").innerHTML = d.rows
+        .map(r => `<tr><td>${r.topic}</td>${cell(r.ireland)}${cell(r.northern_ireland)}</tr>`).join("");
+      document.getElementById("updated").textContent = `Last reviewed ${d.updated}. ${d.note}`;
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+{
+  "site": {
+    "name": "Ireland Now",
+    "tagline": "Live public data for the whole island, explained in plain English."
+  },
+  "tiles": [
+    {
+      "id": "wasted-wind",
+      "title": "Wasted wind",
+      "summary": "How much renewable power the island turns away, and why Northern Ireland loses nearly twice as much.",
+      "path": "tiles/wasted-wind/",
+      "status": "live",
+      "coverage": ["IE", "NI"],
+      "data": "data/wasted-wind/live.json",
+      "refresh": "Every 30 minutes"
+    },
+    {
+      "id": "rivers",
+      "title": "Rivers now",
+      "summary": "Live river levels across Ireland.",
+      "path": "https://YOUR-GITHUB-USERNAME.github.io/ireland-rivers-now/",
+      "status": "live",
+      "coverage": ["IE"],
+      "refresh": "Every 15 minutes"
+    },
+    {
+      "id": "data-gaps",
+      "title": "Data gaps",
+      "summary": "What's open on one side of the border but not the other.",
+      "path": "tiles/data-gaps/",
+      "status": "live",
+      "coverage": ["IE", "NI"],
+      "refresh": "Updated by hand"
+    },
+    {
+      "id": "trains-now",
+      "title": "Trains now",
+      "summary": "All-island live departures from Irish Rail and NI Railways.",
+      "path": null,
+      "status": "planned",
+      "coverage": ["IE", "NI"]
+    },
+    {
+      "id": "air-now",
+      "title": "Air now",
+      "summary": "One air quality map for the island.",
+      "path": null,
+      "status": "planned",
+      "coverage": ["IE", "NI"]
+    }
+  ]
+}

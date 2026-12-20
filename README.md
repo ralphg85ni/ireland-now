@@ -1,1 +1,46 @@
-# ireland-now
+# Ireland Now
+
+Live public data for the whole island of Ireland, north and south, explained in plain English.
+
+Each tile is a small, self-contained page built on the same pattern:
+
+```
+public source  →  GitHub Action (pipelines/*.py)  →  data/*.json  →  GitHub Pages (tiles/*)
+```
+
+## Structure
+
+```
+index.html              Hub page. Renders cards from tiles.json.
+tiles.json              The product catalogue: one entry per tile.
+assets/site.css         Shared design (light and dark).
+tiles/<id>/index.html   One folder per tile page.
+data/<id>/*.json        Tidy output each page reads. Git history is the archive.
+pipelines/<id>.py       One fetch-and-tidy script per tile (stdlib only).
+.github/workflows/      Scheduled refreshes.
+docs/                   Roadmap and decision log.
+```
+
+## Adding a tile
+
+1. Write `pipelines/<id>.py` that writes `data/<id>/live.json`.
+2. Add a job to `.github/workflows/refresh.yml`.
+3. Copy `tiles/wasted-wind/` to `tiles/<id>/` and change the fetch and copy.
+4. Add an entry to `tiles.json`.
+5. Log the why in `docs/DECISIONS.md`.
+
+## Setup
+
+1. Create a public repo called `ireland-now` and push this folder.
+2. Settings → Pages → deploy from branch `main`, root folder.
+3. Settings → Actions → General → allow read and write permissions for workflows.
+4. Actions → Refresh data → Run workflow, to fill the first live reading.
+5. Replace `YOUR-GITHUB-USERNAME` in `index.html` and `tiles.json`.
+
+## Data and licences
+
+- Grid: EirGrid and SONI Smart Grid Dashboard. No documented API; the pipeline uses the endpoint the dashboard itself calls, so treat it as best-effort.
+- Annual dispatch-down: EirGrid and SONI Annual Renewable Constraint and Curtailment Report, curated by hand into `data/wasted-wind/annual.json`.
+- NI open data on OpenDataNI is under the Open Government Licence.
+
+Check each source's terms before adding it, and credit it on the page.

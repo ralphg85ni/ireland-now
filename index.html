@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ireland Now</title>
+  <meta name="description" content="Live public data for the whole island of Ireland, explained in plain English.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="./">Ireland Now</a>
+      <nav>
+        <a href="tiles/data-gaps/">Data gaps</a>
+        <a href="https://github.com/YOUR-GITHUB-USERNAME/ireland-now/blob/main/docs/ROADMAP.md">Roadmap</a>
+      </nav>
+    </header>
+
+    <h1>The whole island, right now.</h1>
+    <p class="lede" id="tagline">Live public data for Ireland and Northern Ireland, side by side and explained in plain English.</p>
+
+    <div class="grid" id="tiles" aria-live="polite"></div>
+
+    <footer>
+      Built from open data published by public bodies north and south. Each page names its sources and licence.
+      Not affiliated with any of them.
+    </footer>
+  </div>
+
+  <script>
+    const LABEL = { IE: "Ireland", NI: "Northern Ireland" };
+
+    function tileCard(t) {
+      const coverage = (t.coverage || [])
+        .map(c => `<span class="pill ${c === "NI" ? "ni" : ""}">${LABEL[c] || c}</span>`).join("");
+      const status = t.status === "planned" ? `<span class="pill planned">Coming soon</span>` : "";
+      const refresh = t.refresh ? `<span>${t.refresh}</span>` : "";
+      const body = `
+        <h3>${t.title}</h3>
+        <p>${t.summary}</p>
+        <div class="meta">${coverage}${status}${refresh}</div>`;
+      return t.path && t.status !== "planned"
+        ? `<a class="card" href="${t.path}">${body}</a>`
+        : `<div class="card" aria-disabled="true">${body}</div>`;
+    }
+
+    fetch("tiles.json")
+      .then(r => r.json())
+      .then(cfg => {
+        if (cfg.site && cfg.site.tagline) document.getElementById("tagline").textContent = cfg.site.tagline;
+        document.getElementById("tiles").innerHTML = cfg.tiles.map(tileCard).join("");
+      })
+      .catch(() => {
+        document.getElementById("tiles").innerHTML = `<p class="note">Couldn't load the tile list. Try refreshing.</p>`;
+      });
+  </script>
+</body>
+</html>

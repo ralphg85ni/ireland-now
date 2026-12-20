@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wasted Wind</title>
+  <meta name="description" content="How much renewable power the island of Ireland turns away, and why Northern Ireland loses nearly twice as much.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="../../">Ireland Now</a>
+      <nav><a href="../data-gaps/">Data gaps</a></nav>
+    </header>
+
+    <h1>Wasted wind</h1>
+    <p class="lede">The grid regularly turns down wind and solar it can't use. Across the island that's one unit in eight, and Northern Ireland loses nearly twice the share Ireland does.</p>
+
+    <h2>Renewables turned away in 2025</h2>
+    <div class="stats" id="annual"></div>
+    <p class="note" id="annual-source"></p>
+
+    <h2>Right now</h2>
+    <div class="stats" id="live"></div>
+    <p class="note" id="live-source"></p>
+
+    <h2>What "dispatch down" means</h2>
+    <p>When wind farms could generate more than the grid can safely take, the system operators instruct them to reduce output. Two causes dominate: <strong>constraints</strong>, where local lines can't carry the power out, and <strong>curtailment</strong>, where the whole system can't absorb more variable generation at once. Northern Ireland's higher share points to tighter local network limits.</p>
+
+    <h2>About this page</h2>
+    <p class="note">Why it exists: the figure is published, but buried in PDF reports. Who it's for: anyone curious about the energy transition north and south. What's next: monthly history from EirGrid and SONI's renewable reports, then a live estimate. See the roadmap and decision log in the repository.</p>
+
+    <footer>Data from EirGrid and SONI. Live readings use the Smart Grid Dashboard, which has no documented API, so figures may lag or pause.</footer>
+  </div>
+
+  <script>
+    function stat(cls, label, value, sub) {
+      return `<div class="stat ${cls}"><div class="label">${label}</div><div class="value">${value}</div>${sub ? `<div class="note">${sub}</div>` : ""}</div>`;
+    }
+
+    fetch("../../data/wasted-wind/annual.json").then(r => r.json()).then(d => {
+      const y = d.years[d.years.length - 1];
+      document.getElementById("annual").innerHTML =
+        stat("", "All-island", `${y.all_island}%`, `${y.year}`) +
+        stat("ie", "Ireland", `${y.ireland}%`, `${y.year}`) +
+        stat("ni", "Northern Ireland", `${y.northern_ireland}%`, `${y.year}`);
+      document.getElementById("annual-source").innerHTML =
+        `Share of available renewable energy dispatched down. Source: <a href="${d.source.url}">${d.source.name}</a>.`;
+    });
+
+    fetch("../../data/wasted-wind/live.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+      const ie = d.regions.ireland, ni = d.regions.northern_ireland;
+      if (!ie || !ni) {
+        document.getElementById("live").innerHTML = `<p class="note">Live readings appear after the first scheduled refresh.</p>`;
+        return;
+      }
+      document.getElementById("live").innerHTML =
+        stat("ie", "Ireland wind share", `${ie.wind_share_pct}%`, `${ie.wind_mw.toLocaleString()} MW of ${ie.generation_mw.toLocaleString()} MW · today avg ${ie.today_avg_wind_share_pct}%`) +
+        stat("ni", "Northern Ireland wind share", `${ni.wind_share_pct}%`, `${ni.wind_mw.toLocaleString()} MW of ${ni.generation_mw.toLocaleString()} MW · today avg ${ni.today_avg_wind_share_pct}%`);
+      document.getElementById("live-source").innerHTML =
+        `Latest reading ${ie.latest_time_local} (Irish time). Source: <a href="${d.source.url}">${d.source.name}</a>.`;
+    });
+  </script>
+</body>
+</html>

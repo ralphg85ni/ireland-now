@@ -1,0 +1,26 @@
+{
+  "updated": "2026-12-20",
+  "note": "Status as found while building Ireland Now. Check each source before relying on it, and send corrections via GitHub issues.",
+  "rows": [
+    {
+      "topic": "River levels",
+      "ireland": { "status": "open", "detail": "OPW live hydrometric feed" },
+      "northern_ireland": { "status": "missing", "detail": "No open live DfI feed found" }
+    },
+    {
+      "topic": "Electricity grid",
+      "ireland": { "status": "open", "detail": "EirGrid Smart Grid Dashboard" },
+      "northern_ireland": { "status": "open", "detail": "Same dashboard, NI view (SONI)" }
+    },
+    {
+      "topic": "Live rail departures",
+      "ireland": { "status": "open", "detail": "Irish Rail real-time feed" },
+      "northern_ireland": { "status": "open", "detail": "NI Railways API on OpenDataNI" }
+    },
+    {
+      "topic": "Air quality",
+      "ireland": { "status": "open", "detail": "EPA monitoring network" },
+      "northern_ireland": { "status": "partial", "detail": "Historic and daily data downloads; live API not confirmed" }
+    }
+  ]
+}
