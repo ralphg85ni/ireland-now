@@ -110,3 +110,6 @@ details { margin-top: 16px; } summary { cursor: pointer; color: var(--accent); f
 .week-strip .note { margin: 0 0 8px; }
 .week-strip ul { margin: 0; padding-left: 20px; }
 .week-strip li { margin: 2px 0; }
+
+/* Credit line under every page's footer */
+.maker { font-size: 13px; color: var(--muted); margin: 8px 0 0; }

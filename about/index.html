@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>About Ireland Now</title>
+  <meta name="description" content="Why Ireland Now exists, how it's built, and who makes it.">
+  <link rel="canonical" href="https://irelandnow.org/about/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ireland Now">
+  <meta property="og:title" content="About · Ireland Now">
+  <meta property="og:description" content="Why Ireland Now exists, how it's built, and who makes it.">
+  <meta property="og:url" content="https://irelandnow.org/about/">
+  <meta property="og:image" content="https://irelandnow.org/assets/social/hub.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css">
+  <style>
+    .prose { max-width: 680px; }
+    .prose p, .prose li { line-height: 1.6; }
+    .prose ul { padding-left: 20px; }
+    .prose li { margin: 6px 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="../">Ireland Now</a>
+      <nav><a href="../tiles/this-week/">This week</a><a href="../tiles/data-gaps/">Data gaps</a></nav>
+    </header>
+
+    <div class="prose">
+      <h1>About Ireland Now</h1>
+      <p class="lede">Live public data for the whole island, north and south, side by side and easy to read.</p>
+
+      <h2>Why it exists</h2>
+      <p>Public bodies on both sides of the border publish a lot of useful data, but almost never side by side. Electricity, rivers, air, weather warnings and schools all stop at the border in different formats, on different sites, with different scales. Ireland Now puts them on one page each, in plain English, and is open about what's missing.</p>
+
+      <h2>How it works</h2>
+      <ul>
+        <li><strong>Small, focused pages.</strong> Each one answers a question someone actually has: is the electricity clean right now, are the rivers high, how many children will start school in my area.</li>
+        <li><strong>Official open data only.</strong> Every page names its sources and licences, and follows their terms, including how fresh some data must be.</li>
+        <li><strong>Gaps shown, not hidden.</strong> When something is open on one side and not the other, it goes on the <a href="../tiles/data-gaps/">data gaps</a> list.</li>
+        <li><strong>Built to last cheaply.</strong> A static site on GitHub Pages, refreshed every 15 minutes by scheduled jobs, with one small Cloudflare Worker for live warnings. Apart from the domain name, it runs at no cost.</li>
+        <li><strong>Decisions written down.</strong> The <a href="https://github.com/ralphg85ni/ireland-now/blob/main/docs/DECISIONS.md">decision log</a> and <a href="https://github.com/ralphg85ni/ireland-now/blob/main/docs/ROADMAP.md">roadmap</a> record what was built, why, and what's next. The <a href="https://github.com/ralphg85ni/ireland-now">code</a> is public.</li>
+      </ul>
+
+      <h2>Who makes it</h2>
+      <p>Ireland Now is made by <a href="https://www.linkedin.com/in/ralphgraham85">Ralph Graham</a>, a data and analytics leader based in Northern Ireland, as a personal project in his own time. It isn't affiliated with any of the bodies whose data it uses, or with any employer.</p>
+
+      <h2>Get in touch</h2>
+      <p>Spotted something wrong, know of a dataset that's newly opened, or have an idea for a page? Email <a href="mailto:hello@irelandnow.org">hello@irelandnow.org</a> or raise an issue on <a href="https://github.com/ralphg85ni/ireland-now/issues">GitHub</a>.</p>
+
+      <h2>Privacy</h2>
+      <p>No cookies, no sign-in and no tracking across sites. Rivers now counts page views with GoatCounter, which doesn't use cookies or collect personal data.</p>
+    </div>
+
+    <footer>Built from open data published by public bodies north and south. Not affiliated with any of them.</footer>
+  </div>
+</body>
+</html>
