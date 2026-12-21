@@ -2,7 +2,7 @@
  "about": "Ireland Now's 37 areas: Ireland's 26 counties and Northern Ireland's 11 councils.",
  "sources": {
   "boundaries_ie": "Tailte Éireann (OSi) county boundaries, generalised 20 m, CC BY 4.0",
-  "boundaries_ni": "Natural Earth (public domain), pre-2015 districts merged into the 11 councils",
+  "boundaries_ni": "OSNI Local Government Districts 2012, © Ordnance Survey of Northern Ireland, Open Government Licence",
   "population_ie": "CSO Census 2022 (FY001), CC BY 4.0",
   "population_ni": "NISRA mid-2024 population estimates, Open Government Licence v3.0"
  },
@@ -18,10 +18,10 @@
    "population": 148100,
    "population_source": "NISRA mid-2024",
    "bbox": [
-    -6.4986,
-    54.5675,
-    -5.8779,
-    54.8071
+    -6.496,
+    54.568,
+    -5.868,
+    54.811
    ]
   },
   {
@@ -35,10 +35,10 @@
    "population": 165415,
    "population_source": "NISRA mid-2024",
    "bbox": [
-    -5.8705,
-    54.3381,
-    -5.4308,
-    54.6804
+    -5.859,
+    54.324,
+    -5.433,
+    54.68
    ]
   },
   {
@@ -53,10 +53,10 @@
    "population": 222511,
    "population_source": "NISRA mid-2024",
    "bbox": [
-    -6.8822,
-    54.1737,
-    -5.9378,
-    54.6111
+    -6.878,
+    54.179,
+    -6.02,
+    54.591
    ]
   },
   {
@@ -71,10 +71,10 @@
    "population": 352390,
    "population_source": "NISRA mid-2024",
    "bbox": [
-    -6.0659,
-    54.5402,
-    -5.8078,
-    54.663
+    -6.06,
+    54.531,
+    -5.809,
+    54.665
    ]
   },
   {
@@ -106,10 +106,10 @@
    "population": 141954,
    "population_source": "NISRA mid-2024",
    "bbox": [
-    -7.1742,
-    54.8155,
-    -5.981,
-    55.3113
+    -7.166,
+    54.82,
+    -5.977,
+    55.312
    ]
   },
   {
@@ -175,10 +175,10 @@
    "population": 152383,
    "population_source": "NISRA mid-2024",
    "bbox": [
-    -7.9297,
-    54.6007,
-    -6.8964,
-    55.0693
+    -7.92,
+    54.608,
+    -6.903,
+    55.066
    ]
   },
   {
@@ -227,10 +227,10 @@
    "population": 117687,
    "population_source": "NISRA mid-2024",
    "bbox": [
-    -8.1738,
-    54.1147,
-    -6.9298,
-    54.7772
+    -8.178,
+    54.113,
+    -6.94,
+    54.78
    ]
   },
   {
@@ -364,10 +364,10 @@
    "population": 151669,
    "population_source": "NISRA mid-2024",
    "bbox": [
-    -6.2964,
-    54.3763,
-    -5.7548,
-    54.6227
+    -6.305,
+    54.37,
+    -5.757,
+    54.624
    ]
   },
   {
@@ -450,10 +450,10 @@
    "population": 152718,
    "population_source": "NISRA mid-2024",
    "bbox": [
-    -7.3645,
-    54.3219,
-    -6.4181,
-    54.9451
+    -7.367,
+    54.327,
+    -6.407,
+    54.95
    ]
   },
   {
@@ -467,10 +467,10 @@
    "population": 139913,
    "population_source": "NISRA mid-2024",
    "bbox": [
-    -6.5103,
-    54.6823,
-    -5.6898,
-    55.0557
+    -6.506,
+    54.689,
+    -5.688,
+    55.053
    ]
   },
   {
@@ -502,10 +502,10 @@
    "population": 183115,
    "population_source": "NISRA mid-2024",
    "bbox": [
-    -6.6725,
-    54.0364,
-    -5.5407,
-    54.4916
+    -6.669,
+    54.023,
+    -5.516,
+    54.494
    ]
   },
   {

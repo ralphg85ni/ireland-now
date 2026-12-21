@@ -2,7 +2,7 @@
 
 Run by hand when boundaries or populations change (not part of the scheduled jobs):
   pip install pyproj==3.7.1
-  python tools/areas/build_registry.py NE_GEOJSON [OSI_COUNTIES_GEOJSON]
+  python tools/areas/build_registry.py NE_GEOJSON [OSI_COUNTIES_GEOJSON [OSNI_LGD_GEOJSON]]
 
 Boundaries are only used to place river gauges and air stations in an area and draw a small
 locator map.
@@ -10,11 +10,13 @@ locator map.
   20 m (CC BY 4.0), from data-osi.opendata.arcgis.com (item 7ef9c5102d61424295e98505a00251ea),
   in Irish Transverse Mercator, converted here to latitude and longitude. Without that file,
   Natural Earth's counties are used.
-- Northern Ireland's 11 councils: Natural Earth's ne_10m_admin_1_states_provinces.geojson (public
-  domain; https://github.com/nvkelso/natural-earth-vector/tree/master/geojson). Its NI features are
-  the 26 pre-2015 districts, merged here into the 11 councils; the 2015 changes moved a few small
-  areas (e.g. from Lisburn and Castlereagh into Belfast), so those edges are approximate. OSNI's
-  official 2012 boundaries (OGL) are only served through utility.arcgis.com.
+- Northern Ireland's 11 councils: OSNI Local Government Districts 2012 (© Ordnance Survey of
+  Northern Ireland, Open Government Licence; dataset item 400fbb5a35da426c8ea5524c473123ba), fetched
+  as GeoJSON in latitude and longitude from OSNI's published copy (item 788895a94d604ff1940cf30fa6dd00b9):
+  https://utility.arcgis.com/usrsvcs/servers/788895a94d604ff1940cf30fa6dd00b9/rest/services/A_SureStart/SureStartApplication/MapServer/5/query?where=1%3D1&outFields=LGDNAME,LGDCode&outSR=4326&f=geojson
+  Without that file, Natural Earth's 26 pre-2015 districts (public domain;
+  https://github.com/nvkelso/natural-earth-vector/tree/master/geojson) are merged into the councils,
+  which leaves a few edges approximate.
 
 Populations: CSO Census 2022 by county (FY001, CC BY 4.0) and NISRA mid-2024 estimates by council
 (Open Government Licence v3.0).
@@ -122,9 +124,26 @@ def osi_counties(path: str) -> dict[str, list]:
     return out
 
 
-def main(ne_path: str, osi_path: str | None = None) -> int:
+def osni_councils(path: str) -> dict[str, list]:
+    out: dict[str, list] = {}
+    for f in json.load(open(path))["features"]:
+        name = next(n for n in NI_COUNTIES if n.lower() == f["properties"]["LGDNAME"].strip().lower())
+        for ring in rings(f["geometry"]):
+            if len(ring) < 40:
+                continue
+            r = simplify([[round(x, 3), round(y, 3)] for x, y in ring], 0.006)
+            if len(r) >= 4:
+                out.setdefault(name, []).append(r)
+    if len(out) != 11:
+        raise SystemExit(f"OSNI file has {len(out)} councils, expected 11")
+    return out
+
+
+def main(ne_path: str, osi_path: str | None = None, osni_path: str | None = None) -> int:
     ne = json.load(open(ne_path))
     shapes: dict[str, list] = osi_counties(osi_path) if osi_path else {}
+    if osni_path:
+        shapes.update(osni_councils(osni_path))
     for f in ne["features"]:
         p = f["properties"]
         if p.get("adm0_a3") == "IRL":
@@ -132,6 +151,8 @@ def main(ne_path: str, osi_path: str | None = None) -> int:
                 continue
             name = IE_MERGE.get(p["name"], p["name"])
         elif p.get("adm0_a3") == "GBR" and p.get("region") == "Northern Ireland":
+            if osni_path:
+                continue
             name = NI_OLD.get(p["name"])
             if not name:
                 raise SystemExit(f"Unmapped NI district: {p['name']}")
@@ -180,7 +201,8 @@ def main(ne_path: str, osi_path: str | None = None) -> int:
         "about": "Ireland Now's 37 areas: Ireland's 26 counties and Northern Ireland's 11 councils.",
         "sources": {"boundaries_ie": ("Tailte Éireann (OSi) county boundaries, generalised 20 m, CC BY 4.0" if osi_path
                                       else "Natural Earth (public domain)"),
-                    "boundaries_ni": "Natural Earth (public domain), pre-2015 districts merged into the 11 councils",
+                    "boundaries_ni": ("OSNI Local Government Districts 2012, © Ordnance Survey of Northern Ireland, Open Government Licence"
+                                      if osni_path else "Natural Earth (public domain), pre-2015 districts merged into the 11 councils"),
                     "population_ie": "CSO Census 2022 (FY001), CC BY 4.0",
                     "population_ni": "NISRA mid-2024 population estimates, Open Government Licence v3.0"},
         "areas": areas}, ensure_ascii=False, indent=1) + "\n")
@@ -190,4 +212,4 @@ def main(ne_path: str, osi_path: str | None = None) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None))
+    sys.exit(main(*sys.argv[1:4]))

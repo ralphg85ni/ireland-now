@@ -9,7 +9,7 @@ all 37 pages is one small module and one line of configuration.
 | File | What it is |
 |---|---|
 | `data/areas/registry.json` | The 37 areas: id, name, side of the border, council or county, traditional counties (for NI councils), population, bounding box. Built by `tools/areas/build_registry.py`. |
-| `data/areas/shapes.json` | Simplified outlines used to place points in areas and draw the locator map: Ireland's counties from Tailte Éireann (OSi, CC BY 4.0), NI's councils from Natural Earth (public domain). |
+| `data/areas/shapes.json` | Simplified outlines used to place points in areas and draw the locator map: Ireland's counties from Tailte Éireann (OSi, CC BY 4.0), NI's councils from OSNI (© OSNI, Open Government Licence). |
 | `data/areas/modules.json` | Which cards appear, in which group and order. `static` cards are built by a pipeline; `live` cards are filled in the browser (weather warnings). |
 | `pipelines/area_cards/<id>.py` | One module per card, with `build(ctx)`. |
 | `pipelines/areas.py` | The assembler: runs every module, writes one JSON file per area and one page per area into the built site, every 15 minutes. |
