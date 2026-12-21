@@ -2,6 +2,12 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-21 · Trains: a punctuality record, not a departures board
+**Context:** Departure boards already exist (Irish Rail, Translink, Train Times NI). The NI Railways feed on OpenDataNI returned 503 errors on every check, and Translink's fallback host is a private web app with no documented data.
+**Decision:** Snapshot every running Irish Rail train every 30 minutes; show who is late now on a map, and build a day-by-day punctuality record that isn't published anywhere else. NI is shown as a gap, with a daily automatic check that records when the feed returns.
+**Why:** The history is the unique asset, and it fits the scheduled, static architecture. "Late" is 5+ minutes, stated on the page.
+**Limits:** Snapshots every 30 minutes can miss short delays; Irish Rail's lateness is its own estimate, and Dundalk–Belfast often shows scheduled times only.
+
 ## 2026-12-20 · Monthly history from SONI's workbook, not hand-curated figures
 **Context:** The first version showed one hand-typed annual figure. EirGrid and SONI publish a monthly dispatch-down workbook (wind and solar, IE/NI/all-island, constraints vs curtailment) from 2018.
 **Decision:** A monthly GitHub Action downloads the workbook, archives it in `data/raw/`, and parses the "DD Summary" sheet into `monthly.json`. The page leads with this year's figures and a constraints-vs-curtailment split.

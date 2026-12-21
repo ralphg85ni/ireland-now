@@ -43,13 +43,14 @@
     {
       "id": "trains-now",
       "title": "Trains now",
-      "summary": "All-island live departures from Irish Rail and NI Railways.",
-      "path": null,
-      "status": "planned",
+      "summary": "How many of Ireland's trains are late right now, with a punctuality record built every 30 minutes. Northern Ireland's open feed is down.",
+      "path": "tiles/trains-now/",
+      "status": "live",
       "coverage": [
-        "IE",
-        "NI"
-      ]
+        "IE"
+      ],
+      "data": "data/trains-now/live.json",
+      "refresh": "Every 30 minutes"
     },
     {
       "id": "air-now",

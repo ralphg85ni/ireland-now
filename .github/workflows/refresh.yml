@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "7,37 * * * *"   # every 30 minutes, off the hour to avoid queue spikes
   workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - "pipelines/wasted_wind.py"
+      - "pipelines/trains_now.py"
+      - ".github/workflows/refresh.yml"
 
 permissions:
   contents: write
@@ -13,21 +19,34 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  wasted-wind:
+  refresh:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Fetch wasted wind data
+      # Each pipeline keeps its last good data if its source is down,
+      # so one failing source never blocks the other.
+      - name: Wasted wind (live grid)
+        id: wind
+        continue-on-error: true
         run: python pipelines/wasted_wind.py
+      - name: Trains now
+        id: trains
+        continue-on-error: true
+        run: python pipelines/trains_now.py
       - name: Commit if changed
         run: |
           git config user.name "ireland-now-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/
           git diff --cached --quiet && exit 0
-          git commit -m "data: refresh wasted wind"
+          git commit -m "data: refresh live data"
           git pull --rebase origin main
           git push
+      - name: Flag any failed source
+        if: steps.wind.outcome == 'failure' || steps.trains.outcome == 'failure'
+        run: |
+          echo "wind: ${{ steps.wind.outcome }}, trains: ${{ steps.trains.outcome }}"
+          exit 1

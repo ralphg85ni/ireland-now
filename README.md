@@ -43,4 +43,6 @@ docs/                   Roadmap and decision log.
 - Monthly dispatch-down: EirGrid and SONI Historical Monthly & Quarterly Dispatch Down Summary Report (xlsx), downloaded on the 22nd of each month by `pipelines/dispatch_down.py`. The raw workbook is kept in `data/raw/` so git history archives every version.
 - NI open data on OpenDataNI is under the Open Government Licence.
 
+- Trains: Irish Rail real-time API (no key; provided "as is"). Snapshots every 30 minutes, history kept in `data/trains-now/history/`.
+
 Check each source's terms before adding it, and credit it on the page.
