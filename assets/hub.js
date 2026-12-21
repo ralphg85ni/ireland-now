@@ -18,7 +18,15 @@ fetch("tiles.json")
   .then(r => r.json())
   .then(cfg => {
     if (cfg.site && cfg.site.tagline) document.getElementById("tagline").textContent = cfg.site.tagline;
-    document.getElementById("tiles").innerHTML = cfg.tiles.filter(t => t.kind !== "summary").map(tileCard).join("");
+    // Live views are named "... now"; stories built on history get a plain descriptive name.
+    const tiles = cfg.tiles.filter(t => t.kind !== "summary");
+    const groups = cfg.groups || [{ id: null, title: "" }];
+    document.getElementById("tiles").innerHTML = groups.map(g => {
+      const inGroup = tiles.filter(t => !g.id || (t.group || "now") === g.id);
+      if (!inGroup.length) return "";
+      const head = g.title ? `<h2 class="group-title">${g.title}</h2>${g.intro ? `<p class="group-intro">${g.intro}</p>` : ""}` : "";
+      return `<section>${head}<div class="grid">${inGroup.map(tileCard).join("")}</div></section>`;
+    }).join("");
   })
   .catch(() => {
     document.getElementById("tiles").innerHTML = `<p class="note">Couldn't load the tile list. Try refreshing.</p>`;

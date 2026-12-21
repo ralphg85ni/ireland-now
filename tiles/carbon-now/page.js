@@ -117,6 +117,18 @@ function draw() {
   }
 }
 
+// Live wind share of demand (moved here from Wasted wind, which is now a history page).
+fetch("../../data/wasted-wind/live.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+  const ie = d.regions?.ireland, ni = d.regions?.northern_ireland;
+  if (!ie || !ni) { document.getElementById("wind-note").textContent = "Live wind readings aren't available right now."; return; }
+  const sub = r => `${r.wind_mw.toLocaleString("en-IE")} of ${r.demand_mw.toLocaleString("en-IE")} MW demand · today's average ${r.today_avg_wind_share_pct}%`;
+  document.getElementById("wind").innerHTML =
+    stat("ie", "Ireland", ie.wind_share_pct, "% of demand", sub(ie)) +
+    stat("ni", "Northern Ireland", ni.wind_share_pct, "% of demand", sub(ni));
+  document.getElementById("wind-note").textContent =
+    `Wind output as a share of electricity demand, reading for ${ie.latest_time_local.slice(12, 17)} Irish time. The more wind, the cleaner the electricity.`;
+}).catch(() => { document.getElementById("wind-note").textContent = "Live wind readings couldn't be loaded."; });
+
 fetch("../../data/carbon-now/live.json", { cache: "no-store" }).then(r => r.json()).then(d => {
   D = d;
   const R = d.regions;

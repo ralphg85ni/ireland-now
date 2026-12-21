@@ -94,3 +94,11 @@ details { margin-top: 16px; } summary { cursor: pointer; color: var(--accent); f
 .gaps-strip li { margin: 2px 0; }
 .gaps-link { font-weight: 500; white-space: nowrap; }
 .pill.ie { background: var(--ie-soft); color: var(--ie); }
+
+/* Smaller heading inside a section */
+.subhead { font-size: 1.05rem; margin: 28px 0 10px; }
+
+/* Hub: tile groups */
+.group-title { margin: 8px 0 4px; }
+#tiles > section + section .group-title { margin-top: 48px; }
+.group-intro { color: var(--muted); margin: 0 0 16px; max-width: 60ch; }

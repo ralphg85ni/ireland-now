@@ -143,16 +143,3 @@ fetch("../../data/wasted-wind/monthly.json", { cache: "no-store" }).then(r => r.
 }).catch(() => {
   document.getElementById("chart").innerHTML = `<p class="note">The monthly figures couldn't be loaded. Try refreshing.</p>`;
 });
-
-fetch("../../data/wasted-wind/live.json", { cache: "no-store" }).then(r => r.json()).then(d => {
-  const ie = d.regions.ireland, ni = d.regions.northern_ireland;
-  if (!ie || !ni) {
-    document.getElementById("live").innerHTML = `<p class="note">Live readings appear after the first successful refresh.</p>`;
-    return;
-  }
-  document.getElementById("live").innerHTML =
-    stat("ie", "Ireland wind share", `${ie.wind_share_pct}%`, `${ie.wind_mw.toLocaleString()} of ${ie.demand_mw.toLocaleString()} MW demand · today avg ${ie.today_avg_wind_share_pct}%`) +
-    stat("ni", "Northern Ireland wind share", `${ni.wind_share_pct}%`, `${ni.wind_mw.toLocaleString()} of ${ni.demand_mw.toLocaleString()} MW demand · today avg ${ni.today_avg_wind_share_pct}%`);
-  document.getElementById("live-source").innerHTML =
-    `Wind output as a share of electricity demand. Latest reading ${ie.latest_time_local} (Irish time). Source: <a href="${d.source.url}">${d.source.name}</a>.`;
-});

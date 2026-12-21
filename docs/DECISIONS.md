@@ -2,6 +2,10 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-21 · Naming: "... now" for live views, plain names for stories
+**Context:** Most tiles are called "X now", but Wasted wind and Data gaps aren't. Renaming Wasted wind would hide its finding (Northern Ireland turns away nearly twice Ireland's share of wind) and break shared links.
+**Decision:** Tiles that refresh through the day are named "X now" (Carbon, Trains, Air, Rivers). Stories and analysis built on history get a short descriptive name (Wasted wind, Data gaps). The home page groups them as "Right now" and "The bigger picture". The live wind share moved from Wasted wind to Carbon now, so Wasted wind is purely monthly history; its data still lives in `data/wasted-wind/live.json`, written by the same pipeline.
+
 ## 2026-12-21 · The live site stores the data between runs; one archive commit a day
 **Context:** Committing every 15-minute snapshot made about 100 commits a day, growing the repo by 1-3 MB a day (heading for GitHub's recommended 1 GB in a year or two). Hosting and Actions are free for a public repo either way; size was the only risk.
 **Decision:** Each run reads the last published data back from irelandnow.org (`pipelines/state.py restore`), refreshes it, stamps it, and publishes. Git gets one `data: daily archive` commit a day, plus a safety commit whenever a run can't publish. Whichever copy (live or repo) has the newer stamp wins, so a safety commit is never overwritten. If the live site can't be read, the run stops without publishing. Air quality moved into the same workflow (fetched once an hour from :35) and its separate workflow was removed.

@@ -1,7 +1,7 @@
 # Roadmap
 
 ## Now
-- Wasted wind: monthly dispatch-down north vs south since 2018, constraints vs curtailment, plus live wind share.
+- Wasted wind: monthly dispatch-down north vs south since 2018, constraints vs curtailment (live wind share now sits on Carbon now).
 - Data gaps: running list of open vs missing datasets across the border.
 - Rivers now: every OPW gauge against its own history, rain, forecasts, warnings, RSS alerts and flood days since 1990 (moved in from its own repo).
 - Carbon now: CO2 intensity of electricity in Ireland, NI and all-island every 15 minutes, with the usually greenest hours.

@@ -5,22 +5,9 @@
   },
   "tiles": [
     {
-      "id": "wasted-wind",
-      "title": "Wasted wind",
-      "summary": "Northern Ireland is turning away nearly a quarter of its wind power, almost twice Ireland's rate. Monthly history since 2018.",
-      "path": "tiles/wasted-wind/",
-      "status": "live",
-      "coverage": [
-        "IE",
-        "NI"
-      ],
-      "data": "data/wasted-wind/monthly.json",
-      "refresh": "Monthly history, live wind share every 15 minutes"
-    },
-    {
       "id": "carbon-now",
       "title": "Carbon now",
-      "summary": "How clean the electricity is right now, north and south, and the greenest hours to charge or run the washing machine.",
+      "summary": "How clean the electricity is right now and how much of it is wind, north and south, plus the greenest hours to charge or run the washing machine.",
       "path": "tiles/carbon-now/",
       "status": "live",
       "coverage": [
@@ -28,32 +15,8 @@
         "NI"
       ],
       "data": "data/carbon-now/live.json",
-      "refresh": "Every 15 minutes"
-    },
-    {
-      "id": "rivers",
-      "title": "Rivers now",
-      "summary": "Every OPW river gauge compared with its own history, with rain, forecasts, warnings, alerts and flood days since 1990.",
-      "path": "tiles/rivers-now/",
-      "status": "live",
-      "coverage": [
-        "IE"
-      ],
       "refresh": "Every 15 minutes",
-      "data": "tiles/rivers-now/data.json"
-    },
-    {
-      "id": "data-gaps",
-      "title": "Data gaps",
-      "summary": "What's open on one side of the border but not the other.",
-      "path": "tiles/data-gaps/",
-      "status": "live",
-      "coverage": [
-        "IE",
-        "NI"
-      ],
-      "refresh": "Updated by hand",
-      "kind": "summary"
+      "group": "now"
     },
     {
       "id": "trains-now",
@@ -65,7 +28,8 @@
         "IE"
       ],
       "data": "data/trains-now/live.json",
-      "refresh": "Every 15 minutes"
+      "refresh": "Every 15 minutes",
+      "group": "now"
     },
     {
       "id": "air-now",
@@ -78,7 +42,61 @@
         "NI"
       ],
       "data": "data/air-now/live.json",
-      "refresh": "Every hour"
+      "refresh": "Every hour",
+      "group": "now"
+    },
+    {
+      "id": "rivers",
+      "title": "Rivers now",
+      "summary": "Every OPW river gauge compared with its own history, with rain, forecasts, warnings, alerts and flood days since 1990.",
+      "path": "tiles/rivers-now/",
+      "status": "live",
+      "coverage": [
+        "IE"
+      ],
+      "refresh": "Every 15 minutes",
+      "data": "tiles/rivers-now/data.json",
+      "group": "now"
+    },
+    {
+      "id": "wasted-wind",
+      "title": "Wasted wind",
+      "summary": "Northern Ireland is turning away nearly a quarter of its wind power, almost twice Ireland's rate. Monthly history since 2018.",
+      "path": "tiles/wasted-wind/",
+      "status": "live",
+      "coverage": [
+        "IE",
+        "NI"
+      ],
+      "data": "data/wasted-wind/monthly.json",
+      "refresh": "Monthly",
+      "group": "story"
+    },
+    {
+      "id": "data-gaps",
+      "title": "Data gaps",
+      "summary": "What's open on one side of the border but not the other.",
+      "path": "tiles/data-gaps/",
+      "status": "live",
+      "coverage": [
+        "IE",
+        "NI"
+      ],
+      "refresh": "Updated by hand",
+      "kind": "summary",
+      "group": "story"
+    }
+  ],
+  "groups": [
+    {
+      "id": "now",
+      "title": "Right now",
+      "intro": "Live views that refresh through the day."
+    },
+    {
+      "id": "story",
+      "title": "The bigger picture",
+      "intro": "What the history shows, north and south."
     }
   ]
 }
