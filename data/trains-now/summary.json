@@ -1,5 +1,5 @@
 {
- "generated_local": "2026-12-21T09:22+00:00",
+ "generated_local": "2026-12-21T10:26+00:00",
  "service_day": "2026-12-21",
  "definitions": {
   "late": "5 or more minutes behind schedule",
@@ -41,6 +41,11 @@
    "time": "09:22",
    "running": 63,
    "late_pct": 30.2
+  },
+  {
+   "time": "10:26",
+   "running": 49,
+   "late_pct": 28.6
   }
  ],
  "worst_today": [
@@ -61,6 +66,14 @@
    "worst_late_mins": 17
   },
   {
+   "code": "P406",
+   "type": "S",
+   "departs": "09:09",
+   "origin": "Newbridge",
+   "destination": "Grand Canal Dock",
+   "worst_late_mins": 14
+  },
+  {
    "code": "A742",
    "type": "M",
    "departs": "07:28",
@@ -74,14 +87,6 @@
    "departs": "08:22",
    "origin": "Dublin Pearse",
    "destination": "Maynooth",
-   "worst_late_mins": 13
-  },
-  {
-   "code": "E208",
-   "type": "D",
-   "departs": "07:40",
-   "origin": "Howth",
-   "destination": "Bray",
    "worst_late_mins": 13
   }
  ],
@@ -110,34 +115,34 @@
   {
    "date": "2026-12-21",
    "ALL": {
-    "trains": 151,
-    "late": 44,
-    "very_late": 9,
-    "late_pct": 29.1
+    "trains": 183,
+    "late": 56,
+    "very_late": 11,
+    "late_pct": 30.6
    },
    "X": {
-    "trains": 7,
+    "trains": 9,
     "late": 3,
     "very_late": 1,
-    "late_pct": 42.9
+    "late_pct": 33.3
    },
    "M": {
-    "trains": 44,
-    "late": 10,
+    "trains": 51,
+    "late": 12,
     "very_late": 4,
-    "late_pct": 22.7
+    "late_pct": 23.5
    },
    "S": {
-    "trains": 63,
-    "late": 15,
-    "very_late": 3,
-    "late_pct": 23.8
+    "trains": 74,
+    "late": 19,
+    "very_late": 5,
+    "late_pct": 25.7
    },
    "D": {
-    "trains": 37,
-    "late": 16,
+    "trains": 49,
+    "late": 22,
     "very_late": 1,
-    "late_pct": 43.2
+    "late_pct": 44.9
    }
   }
  ]
