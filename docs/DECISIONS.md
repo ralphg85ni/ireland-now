@@ -2,6 +2,10 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-21 · Custom domain irelandnow.org
+**Context:** irelandnow.ie was taken; .org was available and suits a non-commercial open-data site. (.eu needs EU citizenship or residence.)
+**Decision:** Serve the site at irelandnow.org via GitHub Pages, DNS on Cloudflare set to DNS only so GitHub can issue the HTTPS certificate. Pages carry canonical and social preview tags.
+
 ## 2026-12-21 · Refresh every 15 minutes
 **Context:** 30-minute snapshots miss short delays, and EirGrid's data is in 15-minute steps.
 **Decision:** Run the live refresh at :07, :22, :37 and :52. GitHub's scheduler can start runs late at busy times, so pages say "roughly".

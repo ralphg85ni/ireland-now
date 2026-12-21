@@ -1,5 +1,7 @@
 # Ireland Now
 
+**Live at [irelandnow.org](https://irelandnow.org)**
+
 Live public data for the whole island of Ireland, north and south, explained in plain English.
 
 Each tile is a small, self-contained page built on the same pattern:
@@ -35,7 +37,8 @@ docs/                   Roadmap and decision log.
 2. Settings → Pages → deploy from branch `main`, root folder.
 3. Settings → Actions → General → allow read and write permissions for workflows.
 4. Actions → Refresh data → Run workflow, to fill the first live reading.
-5. Check the Rivers now link in `tiles.json` points at the live rivers page.
+5. Custom domain: `CNAME` holds `irelandnow.org`. DNS is on Cloudflare, with A records for `@` pointing to GitHub Pages and a `www` CNAME to `ralphg85ni.github.io`, all set to DNS only.
+6. Check the Rivers now link in `tiles.json` points at the live rivers page.
 
 ## Data and licences
 
