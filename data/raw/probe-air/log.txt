@@ -1,8 +1,0 @@
-/ParquetFile/urls: OK 25407 chars
-  252 parquet urls; first: https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/IE/SPO.IE.IE001APSample1_6001.parquet
-  saved sample 0
-  saved sample 1
-  saved sample 2
-/ParquetFile/dynamic/urls: FAILED HTTP Error 404: Not Found
-eea-cities-ie.json: FAILED HTTP Error 405: Method Not Allowed
-eea-countries.json: OK
