@@ -32,8 +32,14 @@ function lineChart(el, series, tipFor) {
   const top = Math.ceil(Math.max(...series.flatMap(s => s.pts.map(p => p.v))) / 100) * 100;
   const y = v => m.t + ih - v / top * ih;
   const ticks = [0, 6, 12, 18, 24].map(h => `<text x="${m.l + h / 24 * iw}" y="${H - 6}" text-anchor="middle">${hh(h % 24)}</text>`).join("");
-  const paths = series.map(s => `<path d="${s.pts.map((p, i) => `${i ? "L" : "M"}${x(p.t).toFixed(1)},${y(p.v).toFixed(1)}`).join(" ")}" fill="none" stroke="var(--${s.key})" stroke-width="2" stroke-linejoin="round"/>` +
-    (s.pts.length ? `<text x="${x(s.pts[s.pts.length - 1].t) + 6}" y="${y(s.pts[s.pts.length - 1].v) + 4}" style="fill:var(--text);font-weight:500">${s.label}</text>` : "")).join("");
+  // End labels, nudged apart so they never overlap when the lines finish close together.
+  const ends = series.filter(s => s.pts.length).map(s => { const e = s.pts[s.pts.length - 1]; return { s, x: x(e.t) + 6, y: y(e.v) + 4 }; })
+    .sort((a, b) => a.y - b.y);
+  for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 13) {
+    const mid = (ends[i].y + ends[i - 1].y) / 2; ends[i - 1].y = mid - 6.5; ends[i].y = mid + 6.5;
+  }
+  const paths = series.map(s => `<path d="${s.pts.map((p, i) => `${i ? "L" : "M"}${x(p.t).toFixed(1)},${y(p.v).toFixed(1)}`).join(" ")}" fill="none" stroke="var(--${s.key})" stroke-width="2" stroke-linejoin="round"/>`).join("") +
+    ends.map(e => `<text x="${e.x}" y="${e.y}" style="fill:var(--text);font-weight:500">${e.s.label}</text>`).join("");
   el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" aria-hidden="true"><g class="grid">${yGrid(top, y, m, W)}</g>${ticks}${paths}
     <line class="cross" y1="${m.t}" y2="${m.t + ih}" stroke="var(--muted)" opacity="0"/>
     <rect class="hit" x="${m.l}" y="0" width="${iw}" height="${H}" fill="transparent"/></svg>`;
@@ -121,7 +127,7 @@ fetch("../../data/carbon-now/live.json", { cache: "no-store" }).then(r => r.json
     (R.ALL ? stat("", "All-island", R.ALL.gco2_kwh, "g/kWh", sub("ALL")) : "");
   const t = R.ALL?.latest_time_local;
   document.getElementById("now-note").textContent = t
-    ? `Reading for ${t.slice(11, 16)} Irish time. Last 7 days, all-island: lowest ${R.ALL.week_min}, highest ${R.ALL.week_max}, average ${R.ALL.week_avg} g/kWh.`
+    ? `Reading for ${t.slice(11, 16)} Irish time (EirGrid publishes carbon figures an hour or two behind). Last 7 days, all-island: lowest ${R.ALL.week_min}, highest ${R.ALL.week_max}, average ${R.ALL.week_avg} g/kWh.`
     : "No reading available right now.";
   if (R.ALL?.greenest_hours?.length) {
     document.getElementById("usual").textContent = `Over the last week, electricity was usually cleanest ${windowText(R.ALL.greenest_hours)}.`;
