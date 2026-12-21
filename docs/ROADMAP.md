@@ -83,7 +83,7 @@ lookup, the shared events record, page analytics, data downloads, and per-area a
 - **Enablers.** The island-wide county and council lookup (26 counties; NI's 6 counties and 11
   councils); the shared events record (warnings, rivers high or above, poor air, record wind, bad
   days on the railway); cookie-free analytics on every page.
-- **Your area now (17).** A page for every county and council: warnings in force, nearest rivers and
+- **Your area now (17).** Built (prototype, Dec 2026): `/area/`, with cards for warnings, rivers, air, electricity and schools; how to add a card is in `docs/AREAS.md`. A page for every county and council: warnings in force, nearest rivers and
   air station, electricity right now, school intake trend, recent events. One place, everything that
   matters, both sides alike. Per-area RSS alerts follow from it.
 - **Warnings history (17).** Met Éireann's archive since April 2012 (CC BY 4.0) as warning days by

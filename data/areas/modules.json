@@ -1,0 +1,14 @@
+{
+  "about": "Cards shown on each Your area now page, in this order. 'live' cards are filled in the browser; 'static' cards come from pipelines/area_cards/<id>.py.",
+  "groups": [
+    {"title": "Right now", "modules": [
+      {"id": "warnings", "title": "Weather warnings", "kind": "live"},
+      {"id": "rivers", "title": "Rivers", "kind": "static"},
+      {"id": "air", "title": "Air", "kind": "static"},
+      {"id": "electricity", "title": "Electricity", "kind": "static"}
+    ]},
+    {"title": "The bigger picture", "modules": [
+      {"id": "schools", "title": "Children starting school", "kind": "static"}
+    ]}
+  ]
+}

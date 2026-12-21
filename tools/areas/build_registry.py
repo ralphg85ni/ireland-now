@@ -1,0 +1,161 @@
+"""Build the island's area registry: 26 counties and Northern Ireland's 11 councils.
+
+Run by hand when boundaries or populations change (not part of the scheduled jobs):
+  python tools/areas/build_registry.py NE_GEOJSON
+
+NE_GEOJSON is Natural Earth's ne_10m_admin_1_states_provinces.geojson (public domain), from
+https://github.com/nvkelso/natural-earth-vector/tree/master/geojson. Its NI features are the 26
+pre-2015 districts, merged here into the 11 councils (the 2015 changes moved a few small areas,
+e.g. from Lisburn and Castlereagh into Belfast, so edges are approximate). Boundaries are only used
+to place river gauges and air stations in an area and draw a small locator map.
+
+Populations: CSO Census 2022 by county (FY001, CC BY 4.0) and NISRA mid-2024 estimates by council
+(Open Government Licence v3.0).
+
+Writes data/areas/registry.json and data/areas/shapes.json.
+"""
+from __future__ import annotations
+
+import io
+import json
+import re
+import sys
+import unicodedata
+import urllib.request
+from pathlib import Path
+
+import openpyxl
+
+ROOT = Path(__file__).resolve().parents[2]
+OUT = ROOT / "data" / "areas"
+UA = {"User-Agent": "ireland-now (+https://irelandnow.org)"}
+CSO = "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/FY001/JSON-stat/2.0/en"
+NISRA = "https://www.nisra.gov.uk/system/files/statistics/2025-09/MYE24-POP_TOTALS.xlsx"
+
+IE_MERGE = {"Dún Laoghaire–Rathdown": "Dublin", "Fingal": "Dublin", "South Dublin": "Dublin",
+            "North Tipperary": "Tipperary", "South Tipperary": "Tipperary", "Laoighis": "Laois"}
+NI_OLD = {
+    "Antrim": "Antrim and Newtownabbey", "Newtownabbey": "Antrim and Newtownabbey",
+    "Ards": "Ards and North Down", "North Down": "Ards and North Down",
+    "Armagh": "Armagh City, Banbridge and Craigavon", "Banbridge": "Armagh City, Banbridge and Craigavon",
+    "Craigavon": "Armagh City, Banbridge and Craigavon", "Belfast": "Belfast",
+    "Ballymoney": "Causeway Coast and Glens", "Coleraine": "Causeway Coast and Glens",
+    "Limavady": "Causeway Coast and Glens", "Moyle": "Causeway Coast and Glens",
+    "Derry": "Derry City and Strabane", "Strabane": "Derry City and Strabane",
+    "Fermanagh": "Fermanagh and Omagh", "Omagh": "Fermanagh and Omagh",
+    "Lisburn": "Lisburn and Castlereagh", "Castlereagh": "Lisburn and Castlereagh",
+    "Ballymena": "Mid and East Antrim", "Carrickfergus": "Mid and East Antrim", "Larne": "Mid and East Antrim",
+    "Mid Ulster": "Mid Ulster", "Cookstown": "Mid Ulster", "Dungannon": "Mid Ulster", "Magherafelt": "Mid Ulster",
+    "Newry and Mourne": "Newry, Mourne and Down", "Down": "Newry, Mourne and Down",
+}
+# Traditional counties each council lies in (weather warnings are issued by county).
+NI_COUNTIES = {
+    "Antrim and Newtownabbey": ["Antrim"], "Ards and North Down": ["Down"],
+    "Armagh City, Banbridge and Craigavon": ["Armagh", "Down"], "Belfast": ["Antrim", "Down"],
+    "Causeway Coast and Glens": ["Londonderry", "Antrim"], "Derry City and Strabane": ["Londonderry", "Tyrone"],
+    "Fermanagh and Omagh": ["Fermanagh", "Tyrone"], "Lisburn and Castlereagh": ["Antrim", "Down"],
+    "Mid and East Antrim": ["Antrim"], "Mid Ulster": ["Tyrone", "Londonderry"],
+    "Newry, Mourne and Down": ["Down", "Armagh"],
+}
+
+
+def slug(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z]+", "-", s.lower()).strip("-")
+
+
+def simplify(pts, tol):
+    """Douglas-Peucker on a ring of [lon, lat]."""
+    if len(pts) < 5:
+        return pts
+    def rec(a, b):
+        (x1, y1), (x2, y2) = pts[a], pts[b]
+        dx, dy = x2 - x1, y2 - y1
+        best, idx = 0, None
+        for i in range(a + 1, b):
+            x, y = pts[i]
+            d = abs(dy * x - dx * y + x2 * y1 - y2 * x1) / ((dx * dx + dy * dy) ** .5 or 1e-12)
+            if d > best:
+                best, idx = d, i
+        if best > tol and idx:
+            return rec(a, idx)[:-1] + rec(idx, b)
+        return [pts[a], pts[b]]
+    out = rec(0, len(pts) - 1)
+    return out if len(out) >= 4 else pts
+
+
+def rings(geom):
+    polys = geom["coordinates"] if geom["type"] == "MultiPolygon" else [geom["coordinates"]]
+    return [p[0] for p in polys]          # outer rings are enough for placing points
+
+
+def get(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90) as r:
+        return r.read()
+
+
+def main(ne_path: str) -> int:
+    ne = json.load(open(ne_path))
+    shapes: dict[str, list] = {}
+    for f in ne["features"]:
+        p = f["properties"]
+        if p.get("adm0_a3") == "IRL":
+            name = IE_MERGE.get(p["name"], p["name"])
+        elif p.get("adm0_a3") == "GBR" and p.get("region") == "Northern Ireland":
+            name = NI_OLD.get(p["name"])
+            if not name:
+                raise SystemExit(f"Unmapped NI district: {p['name']}")
+        else:
+            continue
+        for ring in rings(f["geometry"]):
+            r = simplify([[round(x, 4), round(y, 4)] for x, y in ring], 0.004)
+            if len(r) >= 4:
+                shapes.setdefault(name, []).append(r)
+
+    # Populations
+    d = json.loads(get(CSO))
+    ids = d["id"]
+    cats = [list(d["dimension"][k]["category"]["label"].values()) for k in ids]
+    import itertools
+    pop = {}
+    for i, combo in enumerate(itertools.product(*cats)):
+        if "2022" in combo and "Both sexes" in combo:
+            area = next(c for c in combo if c not in ("2022", "Both sexes", "Population at Each Census"))
+            pop[area] = int(d["value"][i] if isinstance(d["value"], list) else d["value"][str(i)])
+    wb = openpyxl.load_workbook(io.BytesIO(get(NISRA)), read_only=True, data_only=True)
+    for r in wb["Flat"].iter_rows(min_row=2, values_only=True):
+        if r and r[3] == 2024 and r[4] == "Unrounded" and str(r[1]).startswith("N09"):
+            name = re.sub(r"\s*&\s*", " and ", str(r[2]).strip().title()).replace("Of", "of")
+            fixed = next((n for n in NI_COUNTIES if n.lower() == name.lower()), None)
+            if fixed:
+                pop[fixed] = int(r[5])
+
+    areas = []
+    for name in sorted(shapes):
+        ni = name in NI_COUNTIES
+        xs = [x for ring in shapes[name] for x, _ in ring]
+        ys = [y for ring in shapes[name] for _, y in ring]
+        areas.append({
+            "id": slug(name), "name": name, "jurisdiction": "NI" if ni else "IE",
+            "kind": "council" if ni else "county",
+            "counties": NI_COUNTIES[name] if ni else [name],
+            "population": pop.get(name), "population_source": "NISRA mid-2024" if ni else "CSO Census 2022",
+            "bbox": [min(xs), min(ys), max(xs), max(ys)],
+        })
+    missing = [a["name"] for a in areas if not a["population"]]
+    if len(areas) != 37 or missing:
+        raise SystemExit(f"Expected 37 areas with populations; got {len(areas)}, missing population: {missing}")
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "registry.json").write_text(json.dumps({
+        "about": "Ireland Now's 37 areas: Ireland's 26 counties and Northern Ireland's 11 councils.",
+        "sources": {"boundaries": "Natural Earth (public domain), NI districts merged into 2015 councils",
+                    "population_ie": "CSO Census 2022 (FY001), CC BY 4.0",
+                    "population_ni": "NISRA mid-2024 population estimates, Open Government Licence v3.0"},
+        "areas": areas}, ensure_ascii=False, indent=1) + "\n")
+    (OUT / "shapes.json").write_text(json.dumps({a["id"]: shapes[a["name"]] for a in areas}, separators=(",", ":")) + "\n")
+    print(f"{len(areas)} areas; shapes {(OUT / 'shapes.json').stat().st_size // 1024} KB")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1]))

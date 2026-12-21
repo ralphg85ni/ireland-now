@@ -150,6 +150,13 @@ jobs:
 
       # One archive commit a day. If this run can't publish, commit anyway so nothing is lost
       # (the next run then sees the repo copy is newer than the live site and uses it).
+      # Your area now: one page per county and council, built from every page's latest data.
+      - name: Your area now
+        id: areas
+        if: steps.rivers.outputs.ok == 'true'
+        continue-on-error: true
+        run: python pipelines/areas.py _site
+
       - name: Commit data
         if: ${{ !cancelled() && steps.state.outcome == 'success' }}
         env:
@@ -183,7 +190,7 @@ jobs:
           path: _site
 
       - name: Flag any failed source
-        if: ${{ !cancelled() && (steps.wind.outcome == 'failure' || steps.trains.outcome == 'failure' || steps.carbon.outcome == 'failure' || steps.air.outcome == 'failure' || steps.rivers.outputs.ok != 'true') }}
+        if: ${{ !cancelled() && (steps.wind.outcome == 'failure' || steps.trains.outcome == 'failure' || steps.carbon.outcome == 'failure' || steps.air.outcome == 'failure' || steps.areas.outcome == 'failure' || steps.rivers.outputs.ok != 'true') }}
         run: |
           echo "wind: ${{ steps.wind.outcome }}, trains: ${{ steps.trains.outcome }}, carbon: ${{ steps.carbon.outcome }}, air: ${{ steps.air.outcome }}, rivers ok: ${{ steps.rivers.outputs.ok }}"
           exit 1

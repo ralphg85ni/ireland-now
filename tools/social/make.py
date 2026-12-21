@@ -89,6 +89,8 @@ cards={
    'Children starting school in Northern Ireland, with the outlook from births (dashed)'),
  "this-week":( '<h1>This week<br>on the island</h1><div class="sub" style="max-width:600px">Every Monday: last week north and south in a few plain sentences.</div>'
    '<div style="position:absolute;right:80px;top:170px;display:grid;gap:14px">'+"".join(f'<div style="background:#fff;border:2px solid #e2e0d8;border-radius:16px;padding:14px 22px;font-size:24px;font-weight:500;width:300px">{n}</div>' for n in ("Electricity","Trains","Air","Rivers"))+'</div>', PILLS),
+ "your-area":( '<h1>Your area<br>now</h1><div class="sub" style="max-width:560px">Every county and council on the island, one page each: warnings, rivers, air, electricity and schools.</div>'
+   '<div style="position:absolute;right:80px;top:150px;display:grid;gap:12px;width:330px">'+"".join(f'<div style="background:#fff;border:2px solid #e2e0d8;border-top:6px solid {c};border-radius:14px;padding:12px 18px;font-size:22px;font-weight:500">{n}</div>' for n,c in (("Weather warnings","#f6d23c"),("Rivers","#e2e0d8"),("Air","#f6d23c"),("Children starting school","#e2e0d8")))+'</div>', PILLS),
  "data-gaps":( '<h1 style="font-size:64px">Where the data stops<br>at the border</h1>'+gap_table, "Which public data is open on each side of the border"),
 }
 with sync_playwright() as p:

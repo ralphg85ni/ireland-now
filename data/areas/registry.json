@@ -1,0 +1,647 @@
+{
+ "about": "Ireland Now's 37 areas: Ireland's 26 counties and Northern Ireland's 11 councils.",
+ "sources": {
+  "boundaries": "Natural Earth (public domain), NI districts merged into 2015 councils",
+  "population_ie": "CSO Census 2022 (FY001), CC BY 4.0",
+  "population_ni": "NISRA mid-2024 population estimates, Open Government Licence v3.0"
+ },
+ "areas": [
+  {
+   "id": "antrim-and-newtownabbey",
+   "name": "Antrim and Newtownabbey",
+   "jurisdiction": "NI",
+   "kind": "council",
+   "counties": [
+    "Antrim"
+   ],
+   "population": 148100,
+   "population_source": "NISRA mid-2024",
+   "bbox": [
+    -6.4986,
+    54.5675,
+    -5.8779,
+    54.8071
+   ]
+  },
+  {
+   "id": "ards-and-north-down",
+   "name": "Ards and North Down",
+   "jurisdiction": "NI",
+   "kind": "council",
+   "counties": [
+    "Down"
+   ],
+   "population": 165415,
+   "population_source": "NISRA mid-2024",
+   "bbox": [
+    -5.8705,
+    54.3381,
+    -5.4308,
+    54.6804
+   ]
+  },
+  {
+   "id": "armagh-city-banbridge-and-craigavon",
+   "name": "Armagh City, Banbridge and Craigavon",
+   "jurisdiction": "NI",
+   "kind": "council",
+   "counties": [
+    "Armagh",
+    "Down"
+   ],
+   "population": 222511,
+   "population_source": "NISRA mid-2024",
+   "bbox": [
+    -6.8822,
+    54.1737,
+    -5.9378,
+    54.6111
+   ]
+  },
+  {
+   "id": "belfast",
+   "name": "Belfast",
+   "jurisdiction": "NI",
+   "kind": "council",
+   "counties": [
+    "Antrim",
+    "Down"
+   ],
+   "population": 352390,
+   "population_source": "NISRA mid-2024",
+   "bbox": [
+    -6.0659,
+    54.5402,
+    -5.8078,
+    54.663
+   ]
+  },
+  {
+   "id": "carlow",
+   "name": "Carlow",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Carlow"
+   ],
+   "population": 61968,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -7.0926,
+    52.4659,
+    -6.496,
+    52.9159
+   ]
+  },
+  {
+   "id": "causeway-coast-and-glens",
+   "name": "Causeway Coast and Glens",
+   "jurisdiction": "NI",
+   "kind": "council",
+   "counties": [
+    "Londonderry",
+    "Antrim"
+   ],
+   "population": 141954,
+   "population_source": "NISRA mid-2024",
+   "bbox": [
+    -7.1742,
+    54.8155,
+    -5.981,
+    55.3113
+   ]
+  },
+  {
+   "id": "cavan",
+   "name": "Cavan",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Cavan"
+   ],
+   "population": 81704,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -8.0487,
+    53.7734,
+    -6.7483,
+    54.2989
+   ]
+  },
+  {
+   "id": "clare",
+   "name": "Clare",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Clare"
+   ],
+   "population": 127938,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -9.9363,
+    52.5567,
+    -8.2779,
+    53.1662
+   ]
+  },
+  {
+   "id": "cork",
+   "name": "Cork",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Cork"
+   ],
+   "population": 584156,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -10.1628,
+    51.4457,
+    -7.8518,
+    52.3792
+   ]
+  },
+  {
+   "id": "derry-city-and-strabane",
+   "name": "Derry City and Strabane",
+   "jurisdiction": "NI",
+   "kind": "council",
+   "counties": [
+    "Londonderry",
+    "Tyrone"
+   ],
+   "population": 152383,
+   "population_source": "NISRA mid-2024",
+   "bbox": [
+    -7.9297,
+    54.6007,
+    -6.8964,
+    55.0693
+   ]
+  },
+  {
+   "id": "donegal",
+   "name": "Donegal",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Donegal"
+   ],
+   "population": 167084,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -8.7978,
+    54.4635,
+    -6.9396,
+    55.3864
+   ]
+  },
+  {
+   "id": "dublin",
+   "name": "Dublin",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Dublin"
+   ],
+   "population": 1458154,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -6.5292,
+    53.1768,
+    -6.0509,
+    53.6345
+   ]
+  },
+  {
+   "id": "fermanagh-and-omagh",
+   "name": "Fermanagh and Omagh",
+   "jurisdiction": "NI",
+   "kind": "council",
+   "counties": [
+    "Fermanagh",
+    "Tyrone"
+   ],
+   "population": 117687,
+   "population_source": "NISRA mid-2024",
+   "bbox": [
+    -8.1738,
+    54.1136,
+    -6.9298,
+    54.7772
+   ]
+  },
+  {
+   "id": "galway",
+   "name": "Galway",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Galway"
+   ],
+   "population": 277737,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -10.2032,
+    52.9683,
+    -7.9692,
+    53.7173
+   ]
+  },
+  {
+   "id": "kerry",
+   "name": "Kerry",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Kerry"
+   ],
+   "population": 156458,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -10.4782,
+    51.6866,
+    -9.1182,
+    52.5772
+   ]
+  },
+  {
+   "id": "kildare",
+   "name": "Kildare",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Kildare"
+   ],
+   "population": 247774,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -7.1437,
+    52.8627,
+    -6.4563,
+    53.4493
+   ]
+  },
+  {
+   "id": "kilkenny",
+   "name": "Kilkenny",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Kilkenny"
+   ],
+   "population": 104160,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -7.6682,
+    52.2474,
+    -6.92,
+    52.8882
+   ]
+  },
+  {
+   "id": "laois",
+   "name": "Laois",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Laois"
+   ],
+   "population": 91877,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -7.7285,
+    52.7798,
+    -6.9308,
+    53.208
+   ]
+  },
+  {
+   "id": "leitrim",
+   "name": "Leitrim",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Leitrim"
+   ],
+   "population": 35199,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -8.414,
+    53.8081,
+    -7.5753,
+    54.478
+   ]
+  },
+  {
+   "id": "limerick",
+   "name": "Limerick",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Limerick"
+   ],
+   "population": 209536,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -9.3625,
+    52.2768,
+    -8.1552,
+    52.7551
+   ]
+  },
+  {
+   "id": "lisburn-and-castlereagh",
+   "name": "Lisburn and Castlereagh",
+   "jurisdiction": "NI",
+   "kind": "council",
+   "counties": [
+    "Antrim",
+    "Down"
+   ],
+   "population": 151669,
+   "population_source": "NISRA mid-2024",
+   "bbox": [
+    -6.2964,
+    54.3763,
+    -5.7534,
+    54.6227
+   ]
+  },
+  {
+   "id": "longford",
+   "name": "Longford",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Longford"
+   ],
+   "population": 46751,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -8.0323,
+    53.5243,
+    -7.3724,
+    53.9352
+   ]
+  },
+  {
+   "id": "louth",
+   "name": "Louth",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Louth"
+   ],
+   "population": 139703,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -6.6844,
+    53.7152,
+    -6.1073,
+    54.1107
+   ]
+  },
+  {
+   "id": "mayo",
+   "name": "Mayo",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Mayo"
+   ],
+   "population": 137970,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -10.2659,
+    53.4752,
+    -8.5832,
+    54.3381
+   ]
+  },
+  {
+   "id": "meath",
+   "name": "Meath",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Meath"
+   ],
+   "population": 220826,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -7.3385,
+    53.3757,
+    -6.198,
+    53.9165
+   ]
+  },
+  {
+   "id": "mid-ulster",
+   "name": "Mid Ulster",
+   "jurisdiction": "NI",
+   "kind": "council",
+   "counties": [
+    "Tyrone",
+    "Londonderry"
+   ],
+   "population": 152718,
+   "population_source": "NISRA mid-2024",
+   "bbox": [
+    -7.3645,
+    54.3219,
+    -6.4181,
+    54.9451
+   ]
+  },
+  {
+   "id": "mid-and-east-antrim",
+   "name": "Mid and East Antrim",
+   "jurisdiction": "NI",
+   "kind": "council",
+   "counties": [
+    "Antrim"
+   ],
+   "population": 139913,
+   "population_source": "NISRA mid-2024",
+   "bbox": [
+    -6.5103,
+    54.6823,
+    -5.6898,
+    55.0557
+   ]
+  },
+  {
+   "id": "monaghan",
+   "name": "Monaghan",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Monaghan"
+   ],
+   "population": 65288,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -7.3332,
+    53.9051,
+    -6.5505,
+    54.4132
+   ]
+  },
+  {
+   "id": "newry-mourne-and-down",
+   "name": "Newry, Mourne and Down",
+   "jurisdiction": "NI",
+   "kind": "council",
+   "counties": [
+    "Down",
+    "Armagh"
+   ],
+   "population": 183115,
+   "population_source": "NISRA mid-2024",
+   "bbox": [
+    -6.6725,
+    54.0346,
+    -5.5407,
+    54.4916
+   ]
+  },
+  {
+   "id": "offaly",
+   "name": "Offaly",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Offaly"
+   ],
+   "population": 83150,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -8.0765,
+    52.8531,
+    -6.9878,
+    53.4276
+   ]
+  },
+  {
+   "id": "roscommon",
+   "name": "Roscommon",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Roscommon"
+   ],
+   "population": 70259,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -8.8171,
+    53.2762,
+    -7.8847,
+    54.1147
+   ]
+  },
+  {
+   "id": "sligo",
+   "name": "Sligo",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Sligo"
+   ],
+   "population": 70198,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -9.135,
+    53.9116,
+    -8.157,
+    54.475
+   ]
+  },
+  {
+   "id": "tipperary",
+   "name": "Tipperary",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Tipperary"
+   ],
+   "population": 167895,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -8.477,
+    52.2071,
+    -7.3646,
+    53.1704
+   ]
+  },
+  {
+   "id": "waterford",
+   "name": "Waterford",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Waterford"
+   ],
+   "population": 127363,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -8.1477,
+    51.9446,
+    -6.9551,
+    52.3599
+   ]
+  },
+  {
+   "id": "westmeath",
+   "name": "Westmeath",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Westmeath"
+   ],
+   "population": 96221,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -7.963,
+    53.3247,
+    -6.9476,
+    53.7954
+   ]
+  },
+  {
+   "id": "wexford",
+   "name": "Wexford",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Wexford"
+   ],
+   "population": 163919,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -7.0193,
+    52.1247,
+    -6.151,
+    52.7916
+   ]
+  },
+  {
+   "id": "wicklow",
+   "name": "Wicklow",
+   "jurisdiction": "IE",
+   "kind": "county",
+   "counties": [
+    "Wicklow"
+   ],
+   "population": 155851,
+   "population_source": "CSO Census 2022",
+   "bbox": [
+    -6.7836,
+    52.6818,
+    -5.9935,
+    53.224
+   ]
+  }
+ ]
+}

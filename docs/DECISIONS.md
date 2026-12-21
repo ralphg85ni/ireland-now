@@ -2,6 +2,12 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-21 · Your area now: one page per county and council, built from cards
+**Context:** The roadmap's top idea. It has to take new datasets easily, or it becomes a set of one-off pages.
+**Decision:** 37 areas: Ireland's 26 counties and Northern Ireland's 11 councils (councils match the schools, births and roads data; each council lists the traditional counties it lies in, which is how weather warnings apply). A registry (`data/areas/registry.json`) with populations (CSO Census 2022; NISRA mid-2024) and simplified outlines (Natural Earth, public domain; NI's 26 old districts merged into the 11 councils) to place gauges and stations. Each dataset is a card module with one shared format (`docs/AREAS.md`); `pipelines/areas.py` assembles them into a JSON file and a page per area every 15 minutes, into the built site only, so the repo doesn't churn. First cards: weather warnings (live, in the browser), rivers, air, electricity, children starting school.
+**Rules:** both sides always get a card; where data isn't open for an area, the card says so and links to data gaps. Borrowed figures (nearest air station, whole-of-NI electricity) are labelled, and a neighbour's reading never raises an area's severity to high.
+**Narrative:** a slot for a short written summary per area is in place but hidden until the Claude narrative workflow (facts in, prose out, number-checked, approved before publishing) is built.
+
 ## 2026-12-21 · Warnings log, the first piece of a shared events record
 **Context:** The warnings API only knows what's in force now, so expired warnings were lost. Several tiles record "something notable happened here, then" (warnings, high rivers, poor air, record wind), and a common record keyed by county would let them be read together (e.g. a storm file).
 **Decision:** `pipelines/warnings_log.py` runs every 15 minutes, reads the same Worker as the page (so log and page agree) and keeps one row per warning in `data/warnings-log/warnings-YYYY.csv`: level and upgrade path, type, counties, times, first and last seen. Met Éireann rows keep the headline (CC BY 4.0); Met Office rows keep facts only, not wording, since its licence is about live redistribution. Restored from the live site like the other histories, and summarised in the weekly page. Logging started 21 Dec 2026 20:31 UTC.

@@ -1,0 +1,29 @@
+/* Your area now */
+:root { --w-yellow: #f6d23c; --w-orange: #f08a24; --w-red: #d1352b; }
+.area-head { display: grid; grid-template-columns: minmax(0, 1fr) 170px; gap: 20px; align-items: start; }
+@media (max-width: 600px) { .area-head { grid-template-columns: minmax(0, 1fr) 96px; } }
+.locator { width: 100%; height: auto; }
+.locator path { fill: var(--border); stroke: var(--bg); stroke-width: .6; }
+.locator path.ni { fill: color-mix(in srgb, var(--ni) 22%, var(--border)); }
+.locator path.on { fill: var(--accent); }
+label.pick { display: block; font-size: 14px; color: var(--muted); margin: 12px 0 4px; }
+select { font: inherit; font-size: 15px; padding: 8px 10px; min-height: 40px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text); max-width: 100%; }
+.group-title { margin: 32px 0 12px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 14px; }
+.card2 { background: var(--surface); border: 1px solid var(--border); border-top: 4px solid var(--border); border-radius: var(--radius); padding: 14px 16px; display: flex; flex-direction: column; }
+.card2.low { border-top-color: var(--w-yellow); }
+.card2.high { border-top-color: var(--w-orange); }
+.card2.red { border-top-color: var(--w-red); }
+.card2 .t { font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.card2 .v { font-family: var(--serif); font-size: 30px; font-weight: 600; line-height: 1.1; margin-top: 4px; }
+.card2 .v small { font-family: var(--font); font-size: 13px; font-weight: 400; color: var(--muted); margin-left: 6px; }
+.card2 .h { margin: 6px 0; font-weight: 500; }
+.card2 .d { margin: 0 0 6px; font-size: 14px; color: var(--muted); }
+.card2 .go { margin-top: auto; padding-top: 6px; font-size: 14px; font-weight: 500; }
+.card2.gap { background: transparent; border-style: dashed; }
+.card2.gap .h { font-weight: 400; color: var(--muted); }
+.narrative { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 18px; margin-top: 20px; }
+.narrative h2 { margin-top: 0; font-size: 20px; }
+.area-list { columns: 2 220px; padding: 0; list-style: none; }
+.area-list li { break-inside: avoid; padding: 4px 0; }
+.area-list .flag { font-size: 13px; color: var(--muted); display: block; }
