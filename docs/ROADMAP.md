@@ -21,15 +21,30 @@ can. This roadmap is organised around that.
 
 ## How a new idea gets in
 
-Every candidate is scored 1 to 3 on five tests; it needs at least 11 of 15 and must pass the first two.
+Every candidate is scored 1 to 3 on six tests; it needs at least 13 of 18 and must pass the first three.
 
 | Test | Question |
 |---|---|
 | Question | Does it answer something people ask repeatedly, or decide something with? |
 | Island | Is there a north-south comparison, or a gap worth showing? |
+| Not done already | Is nobody already doing this well? If someone is, link to them instead. |
 | Connection | Does it link to at least two things already on the site? |
 | Memory | Does keeping its history create something new over time? |
 | Feasible | Open licence, stable source, runs at no cost? |
+
+## Good neighbours
+
+Others already do some of this well. Ireland Now doesn't rebuild their work; it links to it and
+takes a different angle.
+
+| Who | What they do well | Ireland Now's angle instead |
+|---|---|---|
+| [Salmon of Data](https://salmonofdata.com/) | Grid operator views: NI and ROI electricity demand, generation, power stations, interconnector flows; all-island gas; NI elections | The household view: how clean is it now, when to charge, how much wind is turned away and what that costs. No generation or interconnector dashboards here. |
+| [EirGrid Smart Grid Dashboard](https://www.smartgriddashboard.com/) | The official live grid figures | Keeps the history it doesn't, and explains it |
+| [schoolnumbers.ie](https://www.schoolnumbers.ie/) | Every primary school in Ireland, school by school | The whole island and the outlook from births, by area, not by school |
+| Official sites (waterlevel.ie, airquality.ie, met.ie, the Met Office) | The authoritative live source for each topic | Both sides on one scale, connected, with memory; always linking back to the source |
+
+Before building anything new, check who already covers it.
 
 ## Now: make the site more than the sum of its pages (next 4 to 6 weeks)
 
@@ -55,13 +70,13 @@ Every candidate is scored 1 to 3 on five tests; it needs at least 11 of 15 and m
 
 ## Next: three themes with real depth (the following quarter)
 
-### Energy: one grid, two stories
-The island shares one electricity market, which makes it the natural place for all-island analysis.
-- **Price.** Wholesale electricity price for the single market, set against wind, carbon and
-  dispatch-down: when wind is turned away, what was the price, and what did it cost? (Source:
-  SEMO and SEMOpx published market data; licence terms to confirm.)
-- **Interconnectors.** Flows on Moyle, EWIC and Greenlink (and Celtic when it opens): when the
-  island imports and exports, and what that does to carbon. (EirGrid Smart Grid Dashboard.)
+### Energy: the household view of one grid
+The island shares one electricity market. Grid operator views (generation, power stations,
+interconnector flows) are already done well elsewhere (see Good neighbours), so Ireland Now stays
+with what it means for people and for the climate.
+- **The cost of wasted wind.** Wholesale price for the single market set against dispatch-down:
+  when wind is turned away, what was the price, and what did it cost? (Source: SEMO and SEMOpx
+  published market data; licence terms to confirm.)
 - **Better greenest-time forecast** for Carbon now from wind forecasts plus the history kept so far.
 - **Wasted wind, deeper:** solar dispatch-down (already in the data) and what the turned-away energy could have powered.
 
