@@ -2,6 +2,11 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-21 · Refresh every 15 minutes
+**Context:** 30-minute snapshots miss short delays, and EirGrid's data is in 15-minute steps.
+**Decision:** Run the live refresh at :07, :22, :37 and :52. GitHub's scheduler can start runs late at busy times, so pages say "roughly".
+**Trade-off:** About 96 data commits a day. If repo size becomes a problem, move the history files to a separate data branch.
+
 ## 2026-12-21 · Filter ghost trains; OpenStreetMap tiles
 **Context:** Irish Rail's feed listed some trains as running before their scheduled departure, with phantom positions and lateness of 5-8 hours (e.g. the 07:50 Waterford shown 497 min late at 06:28). Separately, CARTO basemaps started requiring an API key.
 **Decision:** Drop any "running" train scheduled to depart more than 15 minutes later today, and any lateness over 240 minutes; excluded trains are listed in `live.json` under `excluded` for transparency. Switch the map to OpenStreetMap's standard tiles, greyed out (and inverted in dark mode) so the markers stand out.

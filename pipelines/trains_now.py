@@ -234,7 +234,7 @@ def build_summary(now: datetime) -> dict:
         "definitions": {
             "late": f"{ON_TIME_MINS} or more minutes behind schedule",
             "very_late": f"{VERY_LATE_MINS} or more minutes behind schedule",
-            "daily": "Share of trains seen that day that were late at any check (checks every 30 minutes).",
+            "daily": "Share of trains seen that day that were late at any check (checks roughly every 15 minutes).",
         },
         "today_checks": today_checks,
         "worst_today": [{**{k: r[k] for k in ("code", "type", "departs", "origin", "destination")},

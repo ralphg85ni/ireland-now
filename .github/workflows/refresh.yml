@@ -2,7 +2,7 @@ name: Refresh data
 
 on:
   schedule:
-    - cron: "7,37 * * * *"   # every 30 minutes, off the hour to avoid queue spikes
+    - cron: "7,22,37,52 * * * *"   # every 15 minutes, off the hour to avoid queue spikes
   workflow_dispatch: {}
   push:
     branches: [main]
