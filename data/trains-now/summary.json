@@ -1,5 +1,5 @@
 {
- "generated_local": "2026-12-21T08:09+00:00",
+ "generated_local": "2026-12-21T09:22+00:00",
  "service_day": "2026-12-21",
  "definitions": {
   "late": "5 or more minutes behind schedule",
@@ -36,9 +36,46 @@
    "time": "08:09",
    "running": 63,
    "late_pct": 28.6
+  },
+  {
+   "time": "09:22",
+   "running": 63,
+   "late_pct": 30.2
   }
  ],
  "worst_today": [
+  {
+   "code": "A103",
+   "type": "X",
+   "departs": "07:00",
+   "origin": "Belfast",
+   "destination": "Dublin Connolly",
+   "worst_late_mins": 17
+  },
+  {
+   "code": "P653",
+   "type": "S",
+   "departs": "07:53",
+   "origin": "Maynooth",
+   "destination": "Bray",
+   "worst_late_mins": 17
+  },
+  {
+   "code": "A742",
+   "type": "M",
+   "departs": "07:28",
+   "origin": "Tullamore",
+   "destination": "Galway",
+   "worst_late_mins": 13
+  },
+  {
+   "code": "D907",
+   "type": "S",
+   "departs": "08:22",
+   "origin": "Dublin Pearse",
+   "destination": "Maynooth",
+   "worst_late_mins": 13
+  },
   {
    "code": "E208",
    "type": "D",
@@ -46,38 +83,6 @@
    "origin": "Howth",
    "destination": "Bray",
    "worst_late_mins": 13
-  },
-  {
-   "code": "A703",
-   "type": "M",
-   "departs": "05:25",
-   "origin": "Galway",
-   "destination": "Dublin Heuston",
-   "worst_late_mins": 12
-  },
-  {
-   "code": "A401",
-   "type": "M",
-   "departs": "05:25",
-   "origin": "Limerick",
-   "destination": "Dublin Heuston",
-   "worst_late_mins": 11
-  },
-  {
-   "code": "A420",
-   "type": "M",
-   "departs": "07:32",
-   "origin": "Limerick Junction",
-   "destination": "Limerick",
-   "worst_late_mins": 11
-  },
-  {
-   "code": "E103",
-   "type": "D",
-   "departs": "06:49",
-   "origin": "Malahide",
-   "destination": "Greystones",
-   "worst_late_mins": 8
   }
  ],
  "daily": [
@@ -105,34 +110,34 @@
   {
    "date": "2026-12-21",
    "ALL": {
-    "trains": 103,
-    "late": 26,
-    "very_late": 4,
-    "late_pct": 25.2
+    "trains": 151,
+    "late": 44,
+    "very_late": 9,
+    "late_pct": 29.1
    },
    "X": {
-    "trains": 4,
-    "late": 1,
-    "very_late": 0,
-    "late_pct": 25.0
+    "trains": 7,
+    "late": 3,
+    "very_late": 1,
+    "late_pct": 42.9
    },
    "M": {
-    "trains": 33,
-    "late": 7,
-    "very_late": 3,
-    "late_pct": 21.2
+    "trains": 44,
+    "late": 10,
+    "very_late": 4,
+    "late_pct": 22.7
    },
    "S": {
-    "trains": 44,
-    "late": 8,
-    "very_late": 0,
-    "late_pct": 18.2
+    "trains": 63,
+    "late": 15,
+    "very_late": 3,
+    "late_pct": 23.8
    },
    "D": {
-    "trains": 22,
-    "late": 10,
+    "trains": 37,
+    "late": 16,
     "very_late": 1,
-    "late_pct": 45.5
+    "late_pct": 43.2
    }
   }
  ]
