@@ -2,6 +2,10 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-21 · This week on the island
+**Context:** The live pages each keep their own record, but nobody comes back every day. A weekly digest gives a reason to return and something to share.
+**Decision:** `pipelines/weekly.py` runs inside the 15-minute workflow; the first run after 06:00 Irish time on Monday writes last Monday-to-Sunday as `data/weekly/<year>-W<week>.json` (electricity, trains, air, rivers), and that run commits it with the daily archive. Plain sentences written from fixed templates, no AI text, so every number traces back to a tile's record. A section is left out (and named as left out) when its record holds fewer than four days of the week. Shown as a page with past weeks and as a strip at the top of the home page.
+
 ## 2026-12-21 · Fewer children: school intake against births
 **Context:** Ralph's earlier one-off page on falling Northern Ireland primary enrolment used hand-copied numbers. The all-island version needs a pipeline, and Ireland publishes the same kind of data.
 **Decision:** A "bigger picture" tile. `pipelines/fewer_children.py` reads every Department of Education (NI) school-level census file since 2009/10 and NISRA's births by council, and builds P1 intake, year groups, school sizes, approved vs actual places, and an outlook from births already registered (two birth years per class, scaled by each area's recent intake-to-births ratio). Runs monthly; the files change once a year. Schools that closed before 2014 are mapped from the old 26 councils to the 11 new ones.

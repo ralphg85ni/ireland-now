@@ -1,0 +1,46 @@
+{
+ "week": "2026-W51",
+ "start": "2026-12-14",
+ "end": "2026-12-20",
+ "title": "14 December to 20 December 2026",
+ "generated_utc": "2026-12-21T19:22:09+00:00",
+ "sections": [
+  {
+   "id": "carbon",
+   "title": "Electricity",
+   "tile": "tiles/carbon-now/",
+   "headline": "163 g/kWh on average; cleanest on Friday",
+   "lines": [
+    "Electricity on the island averaged 163 g CO₂ per kWh.",
+    "Ireland averaged 159 and Northern Ireland 187; Northern Ireland's was the cleaner of the two 39% of the time.",
+    "The cleanest day was Friday 18 December. The cleanest moment was Friday 18 December at 20:15 (101 g/kWh); the dirtiest Wednesday 16 December at 05:30 (275)."
+   ],
+   "stats": {
+    "avg_all": 163,
+    "avg_ie": 159,
+    "avg_ni": 187,
+    "prev_avg_all": null
+   }
+  },
+  {
+   "id": "rivers",
+   "title": "Rivers",
+   "tile": "tiles/rivers-now/",
+   "headline": "59 gauges high at the peak",
+   "lines": [
+    "Rivers were highest on Saturday 19 December, when 59 of 330 OPW gauges ran high or above for the time of year (6 very high).",
+    "River data covers Ireland's OPW network; Northern Ireland has no open live river feed."
+   ],
+   "stats": {
+    "peak_day": "2026-12-19",
+    "peak_high": 59,
+    "peak_vhigh": 6,
+    "gauges": 330
+   }
+  }
+ ],
+ "not_included": [
+  "Trains",
+  "Air"
+ ]
+}

@@ -99,6 +99,20 @@
       "refresh": "Updated by hand",
       "kind": "summary",
       "group": "story"
+    },
+    {
+      "id": "this-week",
+      "title": "This week on the island",
+      "summary": "Every Monday: last week north and south in a few plain sentences, written from the live pages' records.",
+      "path": "tiles/this-week/",
+      "status": "live",
+      "coverage": [
+        "IE",
+        "NI"
+      ],
+      "refresh": "Weekly, Monday morning",
+      "data": "data/weekly/index.json",
+      "kind": "summary"
     }
   ],
   "groups": [

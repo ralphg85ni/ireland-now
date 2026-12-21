@@ -51,3 +51,16 @@ fetch("data/data-gaps.json")
     document.getElementById("gaps").hidden = false;
   })
   .catch(() => {});
+
+// This week on the island: the latest weekly summary, if there is one.
+fetch("data/weekly/index.json", { cache: "no-store" })
+  .then(r => r.json())
+  .then(ix => {
+    const w = ix.issues && ix.issues[0];
+    if (!w) return;
+    const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    document.getElementById("week-when").textContent = w.title;
+    document.getElementById("week-list").innerHTML = w.headlines.map(h => `<li>${esc(h)}</li>`).join("");
+    document.getElementById("week").hidden = false;
+  })
+  .catch(() => {});

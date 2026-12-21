@@ -82,6 +82,14 @@ jobs:
           pip install -q "pyarrow==27.0.0"
           python pipelines/air_now.py
 
+      # Monday mornings: write last week's summary from the restored and refreshed records.
+      - name: This week on the island
+        id: weekly
+        continue-on-error: true
+        run: |
+          python pipelines/weekly.py | tee weekly.log
+          grep -q '^Wrote ' weekly.log && echo "new=true" >> "$GITHUB_OUTPUT" || true
+
       - name: Stamp the data
         run: python pipelines/state.py stamp
 
@@ -142,14 +150,17 @@ jobs:
         if: ${{ !cancelled() && steps.state.outcome == 'success' }}
         env:
           PUBLISHED: ${{ steps.rivers.outputs.ok }}
+          NEW_WEEK: ${{ steps.weekly.outputs.new }}
         run: |
           last=$(git log -1 --format=%cs --grep='^data: daily archive' || true)
           today=$(date -u +%F)
+          if [ "$NEW_WEEK" = "true" ]; then last="new week"; fi     # a new weekly issue is always archived
           if [ "$PUBLISHED" = "true" ] && [ "$last" = "$today" ]; then
             echo "Published; today's archive already committed, nothing to commit"; exit 0
           fi
           msg="data: daily archive $today"
           [ "$last" = "$today" ] && msg="data: safety commit (run could not publish)"
+          [ "$NEW_WEEK" = "true" ] && msg="data: daily archive $today, with weekly summary"
           git config user.name "ireland-now-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/

@@ -27,6 +27,7 @@
     <header class="site">
       <a class="brand" href="./">Ireland Now</a>
       <nav>
+        <a href="tiles/this-week/">This week</a>
         <a href="tiles/data-gaps/">Data gaps</a>
         <a href="https://github.com/ralphg85ni/ireland-now/blob/main/docs/ROADMAP.md">Roadmap</a>
       </nav>
@@ -34,6 +35,15 @@
 
     <h1>The whole island, right now.</h1>
     <p class="lede" id="tagline">Live public data for the whole island, north and south, side by side and easy to read.</p>
+
+    <section class="week-strip" id="week" aria-labelledby="week-title" hidden>
+      <div>
+        <h2 id="week-title">This week on the island</h2>
+        <p class="note" id="week-when"></p>
+        <ul id="week-list"></ul>
+      </div>
+      <a class="gaps-link" href="tiles/this-week/">Read the week →</a>
+    </section>
 
     <div id="tiles" aria-live="polite"></div>
 

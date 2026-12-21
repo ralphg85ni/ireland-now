@@ -102,3 +102,11 @@ details { margin-top: 16px; } summary { cursor: pointer; color: var(--accent); f
 .group-title { margin: 8px 0 4px; }
 #tiles > section + section .group-title { margin-top: 48px; }
 .group-intro { color: var(--muted); margin: 0 0 16px; max-width: 60ch; }
+
+/* Hub: weekly summary strip */
+.week-strip { margin: 0 0 32px; background: var(--ie-soft); border-radius: var(--radius); padding: 20px 22px; display: flex; gap: 16px 32px; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; }
+.week-strip[hidden] { display: none; }
+.week-strip h2 { margin: 0 0 2px; font-size: 22px; }
+.week-strip .note { margin: 0 0 8px; }
+.week-strip ul { margin: 0; padding-left: 20px; }
+.week-strip li { margin: 2px 0; }

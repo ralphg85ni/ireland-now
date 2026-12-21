@@ -10,7 +10,7 @@ Each tile is a small, self-contained page built on the same pattern:
 public source  →  GitHub Action (pipelines/*)  →  data/*.json  →  GitHub Pages (tiles/*)
 ```
 
-The site is published by the **Refresh and deploy** workflow every 15 minutes (Pages source: GitHub Actions). It reads the last published data back from the live site (`pipelines/state.py`), refreshes wind, trains, carbon, air (hourly) and rivers, and deploys. Git gets one daily archive commit of `data/` (plus a safety commit if a run can't publish). Dispatch down commits its own data monthly, which goes live with the next run.
+The site is published by the **Refresh and deploy** workflow every 15 minutes (Pages source: GitHub Actions). It reads the last published data back from the live site (`pipelines/state.py`), refreshes wind, trains, carbon, air (hourly) and rivers, writes the weekly summary on Monday mornings (`pipelines/weekly.py`), and deploys. Git gets one daily archive commit of `data/` (plus a safety commit if a run can't publish). Dispatch down commits its own data monthly, which goes live with the next run.
 
 ## Structure
 

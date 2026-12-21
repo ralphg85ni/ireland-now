@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>This Week on the Island</title>
+  <meta name="description" content="Every Monday: last week on the island of Ireland, north and south, in a few plain sentences. Electricity, trains, air and rivers.">
+  <link rel="canonical" href="https://irelandnow.org/tiles/this-week/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ireland Now">
+  <meta property="og:title" content="This Week on the Island · Ireland Now">
+  <meta property="og:description" content="Every Monday: last week on the island of Ireland, north and south, in a few plain sentences.">
+  <meta property="og:url" content="https://irelandnow.org/tiles/this-week/">
+  <meta property="og:image" content="https://irelandnow.org/assets/social/this-week.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="This Week on the Island: a weekly summary from Ireland Now.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <style>
+    .issue-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin: 8px 0 20px; }
+    .issue-head .when { font-family: var(--serif); font-size: 24px; font-weight: 600; }
+    .issue-head nav a { margin-left: 14px; font-size: 14px; }
+    .sec { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 20px; margin-bottom: 14px; }
+    .sec .kicker { font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+    .sec h2 { margin: 2px 0 10px; font-size: 22px; }
+    .sec p { margin: 0 0 8px; }
+    .sec .open { font-size: 14px; font-weight: 500; }
+    .archive { list-style: none; padding: 0; margin: 0; }
+    .archive li { padding: 10px 0; border-top: 1px solid var(--border); }
+    .archive li span { display: block; font-size: 14px; color: var(--muted); }
+    .archive li.on a { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="../../">Ireland Now</a>
+      <nav><a href="../data-gaps/">Data gaps</a></nav>
+    </header>
+
+    <h1>This week on the island</h1>
+    <p class="lede">Every Monday morning, last week north and south in a few plain sentences, written automatically from the live pages' own records.</p>
+
+    <div class="issue-head">
+      <div class="when" id="when"></div>
+      <nav id="pager"></nav>
+    </div>
+    <div id="sections" aria-live="polite"></div>
+    <p class="note" id="missing"></p>
+
+    <h2>Past weeks</h2>
+    <ul class="archive" id="archive"></ul>
+
+    <h2>About this page</h2>
+    <p class="note">Written by a script, not a person: each section comes from the same data as its live page, totalled over Monday to Sunday (Irish time). A section is left out when its page holds fewer than four days of that week. Sources and licences are on each live page.</p>
+
+    <footer>Built from open data published by public bodies north and south. Not affiliated with any of them.</footer>
+  </div>
+  <script src="page.js"></script>
+</body>
+</html>
