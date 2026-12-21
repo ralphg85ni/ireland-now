@@ -180,8 +180,43 @@ def rivers(start: date, end: date) -> dict | None:
             "stats": {"peak_day": peak, "peak_high": pk["high"], "peak_vhigh": pk["vhigh"], "gauges": pk["n"]}}
 
 
-SECTIONS = [carbon, trains, air, rivers]
-NAMES = {"carbon": "Electricity", "trains": "Trains", "air": "Air", "rivers": "Rivers"}
+def warnings(start: date, end: date) -> dict | None:
+    """Warnings in force at any point in the week. Needs the log to have started before the week did."""
+    rs = []
+    for y in sorted({start.year, end.year}):
+        p = DATA / "warnings-log" / f"warnings-{y}.csv"
+        if p.exists():
+            with p.open(newline="") as f:
+                rs += list(csv.DictReader(f))
+    first = min((r["first_seen_utc"] for r in rs), default=None)
+    log_start = DATA / "warnings-log" / "started.txt"
+    began = log_start.read_text().strip() if log_start.exists() else first
+    if not began or began[:10] > start.isoformat():
+        return None
+    a, b = start.isoformat(), (end + timedelta(days=1)).isoformat()
+    w = [r for r in rs if r["first_seen_utc"][:10] < b and r["last_seen_utc"][:10] >= a]
+    rank = {"yellow": 1, "orange": 2, "amber": 2, "red": 3}
+    me = [r for r in w if r["source"] == "met-eireann"]
+    mo = [r for r in w if r["source"] == "met-office"]
+    counties = {c for r in w for c in r["counties"].split(";") if c}
+    if not w:
+        return {"id": "warnings", "title": "Warnings", "tile": "tiles/warnings-now/",
+                "headline": "No weather warnings all week",
+                "lines": ["Neither Met Éireann nor the Met Office issued a weather warning for the island."],
+                "stats": {"warnings": 0}}
+    top = max(w, key=lambda r: rank.get(r["level"], 0))
+    word = {"orange": "orange", "amber": "amber"}.get(top["level"], top["level"])
+    types = sorted({r["type"].lower().replace("-", " ") for r in w if r["type"]})
+    lines = [f"{len(w)} weather warning{'s' if len(w) != 1 else ''} were in force at some point: {len(me)} from Met Éireann "
+             f"and {len(mo)} from the Met Office for Northern Ireland, covering {len(counties)} of 32 counties.",
+             f"The highest was {word}. Types: {', '.join(types)}."]
+    return {"id": "warnings", "title": "Warnings", "tile": "tiles/warnings-now/",
+            "headline": f"{len(w)} warning{'s' if len(w) != 1 else ''}, highest {word}", "lines": lines,
+            "stats": {"warnings": len(w), "met_eireann": len(me), "met_office": len(mo), "counties": len(counties)}}
+
+
+SECTIONS = [warnings, carbon, trains, air, rivers]
+NAMES = {"warnings": "Warnings", "carbon": "Electricity", "trains": "Trains", "air": "Air", "rivers": "Rivers"}
 
 
 def write(year: int, week: int) -> Path | None:

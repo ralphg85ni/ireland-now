@@ -2,6 +2,11 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-21 · Warnings log, the first piece of a shared events record
+**Context:** The warnings API only knows what's in force now, so expired warnings were lost. Several tiles record "something notable happened here, then" (warnings, high rivers, poor air, record wind), and a common record keyed by county would let them be read together (e.g. a storm file).
+**Decision:** `pipelines/warnings_log.py` runs every 15 minutes, reads the same Worker as the page (so log and page agree) and keeps one row per warning in `data/warnings-log/warnings-YYYY.csv`: level and upgrade path, type, counties, times, first and last seen. Met Éireann rows keep the headline (CC BY 4.0); Met Office rows keep facts only, not wording, since its licence is about live redistribution. Restored from the live site like the other histories, and summarised in the weekly page. Logging started 21 Dec 2026 20:31 UTC.
+**Next:** backfill Met Éireann's archive (April 2012 to 2025); then a shared events table (warnings, rivers, air, wind) with county as the key and an NI county-to-council lookup.
+
 ## 2026-12-21 · Warnings now, served live by a Cloudflare Worker
 **Context:** The Met Office lets anyone republish its warnings (NSWWS Open Licence) but only near real time: on average under 5 minutes behind, never more than 10. The site's 15-minute GitHub refresh can't meet that, and every route to NI warnings (NI Direct, MeteoAlarm, the Met Office API) carries the same licence.
 **Decision:** A Cloudflare Worker on the free plan at `api.irelandnow.org/warnings` (`workers/warnings/`) reads Met Éireann's JSON and the Met Office's Northern Ireland RSS at most once a minute; the page fetches it in the visitor's browser and refreshes every two minutes. If a source fails, its last good copy is used for up to 7 minutes and then reported unavailable, so nothing older than the licence allows is shown. The main site stays on GitHub Pages with DNS-only records; only the `api` subdomain goes through Cloudflare.

@@ -47,6 +47,8 @@ def state_files() -> dict[str, str]:
         files += [f"trains-now/history/snapshots-{m}.csv", f"trains-now/history/trains-{m}.csv",
                   f"air-now/history/hourly-{m}.csv", f"air-now/history/stations-{m}.csv",
                   f"carbon-now/history/intensity-{m}.csv"]
+    y = datetime.now(timezone.utc).year
+    files += [f"warnings-log/warnings-{y}.csv", f"warnings-log/warnings-{y - 1}.csv"]
     out = {f: f"data/{f}" for f in files}
     out["rivers-now/daily.json"] = "tiles/rivers-now/daily.json"   # rivers serve it from their page
     return out

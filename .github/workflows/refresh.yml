@@ -62,6 +62,10 @@ jobs:
         id: carbon
         continue-on-error: true
         run: python pipelines/carbon_now.py
+      - name: Warnings log
+        id: warnlog
+        continue-on-error: true
+        run: python pipelines/warnings_log.py
 
       # Air readings are hourly and reach the EEA late, so fetch once an hour, from :35 on.
       - name: Is air quality due?

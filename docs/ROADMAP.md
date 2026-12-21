@@ -12,6 +12,8 @@
 - Trains now: live delays map and a 30-day punctuality record for Irish Rail; NI feed checked daily.
 
 ## Next
+- Warnings history: backfill Met Éireann's archive since 2012 into warning days by county, type and level.
+- Shared events record (warnings, high rivers, poor air, record wind) keyed by county; then a Storm file story per named storm.
 - This week on the island: add wind and air history once they hold a few weeks; an RSS feed and ready-to-post text if wanted.
 - Fewer children: each autumn, add the new Department of Education per-school file link in `pipelines/fewer_children_ie.py` (gov.ie blocks automated discovery).
 - Wasted wind: solar dispatch-down view (already in the data), and a 'what that energy could have powered' explainer.

@@ -56,6 +56,17 @@
         "status": "open",
         "detail": "Department of Education publishes approved and actual enrolment for every school each year"
       }
+    },
+    {
+      "topic": "Weather warnings history",
+      "ireland": {
+        "status": "open",
+        "detail": "Met Éireann publishes every warning since April 2012 (CC BY 4.0)"
+      },
+      "northern_ireland": {
+        "status": "missing",
+        "detail": "No open archive of Met Office warnings; Ireland Now's own log starts 21 Dec 2026"
+      }
     }
   ]
 }

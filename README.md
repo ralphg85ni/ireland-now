@@ -54,7 +54,7 @@ docs/                   Roadmap and decision log.
 
 - Schools: Department of Education (NI) school-level census data and NISRA births by council (both OGL v3.0); CSO pupils by class, schools by size and births (CC BY 4.0); Department of Education (Ireland) per-school enrolment files from 2020/21, whose links are listed by hand in `pipelines/fewer_children_ie.py`. Monthly check, `pipelines/fewer_children.py`.
 
-- Warnings: Met Éireann (open data licence: CC BY 4.0, shown unaltered and kept current) and Met Office Weather Warnings (NSWWS Open Licence, near real time), served by the Cloudflare Worker in `workers/warnings/`.
+- Warnings: Met Éireann (open data licence: CC BY 4.0, shown unaltered and kept current) and Met Office Weather Warnings (NSWWS Open Licence, near real time), served by the Cloudflare Worker in `workers/warnings/`. Every warning is also logged from 21 Dec 2026 in `data/warnings-log/` by `pipelines/warnings_log.py`.
 
 - Air: EPA Ireland via the European Environment Agency download service (CC BY 4.0) and UK-AIR (OGL v3.0); rated on the European Air Quality Index. Hourly, `pipelines/air_now.py`.
 
