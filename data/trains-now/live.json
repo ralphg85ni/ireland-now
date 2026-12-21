@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-21T04:31:04+00:00",
- "time_local": "2026-12-21T04:31+00:00",
+ "generated_utc": "2026-12-21T05:31:56+00:00",
+ "time_local": "2026-12-21T05:31+00:00",
  "source": {
   "name": "Irish Rail real-time API",
   "url": "http://api.irishrail.ie/realtime/"
@@ -10,11 +10,11 @@
   "very_late_mins": 10
  },
  "overall": {
-  "running": 13,
-  "on_time": 9,
+  "running": 17,
+  "on_time": 13,
   "late": 4,
   "very_late": 4,
-  "avg_late_mins": 123.4,
+  "avg_late_mins": 94.4,
   "max_late_mins": 497
  },
  "by_type": {
@@ -25,6 +25,22 @@
    "very_late": 4,
    "avg_late_mins": 123.4,
    "max_late_mins": 497
+  },
+  "Commuter": {
+   "running": 3,
+   "on_time": 3,
+   "late": 0,
+   "very_late": 0,
+   "avg_late_mins": 0.3,
+   "max_late_mins": 1
+  },
+  "Enterprise": {
+   "running": 1,
+   "on_time": 1,
+   "late": 0,
+   "very_late": 0,
+   "avg_late_mins": 0.0,
+   "max_late_mins": -30
   }
  },
  "trains": [
@@ -81,6 +97,19 @@
    "direction": "To Dublin Heuston"
   },
   {
+   "code": "D900",
+   "type": "S",
+   "status": "R",
+   "origin": "Dublin Connolly",
+   "destination": "Maynooth",
+   "departs": "05:25",
+   "late_mins": 1,
+   "where": "Departed Drumcondra next stop Broombridge",
+   "lat": 53.3632,
+   "lon": -6.25908,
+   "direction": "Northbound"
+  },
+  {
    "code": "A229",
    "type": "M",
    "status": "R",
@@ -94,6 +123,32 @@
    "direction": "To Dublin Heuston"
   },
   {
+   "code": "P200",
+   "type": "S",
+   "status": "R",
+   "origin": "Portlaoise",
+   "destination": "Dublin Heuston",
+   "departs": "05:30",
+   "late_mins": 0,
+   "where": "Departed Portlaoise next stop Portarlington",
+   "lat": 53.0371,
+   "lon": -7.30086,
+   "direction": "To Dublin Heuston"
+  },
+  {
+   "code": "P600",
+   "type": "S",
+   "status": "R",
+   "origin": "Dundalk",
+   "destination": "Grand Canal Dock",
+   "departs": "05:28",
+   "late_mins": 0,
+   "where": "Departed Dundalk next stop Drogheda",
+   "lat": 54.0007,
+   "lon": -6.41291,
+   "direction": "To Grand Canal Dock"
+  },
+  {
    "code": "A217",
    "type": "M",
    "status": "R",
@@ -104,6 +159,19 @@
    "where": "Departed Clondalkin next stop Dublin Heuston",
    "lat": 53.3334,
    "lon": -6.40628,
+   "direction": "To Dublin Heuston"
+  },
+  {
+   "code": "A701",
+   "type": "M",
+   "status": "R",
+   "origin": "Athlone",
+   "destination": "Dublin Heuston",
+   "departs": "05:15",
+   "late_mins": 0,
+   "where": "Departed Clara next stop Tullamore",
+   "lat": 53.3395,
+   "lon": -7.61596,
    "direction": "To Dublin Heuston"
   },
   {
@@ -185,17 +253,17 @@
    "direction": "To Dublin Heuston"
   },
   {
-   "code": "A701",
-   "type": "M",
+   "code": "A100",
+   "type": "X",
    "status": "R",
-   "origin": "Athlone",
-   "destination": "Dublin Heuston",
-   "departs": "05:15",
-   "late_mins": -64,
-   "where": "Departed Athlone next stop Clara",
-   "lat": 53.4273,
-   "lon": -7.93683,
-   "direction": "To Dublin Heuston"
+   "origin": "Dublin Connolly",
+   "destination": "Belfast",
+   "departs": "05:50",
+   "late_mins": -30,
+   "where": "Departed Dublin Connolly next stop Drogheda",
+   "lat": 53.3531,
+   "lon": -6.24591,
+   "direction": "Northbound"
   }
  ]
 }
