@@ -124,7 +124,7 @@ lookup, the shared events record, page analytics, data downloads, and per-area a
 
 Bathing water, charge points, fuel prices, coasts on their own, cross-border trade, and solar
 dispatch-down on its own: each either fails the Question or Not done test, or is better folded into
-something above. Fuel prices stays on the data gaps page: NI forecourt prices are open, Ireland's aren't.
+something above. Fuel prices may still earn a data gaps row if the UK's open fuel price data turns out to cover NI forecourts (to check); Ireland has no open equivalent.
 
 ## Keeping it healthy
 
