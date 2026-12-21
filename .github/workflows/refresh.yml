@@ -96,7 +96,7 @@ jobs:
       - name: Assemble the site
         run: |
           mkdir _site
-          rsync -a --exclude .git --exclude .github --exclude tools --exclude docs --exclude pipelines \
+          rsync -a --exclude .git --exclude .github --exclude tools --exclude docs --exclude pipelines --exclude workers \
                 --exclude data/raw --exclude data/rivers-now --exclude README.md ./ _site/
           cp data/rivers-now/baseline.json data/rivers-now/daily.json _site/tiles/rivers-now/
 

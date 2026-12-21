@@ -59,6 +59,19 @@
       "group": "now"
     },
     {
+      "id": "warnings-now",
+      "title": "Warnings now",
+      "summary": "Every weather warning on the island, Met Éireann and the Met Office on one map of all 32 counties.",
+      "path": "tiles/warnings-now/",
+      "status": "planned",
+      "coverage": [
+        "IE",
+        "NI"
+      ],
+      "refresh": "Live, checked every minute",
+      "group": "now"
+    },
+    {
       "id": "wasted-wind",
       "title": "Wasted wind",
       "summary": "Northern Ireland is turning away nearly a quarter of its wind power, almost twice Ireland's rate. Monthly history since 2018.",

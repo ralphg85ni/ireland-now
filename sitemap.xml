@@ -5,6 +5,7 @@
   <url><loc>https://irelandnow.org/tiles/trains-now/</loc><changefreq>hourly</changefreq></url>
   <url><loc>https://irelandnow.org/tiles/rivers-now/</loc><changefreq>hourly</changefreq></url>
   <url><loc>https://irelandnow.org/tiles/carbon-now/</loc><changefreq>hourly</changefreq></url>
+  <url><loc>https://irelandnow.org/tiles/warnings-now/</loc><changefreq>always</changefreq></url>
   <url><loc>https://irelandnow.org/tiles/air-now/</loc><changefreq>hourly</changefreq></url>
   <url><loc>https://irelandnow.org/tiles/fewer-children/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://irelandnow.org/tiles/this-week/</loc><changefreq>weekly</changefreq></url>

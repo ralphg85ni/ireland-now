@@ -2,6 +2,11 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-21 · Warnings now, served live by a Cloudflare Worker
+**Context:** The Met Office lets anyone republish its warnings (NSWWS Open Licence) but only near real time: on average under 5 minutes behind, never more than 10. The site's 15-minute GitHub refresh can't meet that, and every route to NI warnings (NI Direct, MeteoAlarm, the Met Office API) carries the same licence.
+**Decision:** A Cloudflare Worker on the free plan at `api.irelandnow.org/warnings` (`workers/warnings/`) reads Met Éireann's JSON and the Met Office's Northern Ireland RSS at most once a minute; the page fetches it in the visitor's browser and refreshes every two minutes. If a source fails, its last good copy is used for up to 7 minutes and then reported unavailable, so nothing older than the licence allows is shown. The main site stays on GitHub Pages with DNS-only records; only the `api` subdomain goes through Cloudflare.
+**Display:** a tile map of all 32 counties coloured by the highest warning, each service's own words and colours (Met Éireann's orange, the Met Office's amber), issue times, required credits and links. Met Office warnings name the NI counties affected; when they don't, all six are shown.
+
 ## 2026-12-21 · This week on the island
 **Context:** The live pages each keep their own record, but nobody comes back every day. A weekly digest gives a reason to return and something to share.
 **Decision:** `pipelines/weekly.py` runs inside the 15-minute workflow; the first run after 06:00 Irish time on Monday writes last Monday-to-Sunday as `data/weekly/<year>-W<week>.json` (electricity, trains, air, rivers), and that run commits it with the daily archive. Plain sentences written from fixed templates, no AI text, so every number traces back to a tile's record. A section is left out (and named as left out) when its record holds fewer than four days of the week. Shown as a page with past weeks and as a strip at the top of the home page.

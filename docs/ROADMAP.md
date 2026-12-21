@@ -5,6 +5,7 @@
 - Data gaps: running list of open vs missing datasets across the border.
 - Rivers now: every OPW gauge against its own history, rain, forecasts, warnings, RSS alerts and flood days since 1990 (moved in from its own repo).
 - Fewer children: primary intake against births, NI by council since 2009/10 and Ireland by county since 2020/21 (nationally since 2009/10), with an outlook from births.
+- Warnings now: Met Éireann and Met Office warnings live on one 32-county map, via a Cloudflare Worker.
 - This week on the island: an automatic Monday summary of electricity, trains, air and rivers.
 - Carbon now: CO2 intensity of electricity in Ireland, NI and all-island every 15 minutes, with the usually greenest hours.
 - Air now: every station north and south on one map, rated on the European Air Quality Index, hourly.
@@ -18,6 +19,7 @@
 - Lightweight, cookie-free analytics so each tile can report its usage.
 
 ## Later
+- Warnings now: warning days per county since 2012 from Met Éireann's archive (CC BY 4.0); NI has no open archive.
 - Carbon now: a proper greenest-time forecast once a few weeks of history exist (wind forecast plus past intensity).
 - Air now: add DAERA's council monitoring sites if an open live feed appears; a winter solid-fuel smoke story from the hourly history.
 - Rivers now: add Northern Ireland if DfI Rivers opens a live feed.

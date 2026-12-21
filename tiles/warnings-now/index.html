@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.irelandnow.org; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Warnings Now</title>
+  <meta name="description" content="Every weather warning on the island right now, Met Éireann and the Met Office side by side, county by county.">
+  <link rel="canonical" href="https://irelandnow.org/tiles/warnings-now/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ireland Now">
+  <meta property="og:title" content="Warnings Now · Ireland Now">
+  <meta property="og:description" content="Every weather warning on the island right now, Met Éireann and the Met Office side by side, county by county.">
+  <meta property="og:url" content="https://irelandnow.org/tiles/warnings-now/">
+  <meta property="og:image" content="https://irelandnow.org/assets/social/warnings-now.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Warnings Now: weather warnings for all 32 counties of Ireland.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <style>
+    :root { --w-yellow: #f6d23c; --w-orange: #f08a24; --w-red: #d1352b; }
+    .best { font-family: var(--serif); font-size: 24px; font-weight: 600; line-height: 1.25; margin: 4px 0 8px; }
+    .layout { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 28px; align-items: start; }
+    @media (max-width: 760px) { .layout { grid-template-columns: 1fr; } }
+    .tilemap { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; max-width: 360px; }
+    .tilemap .c { aspect-ratio: 1; border-radius: 6px; background: var(--surface); border: 1px solid var(--border); display: flex; align-items: center; justify-content: center;
+      font-size: 11px; font-weight: 500; color: var(--muted); position: relative; }
+    .tilemap .c.ni { border-color: color-mix(in srgb, var(--ni) 45%, var(--border)); }
+    .tilemap .c.yellow { background: var(--w-yellow); color: #1c1f1d; border-color: transparent; }
+    .tilemap .c.orange, .tilemap .c.amber { background: var(--w-orange); color: #1c1f1d; border-color: transparent; }
+    .tilemap .c.red { background: var(--w-red); color: #fff; border-color: transparent; }
+    .tilemap .c b { position: absolute; top: 3px; right: 4px; font-size: 9px; }
+    .key { display: flex; gap: 12px; flex-wrap: wrap; font-size: 13px; color: var(--muted); margin: 10px 0 0; }
+    .key i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; border: 1px solid var(--border); }
+    .src h2 { margin-top: 0; }
+    .src + .src { margin-top: 28px; }
+    .warn { background: var(--surface); border: 1px solid var(--border); border-left-width: 6px; border-radius: var(--radius); padding: 14px 16px; margin: 10px 0; }
+    .warn.yellow { border-left-color: var(--w-yellow); } .warn.orange, .warn.amber { border-left-color: var(--w-orange); } .warn.red { border-left-color: var(--w-red); }
+    .warn h3 { margin: 0 0 4px; font-size: 17px; }
+    .warn .meta { font-size: 13px; color: var(--muted); margin-bottom: 8px; }
+    .warn ul { margin: 6px 0 0; padding-left: 20px; }
+    .warn p { margin: 4px 0; }
+    .badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; margin-right: 6px; color: #1c1f1d; }
+    .badge.yellow { background: var(--w-yellow); } .badge.orange, .badge.amber { background: var(--w-orange); } .badge.red { background: var(--w-red); color: #fff; }
+    .none { color: var(--muted); }
+    .credit { font-size: 13px; color: var(--muted); border-top: 1px solid var(--border); padding-top: 8px; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="../../">Ireland Now</a>
+      <nav><a href="../data-gaps/">Data gaps</a></nav>
+    </header>
+
+    <h1>Warnings now</h1>
+    <p class="lede">Every weather warning on the island right now. Met Éireann warns for Ireland's 26 counties and the Met Office for Northern Ireland's six; here they are on one map.</p>
+
+    <p class="best" id="summary">Checking for warnings…</p>
+    <p class="note" id="checked"></p>
+
+    <div class="layout">
+      <div>
+        <div class="tilemap" id="map" role="img" aria-label="Map of the 32 counties coloured by the highest weather warning in force"></div>
+        <div class="key" aria-hidden="true">
+          <span><i style="background:var(--w-yellow)"></i>Yellow</span>
+          <span><i style="background:var(--w-orange)"></i>Orange (Ireland) / Amber (NI)</span>
+          <span><i style="background:var(--w-red)"></i>Red</span>
+          <span><i></i>No warning</span>
+        </div>
+        <p class="note">Each square is a county, laid out roughly as on a map. Squares outlined in orange are Northern Ireland.</p>
+      </div>
+      <div>
+        <section class="src">
+          <h2>Ireland: Met Éireann</h2>
+          <div id="me"></div>
+          <p class="credit">Warnings from Met Éireann, shown unaltered. Always check <a href="https://www.met.ie/warnings">met.ie/warnings</a> for the latest.</p>
+        </section>
+        <section class="src">
+          <h2>Northern Ireland: Met Office</h2>
+          <div id="mo"></div>
+          <p class="credit">Met Office Weather Warnings. © Crown copyright <span id="year"></span>, Met Office. Warnings may take a few minutes to reach this page; always check the <a href="https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings">Met Office website</a> for the latest warnings.</p>
+        </section>
+      </div>
+    </div>
+
+    <h2>About this page</h2>
+    <p class="note">Why it exists: the island's weather warnings come from two services with their own websites, maps and colours (Met Éireann's orange is the Met Office's amber), so a storm crossing the border means checking both. This page reads both every minute through a small service of its own and refreshes itself every two minutes while it's open. Warning text is shown as the services publish it. Met Éireann's warnings are under its open data licence (CC BY 4.0, shown unaltered and kept up to date); Northern Ireland's under the Met Office's open licence for its warnings.</p>
+
+    <footer>Not affiliated with Met Éireann or the Met Office. For the official warnings, use their websites.</footer>
+  </div>
+  <script src="page.js"></script>
+</body>
+</html>
