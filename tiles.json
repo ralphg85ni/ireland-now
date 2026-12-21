@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Ireland Now",
-    "tagline": "Live public data for the whole island, explained in plain English."
+    "tagline": "Live public data for the whole island, north and south, side by side and easy to read."
   },
   "tiles": [
     {
@@ -38,7 +38,8 @@
         "IE",
         "NI"
       ],
-      "refresh": "Updated by hand"
+      "refresh": "Updated by hand",
+      "kind": "summary"
     },
     {
       "id": "trains-now",

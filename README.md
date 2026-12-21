@@ -2,7 +2,7 @@
 
 **Live at [irelandnow.org](https://irelandnow.org)**
 
-Live public data for the whole island of Ireland, north and south, explained in plain English.
+Live public data for the whole island of Ireland, north and south, side by side and easy to read.
 
 Each tile is a small, self-contained page built on the same pattern:
 

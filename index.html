@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ireland Now</title>
-  <meta name="description" content="Live public data for the whole island of Ireland, explained in plain English.">
+  <meta name="description" content="Live public data for the whole island of Ireland, north and south, side by side and easy to read.">
   <link rel="canonical" href="https://irelandnow.org/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Ireland Now">
   <meta property="og:title" content="Ireland Now">
-  <meta property="og:description" content="Live public data for the whole island of Ireland, explained in plain English.">
+  <meta property="og:description" content="Live public data for the whole island of Ireland, north and south, side by side and easy to read.">
   <meta property="og:url" content="https://irelandnow.org/">
   <meta name="twitter:card" content="summary">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,9 +27,18 @@
     </header>
 
     <h1>The whole island, right now.</h1>
-    <p class="lede" id="tagline">Live public data for Ireland and Northern Ireland, side by side and explained in plain English.</p>
+    <p class="lede" id="tagline">Live public data for the whole island, north and south, side by side and easy to read.</p>
 
     <div class="grid" id="tiles" aria-live="polite"></div>
+
+    <section class="gaps-strip" id="gaps" aria-labelledby="gaps-title" hidden>
+      <div>
+        <h2 id="gaps-title">Where the data stops at the border</h2>
+        <p id="gaps-summary"></p>
+        <ul id="gaps-list"></ul>
+      </div>
+      <a class="gaps-link" href="tiles/data-gaps/">See every data gap →</a>
+    </section>
 
     <footer>
       Built from open data published by public bodies north and south. Each page names its sources and licence.
@@ -42,7 +51,7 @@
 
     function tileCard(t) {
       const coverage = (t.coverage || [])
-        .map(c => `<span class="pill ${c === "NI" ? "ni" : ""}">${LABEL[c] || c}</span>`).join("");
+        .map(c => `<span class="pill ${c === "NI" ? "ni" : c === "IE" ? "ie" : ""}">${LABEL[c] || c}</span>`).join("");
       const status = t.status === "planned" ? `<span class="pill planned">Coming soon</span>` : "";
       const refresh = t.refresh ? `<span>${t.refresh}</span>` : "";
       const body = `
@@ -58,11 +67,31 @@
       .then(r => r.json())
       .then(cfg => {
         if (cfg.site && cfg.site.tagline) document.getElementById("tagline").textContent = cfg.site.tagline;
-        document.getElementById("tiles").innerHTML = cfg.tiles.map(tileCard).join("");
+        document.getElementById("tiles").innerHTML = cfg.tiles.filter(t => t.kind !== "summary").map(tileCard).join("");
       })
       .catch(() => {
         document.getElementById("tiles").innerHTML = `<p class="note">Couldn't load the tile list. Try refreshing.</p>`;
       });
+
+    // Data gaps: a summary across every tile, not a tile of its own.
+    fetch("data/data-gaps.json")
+      .then(r => r.json())
+      .then(g => {
+        const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+        const both = g.rows.filter(r => r.ireland.status === "open" && r.northern_ireland.status === "open");
+        const gaps = g.rows.filter(r => !both.includes(r));
+        document.getElementById("gaps-summary").textContent =
+          `Of the ${g.rows.length} datasets checked so far, ${both.length} ${both.length === 1 ? "is" : "are"} open on both sides of the border. ` +
+          `${gaps.length === 1 ? "One isn't" : `${gaps.length} aren't`}:`;
+        const side = c => c.status === "open" ? null : c.status;
+        document.getElementById("gaps-list").innerHTML = gaps.map(r => {
+          const where = side(r.northern_ireland) ? "Northern Ireland" : "Ireland";
+          const status = side(r.northern_ireland) || side(r.ireland);
+          return `<li><strong>${esc(r.topic)}</strong>: ${status === "partial" ? "only partly open" : "no open feed"} in ${where}</li>`;
+        }).join("");
+        document.getElementById("gaps").hidden = false;
+      })
+      .catch(() => {});
   </script>
 </body>
 </html>
