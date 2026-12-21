@@ -1,10 +1,10 @@
 {
- "generated_local": "2026-12-21T06:39+00:00",
+ "generated_local": "2026-12-21T06:49+00:00",
  "service_day": "2026-12-21",
  "definitions": {
   "late": "5 or more minutes behind schedule",
   "very_late": "10 or more minutes behind schedule",
-  "daily": "Share of trains seen that day that were late at any check (checks every 30 minutes)."
+  "daily": "Share of trains seen that day that were late at any check (checks roughly every 15 minutes)."
  },
  "today_checks": [
   {
@@ -26,9 +26,22 @@
    "time": "06:39",
    "running": 38,
    "late_pct": 15.8
+  },
+  {
+   "time": "06:49",
+   "running": 43,
+   "late_pct": 14.0
   }
  ],
  "worst_today": [
+  {
+   "code": "A401",
+   "type": "M",
+   "departs": "05:25",
+   "origin": "Limerick",
+   "destination": "Dublin Heuston",
+   "worst_late_mins": 11
+  },
   {
    "code": "E800",
    "type": "D",
@@ -46,28 +59,20 @@
    "worst_late_mins": 7
   },
   {
+   "code": "D902",
+   "type": "S",
+   "departs": "06:32",
+   "origin": "Dublin Connolly",
+   "destination": "Maynooth",
+   "worst_late_mins": 6
+  },
+  {
    "code": "E201",
    "type": "D",
    "departs": "06:00",
    "origin": "Howth",
    "destination": "Bray",
    "worst_late_mins": 6
-  },
-  {
-   "code": "P200",
-   "type": "S",
-   "departs": "05:30",
-   "origin": "Portlaoise",
-   "destination": "Dublin Heuston",
-   "worst_late_mins": 6
-  },
-  {
-   "code": "A401",
-   "type": "M",
-   "departs": "05:25",
-   "origin": "Limerick",
-   "destination": "Dublin Heuston",
-   "worst_late_mins": 5
   }
  ],
  "daily": [
@@ -95,10 +100,10 @@
   {
    "date": "2026-12-21",
    "ALL": {
-    "trains": 47,
-    "late": 7,
-    "very_late": 0,
-    "late_pct": 14.9
+    "trains": 54,
+    "late": 10,
+    "very_late": 1,
+    "late_pct": 18.5
    },
    "X": {
     "trains": 1,
@@ -107,22 +112,22 @@
     "late_pct": 0.0
    },
    "M": {
-    "trains": 18,
-    "late": 1,
-    "very_late": 0,
-    "late_pct": 5.6
+    "trains": 21,
+    "late": 2,
+    "very_late": 1,
+    "late_pct": 9.5
    },
    "S": {
-    "trains": 20,
-    "late": 3,
+    "trains": 24,
+    "late": 4,
     "very_late": 0,
-    "late_pct": 15.0
+    "late_pct": 16.7
    },
    "D": {
     "trains": 8,
-    "late": 3,
+    "late": 4,
     "very_late": 0,
-    "late_pct": 37.5
+    "late_pct": 50.0
    }
   }
  ]
