@@ -1,5 +1,5 @@
 {
- "generated_local": "2026-12-21T17:16+00:00",
+ "generated_local": "2026-12-21T17:40+00:00",
  "service_day": "2026-12-21",
  "definitions": {
   "late": "5 or more minutes behind schedule",
@@ -96,6 +96,11 @@
    "time": "17:16",
    "running": 62,
    "late_pct": 27.4
+  },
+  {
+   "time": "17:40",
+   "running": 68,
+   "late_pct": 33.8
   }
  ],
  "worst_today": [
@@ -124,20 +129,20 @@
    "worst_late_mins": 17
   },
   {
+   "code": "P762",
+   "type": "S",
+   "departs": "17:12",
+   "origin": "Maynooth",
+   "destination": "Docklands",
+   "worst_late_mins": 16
+  },
+  {
    "code": "P406",
    "type": "S",
    "departs": "09:09",
    "origin": "Newbridge",
    "destination": "Grand Canal Dock",
    "worst_late_mins": 14
-  },
-  {
-   "code": "A742",
-   "type": "M",
-   "departs": "07:28",
-   "origin": "Tullamore",
-   "destination": "Galway",
-   "worst_late_mins": 13
   }
  ],
  "daily": [
@@ -165,10 +170,10 @@
   {
    "date": "2026-12-21",
    "ALL": {
-    "trains": 434,
-    "late": 118,
-    "very_late": 19,
-    "late_pct": 27.2
+    "trains": 455,
+    "late": 130,
+    "very_late": 22,
+    "late_pct": 28.6
    },
    "X": {
     "trains": 23,
@@ -177,22 +182,22 @@
     "late_pct": 21.7
    },
    "M": {
-    "trains": 104,
-    "late": 38,
+    "trains": 111,
+    "late": 39,
     "very_late": 9,
-    "late_pct": 36.5
+    "late_pct": 35.1
    },
    "S": {
-    "trains": 176,
-    "late": 40,
-    "very_late": 6,
-    "late_pct": 22.7
+    "trains": 185,
+    "late": 47,
+    "very_late": 9,
+    "late_pct": 25.4
    },
    "D": {
-    "trains": 131,
-    "late": 35,
+    "trains": 136,
+    "late": 39,
     "very_late": 3,
-    "late_pct": 26.7
+    "late_pct": 28.7
    }
   }
  ]
