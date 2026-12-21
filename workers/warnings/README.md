@@ -8,7 +8,7 @@ licence's near-real-time rule (on average under 5 minutes behind, never more tha
 Free plan: 100,000 requests a day, no card needed. Each page view makes one request, and answers are
 cached for 60 seconds, so the feeds are read about once a minute at most.
 
-## Set up (about 10 minutes, once)
+## Set up (done 21 Dec 2026: Worker `irelandnow-api`, custom domain api.irelandnow.org)
 
 1. Cloudflare dashboard → **Workers & Pages** → **Create** → **Create Worker**. Name it `irelandnow-api`
    and press **Deploy** (it deploys a "Hello World" first).

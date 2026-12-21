@@ -63,7 +63,7 @@
       "title": "Warnings now",
       "summary": "Every weather warning on the island, Met Éireann and the Met Office on one map of all 32 counties.",
       "path": "tiles/warnings-now/",
-      "status": "planned",
+      "status": "live",
       "coverage": [
         "IE",
         "NI"
