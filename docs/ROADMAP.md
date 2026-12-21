@@ -4,6 +4,7 @@
 - Wasted wind: monthly dispatch-down north vs south since 2018, constraints vs curtailment, plus live wind share.
 - Data gaps: running list of open vs missing datasets across the border.
 - Rivers now: every OPW gauge against its own history, rain, forecasts, warnings, RSS alerts and flood days since 1990 (moved in from its own repo).
+- Carbon now: CO2 intensity of electricity in Ireland, NI and all-island every 15 minutes, with the usually greenest hours.
 - Air now: every station north and south on one map, rated on the European Air Quality Index, hourly.
 - Trains now: live delays map and a 30-day punctuality record for Irish Rail; NI feed checked daily.
 
@@ -13,6 +14,7 @@
 - Lightweight, cookie-free analytics so each tile can report its usage.
 
 ## Later
+- Carbon now: a proper greenest-time forecast once a few weeks of history exist (wind forecast plus past intensity).
 - Air now: add DAERA's council monitoring sites if an open live feed appears; a winter solid-fuel smoke story from the hourly history.
 - Rivers now: add Northern Ireland if DfI Rivers opens a live feed.
 - A short write-up per tile: what it shows, who it's for, what I learned.

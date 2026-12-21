@@ -2,6 +2,16 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-21 · The live site stores the data between runs; one archive commit a day
+**Context:** Committing every 15-minute snapshot made about 100 commits a day, growing the repo by 1-3 MB a day (heading for GitHub's recommended 1 GB in a year or two). Hosting and Actions are free for a public repo either way; size was the only risk.
+**Decision:** Each run reads the last published data back from irelandnow.org (`pipelines/state.py restore`), refreshes it, stamps it, and publishes. Git gets one `data: daily archive` commit a day, plus a safety commit whenever a run can't publish. Whichever copy (live or repo) has the newer stamp wins, so a safety commit is never overwritten. If the live site can't be read, the run stops without publishing. Air quality moved into the same workflow (fetched once an hour from :35) and its separate workflow was removed.
+**Trade-off:** Git history now holds daily rather than 15-minute versions of the live files; the CSV history files themselves still keep every reading. If GitHub Pages loses the site and the repo is a day old, up to a day of readings could be lost.
+
+## 2026-12-21 · Carbon now: how clean the electricity is, north and south
+**Context:** Carbon intensity apps for these islands (e.g. the GB Carbon Intensity API) cover Great Britain only. Northern Ireland is on the all-island grid, so GB figures are wrong for NI. EirGrid's Smart Grid Dashboard publishes CO2 intensity for Ireland, NI and all-island, but only shows today.
+**Decision:** Every 15 minutes, read CO2 intensity for each region from the dashboard's chart endpoint, keep it in monthly CSVs, and show: now, how it ranks against the past week, today's line north vs south, and the hours that have usually been greenest over the past week. If the dashboard's wind and demand forecasts are available, show the coming hours' expected wind share as a hint of what's ahead.
+**Limits:** Unofficial endpoint, so best-effort. The "greenest hours" are past patterns, not a forecast; the page says so.
+
 ## 2026-12-21 · Rivers moved in; site published by GitHub Actions
 **Context:** Rivers now lived in its own repo with its own look. It keeps a ~2 MB rolling history and ~380 RSS feeds that change every 15 minutes, which would bloat git if committed (~50 MB a day).
 **Decision:** Move the rivers page to `/tiles/rivers-now/`, restyled to the site's fonts, colours, light/dark modes and security policy (GoatCounter analytics kept for this page). Switch Pages to deploy from GitHub Actions: one 15-minute workflow refreshes wind, trains and rivers, commits the small data files, restores the rivers rolling history from the live site, and publishes the whole site. The site is only published after a successful river refresh, so the rivers history is never lost.

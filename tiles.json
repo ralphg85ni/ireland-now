@@ -18,6 +18,19 @@
       "refresh": "Monthly history, live wind share every 15 minutes"
     },
     {
+      "id": "carbon-now",
+      "title": "Carbon now",
+      "summary": "How clean the electricity is right now, north and south, and the greenest hours to charge or run the washing machine.",
+      "path": "tiles/carbon-now/",
+      "status": "live",
+      "coverage": [
+        "IE",
+        "NI"
+      ],
+      "data": "data/carbon-now/live.json",
+      "refresh": "Every 15 minutes"
+    },
+    {
       "id": "rivers",
       "title": "Rivers now",
       "summary": "Every OPW river gauge compared with its own history, with rain, forecasts, warnings, alerts and flood days since 1990.",

@@ -10,7 +10,7 @@ Each tile is a small, self-contained page built on the same pattern:
 public source  →  GitHub Action (pipelines/*)  →  data/*.json  →  GitHub Pages (tiles/*)
 ```
 
-The site is published by the **Refresh and deploy** workflow every 15 minutes (Pages source: GitHub Actions). It refreshes wind, trains and rivers, commits the small data files, restores the rivers rolling history from the live site, and deploys. Air quality and dispatch down commit their own data, which goes live with the next run.
+The site is published by the **Refresh and deploy** workflow every 15 minutes (Pages source: GitHub Actions). It reads the last published data back from the live site (`pipelines/state.py`), refreshes wind, trains, carbon, air (hourly) and rivers, and deploys. Git gets one daily archive commit of `data/` (plus a safety commit if a run can't publish). Dispatch down commits its own data monthly, which goes live with the next run.
 
 ## Structure
 
@@ -19,7 +19,7 @@ index.html              Hub page. Renders cards from tiles.json.
 tiles.json              The product catalogue: one entry per tile.
 assets/site.css         Shared design (light and dark).
 tiles/<id>/index.html   One folder per tile page.
-data/<id>/*.json        Tidy output each page reads. Git history is the archive.
+data/<id>/*.json        Tidy output each page reads. Archived to git once a day.
 pipelines/<id>.py       One fetch-and-tidy script per tile (stdlib only).
 .github/workflows/      Scheduled refreshes.
 docs/                   Roadmap and decision log.
@@ -28,7 +28,7 @@ docs/                   Roadmap and decision log.
 ## Adding a tile
 
 1. Write `pipelines/<id>.py` that writes `data/<id>/live.json`.
-2. Add a job to `.github/workflows/refresh.yml`.
+2. Add a step to `.github/workflows/refresh.yml`, and list any files it builds on in `pipelines/state.py`.
 3. Copy `tiles/wasted-wind/` to `tiles/<id>/` and change the fetch and copy.
 4. Add an entry to `tiles.json`.
 5. Log the why in `docs/DECISIONS.md`.
@@ -49,6 +49,8 @@ docs/                   Roadmap and decision log.
 - NI open data on OpenDataNI is under the Open Government Licence.
 
 - Trains: Irish Rail real-time API (no key; provided "as is"). Snapshots roughly every 15 minutes, history kept in `data/trains-now/history/`.
+
+- Carbon: EirGrid Smart Grid Dashboard CO2 intensity for Ireland, NI and all-island (same unofficial endpoint as wind). Every 15 minutes, `pipelines/carbon_now.py`, history in `data/carbon-now/history/`.
 
 - Air: EPA Ireland via the European Environment Agency download service (CC BY 4.0) and UK-AIR (OGL v3.0); rated on the European Air Quality Index. Hourly, `pipelines/air_now.py`.
 

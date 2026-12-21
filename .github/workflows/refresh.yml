@@ -1,9 +1,11 @@
 name: Refresh and deploy
 
-# Every 15 minutes: refresh live wind and trains data, refresh river levels, commit the
-# small data files, then build and publish the whole site to GitHub Pages.
-# Air quality (hourly) and dispatch down (monthly) commit their own data; it goes live
-# with the next run of this workflow.
+# Every 15 minutes: refresh wind, trains, carbon, air (hourly) and rivers, then build and
+# publish the whole site to GitHub Pages.
+# The live site is the store for data between runs: each run reads the last published data
+# back (pipelines/state.py) instead of committing every 15 minutes. Git gets one daily
+# archive commit, plus a safety commit whenever a run can't publish.
+# Dispatch down (monthly) commits its own data; it goes live with the next run.
 
 on:
   schedule:
@@ -37,6 +39,14 @@ jobs:
       - id: pages
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
 
+      # Bring data/ up to the last published state. If the live site can't be read, nothing
+      # runs or publishes, so the site is never replaced with older data.
+      - name: Restore data from the live site
+        id: state
+        env:
+          BASE: ${{ steps.pages.outputs.base_url }}
+        run: python pipelines/state.py restore "$BASE"
+
       # Each source keeps its last good data if it's down, so one failure never blocks the rest.
       - name: Wasted wind (live grid)
         id: wind
@@ -46,6 +56,32 @@ jobs:
         id: trains
         continue-on-error: true
         run: python pipelines/trains_now.py
+      - name: Carbon now
+        id: carbon
+        continue-on-error: true
+        run: python pipelines/carbon_now.py
+
+      # Air readings are hourly and reach the EEA late, so fetch once an hour, from :35 on.
+      - name: Is air quality due?
+        id: airdue
+        run: |
+          due=$(python3 -c "
+          import json, datetime as d
+          n = d.datetime.now(d.timezone.utc)
+          try: last = json.load(open('data/air-now/live.json'))['hour_utc']
+          except Exception: last = ''
+          print('true' if last != n.strftime('%Y-%m-%dT%H:00Z') and n.minute >= 35 else 'false')")
+          echo "due=$due" >> "$GITHUB_OUTPUT"; echo "air due: $due"
+      - name: Air now
+        id: air
+        if: steps.airdue.outputs.due == 'true'
+        continue-on-error: true
+        run: |
+          pip install -q "pyarrow==27.0.0"
+          python pipelines/air_now.py
+
+      - name: Stamp the data
+        run: python pipelines/state.py stamp
 
       - name: Assemble the site
         run: |
@@ -98,14 +134,25 @@ jobs:
           grep -q '^OK ' rivers.log && echo "ok=true" >> "$GITHUB_OUTPUT"
           cp _site/tiles/rivers-now/daily.json data/rivers-now/daily.json
 
+      # One archive commit a day. If this run can't publish, commit anyway so nothing is lost
+      # (the next run then sees the repo copy is newer than the live site and uses it).
       - name: Commit data
-        if: always()
+        if: ${{ !cancelled() && steps.state.outcome == 'success' }}
+        env:
+          PUBLISHED: ${{ steps.rivers.outputs.ok }}
         run: |
+          last=$(git log -1 --format=%cs --grep='^data: daily archive' || true)
+          today=$(date -u +%F)
+          if [ "$PUBLISHED" = "true" ] && [ "$last" = "$today" ]; then
+            echo "Published; today's archive already committed, nothing to commit"; exit 0
+          fi
+          msg="data: daily archive $today"
+          [ "$last" = "$today" ] && msg="data: safety commit (run could not publish)"
           git config user.name "ireland-now-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/
           git diff --cached --quiet && exit 0
-          git commit -qm "data: refresh live data"
+          git commit -qm "$msg"
           git pull --rebase -q origin main
           git push -q
 
@@ -119,9 +166,9 @@ jobs:
           path: _site
 
       - name: Flag any failed source
-        if: steps.wind.outcome == 'failure' || steps.trains.outcome == 'failure' || steps.rivers.outputs.ok != 'true'
+        if: ${{ !cancelled() && (steps.wind.outcome == 'failure' || steps.trains.outcome == 'failure' || steps.carbon.outcome == 'failure' || steps.air.outcome == 'failure' || steps.rivers.outputs.ok != 'true') }}
         run: |
-          echo "wind: ${{ steps.wind.outcome }}, trains: ${{ steps.trains.outcome }}, rivers ok: ${{ steps.rivers.outputs.ok }}"
+          echo "wind: ${{ steps.wind.outcome }}, trains: ${{ steps.trains.outcome }}, carbon: ${{ steps.carbon.outcome }}, air: ${{ steps.air.outcome }}, rivers ok: ${{ steps.rivers.outputs.ok }}"
           exit 1
 
   # The site is only published after a successful river refresh, so the live rivers page

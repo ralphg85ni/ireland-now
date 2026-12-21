@@ -52,7 +52,7 @@ gap_table=f'<table style="border-collapse:collapse;margin-top:30px"><tr><td></td
 
 cards={
  "hub":( '<h1>The whole island,<br>right now.</h1><div class="sub">Live public data for Ireland and Northern Ireland, side by side and easy to read.</div>'
-         '<div style="display:flex;gap:16px;margin-top:30px">'+"".join(f'<div style="background:#fff;border:2px solid #e2e0d8;border-radius:16px;padding:16px 22px;font-size:24px;font-weight:500">{n}</div>' for n in ("Wasted wind","Trains now","Air now","Rivers now"))+'</div>', PILLS),
+         '<div style="display:flex;gap:16px;margin-top:30px">'+"".join(f'<div style="background:#fff;border:2px solid #e2e0d8;border-radius:16px;padding:16px 22px;font-size:24px;font-weight:500">{n}</div>' for n in ("Wasted wind","Carbon now","Trains now","Air now","Rivers now"))+'</div>', PILLS),
  "wasted-wind":( '<h1 style="max-width:560px">Wasted<br>wind</h1><div class="sub" style="max-width:540px">Northern Ireland turns away nearly twice the share of its wind power that Ireland does.</div>'+chart,
                  f'Share of wind dispatched down, 2018 to {["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][int(latest[5:])-1]} {latest[:4]}'),
  "trains-now":( '<h1>Trains now</h1><div class="sub" style="max-width:620px">How many of Ireland\'s trains are late right now, and a punctuality record built every 15 minutes.</div>'
@@ -67,6 +67,14 @@ cards={
      (90,175,5,"#9aa6a9"),(140,215,6,"#79b0d3"),(285,230,10,"#0d2d63"),(300,250,7,"#2f86c8"),(318,262,5,"#9aa6a9"),(230,270,6,"#79b0d3"),
      (150,300,9,"#1b5a9c"),(80,320,5,"#a06b25"),(190,330,6,"#79b0d3"),(260,320,11,"#c98a00"),(110,250,5,"#9aa6a9"),(200,200,7,"#2f86c8")])+'</svg>',
    '<span class="pill ie">Ireland</span>'),
+ "carbon-now":( '<h1>Carbon now</h1><div class="sub" style="max-width:600px">How clean the electricity is right now, north and south, and the greenest hours to charge.</div>'
+   '<svg width="420" height="300" style="position:absolute;right:80px;top:150px">'
+   '<line x1="0" y1="280" x2="420" y2="280" stroke="#d9d6cc" stroke-width="2"/>'
+   '<path d="M0 120 C 60 100, 100 150, 150 170 S 250 230, 300 210 S 380 120, 420 100" fill="none" stroke="#c2571a" stroke-width="7" stroke-linecap="round"/>'
+   '<path d="M0 170 C 60 160, 100 200, 150 220 S 250 260, 300 245 S 380 170, 420 150" fill="none" stroke="#2f6fc0" stroke-width="7" stroke-linecap="round"/>'
+   '<rect x="210" y="20" width="110" height="260" rx="10" fill="#2f6fc0" opacity="0.08"/>'
+   '<text x="265" y="48" text-anchor="middle" font-family="Inter" font-size="20" fill="#5b5a55">greenest</text></svg>',
+   '<span class="pill ie">Ireland</span>&nbsp;&nbsp;<span class="pill ni">Northern Ireland</span>&nbsp;&nbsp;g CO₂ per kWh'),
  "air-now":( '<h1>Air now</h1><div class="sub" style="max-width:600px">Every air quality station on the island, north and south, on one map and one scale.</div>'
    '<svg width="380" height="360" style="position:absolute;right:90px;top:120px">'
    +"".join(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{c}" stroke="#f7f6f2" stroke-width="4"/>' for cx,cy,r,c in [
