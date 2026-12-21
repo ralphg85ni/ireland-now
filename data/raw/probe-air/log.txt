@@ -1,7 +1,0 @@
-epa-measurements-M.json: FAILED HTTP Error 403: Forbidden
-epa-measurements-page2.json: FAILED HTTP Error 403: Forbidden
-ukair-ts-4075.json: 200 application/json;charset=UTF-8 1039 bytes
-ukair-ts-4075-data.json: 200 application/json;charset=UTF-8 522 bytes
-ukair-phenomena.json: 200 application/json;charset=UTF-8 13653 bytes
-ukair-ts-ni-no2.json: 200 application/json;charset=UTF-8 1089789 bytes
-eea-dl-api.json: 200 application/json; charset=utf-8 71014 bytes
