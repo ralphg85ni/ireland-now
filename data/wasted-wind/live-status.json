@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-21T00:10:00+00:00",
-  "ok": false,
-  "error": "HTTP 503 for windactual/ROI: b'<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\"\"http://www.w3.org/TR/html4/strict.dtd\">\\r\\n<HTML><HEAD><TITLE>Service Unavailable</TITLE>\\r\\n<META HTTP-EQUIV=\"Content-Type\" Content=\"text/html; charset=u'"
+  "checked_utc": "2026-12-21T00:11:13+00:00",
+  "ok": true,
+  "error": null
 }

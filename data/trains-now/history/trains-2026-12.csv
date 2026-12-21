@@ -1,7 +1,7 @@
 date,code,type,departs,origin,destination,worst_late_mins,times_seen
-2026-12-20,D828,S,23:40,Grand Canal Dock,Dundalk,-1,2
+2026-12-20,D828,S,23:40,Grand Canal Dock,Dundalk,0,3
 2026-12-20,D927,S,23:27,Dublin Connolly,Maynooth,5,2
-2026-12-20,E242,D,23:15,Howth,Bray,1,2
-2026-12-20,E722,D,23:55,Howth,Dublin Connolly,4,2
-2026-12-20,E725,D,23:31,Bray,Dublin Connolly,-1,2
-2026-12-20,E923,D,22:54,Greystones,Howth,0,2
+2026-12-20,E242,D,23:15,Howth,Bray,1,3
+2026-12-20,E722,D,23:55,Howth,Dublin Connolly,4,3
+2026-12-20,E725,D,23:31,Bray,Dublin Connolly,0,3
+2026-12-20,E923,D,22:54,Greystones,Howth,0,3

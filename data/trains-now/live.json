@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-21T00:10:02+00:00",
- "time_local": "2026-12-21T00:10+00:00",
+ "generated_utc": "2026-12-21T00:11:14+00:00",
+ "time_local": "2026-12-21T00:11+00:00",
  "source": {
   "name": "Irish Rail real-time API",
   "url": "http://api.irishrail.ie/realtime/"
@@ -10,12 +10,12 @@
   "very_late_mins": 10
  },
  "overall": {
-  "running": 6,
+  "running": 5,
   "on_time": 5,
-  "late": 1,
+  "late": 0,
   "very_late": 0,
-  "avg_late_mins": 1.5,
-  "max_late_mins": 5
+  "avg_late_mins": 0.6,
+  "max_late_mins": 3
  },
  "by_type": {
   "DART": {
@@ -23,32 +23,19 @@
    "on_time": 4,
    "late": 0,
    "very_late": 0,
-   "avg_late_mins": 1.0,
-   "max_late_mins": 4
+   "avg_late_mins": 0.8,
+   "max_late_mins": 3
   },
   "Commuter": {
-   "running": 2,
+   "running": 1,
    "on_time": 1,
-   "late": 1,
+   "late": 0,
    "very_late": 0,
-   "avg_late_mins": 2.5,
-   "max_late_mins": 5
+   "avg_late_mins": 0.0,
+   "max_late_mins": 0
   }
  },
  "trains": [
-  {
-   "code": "D927",
-   "type": "S",
-   "status": "R",
-   "origin": "Dublin Connolly",
-   "destination": "Maynooth",
-   "departs": "23:27",
-   "late_mins": 5,
-   "where": "Departed Leixlip (Louisa Bridge) next stop Maynooth",
-   "lat": 53.3704,
-   "lon": -6.50598,
-   "direction": "Northbound"
-  },
   {
    "code": "E722",
    "type": "D",
@@ -56,10 +43,10 @@
    "origin": "Howth",
    "destination": "Dublin Connolly",
    "departs": "23:55",
-   "late_mins": 4,
-   "where": "Departed Kilbarrack next stop Raheny",
-   "lat": 53.387,
-   "lon": -6.16163,
+   "late_mins": 3,
+   "where": "Arrived Raheny next stop Harmonstown",
+   "lat": 53.3815,
+   "lon": -6.17699,
    "direction": "Southbound"
   },
   {
@@ -76,6 +63,19 @@
    "direction": "Southbound"
   },
   {
+   "code": "E725",
+   "type": "D",
+   "status": "R",
+   "origin": "Bray",
+   "destination": "Dublin Connolly",
+   "departs": "23:31",
+   "late_mins": 0,
+   "where": "Departed Grand Canal Dock next stop Dublin Pearse",
+   "lat": 53.3397,
+   "lon": -6.23773,
+   "direction": "Northbound"
+  },
+  {
    "code": "E923",
    "type": "D",
    "status": "R",
@@ -83,22 +83,9 @@
    "destination": "Howth",
    "departs": "22:54",
    "late_mins": 0,
-   "where": "Arrived Bayside next stop Sutton",
+   "where": "Departed Bayside next stop Sutton",
    "lat": 53.3917,
    "lon": -6.13678,
-   "direction": "Northbound"
-  },
-  {
-   "code": "E725",
-   "type": "D",
-   "status": "R",
-   "origin": "Bray",
-   "destination": "Dublin Connolly",
-   "departs": "23:31",
-   "late_mins": -1,
-   "where": "Arrived Grand Canal Dock next stop Dublin Pearse",
-   "lat": 53.3397,
-   "lon": -6.23773,
    "direction": "Northbound"
   },
   {
@@ -108,8 +95,8 @@
    "origin": "Grand Canal Dock",
    "destination": "Dundalk",
    "departs": "23:40",
-   "late_mins": -1,
-   "where": "Arrived Malahide next stop Donabate",
+   "late_mins": 0,
+   "where": "Departed Malahide next stop Donabate",
    "lat": 53.4509,
    "lon": -6.15649,
    "direction": "To Dundalk"

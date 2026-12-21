@@ -1,5 +1,5 @@
 {
- "generated_local": "2026-12-21T00:10+00:00",
+ "generated_local": "2026-12-21T00:11+00:00",
  "service_day": "2026-12-20",
  "definitions": {
   "late": "5 or more minutes behind schedule",
@@ -16,6 +16,11 @@
    "time": "00:10",
    "running": 6,
    "late_pct": 16.7
+  },
+  {
+   "time": "00:11",
+   "running": 5,
+   "late_pct": 0.0
   }
  ],
  "worst_today": [
@@ -44,20 +49,20 @@
    "worst_late_mins": 1
   },
   {
-   "code": "E923",
-   "type": "D",
-   "departs": "22:54",
-   "origin": "Greystones",
-   "destination": "Howth",
-   "worst_late_mins": 0
-  },
-  {
    "code": "D828",
    "type": "S",
    "departs": "23:40",
    "origin": "Grand Canal Dock",
    "destination": "Dundalk",
-   "worst_late_mins": -1
+   "worst_late_mins": 0
+  },
+  {
+   "code": "E725",
+   "type": "D",
+   "departs": "23:31",
+   "origin": "Bray",
+   "destination": "Dublin Connolly",
+   "worst_late_mins": 0
   }
  ],
  "daily": [
