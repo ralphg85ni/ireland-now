@@ -1,13 +1,13 @@
 {
- "checked_utc": "2026-12-21T15:22:37+00:00",
+ "checked_utc": "2026-12-21T16:21:40+00:00",
  "sources": {
   "ireland": {
    "ok": true,
    "stations": 71,
    "files": 252,
    "failed": 0,
-   "bytes_downloaded": 20732602,
-   "latest_end_raw": "2026-12-21 15:00"
+   "bytes_downloaded": 20734343,
+   "latest_end_raw": "2026-12-21 16:00"
   },
   "northern_ireland": {
    "ok": true,
