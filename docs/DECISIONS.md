@@ -2,6 +2,11 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-21 · Filter ghost trains; OpenStreetMap tiles
+**Context:** Irish Rail's feed listed some trains as running before their scheduled departure, with phantom positions and lateness of 5-8 hours (e.g. the 07:50 Waterford shown 497 min late at 06:28). Separately, CARTO basemaps started requiring an API key.
+**Decision:** Drop any "running" train scheduled to depart more than 15 minutes later today, and any lateness over 240 minutes; excluded trains are listed in `live.json` under `excluded` for transparency. Switch the map to OpenStreetMap's standard tiles, greyed out (and inverted in dark mode) so the markers stand out.
+**Note:** Ghost trains on the morning of 21 Dec slightly inflate that day's late counts in the snapshot history.
+
 ## 2026-12-21 · Live wind moved to the dashboard's current endpoint
 **Context:** The older Smart Grid Dashboard endpoint now returns 503, so live wind had never loaded. The dashboard's current chart endpoint publishes wind and demand per region, but total generation only all-island.
 **Decision:** Show live wind as a share of demand, as EirGrid's dashboard does. Each run writes `data/wasted-wind/live-status.json` so feed failures are visible without the Action logs.

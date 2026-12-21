@@ -82,7 +82,28 @@ def parse_train(rec: dict, ttype: str) -> dict | None:
     }
 
 
-def snapshot() -> list[dict]:
+MAX_PLAUSIBLE_LATE = 240   # minutes; beyond this the feed is almost always wrong
+
+
+def implausible(t: dict, now: datetime) -> str | None:
+    """Irish Rail sometimes reports 'running' trains that haven't started yet, with a
+    phantom position and lateness of several hours. Drop those."""
+    try:
+        h, m = map(int, t["departs"].split(":"))
+    except ValueError:
+        return "bad departure time"
+    ahead = (h * 60 + m - (now.hour * 60 + now.minute)) % 1440   # minutes until departure
+    if 15 < ahead < 720:
+        return "scheduled to depart later today"
+    if t["late_mins"] > MAX_PLAUSIBLE_LATE:
+        return f"lateness over {MAX_PLAUSIBLE_LATE} minutes"
+    return None
+
+
+EXCLUDED: list[dict] = []
+
+
+def snapshot(now: datetime) -> list[dict]:
     """Running trains with a parsable lateness, tagged DART / Commuter / InterCity / Enterprise."""
     seen: dict[str, dict] = {}
     for code in ("D", "S", "M"):
@@ -90,8 +111,15 @@ def snapshot() -> list[dict]:
             if rec.get("TrainStatus") != "R":   # N = not yet departed, T = terminated
                 continue
             t = parse_train(rec, code)
-            if t and t["code"] not in seen:
-                seen[t["code"]] = t
+            if not t or t["code"] in seen:
+                continue
+            reason = implausible(t, now)
+            if reason:
+                EXCLUDED.append({"code": t["code"], "departs": t["departs"], "origin": t["origin"],
+                                 "destination": t["destination"], "reported_late_mins": t["late_mins"],
+                                 "reason": reason})
+                continue
+            seen[t["code"]] = t
     return list(seen.values())
 
 
@@ -184,6 +212,8 @@ def build_summary(now: datetime) -> dict:
         if r["date"] < cutoff:
             continue
         worst = int(r["worst_late_mins"])
+        if worst > MAX_PLAUSIBLE_LATE:
+            continue
         for key in ("ALL", r["type"]):
             d = days[r["date"]][key]
             d["trains"] += 1
@@ -196,7 +226,8 @@ def build_summary(now: datetime) -> dict:
             entry[key] = {**d, "late_pct": round(d["late"] / d["trains"] * 100, 1) if d["trains"] else None}
         daily.append(entry)
 
-    worst_today = sorted((r for r in trains if r["date"] == today), key=lambda r: -int(r["worst_late_mins"]))[:5]
+    worst_today = sorted((r for r in trains if r["date"] == today and int(r["worst_late_mins"]) <= MAX_PLAUSIBLE_LATE),
+                         key=lambda r: -int(r["worst_late_mins"]))[:5]
     return {
         "generated_local": now.isoformat(timespec="minutes"),
         "service_day": today,
@@ -247,7 +278,7 @@ def main() -> int:
     except Exception as exc:
         print(f"NI check failed (non-fatal): {exc}", file=sys.stderr)
     try:
-        trains = snapshot()
+        trains = snapshot(now)
     except Exception as exc:
         print(f"Irish Rail fetch failed, keeping previous data: {exc}", file=sys.stderr)
         return 1
@@ -263,6 +294,7 @@ def main() -> int:
         "overall": summarise(trains),
         "by_type": {TYPE_LABEL[k]: summarise(v) for k, v in sorted(by_type.items())},
         "trains": sorted(trains, key=lambda t: -t["late_mins"]),
+        "excluded": EXCLUDED,
     }
     (OUT / "live.json").write_text(json.dumps(live, indent=1) + "\n")
     append_snapshots(now, trains)

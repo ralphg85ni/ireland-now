@@ -15,6 +15,13 @@
     :root[data-theme="dark"] { --ok: #5a93dc; --late: #c8932c; --vlate: #e8607a; }
     #map { height: 420px; border-radius: var(--radius); border: 1px solid var(--border); background: var(--surface); }
     @media (max-width: 600px) { #map { height: 340px; } }
+    /* Mute the OpenStreetMap tiles so the train markers stand out; invert them in dark mode. */
+    #map .leaflet-tile-pane { filter: grayscale(1) contrast(.85) brightness(1.08); opacity: .85; }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) #map .leaflet-tile-pane { filter: grayscale(1) invert(1) brightness(.85) contrast(.9); opacity: .9; }
+    }
+    :root[data-theme="dark"] #map .leaflet-tile-pane { filter: grayscale(1) invert(1) brightness(.85) contrast(.9); opacity: .9; }
+    .leaflet-control-attribution { font-size: 11px; }
     .leaflet-popup-content { font-family: var(--font); font-size: 13px; line-height: 1.5; }
     .status-legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 14px; color: var(--muted); margin: 10px 0 0; }
     .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
@@ -78,7 +85,7 @@
     <h2>About this page</h2>
     <p class="note">Why it exists: the apps tell you when your next train leaves, but nobody publishes how punctual the network is day to day. This page builds that record, one check every 30 minutes. A train counts as late at 5 or more minutes behind schedule. Lateness is Irish Rail's own estimate, and trains are only seen while running, so short delays between checks can be missed.</p>
 
-    <footer>Data from the Irish Rail real-time API. Map © OpenStreetMap contributors © CARTO.</footer>
+    <footer>Data from the Irish Rail real-time API. Map © OpenStreetMap contributors.</footer>
   </div>
 
   <div class="tip" id="tip" role="presentation"></div>
@@ -215,9 +222,9 @@
         return;
       }
       const map = L.map("map", { scrollWheelZoom: false, attributionControl: true }).setView([53.35, -7.6], 6);
-      L.tileLayer(`https://{s}.basemaps.cartocdn.com/${dark() ? "dark_all" : "light_all"}/{z}/{x}/{y}{r}.png`, {
-        maxZoom: 14, subdomains: "abcd",
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
+      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        maxZoom: 14,
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
       }).addTo(map);
       const pts = [];
       [...trains].sort((a, b) => a.late_mins - b.late_mins).forEach(t => {
