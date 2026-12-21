@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-21T16:21:40+00:00",
- "hour_utc": "2026-12-21T16:00Z",
+ "generated_utc": "2026-12-21T17:18:48+00:00",
+ "hour_utc": "2026-12-21T17:00Z",
  "index": {
   "name": "European Air Quality Index",
   "bands": [
@@ -67,75 +67,120 @@
    "stations": 78,
    "reporting": 76,
    "band_counts": {
-    "Good": 22,
-    "Fair": 42,
-    "Moderate": 12,
-    "Poor": 0,
+    "Good": 18,
+    "Fair": 39,
+    "Moderate": 18,
+    "Poor": 1,
     "Very poor": 0,
     "Extremely poor": 0
    },
-   "good_or_fair": 64,
-   "worst_band": "Moderate",
+   "good_or_fair": 57,
+   "worst_band": "Poor",
    "drivers_fair_or_worse": {
-    "NO2": 26,
-    "PM2.5": 17,
-    "O3": 10,
-    "PM10": 1
+    "NO2": 30,
+    "PM2.5": 19,
+    "O3": 9
    }
   },
   "IE": {
    "stations": 71,
    "reporting": 69,
    "band_counts": {
-    "Good": 20,
-    "Fair": 38,
-    "Moderate": 11,
+    "Good": 17,
+    "Fair": 36,
+    "Moderate": 16,
     "Poor": 0,
     "Very poor": 0,
     "Extremely poor": 0
    },
-   "good_or_fair": 58,
+   "good_or_fair": 53,
    "worst_band": "Moderate",
    "drivers_fair_or_worse": {
-    "NO2": 23,
-    "PM2.5": 17,
-    "O3": 9
+    "NO2": 25,
+    "PM2.5": 19,
+    "O3": 8
    }
   },
   "NI": {
    "stations": 7,
    "reporting": 7,
    "band_counts": {
-    "Good": 2,
-    "Fair": 4,
-    "Moderate": 1,
-    "Poor": 0,
+    "Good": 1,
+    "Fair": 3,
+    "Moderate": 2,
+    "Poor": 1,
     "Very poor": 0,
     "Extremely poor": 0
    },
-   "good_or_fair": 6,
-   "worst_band": "Moderate",
+   "good_or_fair": 4,
+   "worst_band": "Poor",
    "drivers_fair_or_worse": {
-    "NO2": 3,
-    "PM10": 1,
+    "NO2": 5,
     "O3": 1
    }
   }
  },
  "stations": [
   {
+   "id": "NI-Belfast-Stockman-s-Lane",
+   "name": "Belfast Stockman's Lane",
+   "region": "NI",
+   "lat": 54.57259,
+   "lon": -5.97494,
+   "time_utc": "2026-12-21T16:00Z",
+   "fresh": true,
+   "band": 3,
+   "band_label": "Poor",
+   "driver": "NO2",
+   "values": {
+    "NO2": 76.7
+   }
+  },
+  {
    "id": "NI-Armagh-Roadside",
    "name": "Armagh Roadside",
    "region": "NI",
    "lat": 54.35373,
    "lon": -6.65456,
-   "time_utc": "2026-12-21T15:00Z",
+   "time_utc": "2026-12-21T16:00Z",
    "fresh": true,
    "band": 2,
    "band_label": "Moderate",
    "driver": "NO2",
    "values": {
-    "NO2": 26.2
+    "NO2": 34.6
+   }
+  },
+  {
+   "id": "NI-Ballymena-Antrim-Road",
+   "name": "Ballymena Antrim Road",
+   "region": "NI",
+   "lat": 54.85149,
+   "lon": -6.27496,
+   "time_utc": "2026-12-21T16:00Z",
+   "fresh": true,
+   "band": 2,
+   "band_label": "Moderate",
+   "driver": "NO2",
+   "values": {
+    "NO2": 32.1
+   }
+  },
+  {
+   "id": "IE-IE0137A",
+   "name": "Clare Ennis Drumbiggle Road",
+   "region": "IE",
+   "lat": 52.8432,
+   "lon": -8.9893,
+   "time_utc": "2026-12-21T17:00Z",
+   "fresh": true,
+   "band": 2,
+   "band_label": "Moderate",
+   "driver": "PM2.5",
+   "values": {
+    "PM10": 27.4,
+    "PM2.5": 24.2,
+    "SO2": 7.7
    }
   },
   {
@@ -144,16 +189,34 @@
    "region": "IE",
    "lat": 51.9017,
    "lon": -8.4621,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 2,
    "band_label": "Moderate",
    "driver": "NO2",
    "values": {
-    "NO2": 25.7,
-    "O3": 51.5,
-    "PM10": 10.3,
-    "PM2.5": 6.3
+    "NO2": 27.2,
+    "O3": 54.8,
+    "PM10": 10.9,
+    "PM2.5": 7.3
+   }
+  },
+  {
+   "id": "IE-IE012CK",
+   "name": "Cork Mallow",
+   "region": "IE",
+   "lat": 52.134,
+   "lon": -8.6407,
+   "time_utc": "2026-12-21T17:00Z",
+   "fresh": true,
+   "band": 2,
+   "band_label": "Moderate",
+   "driver": "NO2",
+   "values": {
+    "NO2": 33.1,
+    "O3": 43.6,
+    "PM10": 9.2,
+    "PM2.5": 5.3
    }
   },
   {
@@ -162,16 +225,16 @@
    "region": "IE",
    "lat": 51.9111,
    "lon": -8.475,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 2,
    "band_label": "Moderate",
    "driver": "NO2",
    "values": {
-    "NO2": 54.0,
-    "O3": 51.0,
-    "PM10": 8.4,
-    "SO2": 1.7
+    "NO2": 50.9,
+    "O3": 46.8,
+    "PM10": 8.7,
+    "SO2": 1.4
    }
   },
   {
@@ -180,15 +243,15 @@
    "region": "IE",
    "lat": 53.3524,
    "lon": -6.249,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 2,
    "band_label": "Moderate",
    "driver": "NO2",
    "values": {
-    "NO2": 29.0,
-    "PM10": 10.9,
-    "PM2.5": 5.5
+    "NO2": 42.2,
+    "PM10": 14.4,
+    "PM2.5": 7.5
    }
   },
   {
@@ -197,15 +260,15 @@
    "region": "IE",
    "lat": 53.3458,
    "lon": -6.2948,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 2,
    "band_label": "Moderate",
    "driver": "NO2",
    "values": {
-    "NO2": 43.9,
-    "PM10": 10.4,
-    "PM2.5": 5.9
+    "NO2": 42.4,
+    "PM10": 13.9,
+    "PM2.5": 7.6
    }
   },
   {
@@ -214,15 +277,15 @@
    "region": "IE",
    "lat": 53.3492,
    "lon": -6.4503,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 2,
    "band_label": "Moderate",
    "driver": "NO2",
    "values": {
-    "NO2": 29.5,
-    "PM10": 8.9,
-    "PM2.5": 5.7
+    "NO2": 37.4,
+    "PM10": 11.5,
+    "PM2.5": 6.8
    }
   },
   {
@@ -231,16 +294,16 @@
    "region": "IE",
    "lat": 53.345,
    "lon": -6.2543,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 2,
    "band_label": "Moderate",
    "driver": "NO2",
    "values": {
-    "NO2": 52.5,
-    "O3": 21.6,
-    "PM10": 12.5,
-    "PM2.5": 6.5
+    "NO2": 58.0,
+    "O3": 13.6,
+    "PM10": 17.1,
+    "PM2.5": 8.4
    }
   },
   {
@@ -249,16 +312,51 @@
    "region": "IE",
    "lat": 53.3527,
    "lon": -6.2039,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 2,
    "band_label": "Moderate",
    "driver": "NO2",
    "values": {
-    "NO2": 34.6,
-    "PM10": 13.6,
-    "PM2.5": 5.3,
-    "SO2": 5.7
+    "NO2": 41.5,
+    "PM10": 16.6,
+    "PM2.5": 6.3,
+    "SO2": 6.1
+   }
+  },
+  {
+   "id": "IE-IE0098A",
+   "name": "Dublin Winetavern Street",
+   "region": "IE",
+   "lat": 53.3417,
+   "lon": -6.2889,
+   "time_utc": "2026-12-21T17:00Z",
+   "fresh": true,
+   "band": 2,
+   "band_label": "Moderate",
+   "driver": "NO2",
+   "values": {
+    "NO2": 34.3,
+    "PM10": 1.3,
+    "PM2.5": 0.7,
+    "SO2": 0.6
+   }
+  },
+  {
+   "id": "IE-IE009GY",
+   "name": "Galway Briarhill",
+   "region": "IE",
+   "lat": 53.2921,
+   "lon": -8.987,
+   "time_utc": "2026-12-21T17:00Z",
+   "fresh": true,
+   "band": 2,
+   "band_label": "Moderate",
+   "driver": "NO2",
+   "values": {
+    "NO2": 33.4,
+    "PM10": 7.5,
+    "PM2.5": 4.9
    }
   },
   {
@@ -267,15 +365,15 @@
    "region": "IE",
    "lat": 53.274,
    "lon": -9.0485,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 2,
    "band_label": "Moderate",
    "driver": "NO2",
    "values": {
-    "NO2": 29.4,
-    "PM10": 14.7,
-    "PM2.5": 9.7
+    "NO2": 34.1,
+    "PM10": 13.5,
+    "PM2.5": 10.4
    }
   },
   {
@@ -284,15 +382,15 @@
    "region": "IE",
    "lat": 53.0361,
    "lon": -7.2887,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 2,
    "band_label": "Moderate",
    "driver": "NO2",
    "values": {
-    "NO2": 31.6,
-    "PM10": 11.7,
-    "PM2.5": 8.4,
+    "NO2": 34.6,
+    "PM10": 13.3,
+    "PM2.5": 9.8,
     "SO2": 4.0
    }
   },
@@ -302,16 +400,16 @@
    "region": "IE",
    "lat": 52.6613,
    "lon": -8.6316,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 2,
    "band_label": "Moderate",
    "driver": "NO2",
    "values": {
-    "NO2": 28.7,
-    "O3": 54.6,
-    "PM10": 10.0,
-    "PM2.5": 5.4
+    "NO2": 30.3,
+    "O3": 56.0,
+    "PM10": 7.5,
+    "PM2.5": 4.5
    }
   },
   {
@@ -320,30 +418,49 @@
    "region": "IE",
    "lat": 53.6556,
    "lon": -6.6893,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 2,
    "band_label": "Moderate",
    "driver": "NO2",
    "values": {
-    "NO2": 30.1,
-    "PM10": 7.3,
-    "PM2.5": 4.7
+    "NO2": 40.8,
+    "PM10": 9.5,
+    "PM2.5": 5.0
    }
   },
   {
-   "id": "NI-Ballymena-Antrim-Road",
-   "name": "Ballymena Antrim Road",
+   "id": "IE-IE001WD",
+   "name": "Wateford Merchants Quay",
+   "region": "IE",
+   "lat": 52.2638,
+   "lon": -7.1179,
+   "time_utc": "2026-12-21T17:00Z",
+   "fresh": true,
+   "band": 2,
+   "band_label": "Moderate",
+   "driver": "NO2",
+   "values": {
+    "NO2": 28.1,
+    "O3": 48.9,
+    "PM10": 12.1,
+    "PM2.5": 7.0
+   }
+  },
+  {
+   "id": "NI-Ballymena-Ballykeel",
+   "name": "Ballymena Ballykeel",
    "region": "NI",
-   "lat": 54.85149,
-   "lon": -6.27496,
-   "time_utc": "2026-12-21T15:00Z",
+   "lat": 54.8616,
+   "lon": -6.25087,
+   "time_utc": "2026-12-21T16:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "NO2",
    "values": {
-    "NO2": 18.7
+    "NO2": 11.3,
+    "SO2": 11.3
    }
   },
   {
@@ -352,32 +469,17 @@
    "region": "NI",
    "lat": 54.59965,
    "lon": -5.92883,
-   "time_utc": "2026-12-21T15:00Z",
+   "time_utc": "2026-12-21T16:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "NO2",
    "values": {
-    "NO2": 20.8,
-    "O3": 47.5,
-    "PM10": 12.2,
+    "NO2": 18.9,
+    "O3": 54.1,
+    "PM10": 13.3,
     "PM2.5": 6.8,
-    "SO2": 1.4
-   }
-  },
-  {
-   "id": "NI-Belfast-Stockman-s-Lane",
-   "name": "Belfast Stockman's Lane",
-   "region": "NI",
-   "lat": 54.57259,
-   "lon": -5.97494,
-   "time_utc": "2026-12-21T15:00Z",
-   "fresh": true,
-   "band": 1,
-   "band_label": "Fair",
-   "driver": "PM10",
-   "values": {
-    "PM10": 17.4
+    "SO2": 1.5
    }
   },
   {
@@ -386,65 +488,30 @@
    "region": "IE",
    "lat": 52.8397,
    "lon": -6.9317,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "PM2.5",
    "values": {
-    "PM10": 9.9,
-    "PM2.5": 6.3
+    "PM10": 10.2,
+    "PM2.5": 6.8
    }
   },
   {
-   "id": "IE-IE0137A",
-   "name": "Clare Ennis Drumbiggle Road",
+   "id": "IE-IE005DP",
+   "name": "Cork Cobh Carrignafoy",
    "region": "IE",
-   "lat": 52.8432,
-   "lon": -8.9893,
-   "time_utc": "2026-12-21T16:00Z",
+   "lat": 51.855,
+   "lon": -8.2878,
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "PM2.5",
    "values": {
-    "PM10": 14.5,
-    "PM2.5": 10.2,
-    "SO2": 4.5
-   }
-  },
-  {
-   "id": "IE-IE007DP",
-   "name": "Cork Macroom Council Yard",
-   "region": "IE",
-   "lat": 51.9047,
-   "lon": -8.9529,
-   "time_utc": "2026-12-21T16:00Z",
-   "fresh": true,
-   "band": 1,
-   "band_label": "Fair",
-   "driver": "PM2.5",
-   "values": {
-    "PM10": 9.2,
-    "PM2.5": 7.1
-   }
-  },
-  {
-   "id": "IE-IE012CK",
-   "name": "Cork Mallow",
-   "region": "IE",
-   "lat": 52.134,
-   "lon": -8.6407,
-   "time_utc": "2026-12-21T16:00Z",
-   "fresh": true,
-   "band": 1,
-   "band_label": "Fair",
-   "driver": "NO2",
-   "values": {
-    "NO2": 24.8,
-    "O3": 49.0,
-    "PM10": 8.2,
-    "PM2.5": 4.5
+    "PM10": 8.0,
+    "PM2.5": 5.6
    }
   },
   {
@@ -453,14 +520,14 @@
    "region": "IE",
    "lat": 51.9001,
    "lon": -8.4864,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "O3",
    "values": {
-    "NO2": 3.6,
-    "O3": 80.6,
+    "NO2": 5.4,
+    "O3": 82.5,
     "PM2.5": 5.0
    }
   },
@@ -470,17 +537,17 @@
    "region": "NI",
    "lat": 55.00282,
    "lon": -7.33118,
-   "time_utc": "2026-12-21T15:00Z",
+   "time_utc": "2026-12-21T16:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "O3",
    "values": {
-    "NO2": 5.5,
-    "O3": 67.1,
+    "NO2": 8.8,
+    "O3": 61.7,
     "PM10": 11.6,
-    "PM2.5": 5.0,
-    "SO2": 1.1
+    "PM2.5": 2.0,
+    "SO2": 1.3
    }
   },
   {
@@ -489,15 +556,15 @@
    "region": "IE",
    "lat": 54.9545,
    "lon": -7.7352,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "PM2.5",
    "values": {
-    "PM10": 13.5,
-    "PM2.5": 6.9,
-    "SO2": 6.0
+    "PM10": 11.4,
+    "PM2.5": 7.0,
+    "SO2": 5.7
    }
   },
   {
@@ -506,15 +573,32 @@
    "region": "IE",
    "lat": 55.3722,
    "lon": -7.3389,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "O3",
    "values": {
-    "O3": 68.3,
-    "PM10": 14.7,
-    "PM2.5": 8.0
+    "O3": 71.8,
+    "PM10": 15.1,
+    "PM2.5": 7.6
+   }
+  },
+  {
+   "id": "IE-IE0036A",
+   "name": "Dublin Ballyfermot Library",
+   "region": "IE",
+   "lat": 53.3405,
+   "lon": -6.3523,
+   "time_utc": "2026-12-21T16:00Z",
+   "fresh": true,
+   "band": 1,
+   "band_label": "Fair",
+   "driver": "NO2",
+   "values": {
+    "NO2": 11.4,
+    "PM10": 10.1,
+    "PM2.5": 6.5
    }
   },
   {
@@ -523,15 +607,32 @@
    "region": "IE",
    "lat": 53.3856,
    "lon": -6.3699,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "NO2",
    "values": {
-    "NO2": 17.5,
-    "PM10": 8.6,
-    "PM2.5": 4.9
+    "NO2": 25.4,
+    "PM10": 11.0,
+    "PM2.5": 7.0
+   }
+  },
+  {
+   "id": "IE-IE0127A",
+   "name": "Dublin Clonskeagh Road Richview",
+   "region": "IE",
+   "lat": 53.3118,
+   "lon": -6.2353,
+   "time_utc": "2026-12-21T17:00Z",
+   "fresh": true,
+   "band": 1,
+   "band_label": "Fair",
+   "driver": "PM2.5",
+   "values": {
+    "O3": 52.0,
+    "PM10": 13.5,
+    "PM2.5": 6.5
    }
   },
   {
@@ -540,15 +641,31 @@
    "region": "IE",
    "lat": 53.2858,
    "lon": -6.1319,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
-   "driver": "NO2",
+   "driver": "PM2.5",
    "values": {
-    "NO2": 11.5,
-    "PM10": 8.8,
-    "PM2.5": 5.0
+    "NO2": 15.2,
+    "PM10": 14.3,
+    "PM2.5": 9.2
+   }
+  },
+  {
+   "id": "IE-IE003AP",
+   "name": "Dublin Finglas Mellowes Road",
+   "region": "IE",
+   "lat": 53.3903,
+   "lon": -6.3053,
+   "time_utc": "2026-12-21T17:00Z",
+   "fresh": true,
+   "band": 1,
+   "band_label": "Fair",
+   "driver": "PM2.5",
+   "values": {
+    "PM10": 8.9,
+    "PM2.5": 5.9
    }
   },
   {
@@ -557,15 +674,31 @@
    "region": "IE",
    "lat": 53.3363,
    "lon": -6.309,
-   "time_utc": "2026-12-21T15:00Z",
+   "time_utc": "2026-12-21T16:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "NO2",
    "values": {
-    "NO2": 21.4,
-    "PM10": 10.5,
+    "NO2": 19.6,
+    "PM10": 11.4,
     "PM2.5": 5.5
+   }
+  },
+  {
+   "id": "IE-IE0106A",
+   "name": "Dublin Marino Brian Road",
+   "region": "IE",
+   "lat": 53.3682,
+   "lon": -6.2279,
+   "time_utc": "2026-12-21T17:00Z",
+   "fresh": true,
+   "band": 1,
+   "band_label": "Fair",
+   "driver": "PM2.5",
+   "values": {
+    "PM10": 12.4,
+    "PM2.5": 7.4
    }
   },
   {
@@ -574,17 +707,17 @@
    "region": "IE",
    "lat": 53.322,
    "lon": -6.2672,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "NO2",
    "values": {
-    "NO2": 14.0,
-    "O3": 53.1,
-    "PM10": 9.9,
-    "PM2.5": 5.8,
-    "SO2": 2.1
+    "NO2": 16.8,
+    "O3": 46.5,
+    "PM10": 11.7,
+    "PM2.5": 7.0,
+    "SO2": 2.0
    }
   },
   {
@@ -593,15 +726,15 @@
    "region": "IE",
    "lat": 53.3419,
    "lon": -6.2141,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "NO2",
    "values": {
-    "NO2": 17.7,
-    "PM10": 8.2,
-    "PM2.5": 4.5,
+    "NO2": 22.1,
+    "PM10": 11.2,
+    "PM2.5": 6.0,
     "SO2": 1.8
    }
   },
@@ -611,16 +744,16 @@
    "region": "IE",
    "lat": 53.4638,
    "lon": -6.2235,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "O3",
    "values": {
-    "NO2": 6.9,
-    "O3": 66.4,
-    "PM10": 6.5,
-    "PM2.5": 4.0
+    "NO2": 13.5,
+    "O3": 60.7,
+    "PM10": 7.3,
+    "PM2.5": 4.9
    }
   },
   {
@@ -629,33 +762,15 @@
    "region": "IE",
    "lat": 53.2805,
    "lon": -6.3588,
-   "time_utc": "2026-12-21T16:00Z",
-   "fresh": true,
-   "band": 1,
-   "band_label": "Fair",
-   "driver": "PM2.5",
-   "values": {
-    "NO2": 9.8,
-    "PM10": 9.4,
-    "PM2.5": 5.8
-   }
-  },
-  {
-   "id": "IE-IE0098A",
-   "name": "Dublin Winetavern Street",
-   "region": "IE",
-   "lat": 53.3417,
-   "lon": -6.2889,
-   "time_utc": "2026-12-21T15:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "NO2",
    "values": {
-    "NO2": 25.1,
-    "PM10": 1.3,
-    "PM2.5": 0.7,
-    "SO2": 0.3
+    "NO2": 12.3,
+    "PM10": 12.2,
+    "PM2.5": 7.0
    }
   },
   {
@@ -664,31 +779,14 @@
    "region": "IE",
    "lat": 53.3287,
    "lon": -8.2241,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "PM2.5",
    "values": {
-    "PM10": 8.7,
-    "PM2.5": 5.9
-   }
-  },
-  {
-   "id": "IE-IE009GY",
-   "name": "Galway Briarhill",
-   "region": "IE",
-   "lat": 53.2921,
-   "lon": -8.987,
-   "time_utc": "2026-12-21T16:00Z",
-   "fresh": true,
-   "band": 1,
-   "band_label": "Fair",
-   "driver": "NO2",
-   "values": {
-    "NO2": 20.8,
-    "PM10": 7.9,
-    "PM2.5": 4.6
+    "PM10": 14.3,
+    "PM2.5": 12.1
    }
   },
   {
@@ -697,13 +795,13 @@
    "region": "IE",
    "lat": 53.3267,
    "lon": -9.9044,
-   "time_utc": "2026-12-21T15:00Z",
+   "time_utc": "2026-12-21T16:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "O3",
    "values": {
-    "O3": 88.4
+    "O3": 82.0
    }
   },
   {
@@ -712,14 +810,14 @@
    "region": "IE",
    "lat": 52.2673,
    "lon": -9.6979,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "PM2.5",
    "values": {
-    "PM10": 13.8,
-    "PM2.5": 7.3
+    "PM10": 17.1,
+    "PM2.5": 9.5
    }
   },
   {
@@ -728,13 +826,29 @@
    "region": "IE",
    "lat": 51.9381,
    "lon": -10.2408,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "O3",
    "values": {
-    "O3": 93.9
+    "O3": 90.6
+   }
+  },
+  {
+   "id": "IE-IE007KE",
+   "name": "Kildare Leixlip",
+   "region": "IE",
+   "lat": 53.3719,
+   "lon": -6.4867,
+   "time_utc": "2026-12-21T17:00Z",
+   "fresh": true,
+   "band": 1,
+   "band_label": "Fair",
+   "driver": "PM2.5",
+   "values": {
+    "PM10": 9.2,
+    "PM2.5": 5.7
    }
   },
   {
@@ -743,14 +857,14 @@
    "region": "IE",
    "lat": 53.2181,
    "lon": -6.6591,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "PM2.5",
    "values": {
-    "PM10": 11.2,
-    "PM2.5": 6.1
+    "PM10": 11.7,
+    "PM2.5": 6.6
    }
   },
   {
@@ -759,14 +873,14 @@
    "region": "IE",
    "lat": 52.6388,
    "lon": -7.2681,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "O3",
    "values": {
-    "NO2": 6.8,
-    "O3": 66.6
+    "NO2": 4.1,
+    "O3": 69.2
    }
   },
   {
@@ -775,16 +889,16 @@
    "region": "IE",
    "lat": 52.6586,
    "lon": -8.6287,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "NO2",
    "values": {
     "NO2": 18.3,
-    "O3": 65.1,
-    "PM10": 11.7,
-    "PM2.5": 6.1
+    "O3": 68.3,
+    "PM10": 8.9,
+    "PM2.5": 5.0
    }
   },
   {
@@ -793,14 +907,14 @@
    "region": "IE",
    "lat": 53.7256,
    "lon": -7.7914,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "PM2.5",
    "values": {
-    "PM10": 8.7,
-    "PM2.5": 5.7
+    "PM10": 8.9,
+    "PM2.5": 6.5
    }
   },
   {
@@ -809,16 +923,16 @@
    "region": "IE",
    "lat": 54.0031,
    "lon": -6.3926,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "NO2",
    "values": {
-    "NO2": 14.5,
-    "PM10": 7.9,
-    "PM2.5": 4.9,
-    "SO2": 3.1
+    "NO2": 18.4,
+    "PM10": 10.5,
+    "PM2.5": 7.3,
+    "SO2": 2.3
    }
   },
   {
@@ -827,31 +941,15 @@
    "region": "IE",
    "lat": 53.8511,
    "lon": -9.2997,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "O3",
    "values": {
-    "NO2": 12.7,
-    "O3": 69.2,
-    "PM10": 9.6
-   }
-  },
-  {
-   "id": "IE-IE0145A",
-   "name": "Mayo Claremorris",
-   "region": "IE",
-   "lat": 53.7039,
-   "lon": -9.0127,
-   "time_utc": "2026-12-21T16:00Z",
-   "fresh": true,
-   "band": 1,
-   "band_label": "Fair",
-   "driver": "PM2.5",
-   "values": {
-    "PM10": 9.8,
-    "PM2.5": 5.5
+    "NO2": 10.5,
+    "O3": 64.7,
+    "PM10": 6.6
    }
   },
   {
@@ -860,15 +958,15 @@
    "region": "IE",
    "lat": 53.0945,
    "lon": -7.9085,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "PM2.5",
    "values": {
-    "NO2": 7.2,
-    "PM10": 10.3,
-    "PM2.5": 6.4
+    "NO2": 9.5,
+    "PM10": 10.5,
+    "PM2.5": 7.6
    }
   },
   {
@@ -877,16 +975,16 @@
    "region": "IE",
    "lat": 53.3425,
    "lon": -7.0475,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "PM2.5",
    "values": {
-    "NO2": 15.4,
-    "PM10": 13.9,
-    "PM2.5": 9.6,
-    "SO2": 6.8
+    "NO2": 13.3,
+    "PM10": 15.8,
+    "PM2.5": 10.9,
+    "SO2": 1.9
    }
   },
   {
@@ -895,15 +993,15 @@
    "region": "IE",
    "lat": 54.2673,
    "lon": -8.4804,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "NO2",
    "values": {
-    "NO2": 22.1,
-    "PM10": 14.8,
-    "PM2.5": 8.2
+    "NO2": 21.6,
+    "PM10": 19.0,
+    "PM2.5": 10.7
    }
   },
   {
@@ -912,48 +1010,14 @@
    "region": "IE",
    "lat": 52.3547,
    "lon": -7.6994,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "PM2.5",
    "values": {
-    "PM10": 12.0,
-    "PM2.5": 7.6
-   }
-  },
-  {
-   "id": "IE-IE004DP",
-   "name": "Tipperary Town",
-   "region": "IE",
-   "lat": 52.4792,
-   "lon": -8.1564,
-   "time_utc": "2026-12-21T16:00Z",
-   "fresh": true,
-   "band": 1,
-   "band_label": "Fair",
-   "driver": "PM2.5",
-   "values": {
-    "PM10": 10.0,
-    "PM2.5": 5.6
-   }
-  },
-  {
-   "id": "IE-IE001WD",
-   "name": "Wateford Merchants Quay",
-   "region": "IE",
-   "lat": 52.2638,
-   "lon": -7.1179,
-   "time_utc": "2026-12-21T16:00Z",
-   "fresh": true,
-   "band": 1,
-   "band_label": "Fair",
-   "driver": "NO2",
-   "values": {
-    "NO2": 13.9,
-    "O3": 59.3,
-    "PM10": 8.4,
-    "PM2.5": 4.9
+    "PM10": 8.8,
+    "PM2.5": 6.2
    }
   },
   {
@@ -962,16 +1026,16 @@
    "region": "IE",
    "lat": 52.2471,
    "lon": -7.1516,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
-   "driver": "O3",
+   "driver": "NO2",
    "values": {
-    "NO2": 12.2,
-    "O3": 65.5,
-    "PM10": 10.5,
-    "PM2.5": 5.5
+    "NO2": 14.8,
+    "O3": 59.3,
+    "PM10": 12.1,
+    "PM2.5": 6.7
    }
   },
   {
@@ -980,14 +1044,14 @@
    "region": "IE",
    "lat": 53.4248,
    "lon": -7.9377,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "PM2.5",
    "values": {
-    "PM10": 16.4,
-    "PM2.5": 12.9
+    "PM10": 17.4,
+    "PM2.5": 14.6
    }
   },
   {
@@ -996,14 +1060,14 @@
    "region": "IE",
    "lat": 52.4985,
    "lon": -6.5708,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "PM2.5",
    "values": {
-    "PM10": 11.2,
-    "PM2.5": 8.6
+    "PM10": 14.5,
+    "PM2.5": 10.2
    }
   },
   {
@@ -1012,14 +1076,14 @@
    "region": "IE",
    "lat": 52.3374,
    "lon": -6.4616,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "PM2.5",
    "values": {
-    "PM10": 18.7,
-    "PM2.5": 8.8
+    "PM10": 12.9,
+    "PM2.5": 8.9
    }
   },
   {
@@ -1028,31 +1092,15 @@
    "region": "IE",
    "lat": 53.1872,
    "lon": -6.1217,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "O3",
    "values": {
-    "O3": 73.2,
-    "PM10": 8.2,
-    "PM2.5": 4.9
-   }
-  },
-  {
-   "id": "NI-Ballymena-Ballykeel",
-   "name": "Ballymena Ballykeel",
-   "region": "NI",
-   "lat": 54.8616,
-   "lon": -6.25087,
-   "time_utc": "2026-12-21T15:00Z",
-   "fresh": true,
-   "band": 0,
-   "band_label": "Good",
-   "driver": "NO2",
-   "values": {
-    "NO2": 9.2,
-    "SO2": 9.4
+    "O3": 69.6,
+    "PM10": 8.7,
+    "PM2.5": 5.5
    }
   },
   {
@@ -1061,14 +1109,14 @@
    "region": "IE",
    "lat": 53.9936,
    "lon": -7.3628,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 0,
    "band_label": "Good",
    "driver": "PM2.5",
    "values": {
-    "PM10": 9.1,
-    "PM2.5": 4.8
+    "PM10": 8.4,
+    "PM2.5": 4.9
    }
   },
   {
@@ -1077,13 +1125,13 @@
    "region": "IE",
    "lat": 51.8519,
    "lon": -8.4894,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 0,
    "band_label": "Good",
    "driver": "PM10",
    "values": {
-    "PM10": 6.8
+    "PM10": 5.4
    }
   },
   {
@@ -1092,14 +1140,14 @@
    "region": "IE",
    "lat": 51.8819,
    "lon": -8.4571,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 0,
    "band_label": "Good",
    "driver": "PM2.5",
    "values": {
-    "PM10": 8.3,
-    "PM2.5": 4.8
+    "PM10": 7.7,
+    "PM2.5": 5.3
    }
   },
   {
@@ -1108,14 +1156,14 @@
    "region": "IE",
    "lat": 51.8841,
    "lon": -8.533,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 0,
    "band_label": "Good",
    "driver": "PM2.5",
    "values": {
-    "PM10": 7.8,
-    "PM2.5": 4.4
+    "PM10": 7.1,
+    "PM2.5": 4.3
    }
   },
   {
@@ -1124,95 +1172,29 @@
    "region": "IE",
    "lat": 51.8495,
    "lon": -8.2974,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 0,
    "band_label": "Good",
    "driver": "SO2",
    "values": {
-    "SO2": 5.5
+    "SO2": 5.0
    }
   },
   {
-   "id": "IE-IE005DP",
-   "name": "Cork Cobh Carrignafoy",
+   "id": "IE-IE007DP",
+   "name": "Cork Macroom Council Yard",
    "region": "IE",
-   "lat": 51.855,
-   "lon": -8.2878,
-   "time_utc": "2026-12-21T16:00Z",
+   "lat": 51.9047,
+   "lon": -8.9529,
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 0,
    "band_label": "Good",
    "driver": "PM2.5",
    "values": {
-    "PM10": 9.7,
-    "PM2.5": 5.0
-   }
-  },
-  {
-   "id": "IE-IE0036A",
-   "name": "Dublin Ballyfermot Library",
-   "region": "IE",
-   "lat": 53.3405,
-   "lon": -6.3523,
-   "time_utc": "2026-12-21T15:00Z",
-   "fresh": true,
-   "band": 0,
-   "band_label": "Good",
-   "driver": "PM2.5",
-   "values": {
-    "NO2": 8.3,
-    "PM10": 8.8,
-    "PM2.5": 5.2
-   }
-  },
-  {
-   "id": "IE-IE0127A",
-   "name": "Dublin Clonskeagh Road Richview",
-   "region": "IE",
-   "lat": 53.3118,
-   "lon": -6.2353,
-   "time_utc": "2026-12-21T16:00Z",
-   "fresh": true,
-   "band": 0,
-   "band_label": "Good",
-   "driver": "PM2.5",
-   "values": {
-    "O3": 58.3,
-    "PM10": 10.3,
-    "PM2.5": 5.1
-   }
-  },
-  {
-   "id": "IE-IE003AP",
-   "name": "Dublin Finglas Mellowes Road",
-   "region": "IE",
-   "lat": 53.3903,
-   "lon": -6.3053,
-   "time_utc": "2026-12-21T16:00Z",
-   "fresh": true,
-   "band": 0,
-   "band_label": "Good",
-   "driver": "PM2.5",
-   "values": {
-    "PM10": 7.4,
-    "PM2.5": 4.7
-   }
-  },
-  {
-   "id": "IE-IE0106A",
-   "name": "Dublin Marino Brian Road",
-   "region": "IE",
-   "lat": 53.3682,
-   "lon": -6.2279,
-   "time_utc": "2026-12-21T16:00Z",
-   "fresh": true,
-   "band": 0,
-   "band_label": "Good",
-   "driver": "PM2.5",
-   "values": {
-    "PM10": 9.4,
-    "PM2.5": 5.5
+    "PM10": 7.7,
+    "PM2.5": 5.3
    }
   },
   {
@@ -1221,14 +1203,14 @@
    "region": "IE",
    "lat": 53.3644,
    "lon": -6.349,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 0,
    "band_label": "Good",
    "driver": "PM2.5",
    "values": {
-    "PM10": 6.9,
-    "PM2.5": 4.2
+    "PM10": 8.5,
+    "PM2.5": 5.0
    }
   },
   {
@@ -1248,35 +1230,19 @@
    }
   },
   {
-   "id": "IE-IE007KE",
-   "name": "Kildare Leixlip",
-   "region": "IE",
-   "lat": 53.3719,
-   "lon": -6.4867,
-   "time_utc": "2026-12-21T16:00Z",
-   "fresh": true,
-   "band": 0,
-   "band_label": "Good",
-   "driver": "PM2.5",
-   "values": {
-    "PM10": 8.5,
-    "PM2.5": 5.0
-   }
-  },
-  {
    "id": "IE-IE0111A",
    "name": "Laois Emo Court",
    "region": "IE",
    "lat": 53.1069,
    "lon": -7.1964,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 0,
    "band_label": "Good",
    "driver": "O3",
    "values": {
-    "NO2": 1.2,
-    "O3": 39.0
+    "NO2": 3.8,
+    "O3": 38.6
    }
   },
   {
@@ -1285,15 +1251,15 @@
    "region": "IE",
    "lat": 53.9446,
    "lon": -8.0865,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 0,
    "band_label": "Good",
-   "driver": "PM2.5",
+   "driver": "NO2",
    "values": {
-    "NO2": 6.3,
-    "PM10": 6.3,
-    "PM2.5": 4.3
+    "NO2": 10.3,
+    "PM10": 7.5,
+    "PM2.5": 4.7
    }
   },
   {
@@ -1302,15 +1268,15 @@
    "region": "IE",
    "lat": 52.6392,
    "lon": -8.9542,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 0,
    "band_label": "Good",
    "driver": "PM2.5",
    "values": {
-    "PM10": 8.7,
-    "PM2.5": 4.7,
-    "SO2": 0.7
+    "PM10": 5.3,
+    "PM2.5": 3.0,
+    "SO2": 0.9
    }
   },
   {
@@ -1319,15 +1285,15 @@
    "region": "NI",
    "lat": 54.43951,
    "lon": -7.90033,
-   "time_utc": "2026-12-21T15:00Z",
+   "time_utc": "2026-12-21T16:00Z",
    "fresh": true,
    "band": 0,
    "band_label": "Good",
    "driver": "PM2.5",
    "values": {
-    "O3": 58.7,
-    "PM10": 11.0,
-    "PM2.5": 5.4
+    "O3": 50.3,
+    "PM10": 8.6,
+    "PM2.5": 4.4
    }
   },
   {
@@ -1336,14 +1302,30 @@
    "region": "IE",
    "lat": 53.7322,
    "lon": -6.32,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 0,
    "band_label": "Good",
    "driver": "PM2.5",
    "values": {
-    "PM10": 8.6,
-    "PM2.5": 4.5
+    "PM10": 11.3,
+    "PM2.5": 5.0
+   }
+  },
+  {
+   "id": "IE-IE0145A",
+   "name": "Mayo Claremorris",
+   "region": "IE",
+   "lat": 53.7039,
+   "lon": -9.0127,
+   "time_utc": "2026-12-21T17:00Z",
+   "fresh": true,
+   "band": 0,
+   "band_label": "Good",
+   "driver": "PM2.5",
+   "values": {
+    "PM10": 7.4,
+    "PM2.5": 4.7
    }
   },
   {
@@ -1352,15 +1334,15 @@
    "region": "IE",
    "lat": 54.0661,
    "lon": -6.8831,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 0,
    "band_label": "Good",
    "driver": "O3",
    "values": {
-    "NO2": 1.1,
-    "O3": 60.2,
-    "SO2": 1.6
+    "NO2": 2.8,
+    "O3": 54.3,
+    "SO2": 1.4
    }
   },
   {
@@ -1369,14 +1351,30 @@
    "region": "IE",
    "lat": 53.6294,
    "lon": -8.1944,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 0,
    "band_label": "Good",
    "driver": "PM2.5",
    "values": {
-    "PM10": 7.6,
-    "PM2.5": 4.5
+    "PM10": 7.2,
+    "PM2.5": 4.8
+   }
+  },
+  {
+   "id": "IE-IE004DP",
+   "name": "Tipperary Town",
+   "region": "IE",
+   "lat": 52.4792,
+   "lon": -8.1564,
+   "time_utc": "2026-12-21T17:00Z",
+   "fresh": true,
+   "band": 0,
+   "band_label": "Good",
+   "driver": "PM2.5",
+   "values": {
+    "PM10": 8.8,
+    "PM2.5": 4.9
    }
   },
   {
@@ -1385,14 +1383,14 @@
    "region": "IE",
    "lat": 53.1499,
    "lon": -6.0703,
-   "time_utc": "2026-12-21T16:00Z",
+   "time_utc": "2026-12-21T17:00Z",
    "fresh": true,
    "band": 0,
    "band_label": "Good",
    "driver": "PM2.5",
    "values": {
-    "PM10": 6.2,
-    "PM2.5": 3.4
+    "PM10": 7.0,
+    "PM2.5": 3.9
    }
   },
   {
