@@ -1,5 +1,5 @@
 {
- "generated_local": "2026-12-21T12:57+00:00",
+ "generated_local": "2026-12-21T13:59+00:00",
  "service_day": "2026-12-21",
  "definitions": {
   "late": "5 or more minutes behind schedule",
@@ -66,6 +66,11 @@
    "time": "12:57",
    "running": 47,
    "late_pct": 10.6
+  },
+  {
+   "time": "13:59",
+   "running": 49,
+   "late_pct": 14.3
   }
  ],
  "worst_today": [
@@ -135,34 +140,34 @@
   {
    "date": "2026-12-21",
    "ALL": {
-    "trains": 272,
-    "late": 79,
+    "trains": 307,
+    "late": 86,
     "very_late": 14,
-    "late_pct": 29.0
+    "late_pct": 28.0
    },
    "X": {
-    "trains": 14,
+    "trains": 16,
     "late": 3,
     "very_late": 1,
-    "late_pct": 21.4
+    "late_pct": 18.8
    },
    "M": {
-    "trains": 67,
-    "late": 21,
+    "trains": 76,
+    "late": 24,
     "very_late": 5,
-    "late_pct": 31.3
+    "late_pct": 31.6
    },
    "S": {
-    "trains": 111,
-    "late": 26,
+    "trains": 123,
+    "late": 29,
     "very_late": 5,
-    "late_pct": 23.4
+    "late_pct": 23.6
    },
    "D": {
-    "trains": 80,
-    "late": 29,
+    "trains": 92,
+    "late": 30,
     "very_late": 3,
-    "late_pct": 36.2
+    "late_pct": 32.6
    }
   }
  ]
