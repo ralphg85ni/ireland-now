@@ -52,7 +52,7 @@ gap_table=f'<table style="border-collapse:collapse;margin-top:30px"><tr><td></td
 
 cards={
  "hub":( '<h1>The whole island,<br>right now.</h1><div class="sub">Live public data for Ireland and Northern Ireland, side by side and easy to read.</div>'
-         '<div style="display:flex;gap:16px;margin-top:30px">'+"".join(f'<div style="background:#fff;border:2px solid #e2e0d8;border-radius:16px;padding:16px 22px;font-size:24px;font-weight:500">{n}</div>' for n in ("Wasted wind","Trains now","Rivers now","Data gaps"))+'</div>', PILLS),
+         '<div style="display:flex;gap:16px;margin-top:30px">'+"".join(f'<div style="background:#fff;border:2px solid #e2e0d8;border-radius:16px;padding:16px 22px;font-size:24px;font-weight:500">{n}</div>' for n in ("Wasted wind","Trains now","Air now","Rivers now"))+'</div>', PILLS),
  "wasted-wind":( '<h1 style="max-width:560px">Wasted<br>wind</h1><div class="sub" style="max-width:540px">Northern Ireland turns away nearly twice the share of its wind power that Ireland does.</div>'+chart,
                  f'Share of wind dispatched down, 2018 to {["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][int(latest[5:])-1]} {latest[:4]}'),
  "trains-now":( '<h1>Trains now</h1><div class="sub" style="max-width:620px">How many of Ireland\'s trains are late right now, and a punctuality record built every 15 minutes.</div>'
@@ -60,6 +60,13 @@ cards={
    '<path d="M60 40 C 140 90, 200 120, 230 130" fill="none" stroke="#d9d6cc" stroke-width="10" stroke-linecap="round"/>'
    +"".join(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{c}" stroke="#f7f6f2" stroke-width="5"/>' for cx,cy,r,c in [(30,300,14,"#2f6fc0"),(108,250,14,"#2f6fc0"),(170,172,14,"#2f6fc0"),(230,130,18,"#c48a17"),(330,86,22,"#a52a4a"),(400,30,14,"#2f6fc0"),(60,40,14,"#2f6fc0"),(150,95,14,"#2f6fc0")])+'</svg>',
    '<span class="pill ie">On time</span>&nbsp;&nbsp;<span class="pill" style="background:#f6ecd6;color:#8a5f0e">Late</span>&nbsp;&nbsp;<span class="pill" style="background:#f5e1e6;color:#a52a4a">Very late</span>'),
+ "air-now":( '<h1>Air now</h1><div class="sub" style="max-width:600px">Every air quality station on the island, north and south, on one map and one scale.</div>'
+   '<svg width="380" height="360" style="position:absolute;right:90px;top:120px">'
+   +"".join(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{c}" stroke="#f7f6f2" stroke-width="4"/>' for cx,cy,r,c in [
+     (250,40,12,"#a27bd8"),(300,90,11,"#c4a3e8"),(330,140,13,"#8357c4"),(345,175,16,"#6a3aa8"),(318,190,12,"#a27bd8"),(215,95,10,"#c4a3e8"),(160,150,11,"#a27bd8"),
+     (90,175,10,"#c4a3e8"),(140,215,12,"#8357c4"),(285,230,14,"#8357c4"),(300,250,18,"#6a3aa8"),(318,262,13,"#a27bd8"),(230,270,11,"#a27bd8"),
+     (150,300,13,"#8357c4"),(80,320,11,"#c4a3e8"),(190,330,12,"#a27bd8"),(260,320,15,"#6a3aa8")])+'</svg>',
+   '<span class="pill" style="background:#efe7fa;color:#6a3aa8">European Air Quality Index</span>'),
  "data-gaps":( '<h1 style="font-size:64px">Where the data stops<br>at the border</h1>'+gap_table, "Which public data is open on each side of the border"),
 }
 with sync_playwright() as p:

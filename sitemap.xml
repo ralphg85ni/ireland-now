@@ -3,5 +3,6 @@
   <url><loc>https://irelandnow.org/</loc><changefreq>daily</changefreq></url>
   <url><loc>https://irelandnow.org/tiles/wasted-wind/</loc><changefreq>daily</changefreq></url>
   <url><loc>https://irelandnow.org/tiles/trains-now/</loc><changefreq>hourly</changefreq></url>
+  <url><loc>https://irelandnow.org/tiles/air-now/</loc><changefreq>hourly</changefreq></url>
   <url><loc>https://irelandnow.org/tiles/data-gaps/</loc><changefreq>monthly</changefreq></url>
 </urlset>

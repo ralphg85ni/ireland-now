@@ -2,6 +2,12 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-21 · Air now: one map, one index, both sides of the border
+**Context:** Ireland (EPA AQIH) and Northern Ireland (UK DAQI) each publish air quality on their own sites with different indexes. EPA's open API refuses automated requests from GitHub, and airquality.ie loads data through internal scripts with an embedded key, which isn't a published API.
+**Decision:** Ireland's readings come from the European Environment Agency's up-to-date download service (EPA data, CC BY 4.0); NI's from the UK-AIR Sensor Observation Service API (OGL). Every station is rated on the European Air Quality Index (hourly PM2.5, PM10, NO2, O3, SO2; worst pollutant sets the band), designed for cross-border comparison. Hourly run; only the latest block of each EEA file is fetched using HTTP range requests (~100 KB instead of ~460 KB per file).
+**Colours:** a single-hue purple ramp (ordinal, validated light and dark), avoiding the blue/orange used for Ireland/NI.
+**Limits:** NI coverage is the 7 national-network stations; DAERA's council sites aren't in an open live feed. EEA doesn't document the timezone of its timestamps; treated as UTC, which matches UK-AIR's times for the same hour.
+
 ## 2026-12-21 · Security hardening
 **Context:** Static site, no backend, logins or user data, so the main risks are account takeover, supply chain, and untrusted text from upstream feeds.
 **Decision:**

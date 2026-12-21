@@ -48,4 +48,6 @@ docs/                   Roadmap and decision log.
 
 - Trains: Irish Rail real-time API (no key; provided "as is"). Snapshots roughly every 15 minutes, history kept in `data/trains-now/history/`.
 
+- Air: EPA Ireland via the European Environment Agency download service (CC BY 4.0) and UK-AIR (OGL v3.0); rated on the European Air Quality Index. Hourly, `pipelines/air_now.py`.
+
 Check each source's terms before adding it, and credit it on the page.

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://tile.openstreetmap.org; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Air Now</title>
+  <meta name="description" content="Air quality across the whole island of Ireland, north and south, on one map and one scale, updated hourly.">
+  <link rel="canonical" href="https://irelandnow.org/tiles/air-now/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ireland Now">
+  <meta property="og:title" content="Air Now · Ireland Now">
+  <meta property="og:description" content="Air quality across the whole island of Ireland, north and south, on one map and one scale, updated hourly.">
+  <meta property="og:url" content="https://irelandnow.org/tiles/air-now/">
+  <meta property="og:image" content="https://irelandnow.org/assets/social/air-now.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Air Now: air quality across the whole island of Ireland on one scale.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <style>
+    :root { --b0: #c4a3e8; --b1: #a27bd8; --b2: #8357c4; --b3: #6a3aa8; --b4: #4f2683; --b5: #36175c; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --b0: #6a46a0; --b1: #8159b8; --b2: #9a72cf; --b3: #b38fe0; --b4: #cdb0ee; --b5: #e8d9fa; } }
+    :root[data-theme="dark"] { --b0: #6a46a0; --b1: #8159b8; --b2: #9a72cf; --b3: #b38fe0; --b4: #cdb0ee; --b5: #e8d9fa; }
+    #map { height: 460px; border-radius: var(--radius); border: 1px solid var(--border); background: var(--surface); }
+    @media (max-width: 600px) { #map { height: 380px; } }
+    #map .leaflet-tile-pane { filter: grayscale(1) contrast(.85) brightness(1.08); opacity: .85; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #map .leaflet-tile-pane { filter: grayscale(1) invert(1) brightness(.85) contrast(.9); opacity: .9; } }
+    :root[data-theme="dark"] #map .leaflet-tile-pane { filter: grayscale(1) invert(1) brightness(.85) contrast(.9); opacity: .9; }
+    .leaflet-popup-content { font-family: var(--font); font-size: 13px; line-height: 1.5; }
+    .scale { display: flex; flex-wrap: wrap; gap: 8px 14px; font-size: 14px; color: var(--muted); margin: 12px 0 0; }
+    .sw { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+    .dist { display: grid; gap: 14px; }
+    .dist .row-label { display: flex; justify-content: space-between; font-size: 15px; margin-bottom: 4px; gap: 12px; }
+    .dist .bar { display: flex; height: 24px; border-radius: 4px; overflow: hidden; gap: 2px; background: var(--bg); }
+    .dist .bar div { height: 100%; min-width: 2px; }
+    .list { display: grid; gap: 8px; }
+    .item { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .item .name { font-weight: 500; } .item .meta { font-size: 13px; color: var(--muted); }
+    .badge { white-space: nowrap; font-size: 13px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--border); display: inline-flex; align-items: center; }
+    .thresholds td:not(:first-child), .thresholds th:not(:first-child) { text-align: right; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="../../">Ireland Now</a>
+      <nav><a href="../data-gaps/">Data gaps</a></nav>
+    </header>
+
+    <h1>Air now</h1>
+    <p class="lede">Air quality across the whole island, north and south, on one map and one scale. Updated every hour.</p>
+
+    <h2>Right now</h2>
+    <div class="stats" id="now"></div>
+    <p class="note" id="now-note"></p>
+
+    <h2>Every station</h2>
+    <p class="note">Each station is rated on the European Air Quality Index from its latest hourly readings. The worst pollutant sets the rating.</p>
+    <div id="map" role="img" aria-label="Map of air quality monitoring stations in Ireland and Northern Ireland, shaded by European Air Quality Index band."></div>
+    <div class="scale" id="scale" aria-hidden="true"></div>
+
+    <h2>North and south</h2>
+    <div class="dist" id="dist"></div>
+    <p class="note" id="dist-note"></p>
+
+    <h2>The last 7 days</h2>
+    <p class="note">Share of stations rated Good or Fair, each hour.</p>
+    <div class="controls"><div class="legend" aria-hidden="true"><span class="ie">Ireland</span><span class="ni">Northern Ireland</span></div></div>
+    <div class="chart" id="history"></div>
+
+    <h2>Highest readings now</h2>
+    <div class="list" id="worst"></div>
+
+    <h2>What drives the ratings</h2>
+    <p id="drivers"></p>
+
+    <h2>The scale</h2>
+    <p class="note">European Air Quality Index bands, in micrograms per cubic metre of air, hourly.</p>
+    <div class="table-scroll"><table class="thresholds" id="thresholds"></table></div>
+
+    <h2>About this page</h2>
+    <p class="note">Why it exists: Ireland and Northern Ireland each publish air quality on their own sites, using different indexes. This page puts every station on one map and one scale, the European Air Quality Index, so north and south can be compared directly.</p>
+    <p class="note">Coverage differs: Ireland's EPA runs about 75 stations; Northern Ireland's readings here come from the 7 stations in the UK's national network, so DAERA's local council sites aren't included yet. Ireland's readings reach the European Environment Agency a couple of hours after they're taken.</p>
+
+    <footer>Data: EPA Ireland via the European Environment Agency (CC BY 4.0); UK-AIR, Defra and DAERA (Open Government Licence v3.0). Index: European Environment Agency. Map © OpenStreetMap contributors.</footer>
+  </div>
+
+  <div class="tip" id="tip" role="presentation"></div>
+
+  <script src="../../assets/vendor/leaflet/leaflet.js"></script>
+  <script src="page.js"></script>
+</body>
+</html>

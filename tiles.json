@@ -56,13 +56,15 @@
     {
       "id": "air-now",
       "title": "Air now",
-      "summary": "One air quality map for the island.",
-      "path": null,
-      "status": "planned",
+      "summary": "Every air quality station on the island, north and south, on one map and one scale.",
+      "path": "tiles/air-now/",
+      "status": "live",
       "coverage": [
         "IE",
         "NI"
-      ]
+      ],
+      "data": "data/air-now/live.json",
+      "refresh": "Every hour"
     }
   ]
 }

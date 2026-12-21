@@ -39,11 +39,11 @@
       "topic": "Air quality",
       "ireland": {
         "status": "open",
-        "detail": "EPA monitoring network"
+        "detail": "EPA stations, hourly, via the European Environment Agency (EPA's own API blocks automated access)"
       },
       "northern_ireland": {
-        "status": "partial",
-        "detail": "Historic and daily data downloads; live API not confirmed"
+        "status": "open",
+        "detail": "UK national network stations, hourly, via UK-AIR; DAERA's council sites not in an open live feed"
       }
     }
   ]
