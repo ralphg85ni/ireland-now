@@ -52,6 +52,8 @@ docs/                   Roadmap and decision log.
 
 - Carbon: EirGrid Smart Grid Dashboard CO2 intensity for Ireland, NI and all-island (same unofficial endpoint as wind). Every 15 minutes, `pipelines/carbon_now.py`, history in `data/carbon-now/history/`.
 
+- Schools: Department of Education (NI) school-level census data and NISRA births by council (both OGL v3.0). Monthly check, `pipelines/fewer_children.py`.
+
 - Air: EPA Ireland via the European Environment Agency download service (CC BY 4.0) and UK-AIR (OGL v3.0); rated on the European Air Quality Index. Hourly, `pipelines/air_now.py`.
 
 - Rivers: OPW waterlevel.ie and Hydro-Data (CC BY 4.0; gauges 00001 to 41000 only, bulk downloads no more often than every 15 minutes, and OPW asks automated users to email waterlevel@opw.ie with the use and site URL). Met Éireann rainfall (CC BY 4.0), forecasts, and warnings (open data licence: shown unaltered and kept up to date). Baselines in `data/rivers-now/baseline.json`, rebuilt yearly with `python3 pipelines/rivers/baseline.py data/rivers-now`.

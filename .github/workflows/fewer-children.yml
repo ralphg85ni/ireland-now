@@ -1,0 +1,42 @@
+name: Fewer children
+
+# School census and birth figures are published once a year; check monthly for new releases.
+on:
+  schedule:
+    - cron: "37 5 9 * *"   # 9th of each month
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - "pipelines/fewer_children*.py"
+      - ".github/workflows/fewer-children.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commits
+  cancel-in-progress: false
+
+jobs:
+  fewer-children:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - run: pip install "openpyxl==3.1.5"
+      - name: School intake and births
+        run: python pipelines/fewer_children.py
+      - name: Commit if changed
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "ireland-now-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/fewer-children/
+          git diff --cached --quiet && exit 0
+          git commit -m "data: refresh school intake and births"
+          git pull --rebase origin main
+          git push

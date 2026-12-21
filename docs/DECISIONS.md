@@ -2,6 +2,12 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-21 · Fewer children: school intake against births
+**Context:** Ralph's earlier one-off page on falling Northern Ireland primary enrolment used hand-copied numbers. The all-island version needs a pipeline, and Ireland publishes the same kind of data.
+**Decision:** A "bigger picture" tile. `pipelines/fewer_children.py` reads every Department of Education (NI) school-level census file since 2009/10 and NISRA's births by council, and builds P1 intake, year groups, school sizes, approved vs actual places, and an outlook from births already registered (two birth years per class, scaled by each area's recent intake-to-births ratio). Runs monthly; the files change once a year. Schools that closed before 2014 are mapped from the old 26 councils to the 11 new ones.
+**Ireland:** per-school class breakdowns (Junior Infants) exist only from 2020/21; per-school totals go back to 1975/76; CSO has births by county. Its sources couldn't be reached from the build environment, so Ireland is added in `pipelines/fewer_children_ie.py` once they can be tested; the page shows "being added" until then.
+**Empty places:** approved enrolment minus actual enrolment, because DE's own available-places column is suppressed for between 25 and 324 schools depending on the year, so its totals can't be compared over time. This gives about 32,300 empty places in 2025/26 (1 in 6), not the 1 in 9 in the earlier one-off page.
+
 ## 2026-12-21 · Naming: "... now" for live views, plain names for stories
 **Context:** Most tiles are called "X now", but Wasted wind and Data gaps aren't. Renaming Wasted wind would hide its finding (Northern Ireland turns away nearly twice Ireland's share of wind) and break shared links.
 **Decision:** Tiles that refresh through the day are named "X now" (Carbon, Trains, Air, Rivers). Stories and analysis built on history get a short descriptive name (Wasted wind, Data gaps). The home page groups them as "Right now" and "The bigger picture". The live wind share moved from Wasted wind to Carbon now, so Wasted wind is purely monthly history; its data still lives in `data/wasted-wind/live.json`, written by the same pipeline.

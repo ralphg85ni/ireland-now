@@ -45,6 +45,17 @@
         "status": "open",
         "detail": "UK national network stations, hourly, via UK-AIR; DAERA's council sites not in an open live feed"
       }
+    },
+    {
+      "topic": "School places and capacity",
+      "ireland": {
+        "status": "missing",
+        "detail": "No published school capacity; parents apply to each school separately, so no national data on spare or oversubscribed places"
+      },
+      "northern_ireland": {
+        "status": "open",
+        "detail": "Department of Education publishes approved and actual enrolment for every school each year"
+      }
     }
   ]
 }

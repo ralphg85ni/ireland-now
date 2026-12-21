@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Fewer Children</title>
+  <meta name="description" content="Fewer children are starting primary school, north and south. School intake against births by council and county, with an outlook from children already born.">
+  <link rel="canonical" href="https://irelandnow.org/tiles/fewer-children/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ireland Now">
+  <meta property="og:title" content="Fewer Children · Ireland Now">
+  <meta property="og:description" content="Fewer children are starting primary school, north and south. School intake against births by council and county, with an outlook from children already born.">
+  <meta property="og:url" content="https://irelandnow.org/tiles/fewer-children/">
+  <meta property="og:image" content="https://irelandnow.org/assets/social/fewer-children.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Fewer Children: children starting primary school each year, with an outlook from births.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <style>
+    .best { font-family: var(--serif); font-size: 24px; font-weight: 600; line-height: 1.25; margin: 4px 0 8px; }
+    .callout { background: var(--ie-soft); border-radius: var(--radius); padding: 16px 18px; margin-top: 16px; }
+    .callout h3 { margin: 0 0 6px; font-size: 17px; }
+    .callout p { margin: 0; }
+    .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 24px; align-items: start; }
+    .two h3, .panel-title { font-size: 16px; margin: 0 0 4px; }
+    label.pick { display: block; font-weight: 500; margin: 8px 0 6px; }
+    select { font: inherit; font-size: 16px; padding: 10px 12px; min-height: 44px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text); max-width: 100%; }
+    select:focus-visible, .cmp button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 16px 0; }
+    .kpis .stat { padding: 14px 16px; }
+    .kpis .stat .value { font-size: 30px; }
+    .hb { display: grid; gap: 6px; }
+    .hb .r { display: grid; grid-template-columns: 5.6em minmax(0, 1fr) 3.6em; gap: 10px; align-items: center; font-size: 14px; }
+    .hb .t { height: 20px; background: var(--bg); border-radius: 0 4px 4px 0; }
+    .hb .t div { height: 100%; border-radius: 0 4px 4px 0; background: var(--muted); opacity: .55; }
+    .hb .r.hi .t div { opacity: 1; }
+    .hb .r.ie .t div { background: var(--ie); } .hb .r.ni .t div { background: var(--ni); }
+    .hb .r > span:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+    .cmp { display: grid; gap: 4px; }
+    .cmp button { all: unset; box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 15em) minmax(0, 1fr) 4.4em; gap: 12px; align-items: center; font-size: 14px; cursor: pointer; min-height: 34px; padding: 2px 6px; border-radius: 6px; }
+    .cmp button:hover, .cmp button.on { background: var(--bg); }
+    .cmp button.on { font-weight: 500; }
+    .cmp .bars { display: grid; gap: 3px; }
+    .cmp .bars div { height: 8px; border-radius: 0 3px 3px 0; }
+    .cmp .so { background: var(--muted); opacity: .45; }
+    .cmp .ou.ie { background: var(--ie); } .cmp .ou.ni { background: var(--ni); }
+    .cmp .nums { text-align: right; font-variant-numeric: tabular-nums; font-size: 13px; line-height: 1.25; }
+    .key { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--muted); margin: 6px 0 10px; }
+    .key i { display: inline-block; width: 14px; height: 8px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
+    .pending { border: 1px dashed var(--border); border-radius: var(--radius); padding: 14px 16px; color: var(--muted); font-size: 14px; }
+    @media (max-width: 600px) { .cmp button { grid-template-columns: minmax(0, 9em) minmax(0, 1fr) 4em; font-size: 13px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="../../">Ireland Now</a>
+      <nav><a href="../data-gaps/">Data gaps</a></nav>
+    </header>
+
+    <h1>Fewer children</h1>
+    <p class="lede" id="lede">Fewer children are starting primary school each year. The children already born show how far the fall still has to run.</p>
+
+    <div class="stats" id="headline"></div>
+    <p class="pending" id="ie-pending" hidden>Ireland is being added: its Department of Education and CSO figures will sit alongside Northern Ireland's here, county by county.</p>
+
+    <h2>Children starting school</h2>
+    <p class="best" id="intake-best"></p>
+    <p class="note" id="intake-note"></p>
+    <div class="controls"><div class="legend" id="intake-legend" aria-hidden="true"></div></div>
+    <div class="chart" id="intake" role="img" aria-label="Line chart of children starting primary school each year, indexed, with an outlook from births already registered"></div>
+
+    <h2>Every class is smaller than the one above it</h2>
+    <p id="stair-text"></p>
+    <div class="two" id="stairs"></div>
+
+    <h2>Focus on an area</h2>
+    <label class="pick" for="area">Choose a council or county</label>
+    <select id="area"></select>
+    <p id="area-text" style="margin-top:14px"></p>
+    <div class="kpis" id="kpis"></div>
+    <div class="two">
+      <div>
+        <h3 id="area-line-title">Starting school, indexed</h3>
+        <p class="note" id="area-line-note"></p>
+        <div class="chart" id="area-line"></div>
+      </div>
+      <div>
+        <h3 id="births-title">Babies born each year</h3>
+        <p class="note">By the mother's home area. The lowest year is highlighted.</p>
+        <div class="chart" id="births"></div>
+      </div>
+    </div>
+    <div class="two" style="margin-top:24px">
+      <div><h3 id="area-stair-title">Pupils by year group</h3><div class="hb" id="area-stair"></div></div>
+      <div><h3>Schools by number of pupils</h3><p class="note" id="sizes-note"></p><div class="hb" id="sizes"></div></div>
+    </div>
+
+    <h2>Every area, side by side</h2>
+    <p class="note">The fall so far from each area's peak year, and the change still to come from children already born. Sorted by the outlook. Pick an area to focus on it.</p>
+    <div class="key" id="cmp-key"></div>
+    <div class="cmp" id="cmp"></div>
+
+    <h2>Empty desks</h2>
+    <p class="best" id="places-best"></p>
+    <p class="note" id="places-note"></p>
+    <div class="chart" id="places"></div>
+    <div class="callout">
+      <h3>A gap on the Republic's side</h3>
+      <p>Northern Ireland publishes how many pupils every school is approved to take, so empty places can be counted. Ireland's Department of Education doesn't publish school capacity, and parents apply to each school separately, so there is no national picture of spare or oversubscribed places.</p>
+    </div>
+
+    <h2>What a smaller generation means</h2>
+    <p><strong>Small schools feel it first.</strong> Smaller intakes mean more composite classes and more schools below viability thresholds, especially in rural areas. <strong>Then post-primary.</strong> Today's larger P5 to P7 classes move on over the next few years, and secondary intake falls behind them. <strong>The planning question changes</strong> from building new places to merging, sharing and keeping small schools viable.</p>
+
+    <h2>About this page</h2>
+    <p class="note" id="about"></p>
+    <p class="note"><strong>The outlook.</strong> A class starting school in autumn is mostly children born across two calendar years, five and four years earlier. The outlook averages those two birth years, then scales by how closely each area's intake has matched its births over the last six years. It assumes migration and school choice carry on as they have, and it isn't an official projection. Pupils are counted where they go to school; births where the mother lives. A few small counts are suppressed by the publishers and counted as zero.</p>
+    <p class="note" id="sources"></p>
+    <details>
+      <summary>Show the numbers for the selected area</summary>
+      <div class="table-scroll"><table id="table"></table></div>
+    </details>
+
+    <footer>Data: Department of Education (NI) and NISRA. Not affiliated with either.</footer>
+  </div>
+
+  <div class="tip" id="tip" role="presentation"></div>
+  <script src="page.js"></script>
+</body>
+</html>

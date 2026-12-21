@@ -4,11 +4,13 @@
 - Wasted wind: monthly dispatch-down north vs south since 2018, constraints vs curtailment (live wind share now sits on Carbon now).
 - Data gaps: running list of open vs missing datasets across the border.
 - Rivers now: every OPW gauge against its own history, rain, forecasts, warnings, RSS alerts and flood days since 1990 (moved in from its own repo).
+- Fewer children: NI primary intake against births by council since 2009/10, with an outlook from births.
 - Carbon now: CO2 intensity of electricity in Ireland, NI and all-island every 15 minutes, with the usually greenest hours.
 - Air now: every station north and south on one map, rated on the European Air Quality Index, hourly.
 - Trains now: live delays map and a 30-day punctuality record for Irish Rail; NI feed checked daily.
 
 ## Next
+- Fewer children: add Ireland's counties (Department of Education enrolments and CSO births).
 - Wasted wind: solar dispatch-down view (already in the data), and a 'what that energy could have powered' explainer.
 - Trains now: add Northern Ireland when its open feed returns; a monthly punctuality write-up once a full month is recorded.
 - Lightweight, cookie-free analytics so each tile can report its usage.
