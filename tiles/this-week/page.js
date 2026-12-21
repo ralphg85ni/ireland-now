@@ -18,6 +18,15 @@ async function show(index, week) {
       ${s.lines.map(l => `<p>${esc(l)}</p>`).join("")}
       <a class="open" href="../../${esc(s.tile)}">Open the live page →</a>
     </section>`).join("");
+  // Narrative, if one was written, checked and approved for this week.
+  $("narrative").hidden = true;
+  try {
+    const n = await fetch(`../../data/weekly/${meta.week}-narrative.json`, { cache: "no-store" }).then(r => r.ok ? r.json() : null);
+    if (n && n.paragraphs?.length) {
+      $("narrative-text").innerHTML = n.paragraphs.map(p => `<p>${esc(p)}</p>`).join("");
+      $("narrative").hidden = false;
+    }
+  } catch (e) { /* optional */ }
   const miss = issue.not_included || [];
   $("missing").textContent = miss.length ? `Not in this issue: ${miss.join(", ")}. Their records didn't cover enough of the week yet.` : "";
   $("archive").innerHTML = issues.map(x => `<li class="${x.week === meta.week ? "on" : ""}"><a href="?week=${esc(x.week)}">${esc(x.title)}</a><span>${esc(x.headlines.join(" · "))}</span></li>`).join("");

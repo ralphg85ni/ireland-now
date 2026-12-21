@@ -2,6 +2,11 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-21 · Written narrative with Claude: facts in, checked, approved
+**Context:** The weekly summary reads like a template. A short written read on the week would be more useful, but generated text must not undermine trust in the numbers.
+**Decision:** A weekly Claude scheduled task (on Ralph's Claude plan, so no API cost) reads the week's computed facts and `docs/NARRATIVE.md`, writes two to four paragraphs, and runs `tools/narrative/check.py`: every number must appear in the facts, length and tone rules apply, and causes, predictions, opinions and politics are ruled out. A draft that passes is opened as a pull request; it's published only when Ralph merges it. The page labels it as written with Claude, checked and reviewed. If drafting or checking fails, the plain summary stands.
+**Later:** the same pattern for each area's "This week in…" paragraph and for Storm file write-ups; move to the Claude API in GitHub Actions if it becomes a fixture.
+
 ## 2026-12-21 · Your area now: one page per county and council, built from cards
 **Context:** The roadmap's top idea. It has to take new datasets easily, or it becomes a set of one-off pages.
 **Decision:** 37 areas: Ireland's 26 counties and Northern Ireland's 11 councils (councils match the schools, births and roads data; each council lists the traditional counties it lies in, which is how weather warnings apply). A registry (`data/areas/registry.json`) with populations (CSO Census 2022; NISRA mid-2024) and simplified outlines to place gauges and stations: Ireland's counties from Tailte Éireann (OSi) national statutory boundaries (CC BY 4.0); NI's councils from OSNI's Local Government Districts 2012 (© OSNI, Open Government Licence). Each dataset is a card module with one shared format (`docs/AREAS.md`); `pipelines/areas.py` assembles them into a JSON file and a page per area every 15 minutes, into the built site only, so the repo doesn't churn. First cards: weather warnings (live, in the browser), rivers, air, electricity, children starting school.

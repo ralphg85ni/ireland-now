@@ -91,6 +91,7 @@ lookup, the shared events record, page analytics, data downloads, and per-area a
 - **Storm file (15).** For each named storm: warnings, how high rivers rose, wind generated and
   turned away, rail delays, and wave heights from the Marine Institute's buoys, north and south.
   First edition after the next named storm.
+- **Written narrative (enabler).** Built: a weekly Claude-written read on the week, checked against the facts and approved before publishing (`docs/NARRATIVE.md`). Next: the same for each area page.
 - **Data downloads (enabler).** Tidy, documented CSVs of every page's history under the same licences.
 
 ## Next: the following quarter

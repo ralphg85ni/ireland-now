@@ -30,6 +30,8 @@
     .sec h2 { margin: 2px 0 10px; font-size: 22px; }
     .sec p { margin: 0 0 8px; }
     .sec .open { font-size: 14px; font-weight: 500; }
+    .narrative p { font-size: 17px; line-height: 1.6; }
+    .narrative .note { font-size: 13px; }
     .archive { list-style: none; padding: 0; margin: 0; }
     .archive li { padding: 10px 0; border-top: 1px solid var(--border); }
     .archive li span { display: block; font-size: 14px; color: var(--muted); }
@@ -50,6 +52,11 @@
       <div class="when" id="when"></div>
       <nav id="pager"></nav>
     </div>
+    <section class="sec narrative" id="narrative" hidden>
+      <div class="kicker">The week in brief</div>
+      <div id="narrative-text"></div>
+      <p class="note" id="narrative-note">Written with Claude from the figures below, checked automatically against them, and reviewed before publishing.</p>
+    </section>
     <div id="sections" aria-live="polite"></div>
     <p class="note" id="missing"></p>
 

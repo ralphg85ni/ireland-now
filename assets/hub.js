@@ -64,3 +64,15 @@ fetch("data/weekly/index.json", { cache: "no-store" })
     document.getElementById("week").hidden = false;
   })
   .catch(() => {});
+
+// Your area now: jump to any county or council.
+fetch("data/areas/index.json", { cache: "no-store" })
+  .then(r => r.json())
+  .then(ix => {
+    const sel = document.getElementById("area-pick");
+    const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    const opt = j => ix.areas.filter(a => a.jurisdiction === j).map(a => `<option value="${esc(a.id)}">${esc(a.name)}</option>`).join("");
+    sel.innerHTML += `<optgroup label="Ireland">${opt("IE")}</optgroup><optgroup label="Northern Ireland">${opt("NI")}</optgroup>`;
+    sel.addEventListener("change", () => { if (sel.value) location.href = `area/${sel.value}/`; });
+  })
+  .catch(() => {});
