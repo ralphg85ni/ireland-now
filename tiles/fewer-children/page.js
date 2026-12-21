@@ -2,7 +2,7 @@
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const f = n => Math.round(n).toLocaleString("en-IE");
 const pct = (a, b) => (a / b - 1) * 100;
-const signed = (n, d = 0) => `${n > 0 ? "+" : n < 0 ? "−" : ""}${Math.abs(n).toFixed(d)}%`;
+const signed = (n, d = 0) => { const r = Math.abs(n).toFixed(d); return `${+r === 0 ? "" : n > 0 ? "+" : "−"}${r}%`; };
 const last = a => a[a.length - 1];
 const CLS = { NI: "ni", IE: "ie" };
 const $ = id => document.getElementById(id);
@@ -124,9 +124,15 @@ function areaData(key) {
   return { j, jur, name: name || jur.label, a: name ? jur.areas[name] : jur.total, whole: !name };
 }
 
+// Areas may cover fewer years than their jurisdiction (Ireland's counties start in 2020/21).
+const yearsOf = (j, a) => a.years || J[j].years;
+const since = (j, a, from) => { const ys = yearsOf(j, a), i = ys.indexOf(from); return i < 0 ? null : pct(last(a.intake), a.intake[i]); };
+const CMP_FROM = "2020/21";
+
 function seriesFor(j, a, opts = {}) {
-  const jur = J[j];
-  return { cls: opts.cls || CLS[j], label: opts.label || a.name, short: opts.short, years: jur.years, values: a.intake,
+  let years = yearsOf(j, a), values = a.intake;
+  if (opts.from) { const i = Math.max(0, years.indexOf(opts.from)); years = years.slice(i); values = values.slice(i); }
+  return { cls: opts.cls || CLS[j], label: opts.label || a.name, short: opts.short, years, values,
            outYears: a.outlook.years, outValues: a.outlook.intake, main: opts.main };
 }
 
@@ -169,35 +175,39 @@ function stairs() {
 function rankings() {
   return AREAS.filter(k => !areaData(k).whole).map(k => {
     const { a, j } = areaData(k);
-    return { k, j, name: a.name, so: pct(last(a.intake), a.peak.intake), py: a.peak.year, o: pct(last(a.outlook.intake), last(a.intake)) };
+    return { k, j, name: a.name, so: pct(last(a.intake), a.peak.intake), py: a.peak.year, s20: since(j, a, CMP_FROM),
+             start: !!a.years, s0: pct(last(a.intake), a.intake[0]), o: pct(last(a.outlook.intake), last(a.intake)) };
   });
 }
 
 function render(key) {
   current = key;
   const { j, jur, a, name, whole } = areaData(key);
-  const L = jur.years.length - 1, cls = CLS[j];
+  const yrs = yearsOf(j, a), L = a.intake.length - 1, cls = CLS[j], short = !!a.years;
   const R = rankings(), mine = R.filter(r => r.j === j);
-  const bySo = mine.slice().sort((p, q) => q.so - p.so), byO = mine.slice().sort((p, q) => p.o - q.o);
-  const so = pct(a.intake[L], a.peak.intake), o = pct(last(a.outlook.intake), a.intake[L]);
+  const basis = r => short ? r.s0 : r.so;     // short histories: change since the first year, not since a peak
+  const bySo = mine.slice().sort((p, q) => basis(q) - basis(p)), byO = mine.slice().sort((p, q) => p.o - q.o);
+  const so = pct(a.intake[L], short ? a.intake[0] : a.peak.intake), o = pct(last(a.outlook.intake), a.intake[L]);
+  const fromTxt = short ? `since ${yrs[0]}` : `since its ${a.peak.year} peak`;
   const by = Object.keys(a.births).map(Number), bFirst = a.births[by[0]], bLast = a.births[last(by)];
-  const share = a.small_schools[L] / a.schools[L] * 100, wShare = jur.total.small_schools[L] / jur.total.schools[L] * 100;
+  const share = a.small_schools[L] / a.schools[L] * 100, wShare = last(jur.total.small_schools) / last(jur.total.schools) * 100;
   let t;
   if (whole) {
     t = `${jur.entry_class} intake across ${jur.label} peaked in ${a.peak.year} and is now ${Math.abs(so).toFixed(0)}% lower. Births fell ${Math.abs(pct(bLast, bFirst)).toFixed(0)}% between ${by[0]} and ${last(by)}, so on children already born, intake falls about another ${Math.abs(o).toFixed(0)}% by ${last(a.outlook.years)}. Total primary numbers are ${signed(pct(a.pupils[L], a.pupils[0]), 1)} on ${jur.years[0]}: the larger classes are still moving through.`;
   } else {
     const rs = bySo.findIndex(r => r.k === key) + 1, ro = byO.findIndex(r => r.k === key) + 1, N = mine.length;
-    const W = jur.total, wso = pct(last(W.intake), W.peak.intake), wo = pct(last(W.outlook.intake), last(W.intake));
-    t = `So far, ${jur.entry_class} intake in ${name} is ${Math.abs(so).toFixed(1)}% below its ${a.peak.year} peak, against ${Math.abs(wso).toFixed(1)}% across ${jur.label}: the ${rs === 1 ? "smallest" : rs === N ? "largest" : ordinal(rs) + "smallest"} fall of the ${N} ${jur.area_kind === "council" ? "councils" : "counties"}. `;
+    const W = jur.total, wso = short ? since(j, W, yrs[0]) : pct(last(W.intake), W.peak.intake), wo = pct(last(W.outlook.intake), last(W.intake));
+    const dir = so <= 0 ? "below" : "above", where = short ? `${yrs[0]} level` : `${a.peak.year} peak`;
+    t = `So far, ${jur.entry_class} intake in ${name} is ${Math.abs(so).toFixed(1)}% ${dir} its ${where}, against ${Math.abs(wso).toFixed(1)}% ${wso <= 0 ? "down" : "up"} across ${jur.label}: ${so > 0 ? `one of ${mine.filter(r => basis(r) > 0).length} ${jur.area_kind === "council" ? "councils" : "counties"} where it has risen` : `the ${rs === 1 ? "smallest" : rs === N ? "largest" : ordinal(rs) + "smallest"} fall of the ${N} ${jur.area_kind === "council" ? "councils" : "counties"}`}. `;
     t += `Births to mothers living here fell ${Math.abs(pct(bLast, bFirst)).toFixed(0)}% between ${by[0]} and ${last(by)}, so on children already born, intake falls about ${Math.abs(o).toFixed(0)}% by ${last(a.outlook.years)}: ${ro === 1 ? "the steepest drop" : ro === N ? "the gentlest drop" : "the " + ordinal(ro) + "steepest"} of the ${N} (${jur.label}: ${Math.abs(wo).toFixed(0)}%). `;
     t += `${a.small_schools[L]} of its ${a.schools[L]} primaries (${share.toFixed(0)}%) have fewer than ${jur.small_threshold} pupils, against ${wShare.toFixed(0)}% across ${jur.label}${share > wShare + 5 ? ", so smaller intakes land on schools that are already small" : ""}.`;
   }
   $("area-text").textContent = t;
   const pl = a.places, empty = pl.years.length ? (1 - last(pl.actual) / last(pl.approved)) * 100 : null;
   const K = [
-    [signed(so, 1), `${jur.entry_class} change since the ${a.peak.year} peak`],
+    [signed(so, 1), `${jur.entry_class} change ${short ? `since ${yrs[0]}` : `since the ${a.peak.year} peak`}`],
     [signed(o), `${jur.entry_class} outlook to ${last(a.outlook.years)}, from births`],
-    [f(a.intake[L]), `children starting ${jur.entry_class}, ${jur.years[L]}`],
+    [f(a.intake[L]), `children starting ${jur.entry_class}, ${yrs[L]}`],
     [`${f(a.small_schools[L])} of ${f(a.schools[L])}`, `schools with fewer than ${jur.small_threshold} pupils`],
   ];
   if (a.intake_under_10) K.push([String(a.intake_under_10[L]), `schools taking fewer than 10 into ${jur.entry_class}`]);
@@ -205,27 +215,28 @@ function render(key) {
   $("kpis").innerHTML = K.map(([v, l]) => `<div class="stat"><div class="value">${esc(v)}</div><div class="note">${esc(l)}</div></div>`).join("");
 
   $("area-line-title").textContent = `Starting school, ${name}`;
-  $("area-line-note").textContent = whole ? `Indexed to ${jur.years[0]} = 100. Dotted: outlook from births.` : `Indexed to ${jur.years[0]} = 100. Dashed grey: ${jur.label}. Dotted: outlook from births.`;
+  $("area-line-note").textContent = whole ? `Indexed to ${yrs[0]} = 100. Dotted: outlook from births.` : `Indexed to ${yrs[0]} = 100. Dashed grey: ${jur.label}. Dotted: outlook from births.`;
   indexChart($("area-line"), whole ? [seriesFor(j, a, { main: true, short: jur.label === "Northern Ireland" ? "NI" : jur.label })]
-    : [seriesFor(j, a, { main: true, short: name.split(/,| and /)[0] }), seriesFor(j, jur.total, { cls: "ctx", label: jur.label, short: j })]);
+    : [seriesFor(j, a, { main: true, short: name.split(/,| and /)[0] }), seriesFor(j, jur.total, { cls: "ctx", label: jur.label, short: j, from: yrs[0] })]);
 
   $("births-title").textContent = `Babies born each year, ${name}`;
   const bmin = Math.min(...by.map(y => a.births[y]));
   barChart($("births"), by.map(y => ({ label: `'${String(y).slice(2)}`, v: a.births[y], cls, hi: a.births[y] === bmin, tip: `<strong>${y}</strong>${f(a.births[y])} births` })));
 
-  $("area-stair-title").textContent = `Pupils by year group, ${name}, ${jur.years[L]}`;
+  $("area-stair-title").textContent = `Pupils by year group, ${name}, ${yrs[L]}`;
   hbars($("area-stair"), a.year_groups.map((v, i) => ({ label: jur.class_labels[i], v, cls, hi: i === 0 })).reverse());
-  $("sizes-note").textContent = `Pupils in ${jur.class_labels[0]} to ${last(jur.class_labels)}, ${jur.years[L]}. Highlighted: ${jur.small_label}.`;
+  $("sizes-note").textContent = `Pupils in ${jur.class_labels[0]} to ${last(jur.class_labels)}, ${yrs[L]}. Highlighted: ${jur.small_label}.`;
   hbars($("sizes"), (jur.size_bands || D.size_bands).map((b, i) => ({ label: b, v: a.sizes[i], cls, hi: i < 2 })));
 
   // Comparison across every area
-  const cm = Math.max(...R.flatMap(r => [-r.so, -r.o]), 1);
+  // Same window for every area: the change since 2020/21 (the first year Ireland's counties have), then the outlook.
+  const cm = Math.max(...R.flatMap(r => [-(r.s20 ?? 0), -r.o]), 1);
   $("cmp").innerHTML = R.slice().sort((p, q) => p.o - q.o).map(r => `<button type="button" class="${r.k === key ? "on" : ""}" aria-pressed="${r.k === key}" data-k="${esc(r.k)}">
-      <span>${esc(r.name)}</span><span class="bars"><div class="so" style="width:${Math.max(0, -r.so) / cm * 100}%"></div><div class="ou ${CLS[r.j]}" style="width:${Math.max(0, -r.o) / cm * 100}%"></div></span>
-      <span class="nums">${signed(r.so)}<br>${signed(r.o)}</span></button>`).join("");
+      <span>${esc(r.name)}</span><span class="bars"><div class="so" style="width:${Math.max(0, -(r.s20 ?? 0)) / cm * 100}%"></div><div class="ou ${CLS[r.j]}" style="width:${Math.max(0, -r.o) / cm * 100}%"></div></span>
+      <span class="nums">${r.s20 == null ? "–" : signed(r.s20)}<br>${signed(r.o)}</span></button>`).join("");
 
   // Table view
-  const rows = jur.years.map((y, i) => `<tr><td>${y}</td><td>${f(a.intake[i])}</td><td>${f(a.pupils[i])}</td><td>${a.schools[i]}</td><td>${a.small_schools[i]}</td></tr>`).join("") +
+  const rows = yrs.map((y, i) => `<tr><td>${y}</td><td>${f(a.intake[i])}</td><td>${f(a.pupils[i])}</td><td>${a.schools[i]}</td><td>${a.small_schools[i]}</td></tr>`).join("") +
     a.outlook.years.map((y, i) => `<tr><td>${y} outlook</td><td>~${f(a.outlook.intake[i])}</td><td>–</td><td>–</td><td>–</td></tr>`).join("");
   $("table").innerHTML = `<tr><th>Year</th><th>${esc(jur.entry_class)}</th><th>All primary pupils</th><th>Schools</th><th>Under ${jur.small_threshold} pupils</th></tr>${rows}` +
     `<tr><th>Birth year</th><th colspan="4" style="text-align:left">Births</th></tr>` + by.map(y => `<tr><td>${y}</td><td>${f(a.births[y])}</td><td colspan="3"></td></tr>`).join("");
@@ -267,7 +278,7 @@ fetch("../../data/fewer-children/data.json", { cache: "no-store" }).then(r => r.
   sel.addEventListener("change", () => render(sel.value));
   $("cmp").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { sel.value = b.dataset.k; render(b.dataset.k); } });
   addEventListener("hashchange", () => { const k = fromHash(); if (k && k !== current) { sel.value = k; render(k); } });
-  $("cmp-key").innerHTML = `<span><i style="background:var(--muted);opacity:.45"></i>Fall from peak so far</span>` +
+  $("cmp-key").innerHTML = `<span><i style="background:var(--muted);opacity:.45"></i>Change since ${CMP_FROM}</span>` +
     Object.entries(J).map(([j, jur]) => `<span><i style="background:var(--${CLS[j]})"></i>Outlook, ${esc(jur.label)}</span>`).join("");
   const srcs = Object.values(J).flatMap(j => j.sources);
   $("sources").innerHTML = "Sources: " + srcs.map(s => `<a href="${esc(s.url)}">${esc(s.name)}</a> (${esc(s.licence)})`).join(" · ");

@@ -52,7 +52,7 @@ docs/                   Roadmap and decision log.
 
 - Carbon: EirGrid Smart Grid Dashboard CO2 intensity for Ireland, NI and all-island (same unofficial endpoint as wind). Every 15 minutes, `pipelines/carbon_now.py`, history in `data/carbon-now/history/`.
 
-- Schools: Department of Education (NI) school-level census data and NISRA births by council (both OGL v3.0); CSO pupils by class, schools by size and births (CC BY 4.0). Monthly check, `pipelines/fewer_children.py`.
+- Schools: Department of Education (NI) school-level census data and NISRA births by council (both OGL v3.0); CSO pupils by class, schools by size and births (CC BY 4.0); Department of Education (Ireland) per-school enrolment files from 2020/21, whose links are listed by hand in `pipelines/fewer_children_ie.py`. Monthly check, `pipelines/fewer_children.py`.
 
 - Air: EPA Ireland via the European Environment Agency download service (CC BY 4.0) and UK-AIR (OGL v3.0); rated on the European Air Quality Index. Hourly, `pipelines/air_now.py`.
 
