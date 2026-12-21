@@ -5,3 +5,16 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-20,E722,D,23:55,Howth,Dublin Connolly,4,3
 2026-12-20,E725,D,23:31,Bray,Dublin Connolly,0,3
 2026-12-20,E923,D,22:54,Greystones,Howth,0,3
+2026-12-21,A215,M,12:25,Cork,Dublin Heuston,-3,1
+2026-12-21,A217,M,13:25,Cork,Dublin Heuston,0,1
+2026-12-21,A219,M,14:25,Cork,Dublin Heuston,-12,1
+2026-12-21,A221,M,15:25,Cork,Dublin Heuston,-8,1
+2026-12-21,A223,M,16:25,Cork,Dublin Heuston,-4,1
+2026-12-21,A225,M,17:25,Cork,Dublin Heuston,-7,1
+2026-12-21,A227,M,18:25,Cork,Dublin Heuston,-2,1
+2026-12-21,A229,M,19:25,Cork,Dublin Heuston,1,1
+2026-12-21,A303,M,07:05,Tralee,Dublin Heuston,291,1
+2026-12-21,A503,M,05:55,Waterford,Dublin Heuston,366,1
+2026-12-21,A505,M,06:50,Waterford,Dublin Heuston,449,1
+2026-12-21,A507,M,07:50,Waterford,Dublin Heuston,497,1
+2026-12-21,A701,M,05:15,Athlone,Dublin Heuston,-64,1

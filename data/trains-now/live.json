@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-21T03:24:00+00:00",
- "time_local": "2026-12-21T03:23+00:00",
+ "generated_utc": "2026-12-21T04:31:04+00:00",
+ "time_local": "2026-12-21T04:31+00:00",
  "source": {
   "name": "Irish Rail real-time API",
   "url": "http://api.irishrail.ie/realtime/"
@@ -10,13 +10,192 @@
   "very_late_mins": 10
  },
  "overall": {
-  "running": 0,
-  "on_time": 0,
-  "late": 0,
-  "very_late": 0,
-  "avg_late_mins": null,
-  "max_late_mins": null
+  "running": 13,
+  "on_time": 9,
+  "late": 4,
+  "very_late": 4,
+  "avg_late_mins": 123.4,
+  "max_late_mins": 497
  },
- "by_type": {},
- "trains": []
+ "by_type": {
+  "InterCity": {
+   "running": 13,
+   "on_time": 9,
+   "late": 4,
+   "very_late": 4,
+   "avg_late_mins": 123.4,
+   "max_late_mins": 497
+  }
+ },
+ "trains": [
+  {
+   "code": "A507",
+   "type": "M",
+   "status": "R",
+   "origin": "Waterford",
+   "destination": "Dublin Heuston",
+   "departs": "07:50",
+   "late_mins": 497,
+   "where": "Departed Park West and Cherry Orchard next stop Dublin Heuston",
+   "lat": 53.334,
+   "lon": -6.37868,
+   "direction": "To Dublin Heuston"
+  },
+  {
+   "code": "A505",
+   "type": "M",
+   "status": "R",
+   "origin": "Waterford",
+   "destination": "Dublin Heuston",
+   "departs": "06:50",
+   "late_mins": 449,
+   "where": "Departed Adamstown next stop Dublin Heuston",
+   "lat": 53.3353,
+   "lon": -6.45233,
+   "direction": "To Dublin Heuston"
+  },
+  {
+   "code": "A503",
+   "type": "M",
+   "status": "R",
+   "origin": "Waterford",
+   "destination": "Dublin Heuston",
+   "departs": "05:55",
+   "late_mins": 366,
+   "where": "Departed Adamstown next stop Dublin Heuston",
+   "lat": 53.3353,
+   "lon": -6.45233,
+   "direction": "To Dublin Heuston"
+  },
+  {
+   "code": "A303",
+   "type": "M",
+   "status": "R",
+   "origin": "Tralee",
+   "destination": "Dublin Heuston",
+   "departs": "07:05",
+   "late_mins": 291,
+   "where": "Departed Hazelhatch next stop Dublin Heuston",
+   "lat": 53.3223,
+   "lon": -6.52356,
+   "direction": "To Dublin Heuston"
+  },
+  {
+   "code": "A229",
+   "type": "M",
+   "status": "R",
+   "origin": "Cork",
+   "destination": "Dublin Heuston",
+   "departs": "19:25",
+   "late_mins": 1,
+   "where": "Departed Clondalkin next stop Dublin Heuston",
+   "lat": 53.3334,
+   "lon": -6.40628,
+   "direction": "To Dublin Heuston"
+  },
+  {
+   "code": "A217",
+   "type": "M",
+   "status": "R",
+   "origin": "Cork",
+   "destination": "Dublin Heuston",
+   "departs": "13:25",
+   "late_mins": 0,
+   "where": "Departed Clondalkin next stop Dublin Heuston",
+   "lat": 53.3334,
+   "lon": -6.40628,
+   "direction": "To Dublin Heuston"
+  },
+  {
+   "code": "A227",
+   "type": "M",
+   "status": "R",
+   "origin": "Cork",
+   "destination": "Dublin Heuston",
+   "departs": "18:25",
+   "late_mins": -2,
+   "where": "Departed Clondalkin next stop Dublin Heuston",
+   "lat": 53.3334,
+   "lon": -6.40628,
+   "direction": "To Dublin Heuston"
+  },
+  {
+   "code": "A215",
+   "type": "M",
+   "status": "R",
+   "origin": "Cork",
+   "destination": "Dublin Heuston",
+   "departs": "12:25",
+   "late_mins": -3,
+   "where": "Departed Clondalkin next stop Dublin Heuston",
+   "lat": 53.3334,
+   "lon": -6.40628,
+   "direction": "To Dublin Heuston"
+  },
+  {
+   "code": "A223",
+   "type": "M",
+   "status": "R",
+   "origin": "Cork",
+   "destination": "Dublin Heuston",
+   "departs": "16:25",
+   "late_mins": -4,
+   "where": "Departed Clondalkin next stop Dublin Heuston",
+   "lat": 53.3334,
+   "lon": -6.40628,
+   "direction": "To Dublin Heuston"
+  },
+  {
+   "code": "A225",
+   "type": "M",
+   "status": "R",
+   "origin": "Cork",
+   "destination": "Dublin Heuston",
+   "departs": "17:25",
+   "late_mins": -7,
+   "where": "Departed Clondalkin next stop Dublin Heuston",
+   "lat": 53.3334,
+   "lon": -6.40628,
+   "direction": "To Dublin Heuston"
+  },
+  {
+   "code": "A221",
+   "type": "M",
+   "status": "R",
+   "origin": "Cork",
+   "destination": "Dublin Heuston",
+   "departs": "15:25",
+   "late_mins": -8,
+   "where": "Departed Clondalkin next stop Dublin Heuston",
+   "lat": 53.3334,
+   "lon": -6.40628,
+   "direction": "To Dublin Heuston"
+  },
+  {
+   "code": "A219",
+   "type": "M",
+   "status": "R",
+   "origin": "Cork",
+   "destination": "Dublin Heuston",
+   "departs": "14:25",
+   "late_mins": -12,
+   "where": "Departed Clondalkin next stop Dublin Heuston",
+   "lat": 53.3334,
+   "lon": -6.40628,
+   "direction": "To Dublin Heuston"
+  },
+  {
+   "code": "A701",
+   "type": "M",
+   "status": "R",
+   "origin": "Athlone",
+   "destination": "Dublin Heuston",
+   "departs": "05:15",
+   "late_mins": -64,
+   "where": "Departed Athlone next stop Clara",
+   "lat": 53.4273,
+   "lon": -7.93683,
+   "direction": "To Dublin Heuston"
+  }
+ ]
 }
