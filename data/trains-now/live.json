@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-21T00:09:17+00:00",
- "time_local": "2026-12-21T00:09+00:00",
+ "generated_utc": "2026-12-21T00:10:02+00:00",
+ "time_local": "2026-12-21T00:10+00:00",
  "source": {
   "name": "Irish Rail real-time API",
   "url": "http://api.irishrail.ie/realtime/"
@@ -14,7 +14,7 @@
   "on_time": 5,
   "late": 1,
   "very_late": 0,
-  "avg_late_mins": 1.7,
+  "avg_late_mins": 1.5,
   "max_late_mins": 5
  },
  "by_type": {
@@ -23,7 +23,7 @@
    "on_time": 4,
    "late": 0,
    "very_late": 0,
-   "avg_late_mins": 1.2,
+   "avg_late_mins": 1.0,
    "max_late_mins": 4
   },
   "Commuter": {
@@ -57,7 +57,7 @@
    "destination": "Dublin Connolly",
    "departs": "23:55",
    "late_mins": 4,
-   "where": "Arrived Kilbarrack next stop Raheny",
+   "where": "Departed Kilbarrack next stop Raheny",
    "lat": 53.387,
    "lon": -6.16163,
    "direction": "Southbound"
@@ -69,10 +69,10 @@
    "origin": "Howth",
    "destination": "Bray",
    "departs": "23:15",
-   "late_mins": 1,
-   "where": "Departed Dun Laoghaire next stop Sandycove",
-   "lat": 53.2951,
-   "lon": -6.13498,
+   "late_mins": 0,
+   "where": "Arrived Sandycove next stop Glenageary",
+   "lat": 53.2878,
+   "lon": -6.12712,
    "direction": "Southbound"
   },
   {
@@ -83,9 +83,9 @@
    "destination": "Howth",
    "departs": "22:54",
    "late_mins": 0,
-   "where": "Departed Howth Junction next stop Bayside",
-   "lat": 53.3909,
-   "lon": -6.15672,
+   "where": "Arrived Bayside next stop Sutton",
+   "lat": 53.3917,
+   "lon": -6.13678,
    "direction": "Northbound"
   },
   {
