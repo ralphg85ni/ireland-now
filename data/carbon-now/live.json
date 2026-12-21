@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T17:40:44+00:00",
+ "generated_utc": "2026-12-21T17:42:09+00:00",
  "unit": "grams of CO2 per kWh of electricity generated",
  "source": {
   "name": "EirGrid and SONI Smart Grid Dashboard",
@@ -1138,9 +1138,126 @@
    ]
   }
  },
- "forecast": [],
+ "forecast": [
+  {
+   "hour_local": "2026-12-21T18:00",
+   "wind_share_pct": 43.2
+  },
+  {
+   "hour_local": "2026-12-21T19:00",
+   "wind_share_pct": 46.3
+  },
+  {
+   "hour_local": "2026-12-21T20:00",
+   "wind_share_pct": 49.4
+  },
+  {
+   "hour_local": "2026-12-21T21:00",
+   "wind_share_pct": 51.2
+  },
+  {
+   "hour_local": "2026-12-21T22:00",
+   "wind_share_pct": 54.9
+  },
+  {
+   "hour_local": "2026-12-21T23:00",
+   "wind_share_pct": 58.8
+  },
+  {
+   "hour_local": "2026-12-22T00:00",
+   "wind_share_pct": 64.0
+  },
+  {
+   "hour_local": "2026-12-22T01:00",
+   "wind_share_pct": 67.0
+  },
+  {
+   "hour_local": "2026-12-22T02:00",
+   "wind_share_pct": 67.2
+  },
+  {
+   "hour_local": "2026-12-22T03:00",
+   "wind_share_pct": 64.9
+  },
+  {
+   "hour_local": "2026-12-22T04:00",
+   "wind_share_pct": 61.8
+  },
+  {
+   "hour_local": "2026-12-22T05:00",
+   "wind_share_pct": 56.6
+  },
+  {
+   "hour_local": "2026-12-22T06:00",
+   "wind_share_pct": 47.5
+  },
+  {
+   "hour_local": "2026-12-22T07:00",
+   "wind_share_pct": 36.1
+  },
+  {
+   "hour_local": "2026-12-22T08:00",
+   "wind_share_pct": 28.7
+  },
+  {
+   "hour_local": "2026-12-22T09:00",
+   "wind_share_pct": 24.7
+  },
+  {
+   "hour_local": "2026-12-22T10:00",
+   "wind_share_pct": 22.1
+  },
+  {
+   "hour_local": "2026-12-22T11:00",
+   "wind_share_pct": 20.3
+  },
+  {
+   "hour_local": "2026-12-22T12:00",
+   "wind_share_pct": 18.5
+  },
+  {
+   "hour_local": "2026-12-22T13:00",
+   "wind_share_pct": 17.3
+  },
+  {
+   "hour_local": "2026-12-22T14:00",
+   "wind_share_pct": 17.0
+  },
+  {
+   "hour_local": "2026-12-22T15:00",
+   "wind_share_pct": 18.4
+  },
+  {
+   "hour_local": "2026-12-22T16:00",
+   "wind_share_pct": 22.0
+  },
+  {
+   "hour_local": "2026-12-22T17:00",
+   "wind_share_pct": 27.3
+  },
+  {
+   "hour_local": "2026-12-22T18:00",
+   "wind_share_pct": 35.6
+  },
+  {
+   "hour_local": "2026-12-22T19:00",
+   "wind_share_pct": 45.8
+  },
+  {
+   "hour_local": "2026-12-22T20:00",
+   "wind_share_pct": 55.9
+  },
+  {
+   "hour_local": "2026-12-22T21:00",
+   "wind_share_pct": 63.8
+  },
+  {
+   "hour_local": "2026-12-22T22:00",
+   "wind_share_pct": 67.0
+  }
+ ],
  "forecast_status": {
-  "ok": false,
+  "ok": true,
   "fields_seen": {
    "WIND_FCAST": 192,
    "DEMAND_FORECAST_VALUE": 62
