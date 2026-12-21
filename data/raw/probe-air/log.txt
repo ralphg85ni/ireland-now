@@ -1,0 +1,11 @@
+epa-swagger.json: 200 application/json;charset=utf-8 1844 bytes
+epa-swagger-index.html: FAILED HTTP Error 403: Forbidden
+epa-measurements.json: FAILED HTTP Error 403: Forbidden
+epa-stations.json: FAILED HTTP Error 403: Forbidden
+epa-locations.json: FAILED HTTP Error 403: Forbidden
+airquality-ie-home.html: 200 text/html; charset=UTF-8 91298 bytes
+ni-sos-api-root.json: FAILED HTTP Error 404: Not Found
+ni-sos-stations.json: FAILED HTTP Error 404: Not Found
+ni-sos-phenomena.json: FAILED HTTP Error 404: Not Found
+ni-atom.html: 200 text/html; charset=UTF-8 19584 bytes
+ukair-sos-stations.json: 200 application/json;charset=UTF-8 451205 bytes
