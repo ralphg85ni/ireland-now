@@ -1,0 +1,5 @@
+# Deployed by .github/workflows/deploy-worker.yml whenever this folder changes.
+name = "irelandnow-api"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
