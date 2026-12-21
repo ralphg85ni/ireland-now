@@ -1,13 +1,20 @@
 """Build the island's area registry: 26 counties and Northern Ireland's 11 councils.
 
 Run by hand when boundaries or populations change (not part of the scheduled jobs):
-  python tools/areas/build_registry.py NE_GEOJSON
+  pip install pyproj==3.7.1
+  python tools/areas/build_registry.py NE_GEOJSON [OSI_COUNTIES_GEOJSON]
 
-NE_GEOJSON is Natural Earth's ne_10m_admin_1_states_provinces.geojson (public domain), from
-https://github.com/nvkelso/natural-earth-vector/tree/master/geojson. Its NI features are the 26
-pre-2015 districts, merged here into the 11 councils (the 2015 changes moved a few small areas,
-e.g. from Lisburn and Castlereagh into Belfast, so edges are approximate). Boundaries are only used
-to place river gauges and air stations in an area and draw a small locator map.
+Boundaries are only used to place river gauges and air stations in an area and draw a small
+locator map.
+- Ireland's 26 counties: Tailte Éireann (OSi) Counties, National Statutory Boundaries, generalised
+  20 m (CC BY 4.0), from data-osi.opendata.arcgis.com (item 7ef9c5102d61424295e98505a00251ea),
+  in Irish Transverse Mercator, converted here to latitude and longitude. Without that file,
+  Natural Earth's counties are used.
+- Northern Ireland's 11 councils: Natural Earth's ne_10m_admin_1_states_provinces.geojson (public
+  domain; https://github.com/nvkelso/natural-earth-vector/tree/master/geojson). Its NI features are
+  the 26 pre-2015 districts, merged here into the 11 councils; the 2015 changes moved a few small
+  areas (e.g. from Lisburn and Castlereagh into Belfast), so those edges are approximate. OSNI's
+  official 2012 boundaries (OGL) are only served through utility.arcgis.com.
 
 Populations: CSO Census 2022 by county (FY001, CC BY 4.0) and NISRA mid-2024 estimates by council
 (Open Government Licence v3.0).
@@ -80,7 +87,10 @@ def simplify(pts, tol):
         if best > tol and idx:
             return rec(a, idx)[:-1] + rec(idx, b)
         return [pts[a], pts[b]]
-    out = rec(0, len(pts) - 1)
+    # A closed ring starts and ends on the same point, which makes the line between them
+    # degenerate; simplify the two halves either side of the middle point instead.
+    mid = len(pts) // 2
+    out = rec(0, mid)[:-1] + rec(mid, len(pts) - 1)
     return out if len(out) >= 4 else pts
 
 
@@ -94,12 +104,32 @@ def get(url):
         return r.read()
 
 
-def main(ne_path: str) -> int:
+def osi_counties(path: str) -> dict[str, list]:
+    from pyproj import Transformer
+    to_ll = Transformer.from_crs("EPSG:2157", "EPSG:4326", always_xy=True)
+    out: dict[str, list] = {}
+    for f in json.load(open(path))["features"]:
+        name = f["properties"]["COUNTY"].title()
+        for ring in rings(f["geometry"]):
+            if len(ring) < 40:
+                continue                     # skip islets: too small to matter for placing points
+            ll = [list(to_ll.transform(x, y)) for x, y in ring]
+            r = simplify([[round(x, 3), round(y, 3)] for x, y in ll], 0.006)
+            if len(r) >= 4:
+                out.setdefault(name, []).append(r)
+    if len(out) != 26:
+        raise SystemExit(f"OSi file has {len(out)} counties, expected 26")
+    return out
+
+
+def main(ne_path: str, osi_path: str | None = None) -> int:
     ne = json.load(open(ne_path))
-    shapes: dict[str, list] = {}
+    shapes: dict[str, list] = osi_counties(osi_path) if osi_path else {}
     for f in ne["features"]:
         p = f["properties"]
         if p.get("adm0_a3") == "IRL":
+            if osi_path:
+                continue
             name = IE_MERGE.get(p["name"], p["name"])
         elif p.get("adm0_a3") == "GBR" and p.get("region") == "Northern Ireland":
             name = NI_OLD.get(p["name"])
@@ -148,7 +178,9 @@ def main(ne_path: str) -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "registry.json").write_text(json.dumps({
         "about": "Ireland Now's 37 areas: Ireland's 26 counties and Northern Ireland's 11 councils.",
-        "sources": {"boundaries": "Natural Earth (public domain), NI districts merged into 2015 councils",
+        "sources": {"boundaries_ie": ("Tailte Éireann (OSi) county boundaries, generalised 20 m, CC BY 4.0" if osi_path
+                                      else "Natural Earth (public domain)"),
+                    "boundaries_ni": "Natural Earth (public domain), pre-2015 districts merged into the 11 councils",
                     "population_ie": "CSO Census 2022 (FY001), CC BY 4.0",
                     "population_ni": "NISRA mid-2024 population estimates, Open Government Licence v3.0"},
         "areas": areas}, ensure_ascii=False, indent=1) + "\n")
@@ -158,4 +190,4 @@ def main(ne_path: str) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1]))
+    sys.exit(main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None))
