@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ArrayOfObjStationData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://api.irishrail.ie/realtime/">
   <objStationData>
-    <Servertime>2026-12-21T00:02:14.67</Servertime>
+    <Servertime>2026-12-21T00:02:52.11</Servertime>
     <Traincode>D828 </Traincode>
     <Stationfullname>Dundalk</Stationfullname>
     <Stationcode>DDALK</Stationcode>
-    <Querytime>00:02:14</Querytime>
+    <Querytime>00:02:52</Querytime>
     <Traindate>20 Dec 2026</Traindate>
     <Origin>Grand Canal Dock</Origin>
     <Destination>Dundalk</Destination>

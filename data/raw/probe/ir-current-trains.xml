@@ -2,20 +2,20 @@
 <ArrayOfObjTrainPositions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://api.irishrail.ie/realtime/">
   <objTrainPositions>
     <TrainStatus>R</TrainStatus>
-    <TrainLatitude>53.22</TrainLatitude>
-    <TrainLongitude>-6.1101</TrainLongitude>
+    <TrainLatitude>53.2043</TrainLatitude>
+    <TrainLongitude>-6.10046</TrainLongitude>
     <TrainCode>E141</TrainCode>
     <TrainDate>20 Dec 2026</TrainDate>
-    <PublicMessage>E141\n22:45 - Howth to Greystones (6 mins late)\nDeparted Woodbrook next stop Bray</PublicMessage>
+    <PublicMessage>E141\n22:45 - Howth to Greystones (4 mins late)\nArrived Bray next stop Greystones</PublicMessage>
     <Direction>Southbound</Direction>
   </objTrainPositions>
   <objTrainPositions>
     <TrainStatus>R</TrainStatus>
-    <TrainLatitude>53.3027</TrainLatitude>
-    <TrainLongitude>-6.17833</TrainLongitude>
+    <TrainLatitude>53.2991</TrainLatitude>
+    <TrainLongitude>-6.16512</TrainLongitude>
     <TrainCode>E242</TrainCode>
     <TrainDate>20 Dec 2026</TrainDate>
-    <PublicMessage>E242\n23:15 - Howth to Bray (0 mins late)\nArrived Blackrock next stop Seapoint</PublicMessage>
+    <PublicMessage>E242\n23:15 - Howth to Bray (1 mins late)\nArrived Seapoint next stop Salthill and Monkstown</PublicMessage>
     <Direction>Southbound</Direction>
   </objTrainPositions>
   <objTrainPositions>
@@ -24,25 +24,16 @@
     <TrainLongitude>-6.21112</TrainLongitude>
     <TrainCode>E725</TrainCode>
     <TrainDate>20 Dec 2026</TrainDate>
-    <PublicMessage>E725\n23:31 - Bray to Dublin Connolly (0 mins late)\nArrived Sydney Parade next stop Sandymount</PublicMessage>
+    <PublicMessage>E725\n23:31 - Bray to Dublin Connolly (0 mins late)\nDeparted Sydney Parade next stop Sandymount</PublicMessage>
     <Direction>Northbound</Direction>
   </objTrainPositions>
   <objTrainPositions>
     <TrainStatus>R</TrainStatus>
-    <TrainLatitude>53.3629</TrainLatitude>
-    <TrainLongitude>-6.22753</TrainLongitude>
-    <TrainCode>E721</TrainCode>
-    <TrainDate>20 Dec 2026</TrainDate>
-    <PublicMessage>E721\n23:35 - Malahide to Dublin Connolly (2 mins late)\nDeparted Clontarf Road next stop Dublin Connolly</PublicMessage>
-    <Direction>Southbound</Direction>
-  </objTrainPositions>
-  <objTrainPositions>
-    <TrainStatus>R</TrainStatus>
-    <TrainLatitude>53.3743</TrainLatitude>
-    <TrainLongitude>-6.48624</TrainLongitude>
+    <TrainLatitude>53.3704</TrainLatitude>
+    <TrainLongitude>-6.50598</TrainLongitude>
     <TrainCode>D927</TrainCode>
     <TrainDate>20 Dec 2026</TrainDate>
-    <PublicMessage>D927\n23:27 - Dublin Connolly to Maynooth (3 mins late)\nDeparted Leixlip (Confey) next stop Leixlip (Louisa Bridge)</PublicMessage>
+    <PublicMessage>D927\n23:27 - Dublin Connolly to Maynooth (2 mins late)\nArrived Leixlip (Louisa Bridge) next stop Maynooth</PublicMessage>
     <Direction>Northbound</Direction>
   </objTrainPositions>
   <objTrainPositions>
@@ -80,6 +71,15 @@
     <TrainDate>20 Dec 2026</TrainDate>
     <PublicMessage>D828\n23:40 - Grand Canal Dock to Dundalk (0 mins late)\nArrived Clongriffin next stop Portmarnock</PublicMessage>
     <Direction>To Dundalk</Direction>
+  </objTrainPositions>
+  <objTrainPositions>
+    <TrainStatus>T</TrainStatus>
+    <TrainLatitude>53.3531</TrainLatitude>
+    <TrainLongitude>-6.24591</TrainLongitude>
+    <TrainCode>E721</TrainCode>
+    <TrainDate>20 Dec 2026</TrainDate>
+    <PublicMessage>E721\n23:35 - Malahide to Dublin Connolly(-1 mins late)\nTERMINATED Dublin Connolly at 00:02</PublicMessage>
+    <Direction>Southbound</Direction>
   </objTrainPositions>
   <objTrainPositions>
     <TrainStatus>T</TrainStatus>
