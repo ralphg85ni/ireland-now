@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://tile.openstreetmap.org; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Data Gaps</title>
   <meta name="description" content="Which public datasets are open on one side of the Irish border but not the other.">
   <link rel="canonical" href="https://irelandnow.org/tiles/data-gaps/">
@@ -36,17 +38,6 @@
     <footer>Spotted something wrong or newly opened? Raise an issue on the repository.</footer>
   </div>
 
-  <script>
-    const BADGE = { open: ["Open", ""], partial: ["Partial", "planned"], missing: ["Missing", "ni"] };
-    function cell(c) {
-      const [label, cls] = BADGE[c.status] || [c.status, "planned"];
-      return `<td><span class="pill ${cls}">${label}</span><br><span class="note">${c.detail}</span></td>`;
-    }
-    fetch("../../data/data-gaps.json").then(r => r.json()).then(d => {
-      document.getElementById("rows").innerHTML = d.rows
-        .map(r => `<tr><td>${r.topic}</td>${cell(r.ireland)}${cell(r.northern_ireland)}</tr>`).join("");
-      document.getElementById("updated").textContent = `Last reviewed ${d.updated}. ${d.note}`;
-    });
-  </script>
+  <script src="page.js"></script>
 </body>
 </html>

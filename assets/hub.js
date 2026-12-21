@@ -1,0 +1,45 @@
+const LABEL = { IE: "Ireland", NI: "Northern Ireland" };
+
+function tileCard(t) {
+  const coverage = (t.coverage || [])
+    .map(c => `<span class="pill ${c === "NI" ? "ni" : c === "IE" ? "ie" : ""}">${LABEL[c] || c}</span>`).join("");
+  const status = t.status === "planned" ? `<span class="pill planned">Coming soon</span>` : "";
+  const refresh = t.refresh ? `<span>${t.refresh}</span>` : "";
+  const body = `
+    <h3>${t.title}</h3>
+    <p>${t.summary}</p>
+    <div class="meta">${coverage}${status}${refresh}</div>`;
+  return t.path && t.status !== "planned"
+    ? `<a class="card" href="${t.path}">${body}</a>`
+    : `<div class="card" aria-disabled="true">${body}</div>`;
+}
+
+fetch("tiles.json")
+  .then(r => r.json())
+  .then(cfg => {
+    if (cfg.site && cfg.site.tagline) document.getElementById("tagline").textContent = cfg.site.tagline;
+    document.getElementById("tiles").innerHTML = cfg.tiles.filter(t => t.kind !== "summary").map(tileCard).join("");
+  })
+  .catch(() => {
+    document.getElementById("tiles").innerHTML = `<p class="note">Couldn't load the tile list. Try refreshing.</p>`;
+  });
+
+// Data gaps: a summary across every tile, not a tile of its own.
+fetch("data/data-gaps.json")
+  .then(r => r.json())
+  .then(g => {
+    const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    const both = g.rows.filter(r => r.ireland.status === "open" && r.northern_ireland.status === "open");
+    const gaps = g.rows.filter(r => !both.includes(r));
+    document.getElementById("gaps-summary").textContent =
+      `Of the ${g.rows.length} datasets checked so far, ${both.length} ${both.length === 1 ? "is" : "are"} open on both sides of the border. ` +
+      `${gaps.length === 1 ? "One isn't" : `${gaps.length} aren't`}:`;
+    const side = c => c.status === "open" ? null : c.status;
+    document.getElementById("gaps-list").innerHTML = gaps.map(r => {
+      const where = side(r.northern_ireland) ? "Northern Ireland" : "Ireland";
+      const status = side(r.northern_ireland) || side(r.ireland);
+      return `<li><strong>${esc(r.topic)}</strong>: ${status === "partial" ? "only partly open" : "no open feed"} in ${where}</li>`;
+    }).join("");
+    document.getElementById("gaps").hidden = false;
+  })
+  .catch(() => {});

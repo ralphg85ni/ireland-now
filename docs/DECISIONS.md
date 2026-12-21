@@ -2,6 +2,15 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-21 · Security hardening
+**Context:** Static site, no backend, logins or user data, so the main risks are account takeover, supply chain, and untrusted text from upstream feeds.
+**Decision:**
+- Content-Security-Policy on every page: scripts only from this site, data only from this site, map tiles only from OpenStreetMap, fonts only from Google Fonts. Inline scripts moved into files so `script-src 'self'` holds.
+- Leaflet self-hosted in `assets/vendor/leaflet/` (BSD-2 licence included) instead of a CDN.
+- GitHub Actions pinned to commit SHAs; `openpyxl` pinned; Dependabot proposes monthly action updates.
+- Feed text (train names, stations) is escaped before display.
+**Owner actions:** 2FA (passkey) on GitHub, Cloudflare and the registrar; registrar lock and auto-renew; DNSSEC; branch protection on `main` (block force-push and deletion).
+
 ## 2026-12-21 · Custom domain irelandnow.org
 **Context:** irelandnow.ie was taken; .org was available and suits a non-commercial open-data site. (.eu needs EU citizenship or residence.)
 **Decision:** Serve the site at irelandnow.org via GitHub Pages, DNS on Cloudflare set to DNS only so GitHub can issue the HTTPS certificate. Pages carry canonical and social preview tags.
