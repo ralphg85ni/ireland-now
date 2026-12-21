@@ -75,10 +75,11 @@
     {
       "id": "fewer-children",
       "title": "Fewer children",
-      "summary": "Primary school intake is falling, and the children already born show how far it still has to go. Every council, with Ireland's counties being added.",
+      "summary": "Fewer children are starting primary school, north and south, and the children already born show how far the fall still has to go.",
       "path": "tiles/fewer-children/",
       "status": "live",
       "coverage": [
+        "IE",
         "NI"
       ],
       "group": "story",

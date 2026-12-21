@@ -137,10 +137,17 @@ function headline() {
       <div class="value">${f(now)}</div>
       <div class="note">${signed(pct(now, t.peak.intake))} since the ${esc(t.peak.year)} peak. About ${f(Math.round(ahead / 100) * 100)} by ${esc(last(t.outlook.years))} on births already registered (${signed(pct(ahead, now))}).</div></div>`;
   }).join("");
-  $("ie-pending").hidden = !!J.IE;
-  const ni = J.NI?.total;
-  if (ni) {
-    $("intake-best").textContent = `${J.NI.label}'s ${J.NI.entry_class} intake peaked in ${ni.peak.year} and is now ${Math.abs(pct(last(ni.intake), ni.peak.intake)).toFixed(0)}% lower. Children already born take it down about another ${Math.abs(pct(last(ni.outlook.intake), last(ni.intake))).toFixed(0)}% by ${last(ni.outlook.years)}.`;
+  const pending = !J.IE || !Object.keys(J.IE.areas).length;
+  $("ie-pending").hidden = !pending;
+  $("ie-pending").textContent = J.IE ? "Ireland is shown as a whole for now. Its counties are being added from the Department of Education's school-level files." : $("ie-pending").textContent;
+  const fell = t => Math.abs(pct(last(t.intake), t.peak.intake)).toFixed(0), more = t => Math.abs(pct(last(t.outlook.intake), last(t.intake))).toFixed(0);
+  const sentence = jur => `${jur.label}'s ${jur.entry_class} intake peaked in ${jur.total.peak.year} and is ${fell(jur.total)}% lower now`;
+  if (J.NI && J.IE) {
+    const [a, b] = [J.IE, J.NI].sort((p, q) => p.total.peak.year.localeCompare(q.total.peak.year));
+    const faster = +more(J.NI.total) > +more(J.IE.total) ? J.NI : J.IE, slower = faster === J.NI ? J.IE : J.NI;
+    $("intake-best").textContent = `${sentence(a)}. ${sentence(b)}. On children already born, ${faster.label} falls faster from here: about ${more(faster.total)}% more by ${last(faster.total.outlook.years)}, against ${more(slower.total)}% in ${slower.label}.`;
+  } else if (J.NI) {
+    $("intake-best").textContent = `${sentence(J.NI)}. Children already born take it down about another ${more(J.NI.total)}% by ${last(J.NI.total.outlook.years)}.`;
   }
   $("intake-note").textContent = `Children starting primary school each year (${Object.values(J).map(j => j.entry_class).join(" / ")}), indexed so the first year = 100. Dotted lines: the outlook from births already registered, not a forecast.`;
   $("intake-legend").innerHTML = Object.entries(J).map(([j, jur]) => `<span class="${CLS[j]}">${esc(jur.label)}</span>`).join("");
@@ -191,9 +198,9 @@ function render(key) {
     [signed(so, 1), `${jur.entry_class} change since the ${a.peak.year} peak`],
     [signed(o), `${jur.entry_class} outlook to ${last(a.outlook.years)}, from births`],
     [f(a.intake[L]), `children starting ${jur.entry_class}, ${jur.years[L]}`],
-    [`${a.small_schools[L]} of ${a.schools[L]}`, `schools with fewer than ${jur.small_threshold} pupils`],
-    [String(a.intake_under_10[L]), `schools taking fewer than 10 into ${jur.entry_class}`],
+    [`${f(a.small_schools[L])} of ${f(a.schools[L])}`, `schools with fewer than ${jur.small_threshold} pupils`],
   ];
+  if (a.intake_under_10) K.push([String(a.intake_under_10[L]), `schools taking fewer than 10 into ${jur.entry_class}`]);
   if (empty != null) K.push([`${empty.toFixed(0)}%`, "of approved places empty"]);
   $("kpis").innerHTML = K.map(([v, l]) => `<div class="stat"><div class="value">${esc(v)}</div><div class="note">${esc(l)}</div></div>`).join("");
 
@@ -209,7 +216,7 @@ function render(key) {
   $("area-stair-title").textContent = `Pupils by year group, ${name}, ${jur.years[L]}`;
   hbars($("area-stair"), a.year_groups.map((v, i) => ({ label: jur.class_labels[i], v, cls, hi: i === 0 })).reverse());
   $("sizes-note").textContent = `Pupils in ${jur.class_labels[0]} to ${last(jur.class_labels)}, ${jur.years[L]}. Highlighted: ${jur.small_label}.`;
-  hbars($("sizes"), D.size_bands.map((b, i) => ({ label: b, v: a.sizes[i], cls, hi: i < 2 })));
+  hbars($("sizes"), (jur.size_bands || D.size_bands).map((b, i) => ({ label: b, v: a.sizes[i], cls, hi: i < 2 })));
 
   // Comparison across every area
   const cm = Math.max(...R.flatMap(r => [-r.so, -r.o]), 1);

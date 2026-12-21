@@ -5,9 +5,8 @@ Northern Ireland
   (P1 = "Year 1"), plus the available-places files (approved vs actual enrolment).
   NISRA Registrar General annual report, births by Local Government District (mother's home).
 Ireland
-  Department of Education primary enrolment figures and CSO births by county.
-  Added in pipelines/fewer_children_ie.py when its sources can be reached; until then the
-  page shows Northern Ireland only.
+  CSO pupils by class, schools by size and births (pipelines/fewer_children_ie.py).
+  Counties follow from the Department of Education's per-school files.
 
 Output: data/fewer-children/data.json. Runs monthly; the files only change once a year.
 
@@ -279,6 +278,7 @@ def northern_ireland(cache) -> dict:
     return {
         "label": "Northern Ireland", "entry_class": "P1", "area_kind": "council",
         "class_labels": [f"P{i}" for i in range(1, 8)],
+        "size_bands": [b[2] for b in SIZE_BANDS],
         "small_label": "under 105 pupils, the Department of Education's minimum for a rural primary",
         "years": [school_year(y) for y in years],
         "small_threshold": SMALL,
