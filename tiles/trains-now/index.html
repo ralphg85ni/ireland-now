@@ -53,8 +53,9 @@
 
     <div class="table-scroll" style="margin-top:16px"><table class="types" id="types"></table></div>
 
-    <h2>Where they are</h2>
-    <div id="map" role="img" aria-label="Map of trains currently running in Ireland, coloured by how late they are."></div>
+    <h2>Last reported position</h2>
+    <p class="note" id="map-note">Irish Rail places each train at the last station or signal it passed, not a live GPS position. The map is a snapshot, refreshed roughly every 15 minutes. Trains at the same station are spread out slightly so each one shows.</p>
+    <div id="map" role="img" aria-label="Map of the last reported position of each train running in Ireland, coloured by how late it is."></div>
     <div class="status-legend">
       <span><span class="dot ok"></span>On time (under 5 min)</span>
       <span><span class="dot late"></span>Late (5 to 9 min)</span>
@@ -226,17 +227,39 @@
         maxZoom: 14,
         attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
       }).addTo(map);
-      const pts = [];
-      [...trains].sort((a, b) => a.late_mins - b.late_mins).forEach(t => {
+      const pts = [], groups = new Map();
+      trains.forEach(t => {
         if (!t.lat || !t.lon) return;
-        const b = band(t.late_mins);
-        L.circleMarker([t.lat, t.lon], {
-          radius: b === "vlate" ? 8 : b === "late" ? 7 : 5.5, color: css("--surface"), weight: 2,
-          fillColor: css(b === "vlate" ? "--vlate" : b === "late" ? "--late" : "--ok"), fillOpacity: 1,
-        }).addTo(map).bindPopup(`<strong>${esc(t.departs)} ${esc(t.origin)} to ${esc(t.destination)}</strong><br>${LABEL[t.type]} · ${t.late_mins} min ${t.late_mins < 0 ? "early" : "late"}<br>${esc(t.where)}`);
-        pts.push([t.lat, t.lon]);
+        const key = `${t.lat.toFixed(4)},${t.lon.toFixed(4)}`;
+        if (!groups.has(key)) groups.set(key, []);
+        groups.get(key).push(t);
       });
+      // Trains reported at the same station get a small ring of pixel offsets, kept on zoom.
+      const placed = [];
+      groups.forEach(group => {
+        group.sort((a, b) => a.late_mins - b.late_mins);
+        const n = group.length, ring = n > 1 ? 8 + n * 1.5 : 0;
+        group.forEach((t, i) => {
+          const angle = -Math.PI / 2 + (2 * Math.PI * i) / n;
+          const b = band(t.late_mins);
+          const marker = L.circleMarker([t.lat, t.lon], {
+            radius: b === "vlate" ? 8 : b === "late" ? 7 : 5.5, color: css("--surface"), weight: 2,
+            fillColor: css(b === "vlate" ? "--vlate" : b === "late" ? "--late" : "--ok"), fillOpacity: 1,
+          }).bindPopup(`<strong>${esc(t.departs)} ${esc(t.origin)} to ${esc(t.destination)}</strong><br>${LABEL[t.type]} · ${t.late_mins} min ${t.late_mins < 0 ? "early" : "late"}<br>${esc(t.where)}${n > 1 ? `<br><span style="color:var(--muted)">${n} trains reported here</span>` : ""}`);
+          placed.push({ marker, base: L.latLng(t.lat, t.lon), dx: Math.cos(angle) * ring, dy: Math.sin(angle) * ring, late: t.late_mins });
+          pts.push([t.lat, t.lon]);
+        });
+      });
+      const spread = () => placed.forEach(p => {
+        if (!p.dx && !p.dy) { p.marker.setLatLng(p.base); return; }
+        const pt = map.latLngToLayerPoint(p.base).add([p.dx, p.dy]);
+        p.marker.setLatLng(map.layerPointToLatLng(pt));
+      });
+      // Draw late trains on top: on time first, very late last.
+      placed.sort((a, b) => a.late - b.late).forEach(p => p.marker.addTo(map));
+      map.on("zoomend viewreset", spread);
       if (pts.length > 2) map.fitBounds(pts, { padding: [24, 24], maxZoom: 9 });
+      spread();
     }
 
     // ---------- Today and last 30 days ----------
