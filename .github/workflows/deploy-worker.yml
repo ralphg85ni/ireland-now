@@ -25,15 +25,18 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Check the secrets are set
+        id: secrets
         env:
           TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           if [ -z "$TOKEN" ] || [ -z "$ACCOUNT" ]; then
-            echo "::error::Add CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID under Settings > Secrets and variables > Actions."
-            exit 1
+            echo "::notice::Skipped: no Cloudflare secrets set. Paste worker.js into the Worker's code editor instead, or add CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID to deploy from here."
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
           fi
       - name: Deploy with Wrangler
+        if: steps.secrets.outputs.ok == 'true'
         working-directory: workers/warnings
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
