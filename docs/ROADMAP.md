@@ -3,7 +3,7 @@
 ## Now
 - Wasted wind: monthly dispatch-down north vs south since 2018, constraints vs curtailment, plus live wind share.
 - Data gaps: running list of open vs missing datasets across the border.
-- Rivers now: linked from the existing standalone page.
+- Rivers now: every OPW gauge against its own history, rain, forecasts, warnings, RSS alerts and flood days since 1990 (moved in from its own repo).
 - Air now: every station north and south on one map, rated on the European Air Quality Index, hourly.
 - Trains now: live delays map and a 30-day punctuality record for Irish Rail; NI feed checked daily.
 
@@ -14,7 +14,7 @@
 
 ## Later
 - Air now: add DAERA's council monitoring sites if an open live feed appears; a winter solid-fuel smoke story from the hourly history.
-- Move Rivers now into this repo once NI coverage is possible.
+- Rivers now: add Northern Ireland if DfI Rivers opens a live feed.
 - A short write-up per tile: what it shows, who it's for, what I learned.
 
 ## Measures of success

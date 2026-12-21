@@ -2,6 +2,11 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-21 · Rivers moved in; site published by GitHub Actions
+**Context:** Rivers now lived in its own repo with its own look. It keeps a ~2 MB rolling history and ~380 RSS feeds that change every 15 minutes, which would bloat git if committed (~50 MB a day).
+**Decision:** Move the rivers page to `/tiles/rivers-now/`, restyled to the site's fonts, colours, light/dark modes and security policy (GoatCounter analytics kept for this page). Switch Pages to deploy from GitHub Actions: one 15-minute workflow refreshes wind, trains and rivers, commits the small data files, restores the rivers rolling history from the live site, and publishes the whole site. The site is only published after a successful river refresh, so the rivers history is never lost.
+**Trade-off:** Air quality and monthly dispatch-down data go live with the next 15-minute run rather than instantly. Fewer, larger deploys instead of one per data commit.
+
 ## 2026-12-21 · Air now: one map, one index, both sides of the border
 **Context:** Ireland (EPA AQIH) and Northern Ireland (UK DAQI) each publish air quality on their own sites with different indexes. EPA's open API refuses automated requests from GitHub, and airquality.ie loads data through internal scripts with an embedded key, which isn't a published API.
 **Decision:** Ireland's readings come from the European Environment Agency's up-to-date download service (EPA data, CC BY 4.0); NI's from the UK-AIR Sensor Observation Service API (OGL). Every station is rated on the European Air Quality Index (hourly PM2.5, PM10, NO2, O3, SO2; worst pollutant sets the band), designed for cross-border comparison. Hourly run; only the latest block of each EEA file is fetched using HTTP range requests (~100 KB instead of ~460 KB per file).

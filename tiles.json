@@ -20,13 +20,14 @@
     {
       "id": "rivers",
       "title": "Rivers now",
-      "summary": "Live river levels across Ireland.",
-      "path": "https://ralphg85ni.github.io/ireland-rivers-now/",
+      "summary": "Every OPW river gauge compared with its own history, with rain, forecasts, warnings, alerts and flood days since 1990.",
+      "path": "tiles/rivers-now/",
       "status": "live",
       "coverage": [
         "IE"
       ],
-      "refresh": "Every 15 minutes"
+      "refresh": "Every 15 minutes",
+      "data": "tiles/rivers-now/data.json"
     },
     {
       "id": "data-gaps",

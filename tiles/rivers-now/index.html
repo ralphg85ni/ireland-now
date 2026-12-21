@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://irelandrivers.goatcounter.com; connect-src 'self' https://irelandrivers.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Rivers Now</title>
+  <meta name="description" content="How high is every river in Ireland right now, against its own record? Live OPW gauges with rain, forecasts, Met Éireann warnings, alerts and flood days since 1990.">
+  <link rel="canonical" href="https://irelandnow.org/tiles/rivers-now/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ireland Now">
+  <meta property="og:title" content="Rivers Now · Ireland Now">
+  <meta property="og:description" content="How high is every river in Ireland right now, against its own record? Live OPW gauges with rain, forecasts, Met Éireann warnings, alerts and flood days since 1990.">
+  <meta property="og:url" content="https://irelandnow.org/tiles/rivers-now/">
+  <meta property="og:image" content="https://irelandnow.org/assets/social/rivers-now.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Rivers Now: every OPW river gauge in Ireland compared with its own history.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="application/rss+xml" title="Irish rivers: gauges running high" href="feeds/all.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <style>
+    /* River level bands: low, normal, above normal, high, very high, exceptional, record */
+    :root {
+      --card: var(--surface); --ink: var(--text); --mute: var(--muted); --line: var(--border); --acc: var(--ie);
+      --b0: #a06b25; --b1: #9aa6a9; --b2: #79b0d3; --b3: #2f86c8; --b4: #1b5a9c; --b5: #0d2d63; --b6: #c98a00;
+      --land: #e6e9e4; --land-ni: #f1f2ee; --coast: #c6cdc8; --border-line: #9aa49f; --dot: #b8c0bc;
+      --r0: #d6d2ea; --r1: #b3a9ea; --r2: #8a7bdd; --r3: #5d4cc2; --r4: #33258c;
+    }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+      --b0: #c89a58; --b1: #55686c; --b2: #5f9ec2; --b3: #4ab0ff; --b4: #9ad6ff; --b5: #ffffff; --b6: #ffd23f;
+      --land: #26302d; --land-ni: #1f2624; --coast: #3a4642; --border-line: #5d6a65; --dot: #4f5b57;
+      --r0: #3a4f66; --r1: #6f6bd8; --r2: #a497ff; --r3: #d6cfff; --r4: #ffffff;
+    } }
+    :root[data-theme="dark"] {
+      --b0: #c89a58; --b1: #55686c; --b2: #5f9ec2; --b3: #4ab0ff; --b4: #9ad6ff; --b5: #ffffff; --b6: #ffd23f;
+      --land: #26302d; --land-ni: #1f2624; --coast: #3a4642; --border-line: #5d6a65; --dot: #4f5b57;
+      --r0: #3a4f66; --r1: #6f6bd8; --r2: #a497ff; --r3: #d6cfff; --r4: #ffffff;
+    }
+    .wrap { max-width: 1040px; }
+    .sub { color: var(--muted); font-size: 15px; margin: -4px 0 12px; }
+    .foot { font-size: 13px; color: var(--muted); }
+    .kick { color: var(--muted); font-size: 14px; margin: 40px 0 0; }
+    h1#title { margin-top: 8px; }
+    .hg { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 32px; align-items: start; }
+    @media (max-width: 820px) { .hg { grid-template-columns: minmax(0, 1fr); } }
+    .figs { display: grid; gap: 12px; }
+    .figs div { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 18px; }
+    .figs b { display: block; font-family: var(--serif); font-weight: 600; font-size: 34px; line-height: 1.1; }
+    .figs b.nm { font-size: 22px; overflow-wrap: anywhere; margin-bottom: 2px; }
+    .figs span { font-size: 14px; color: var(--muted); }
+    .search { display: flex; margin-top: 14px; }
+    .search input, .fsel select, .furl input { flex: 1; width: 100%; font: 16px var(--font); padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text); min-height: 44px; }
+    .mapcard { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 8px; }
+    #map { width: 100%; height: auto; display: block; touch-action: manipulation; font-family: var(--font); }
+    #map .g { cursor: pointer; }
+    @media (prefers-reduced-motion: no-preference) { #map .g { transition: r .2s; } }
+    .modes { display: inline-flex; flex-wrap: wrap; gap: 2px; border: 1px solid var(--border); border-radius: 20px; padding: 3px; background: var(--surface); margin-bottom: 10px; }
+    .modes button { font: 14px var(--font); border: 0; background: transparent; color: var(--muted); padding: 6px 12px; border-radius: 999px; cursor: pointer; min-height: 36px; }
+    .modes button[aria-pressed="true"] { background: var(--accent-soft); color: var(--text); font-weight: 500; }
+    #legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--muted); margin-top: 10px; }
+    #legend span::before { content: none; }
+    #legend i, .chip i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
+    .warns { display: grid; gap: 8px; margin: 16px 0 0; }
+    .warn { background: var(--surface); border: 1px solid var(--border); border-left: 5px solid var(--wl); border-radius: 0 8px 8px 0; padding: 8px 12px; font-size: 14px; }
+    .warn summary { cursor: pointer; list-style: none; min-height: 24px; }
+    .warn summary::-webkit-details-marker { display: none; }
+    .warn b { font-weight: 500; } .warn span { color: var(--muted); }
+    .warn p { margin: 6px 0 0; white-space: pre-line; color: var(--muted); }
+    .panel { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 32px; align-items: start; }
+    @media (max-width: 820px) { .panel { grid-template-columns: minmax(0, 1fr); } }
+    .gname { font-family: var(--serif); font-weight: 600; font-size: 30px; margin: 0; }
+    .verdict { font-size: 18px; margin: 12px 0 8px; }
+    .verdict b { font-weight: 500; }
+    .chip { display: inline-flex; align-items: center; font-size: 14px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); }
+    .kv { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; margin-top: 14px; font-size: 15px; }
+    .kv dt { color: var(--muted); } .kv dd { margin: 0; }
+    #chart { width: 100%; height: 300px; display: block; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+    .cnote { font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 8px; }
+    .cnote i { display: inline-block; width: 18px; height: 3px; vertical-align: middle; margin-right: 5px; }
+    .lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 24px 32px; }
+    .lists h2 { margin-top: 0; }
+    .list { list-style: none; margin: 0; padding: 0; }
+    .list li { border-top: 1px solid var(--border); }
+    .list button { all: unset; box-sizing: border-box; cursor: pointer; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; width: 100%; padding: 10px 4px; min-height: 44px; }
+    .list button:hover { background: var(--surface); }
+    .list button:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
+    .list .n { font-weight: 500; } .list .r { font-size: 13px; color: var(--muted); grid-column: 1; }
+    .list .v { grid-row: 1 / 3; grid-column: 2; align-self: center; text-align: right; font-family: var(--serif); font-weight: 600; font-size: 20px; line-height: 1; }
+    .list .v small { display: block; font: 400 12px var(--font); color: var(--muted); }
+    .bars { margin-top: 8px; display: grid; gap: 8px; }
+    .bar { display: grid; grid-template-columns: minmax(0, 11em) minmax(0, 1fr) 4.5em 5.5em; gap: 10px; align-items: center; font-size: 15px; }
+    .bar .t { height: 14px; background: var(--border); border-radius: 4px; overflow: hidden; display: flex; gap: 2px; }
+    .bar .t span { height: 100%; }
+    .bar .c { text-align: right; color: var(--muted); font-size: 13px; }
+    @media (max-width: 600px) { .bar { grid-template-columns: minmax(0, 1fr) auto auto; gap: 4px 12px; } .bar .t { grid-column: 1 / -1; grid-row: 2; } }
+    .empty { color: var(--muted); }
+    .fh { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 32px; align-items: start; margin-top: 8px; }
+    @media (max-width: 820px) { .fh { grid-template-columns: minmax(0, 1fr); } }
+    .fhnow { font-family: var(--serif); font-weight: 600; font-size: 24px; line-height: 1.2; margin: 6px 0 4px; }
+    #fhc { width: 100%; height: 340px; display: block; }
+    .fh h3, .follow h3 { font-size: 18px; margin: 0 0 6px; }
+    .ev { list-style: none; margin: 0; padding: 0; counter-reset: e; }
+    .ev li { display: grid; grid-template-columns: 2em minmax(0, 1fr) auto; gap: 2px 10px; padding: 9px 0; border-top: 1px solid var(--border); align-items: baseline; }
+    .ev li::before { counter-increment: e; content: counter(e); color: var(--muted); font-size: 13px; }
+    .ev b { font-weight: 500; } .ev small { grid-column: 2; color: var(--muted); font-size: 13px; }
+    .ev .p { grid-row: 1 / 3; grid-column: 3; font-family: var(--serif); font-weight: 600; font-size: 20px; line-height: 1; text-align: right; }
+    .ev .p small { display: block; font: 400 12px var(--font); }
+    .ev li.cur { background: var(--accent-soft); }
+    .follow { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; margin-top: 8px; }
+    @media (max-width: 820px) { .follow { grid-template-columns: minmax(0, 1fr); } }
+    .fsel { display: grid; gap: 10px; }
+    .fsel label { font-size: 14px; color: var(--muted); }
+    .furl { display: flex; gap: 8px; margin-top: 2px; }
+    .furl button { font: 500 15px var(--font); padding: 10px 16px; border-radius: 8px; border: 0; background: var(--acc); color: #fff; min-height: 44px; cursor: pointer; white-space: nowrap; }
+    .alog { list-style: none; margin: 0; padding: 0; }
+    .alog li { padding: 9px 0; border-top: 1px solid var(--border); font-size: 15px; }
+    .alog small { display: block; color: var(--muted); font-size: 13px; }
+    .days { display: flex; align-items: flex-end; gap: 4px; height: 150px; margin-top: 8px; overflow-x: auto; }
+    .days div { flex: 1 0 22px; max-width: 52px; display: flex; flex-direction: column-reverse; gap: 2px; height: 100%; }
+    .days span { display: block; border-radius: 3px 3px 0 0; }
+    .days em { font-style: normal; font-size: 12px; color: var(--muted); text-align: center; line-height: 1.2; margin-top: 4px; }
+    .days b { font-size: 12px; font-weight: 500; text-align: center; }
+    .notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 12px 40px; font-size: 15px; color: var(--muted); }
+    .notes p { margin: 0; } .notes b { color: var(--text); font-weight: 500; }
+    #tip { position: fixed; pointer-events: none; opacity: 1; background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 13px; line-height: 1.4; max-width: 240px; z-index: 9; box-shadow: 0 4px 12px rgba(0,0,0,.08); white-space: normal; }
+    #tip[hidden] { display: none; }
+    input:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="../../">Ireland Now</a>
+      <nav><a href="../data-gaps/">Data gaps</a></nav>
+    </header>
+
+    <p class="kick" id="kick">Republic of Ireland · river gauges</p>
+    <h1 id="title">Reading the rivers…</h1>
+    <p class="lede" id="lede">Every OPW river gauge, compared with its own history, with rain, forecasts and Met Éireann warnings. Updated every 15 minutes.</p>
+    <div class="warns" id="warns" hidden></div>
+
+    <section class="hg" style="margin-top:24px">
+      <div>
+        <div class="figs" id="figs"></div>
+        <form class="search" id="sf"><input id="q" list="ql" placeholder="Find a town, gauge or river" autocomplete="off" aria-label="Find a gauge"><datalist id="ql"></datalist></form>
+      </div>
+      <div>
+        <div class="modes" role="group" aria-label="Map view"><button id="mRiv" type="button" aria-pressed="true">River levels</button><button id="mRain" type="button" aria-pressed="false">Rain, last 24 hours</button><button id="mFc" type="button" aria-pressed="false">Rain, next 48 hours</button></div>
+        <div class="mapcard"><svg id="map" viewBox="0 0 600 640" role="img" aria-label="Map of Ireland with river gauges shaded by how high they are against their own history"></svg></div>
+        <div id="legend"></div>
+      </div>
+    </section>
+
+    <section id="gauge" class="panel" style="margin-top:40px">
+      <div>
+        <h2 class="gname" id="gname"></h2>
+        <div class="sub" id="gsub" style="margin-top:4px"></div>
+        <p class="verdict" id="gverd"></p>
+        <span class="chip" id="gchip"></span>
+        <dl class="kv" id="gkv"></dl>
+      </div>
+      <div>
+        <svg id="chart" role="img" aria-label="Level over the last seven days against its normal range for this month"></svg>
+        <div class="cnote"><span><i style="background:var(--acc)"></i>Level, last 7 days</span><span><i style="background:var(--line);height:10px"></i>Usual daily average this month (middle 80%)</span><span><i style="border-top:2px dashed var(--b4)"></i>Top 5% of daily peaks</span><span><i style="border-top:2px dotted var(--b6)"></i>Highest level on record</span></div>
+      </div>
+    </section>
+
+    <section class="lists" style="margin-top:16px">
+      <div><h2>Rising fastest</h2><div class="sub">Rise in the last 24 hours, as a share of each gauge's normal range</div><ul class="list" id="rise"></ul></div>
+      <div><h2>Carrying the most water</h2><div class="sub">Flow now compared with a typical day this month</div><ul class="list" id="flow"></ul></div>
+      <div><h2>Highest against normal</h2><div class="sub">Today's level against the peak of every day on record</div><ul class="list" id="top"></ul></div>
+    </section>
+
+    <section>
+      <h2>By river basin</h2>
+      <div class="sub">Share of each basin's gauges running high, very high or beyond, and the rain forecast for the next 48 hours (basins with four or more gauges)</div>
+      <div class="bars" id="basins"></div>
+    </section>
+
+    <section>
+      <h2>Flood days since 1990</h2>
+      <div class="sub">Share of gauges at a level they reach only 1 day in 100, every day since 1990</div>
+      <p class="fhnow" id="fhnow"></p><div class="sub" id="fhsub"></div>
+      <div class="fh">
+        <div><svg id="fhc" role="img" aria-label="Share of gauges at a 1-in-100-day level each week since 1990"></svg><div class="foot" id="fhfoot"></div></div>
+        <div><h3>Biggest flood events</h3><ol class="ev" id="ev"></ol></div>
+      </div>
+    </section>
+
+    <section id="follow">
+      <h2>Follow a river</h2>
+      <div class="sub">Get an alert when a gauge rises into high or beyond, and when it's back to normal</div>
+      <div class="follow">
+        <div class="fsel">
+          <label for="fg">A single gauge</label><select id="fg"></select>
+          <label for="fb">Or a whole river basin</label><select id="fb"></select>
+          <label for="fu">Feed address</label>
+          <div class="furl"><input id="fu" readonly aria-label="Feed address"><button id="fc" type="button">Copy</button></div>
+          <div class="foot" id="fnote">Paste the address into a feed reader such as Feedly or Inoreader, or into an automation tool such as IFTTT or Zapier, to get alerts on your phone, by email or in Slack.</div>
+        </div>
+        <div><h3>Latest alerts</h3><ul class="alog" id="alog"></ul></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Storm log</h2>
+      <div class="sub">Number of gauges that reached high, very high or exceptional at some point each day</div>
+      <div class="days" id="days"></div><div class="foot" id="dayslbl"></div>
+    </section>
+
+    <section>
+      <h2>How to read this</h2>
+      <div class="notes">
+        <p><b>Not a flood warning.</b> For warnings use <a href="https://www.met.ie/warnings">Met Éireann</a> and your local council. For flood maps see <a href="https://www.floodinfo.ie">floodinfo.ie</a>.</p>
+        <p><b>Compared with itself.</b> Each gauge is compared only with its own record since its current datum was set, so "high" means high for that spot, not deep water. Flow is in cubic metres per second where OPW measures it.</p>
+        <p><b>Like for like.</b> Each live reading is compared with the highest level reached on every day on record, so a brief spike on a fast river isn't mistaken for something rarer than it is. The chart's grey band shows the usual daily average for the month.</p>
+        <p><b>Provisional data.</b> Readings are unchecked and can include sensor faults. Gauges silent for more than six hours are greyed out. Tidal, estuary and canal gauges are left out.</p>
+        <p><b>Rain forecast.</b> Met Éireann's forecast API, summed hourly for the next 24 and 48 hours on a grid of about 30 km, refreshed hourly. Forecasts are not certain, especially for showers.</p>
+        <p><b>Rain and warnings.</b> Rainfall is from Met Éireann's automatic rain gauges, raw and unchecked, summed over the last 24 hours to the latest reading (usually an hour or two behind). Warnings are shown as issued by Met Éireann; always check <a href="https://www.met.ie/warnings">met.ie</a> for the latest.</p>
+        <p><b>Republic only.</b> Northern Ireland's river gauges are run by DfI Rivers and aren't in an open feed. See <a href="../data-gaps/">data gaps</a>.</p>
+      </div>
+      <p class="foot" id="upd" style="margin-top:22px"></p>
+    </section>
+
+    <footer>Data: Office of Public Works, <a href="https://waterlevel.ie">waterlevel.ie</a> and Hydro-Data (CC BY 4.0); gauges numbered above 41000 are excluded under OPW terms. Rainfall, forecasts and warnings: Met Éireann (CC BY 4.0 and Met Éireann open data licence). Island outline: Natural Earth.</footer>
+  </div>
+
+  <div id="tip" hidden></div>
+
+  <script src="page.js"></script>
+  <script data-goatcounter="https://irelandrivers.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -7,8 +7,10 @@ Live public data for the whole island of Ireland, north and south, side by side 
 Each tile is a small, self-contained page built on the same pattern:
 
 ```
-public source  →  GitHub Action (pipelines/*.py)  →  data/*.json  →  GitHub Pages (tiles/*)
+public source  →  GitHub Action (pipelines/*)  →  data/*.json  →  GitHub Pages (tiles/*)
 ```
+
+The site is published by the **Refresh and deploy** workflow every 15 minutes (Pages source: GitHub Actions). It refreshes wind, trains and rivers, commits the small data files, restores the rivers rolling history from the live site, and deploys. Air quality and dispatch down commit their own data, which goes live with the next run.
 
 ## Structure
 
@@ -37,8 +39,8 @@ docs/                   Roadmap and decision log.
 2. Settings → Pages → deploy from branch `main`, root folder.
 3. Settings → Actions → General → allow read and write permissions for workflows.
 4. Actions → Refresh data → Run workflow, to fill the first live reading.
+4b. Settings → Pages → Source: **GitHub Actions**.
 5. Custom domain: `CNAME` holds `irelandnow.org`. DNS is on Cloudflare, with A records for `@` pointing to GitHub Pages and a `www` CNAME to `ralphg85ni.github.io`, all set to DNS only.
-6. Check the Rivers now link in `tiles.json` points at the live rivers page.
 
 ## Data and licences
 
@@ -49,5 +51,7 @@ docs/                   Roadmap and decision log.
 - Trains: Irish Rail real-time API (no key; provided "as is"). Snapshots roughly every 15 minutes, history kept in `data/trains-now/history/`.
 
 - Air: EPA Ireland via the European Environment Agency download service (CC BY 4.0) and UK-AIR (OGL v3.0); rated on the European Air Quality Index. Hourly, `pipelines/air_now.py`.
+
+- Rivers: OPW waterlevel.ie and Hydro-Data (CC BY 4.0; gauges 00001 to 41000 only, bulk downloads no more often than every 15 minutes, and OPW asks automated users to email waterlevel@opw.ie with the use and site URL). Met Éireann rainfall (CC BY 4.0), forecasts, and warnings (open data licence: shown unaltered and kept up to date). Baselines in `data/rivers-now/baseline.json`, rebuilt yearly with `python3 pipelines/rivers/baseline.py data/rivers-now`.
 
 Check each source's terms before adding it, and credit it on the page.

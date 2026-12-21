@@ -60,6 +60,13 @@ cards={
    '<path d="M60 40 C 140 90, 200 120, 230 130" fill="none" stroke="#d9d6cc" stroke-width="10" stroke-linecap="round"/>'
    +"".join(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{c}" stroke="#f7f6f2" stroke-width="5"/>' for cx,cy,r,c in [(30,300,14,"#2f6fc0"),(108,250,14,"#2f6fc0"),(170,172,14,"#2f6fc0"),(230,130,18,"#c48a17"),(330,86,22,"#a52a4a"),(400,30,14,"#2f6fc0"),(60,40,14,"#2f6fc0"),(150,95,14,"#2f6fc0")])+'</svg>',
    '<span class="pill ie">On time</span>&nbsp;&nbsp;<span class="pill" style="background:#f6ecd6;color:#8a5f0e">Late</span>&nbsp;&nbsp;<span class="pill" style="background:#f5e1e6;color:#a52a4a">Very late</span>'),
+ "rivers-now":( '<h1>Rivers now</h1><div class="sub" style="max-width:600px">Every OPW river gauge, compared with its own history. Rain, forecasts, warnings and flood days since 1990.</div>'
+   '<svg width="380" height="360" style="position:absolute;right:90px;top:120px">'
+   +"".join(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{c}" stroke="#f7f6f2" stroke-width="3"/>' for cx,cy,r,c in [
+     (250,40,6,"#79b0d3"),(300,90,7,"#2f86c8"),(330,140,5,"#9aa6a9"),(345,175,9,"#1b5a9c"),(318,190,6,"#79b0d3"),(215,95,5,"#9aa6a9"),(160,150,8,"#2f86c8"),
+     (90,175,5,"#9aa6a9"),(140,215,6,"#79b0d3"),(285,230,10,"#0d2d63"),(300,250,7,"#2f86c8"),(318,262,5,"#9aa6a9"),(230,270,6,"#79b0d3"),
+     (150,300,9,"#1b5a9c"),(80,320,5,"#a06b25"),(190,330,6,"#79b0d3"),(260,320,11,"#c98a00"),(110,250,5,"#9aa6a9"),(200,200,7,"#2f86c8")])+'</svg>',
+   '<span class="pill ie">Ireland</span>'),
  "air-now":( '<h1>Air now</h1><div class="sub" style="max-width:600px">Every air quality station on the island, north and south, on one map and one scale.</div>'
    '<svg width="380" height="360" style="position:absolute;right:90px;top:120px">'
    +"".join(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{c}" stroke="#f7f6f2" stroke-width="4"/>' for cx,cy,r,c in [
