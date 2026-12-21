@@ -61,12 +61,11 @@ jobs:
         continue-on-error: true
         env:
           BASE: ${{ steps.pages.outputs.base_url }}
-          OLD: https://ralphg85ni.github.io/ireland-rivers-now
           FIRST_RUN: ${{ inputs.first_run }}
         run: |
           R=_site/tiles/rivers-now
           ok() { python3 -c "import json,sys; d=json.load(open('$1')); sys.exit(0 if len(d['h'])>100 else 1)" 2>/dev/null; }
-          for src in "$BASE/tiles/rivers-now" "$OLD"; do
+          for src in "$BASE/tiles/rivers-now"; do
             if curl -fsS --retry 3 "$src/history.json?$(date +%s)" -o $R/history.json && ok $R/history.json; then
               echo "History restored from $src"; FOUND="$src"; break
             fi
