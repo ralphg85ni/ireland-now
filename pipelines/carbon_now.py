@@ -101,16 +101,17 @@ def forecast(now: datetime) -> tuple[list[dict], dict]:
             if t <= now:
                 continue
             name = r.get("FieldName", "").upper()
-            if "WIND" in name and "FORECAST" in name:
-                wind[t] = float(r["Value"])
-            elif "DEMAND" in name and "FORECAST" in name:
-                demand[t] = float(r["Value"])
-    hours = defaultdict(list)
-    for t in sorted(set(wind) & set(demand)):
-        if demand[t] > 0:
-            hours[t.replace(minute=0)].append(wind[t] / demand[t] * 100)
-    points = [{"hour_local": h.strftime("%Y-%m-%dT%H:%M"), "wind_share_pct": round(sum(v) / len(v), 1)}
-              for h, v in sorted(hours.items()) if h <= now + timedelta(hours=36)]
+            is_fc = "FORECAST" in name or "FCAST" in name   # e.g. WIND_FCAST, DEMAND_FORECAST_VALUE
+            if "WIND" in name and is_fc:
+                wind.setdefault(t.replace(minute=0), []).append(float(r["Value"]))
+            elif "DEMAND" in name and is_fc:
+                demand.setdefault(t.replace(minute=0), []).append(float(r["Value"]))
+    # The two forecasts come at different steps, so compare hourly averages.
+    avg = lambda v: sum(v) / len(v)
+    points = [{"hour_local": h.strftime("%Y-%m-%dT%H:%M"),
+               "wind_share_pct": round(min(avg(wind[h]) / avg(demand[h]) * 100, 150), 1)}
+              for h in sorted(set(wind) & set(demand))
+              if avg(demand[h]) > 0 and h <= now + timedelta(hours=36)]
     return points, {"ok": bool(points), "fields_seen": dict(seen)}
 
 
