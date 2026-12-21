@@ -1,0 +1,15 @@
+{
+ "feed": "OpenDataNI: Translink NI Railways real-time passenger information",
+ "url": "https://apis.opendatani.gov.uk/translink/3042A7.xml",
+ "checked_date": "2026-12-21",
+ "available": false,
+ "last_status": 503,
+ "first_failed": "2026-12-21",
+ "history": [
+  {
+   "date": "2026-12-21",
+   "ok": false,
+   "status": 503
+  }
+ ]
+}

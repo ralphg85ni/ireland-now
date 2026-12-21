@@ -1,0 +1,81 @@
+{
+ "generated_local": "2026-12-21T00:09+00:00",
+ "service_day": "2026-12-20",
+ "definitions": {
+  "late": "5 or more minutes behind schedule",
+  "very_late": "10 or more minutes behind schedule",
+  "daily": "Share of trains seen that day that were late at any check (checks every 30 minutes)."
+ },
+ "today_checks": [
+  {
+   "time": "00:09",
+   "running": 6,
+   "late_pct": 16.7
+  }
+ ],
+ "worst_today": [
+  {
+   "code": "D927",
+   "type": "S",
+   "departs": "23:27",
+   "origin": "Dublin Connolly",
+   "destination": "Maynooth",
+   "worst_late_mins": 5
+  },
+  {
+   "code": "E722",
+   "type": "D",
+   "departs": "23:55",
+   "origin": "Howth",
+   "destination": "Dublin Connolly",
+   "worst_late_mins": 4
+  },
+  {
+   "code": "E242",
+   "type": "D",
+   "departs": "23:15",
+   "origin": "Howth",
+   "destination": "Bray",
+   "worst_late_mins": 1
+  },
+  {
+   "code": "E923",
+   "type": "D",
+   "departs": "22:54",
+   "origin": "Greystones",
+   "destination": "Howth",
+   "worst_late_mins": 0
+  },
+  {
+   "code": "D828",
+   "type": "S",
+   "departs": "23:40",
+   "origin": "Grand Canal Dock",
+   "destination": "Dundalk",
+   "worst_late_mins": -1
+  }
+ ],
+ "daily": [
+  {
+   "date": "2026-12-20",
+   "ALL": {
+    "trains": 6,
+    "late": 1,
+    "very_late": 0,
+    "late_pct": 16.7
+   },
+   "S": {
+    "trains": 2,
+    "late": 1,
+    "very_late": 0,
+    "late_pct": 50.0
+   },
+   "D": {
+    "trains": 4,
+    "late": 0,
+    "very_late": 0,
+    "late_pct": 0.0
+   }
+  }
+ ]
+}
