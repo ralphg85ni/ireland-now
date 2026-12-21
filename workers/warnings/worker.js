@@ -104,7 +104,7 @@ async function source(ctx, name, load, now) {
     return { warnings, status: { ok: true, fetched_utc: now.toISOString() } };
   } catch (e) {
     const last = await cached(`good-${name}`);
-    const age = last ? (now - new Date(last.at)) / 1000 : Infinity;
+    const age = last ? (now.getTime() - Date.parse(last.at)) / 1000 : Infinity;
     if (last && age <= LAST_GOOD_MAX_SECONDS) {
       return { warnings: last.warnings, status: { ok: true, stale: true, fetched_utc: last.at, error: String(e).slice(0, 120) } };
     }
