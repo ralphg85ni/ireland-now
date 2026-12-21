@@ -12,6 +12,8 @@ URLS = {
     "ni-3042A7.xml": "https://apis.opendatani.gov.uk/translink/3042A7.xml",
     "ni-index.html": "https://apis.opendatani.gov.uk/translink/",
     "ni-stations.json": "https://apis.opendatani.gov.uk/translink/stations.json",
+    "tiger-nir.html": "https://tiger.worldline.global/toc/NIR",
+    "tiger-root.html": "https://tiger.worldline.global/",
 }
 
 OUT.mkdir(parents=True, exist_ok=True)
