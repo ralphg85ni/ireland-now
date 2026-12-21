@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import json
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -26,6 +27,7 @@ REGIONS = {"ireland": "ROI", "northern_ireland": "NI"}
 AREAS = {"wind": "windactual", "generation": "generationactual"}
 LOCAL_TZ = ZoneInfo("Europe/Dublin")
 OUT = Path(__file__).resolve().parent.parent / "data" / "wasted-wind" / "live.json"
+STATUS = OUT.with_name("live-status.json")
 
 
 def fetch(area: str, region: str, day: datetime) -> list[dict]:
@@ -37,8 +39,15 @@ def fetch(area: str, region: str, day: datetime) -> list[dict]:
     }
     url = f"{ENDPOINT}?{urllib.parse.urlencode(params)}"
     req = urllib.request.Request(url, headers={"User-Agent": "ireland-now (open data hobby project)"})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        payload = json.load(resp)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            body = resp.read()
+    except urllib.error.HTTPError as exc:
+        raise RuntimeError(f"HTTP {exc.code} for {area}/{region}: {exc.read()[:200]!r}") from None
+    try:
+        payload = json.loads(body)
+    except ValueError:
+        raise RuntimeError(f"Not JSON for {area}/{region}: {body[:200]!r}") from None
     return payload.get("Rows", [])
 
 
@@ -84,14 +93,26 @@ def main() -> int:
             wind = to_series(fetch(AREAS["wind"], region, today))
             gen = to_series(fetch(AREAS["generation"], region, today))
             result["regions"][key] = summarise(wind, gen)
-    except Exception as exc:  # keep last good file
+    except Exception as exc:  # keep last good file, record why
         print(f"Fetch failed, keeping previous data: {exc}", file=sys.stderr)
+        write_status(False, str(exc))
         return 1
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
     print(f"Wrote {OUT}")
+    write_status(True, None)
     return 0
+
+
+def write_status(ok: bool, error: str | None) -> None:
+    """Small health file so failures are visible without access to the Action logs."""
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    STATUS.write_text(json.dumps({
+        "checked_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "ok": ok,
+        "error": error,
+    }, indent=2) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
