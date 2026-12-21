@@ -1,5 +1,5 @@
 {
- "generated_local": "2026-12-21T05:31+00:00",
+ "generated_local": "2026-12-21T06:28+00:00",
  "service_day": "2026-12-21",
  "definitions": {
   "late": "5 or more minutes behind schedule",
@@ -16,6 +16,11 @@
    "time": "05:31",
    "running": 17,
    "late_pct": 23.5
+  },
+  {
+   "time": "06:28",
+   "running": 42,
+   "late_pct": 16.7
   }
  ],
  "worst_today": [
@@ -52,12 +57,12 @@
    "worst_late_mins": 291
   },
   {
-   "code": "A229",
-   "type": "M",
-   "departs": "19:25",
-   "origin": "Cork",
-   "destination": "Dublin Heuston",
-   "worst_late_mins": 1
+   "code": "E800",
+   "type": "D",
+   "departs": "05:35",
+   "origin": "Bray",
+   "destination": "Malahide",
+   "worst_late_mins": 8
   }
  ],
  "daily": [
@@ -85,10 +90,10 @@
   {
    "date": "2026-12-21",
    "ALL": {
-    "trains": 17,
-    "late": 4,
+    "trains": 43,
+    "late": 8,
     "very_late": 4,
-    "late_pct": 23.5
+    "late_pct": 18.6
    },
    "X": {
     "trains": 1,
@@ -97,16 +102,22 @@
     "late_pct": 0.0
    },
    "M": {
-    "trains": 13,
+    "trains": 20,
     "late": 4,
     "very_late": 4,
-    "late_pct": 30.8
+    "late_pct": 20.0
    },
    "S": {
-    "trains": 3,
-    "late": 0,
+    "trains": 16,
+    "late": 1,
     "very_late": 0,
-    "late_pct": 0.0
+    "late_pct": 6.2
+   },
+   "D": {
+    "trains": 6,
+    "late": 3,
+    "very_late": 0,
+    "late_pct": 50.0
    }
   }
  ]

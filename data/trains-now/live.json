@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-21T05:31:56+00:00",
- "time_local": "2026-12-21T05:31+00:00",
+ "generated_utc": "2026-12-21T06:28:44+00:00",
+ "time_local": "2026-12-21T06:28+00:00",
  "source": {
   "name": "Irish Rail real-time API",
   "url": "http://api.irishrail.ie/realtime/"
@@ -10,29 +10,37 @@
   "very_late_mins": 10
  },
  "overall": {
-  "running": 17,
-  "on_time": 13,
-  "late": 4,
-  "very_late": 4,
-  "avg_late_mins": 94.4,
+  "running": 42,
+  "on_time": 35,
+  "late": 7,
+  "very_late": 3,
+  "avg_late_mins": 30.6,
   "max_late_mins": 497
  },
  "by_type": {
+  "DART": {
+   "running": 6,
+   "on_time": 3,
+   "late": 3,
+   "very_late": 0,
+   "avg_late_mins": 4.2,
+   "max_late_mins": 8
+  },
   "InterCity": {
-   "running": 13,
-   "on_time": 9,
-   "late": 4,
-   "very_late": 4,
-   "avg_late_mins": 123.4,
+   "running": 20,
+   "on_time": 17,
+   "late": 3,
+   "very_late": 3,
+   "avg_late_mins": 62.1,
    "max_late_mins": 497
   },
   "Commuter": {
-   "running": 3,
-   "on_time": 3,
-   "late": 0,
+   "running": 15,
+   "on_time": 14,
+   "late": 1,
    "very_late": 0,
-   "avg_late_mins": 0.3,
-   "max_late_mins": 1
+   "avg_late_mins": 1.1,
+   "max_late_mins": 6
   },
   "Enterprise": {
    "running": 1,
@@ -40,7 +48,7 @@
    "late": 0,
    "very_late": 0,
    "avg_late_mins": 0.0,
-   "max_late_mins": -30
+   "max_late_mins": -2
   }
  },
  "trains": [
@@ -71,19 +79,6 @@
    "direction": "To Dublin Heuston"
   },
   {
-   "code": "A503",
-   "type": "M",
-   "status": "R",
-   "origin": "Waterford",
-   "destination": "Dublin Heuston",
-   "departs": "05:55",
-   "late_mins": 366,
-   "where": "Departed Adamstown next stop Dublin Heuston",
-   "lat": 53.3353,
-   "lon": -6.45233,
-   "direction": "To Dublin Heuston"
-  },
-  {
    "code": "A303",
    "type": "M",
    "status": "R",
@@ -97,17 +92,199 @@
    "direction": "To Dublin Heuston"
   },
   {
-   "code": "D900",
+   "code": "E800",
+   "type": "D",
+   "status": "R",
+   "origin": "Bray",
+   "destination": "Malahide",
+   "departs": "05:35",
+   "late_mins": 8,
+   "where": "Departed Tara Street next stop Dublin Connolly",
+   "lat": 53.347,
+   "lon": -6.25425,
+   "direction": "Northbound"
+  },
+  {
+   "code": "E901",
+   "type": "D",
+   "status": "R",
+   "origin": "Greystones",
+   "destination": "Howth",
+   "departs": "05:42",
+   "late_mins": 6,
+   "where": "Arrived Booterstown next stop Sydney Parade",
+   "lat": 53.3099,
+   "lon": -6.19498,
+   "direction": "Northbound"
+  },
+  {
+   "code": "E201",
+   "type": "D",
+   "status": "R",
+   "origin": "Howth",
+   "destination": "Bray",
+   "departs": "06:00",
+   "late_mins": 6,
+   "where": "Departed Clontarf Road next stop Dublin Connolly",
+   "lat": 53.3629,
+   "lon": -6.22753,
+   "direction": "Southbound"
+  },
+  {
+   "code": "P200",
    "type": "S",
    "status": "R",
+   "origin": "Portlaoise",
+   "destination": "Dublin Heuston",
+   "departs": "05:30",
+   "late_mins": 6,
+   "where": "Arrived Adamstown next stop Kishoge",
+   "lat": 53.3353,
+   "lon": -6.45233,
+   "direction": "To Dublin Heuston"
+  },
+  {
+   "code": "E200",
+   "type": "D",
+   "status": "R",
    "origin": "Dublin Connolly",
-   "destination": "Maynooth",
-   "departs": "05:25",
-   "late_mins": 1,
-   "where": "Departed Drumcondra next stop Broombridge",
-   "lat": 53.3632,
-   "lon": -6.25908,
+   "destination": "Bray",
+   "departs": "06:06",
+   "late_mins": 3,
+   "where": "Arrived Blackrock next stop Seapoint",
+   "lat": 53.3027,
+   "lon": -6.17833,
+   "direction": "Southbound"
+  },
+  {
+   "code": "A901",
+   "type": "M",
+   "status": "R",
+   "origin": "Sligo",
+   "destination": "Dublin Connolly",
+   "departs": "05:40",
+   "late_mins": 3,
+   "where": "Arrived Carrick on Shannon next stop Dromod",
+   "lat": 53.9383,
+   "lon": -8.10657,
+   "direction": "Southbound"
+  },
+  {
+   "code": "E802",
+   "type": "D",
+   "status": "R",
+   "origin": "Bray",
+   "destination": "Malahide",
+   "departs": "06:13",
+   "late_mins": 2,
+   "where": "Departed Dalkey next stop Glenageary",
+   "lat": 53.2756,
+   "lon": -6.10333,
    "direction": "Northbound"
+  },
+  {
+   "code": "P741",
+   "type": "S",
+   "status": "R",
+   "origin": "Maynooth",
+   "destination": "Dublin Connolly",
+   "departs": "06:15",
+   "late_mins": 2,
+   "where": "Departed Leixlip (Confey) next stop Clonsilla",
+   "lat": 53.3743,
+   "lon": -6.48624,
+   "direction": "Southbound"
+  },
+  {
+   "code": "P740",
+   "type": "S",
+   "status": "R",
+   "origin": "Maynooth",
+   "destination": "Dublin Connolly",
+   "departs": "05:55",
+   "late_mins": 2,
+   "where": "Departed Pelletstown next stop Broombridge",
+   "lat": 53.3752,
+   "lon": -6.31388,
+   "direction": "Southbound"
+  },
+  {
+   "code": "P300",
+   "type": "S",
+   "status": "R",
+   "origin": "M3 Parkway",
+   "destination": "Clonsilla",
+   "departs": "06:17",
+   "late_mins": 2,
+   "where": "Departed Hansfield next stop Clonsilla",
+   "lat": 53.3853,
+   "lon": -6.44205,
+   "direction": "Southbound"
+  },
+  {
+   "code": "P400",
+   "type": "S",
+   "status": "R",
+   "origin": "Newbridge",
+   "destination": "Grand Canal Dock",
+   "departs": "06:10",
+   "late_mins": 1,
+   "where": "Arrived Hazelhatch next stop Adamstown",
+   "lat": 53.3223,
+   "lon": -6.52356,
+   "direction": "Northbound"
+  },
+  {
+   "code": "P600",
+   "type": "S",
+   "status": "R",
+   "origin": "Dundalk",
+   "destination": "Grand Canal Dock",
+   "departs": "05:28",
+   "late_mins": 1,
+   "where": "Arrived Donabate next stop Malahide",
+   "lat": 53.4855,
+   "lon": -6.15134,
+   "direction": "To Grand Canal Dock"
+  },
+  {
+   "code": "P651",
+   "type": "S",
+   "status": "R",
+   "origin": "Longford",
+   "destination": "Grand Canal Dock",
+   "departs": "05:38",
+   "late_mins": 1,
+   "where": "Departed Killucan next stop Enfield",
+   "lat": 53.4933,
+   "lon": -7.15576,
+   "direction": "To Grand Canal Dock"
+  },
+  {
+   "code": "P652",
+   "type": "S",
+   "status": "R",
+   "origin": "Longford",
+   "destination": "Dublin Pearse",
+   "departs": "06:12",
+   "late_mins": 1,
+   "where": "Departed Edgeworthstown next stop Mullingar",
+   "lat": 53.6888,
+   "lon": -7.60299,
+   "direction": "Southbound"
+  },
+  {
+   "code": "A503",
+   "type": "M",
+   "status": "R",
+   "origin": "Waterford",
+   "destination": "Dublin Heuston",
+   "departs": "05:55",
+   "late_mins": 1,
+   "where": "Departed Lavistown South next stop Kilkenny",
+   "lat": 0.0,
+   "lon": 0.0,
+   "direction": "To Dublin Heuston"
   },
   {
    "code": "A229",
@@ -123,12 +300,38 @@
    "direction": "To Dublin Heuston"
   },
   {
-   "code": "P200",
+   "code": "A703",
+   "type": "M",
+   "status": "R",
+   "origin": "Galway",
+   "destination": "Dublin Heuston",
+   "departs": "05:25",
+   "late_mins": 1,
+   "where": "Departed Athlone next stop Clara",
+   "lat": 53.4273,
+   "lon": -7.93683,
+   "direction": "To Dublin Heuston"
+  },
+  {
+   "code": "E102",
+   "type": "D",
+   "status": "R",
+   "origin": "Malahide",
+   "destination": "Greystones",
+   "departs": "06:17",
+   "late_mins": 0,
+   "where": "Arrived Kilbarrack next stop Raheny",
+   "lat": 53.387,
+   "lon": -6.16163,
+   "direction": "Southbound"
+  },
+  {
+   "code": "P202",
    "type": "S",
    "status": "R",
    "origin": "Portlaoise",
    "destination": "Dublin Heuston",
-   "departs": "05:30",
+   "departs": "06:20",
    "late_mins": 0,
    "where": "Departed Portlaoise next stop Portarlington",
    "lat": 53.0371,
@@ -136,17 +339,95 @@
    "direction": "To Dublin Heuston"
   },
   {
-   "code": "P600",
+   "code": "D200",
    "type": "S",
    "status": "R",
-   "origin": "Dundalk",
-   "destination": "Grand Canal Dock",
-   "departs": "05:28",
+   "origin": "Dublin Heuston",
+   "destination": "Portlaoise",
+   "departs": "06:20",
    "late_mins": 0,
-   "where": "Departed Dundalk next stop Drogheda",
-   "lat": 54.0007,
-   "lon": -6.41291,
-   "direction": "To Grand Canal Dock"
+   "where": "Departed Kishoge next stop Hazelhatch",
+   "lat": 53.3345,
+   "lon": -6.43038,
+   "direction": "To Portlaoise"
+  },
+  {
+   "code": "D901",
+   "type": "S",
+   "status": "R",
+   "origin": "Dublin Connolly",
+   "destination": "Maynooth",
+   "departs": "06:17",
+   "late_mins": 0,
+   "where": "Arrived Broombridge next stop Pelletstown",
+   "lat": 53.3725,
+   "lon": -6.29869,
+   "direction": "Northbound"
+  },
+  {
+   "code": "P700",
+   "type": "S",
+   "status": "R",
+   "origin": "Drogheda",
+   "destination": "Dublin Connolly",
+   "departs": "06:10",
+   "late_mins": 0,
+   "where": "Arrived Skerries next stop Rush and Lusk",
+   "lat": 53.5741,
+   "lon": -6.11933,
+   "direction": "Southbound"
+  },
+  {
+   "code": "P601",
+   "type": "S",
+   "status": "R",
+   "origin": "Drogheda",
+   "destination": "Dublin Pearse",
+   "departs": "06:25",
+   "late_mins": 0,
+   "where": "Departed Drogheda next stop Laytown",
+   "lat": 53.712,
+   "lon": -6.33538,
+   "direction": "Southbound"
+  },
+  {
+   "code": "A401",
+   "type": "M",
+   "status": "R",
+   "origin": "Limerick",
+   "destination": "Dublin Heuston",
+   "departs": "05:25",
+   "late_mins": 0,
+   "where": "Arrived Templemore next stop Ballybrophy",
+   "lat": 52.7878,
+   "lon": -7.82293,
+   "direction": "To Dublin Heuston"
+  },
+  {
+   "code": "A700",
+   "type": "M",
+   "status": "R",
+   "origin": "Dublin Heuston",
+   "destination": "Galway",
+   "departs": "05:40",
+   "late_mins": 0,
+   "where": "Departed Portarlington next stop Tullamore",
+   "lat": 53.146,
+   "lon": -7.18055,
+   "direction": "To Galway"
+  },
+  {
+   "code": "A701",
+   "type": "M",
+   "status": "R",
+   "origin": "Athlone",
+   "destination": "Dublin Heuston",
+   "departs": "05:15",
+   "late_mins": 0,
+   "where": "Departed Sallins next stop Hazelhatch",
+   "lat": 53.2469,
+   "lon": -6.66386,
+   "direction": "To Dublin Heuston"
   },
   {
    "code": "A217",
@@ -162,17 +443,17 @@
    "direction": "To Dublin Heuston"
   },
   {
-   "code": "A701",
+   "code": "A200",
    "type": "M",
    "status": "R",
-   "origin": "Athlone",
-   "destination": "Dublin Heuston",
-   "departs": "05:15",
-   "late_mins": 0,
-   "where": "Departed Clara next stop Tullamore",
-   "lat": 53.3395,
-   "lon": -7.61596,
-   "direction": "To Dublin Heuston"
+   "origin": "Dublin Heuston",
+   "destination": "Cork",
+   "departs": "06:00",
+   "late_mins": -1,
+   "where": "Arrived Monasterevin next stop Portlaoise",
+   "lat": 53.1454,
+   "lon": -7.06361,
+   "direction": "To Cork"
   },
   {
    "code": "A227",
@@ -186,6 +467,19 @@
    "lat": 53.3334,
    "lon": -6.40628,
    "direction": "To Dublin Heuston"
+  },
+  {
+   "code": "A100",
+   "type": "X",
+   "status": "R",
+   "origin": "Dublin Connolly",
+   "destination": "Belfast",
+   "departs": "05:50",
+   "late_mins": -2,
+   "where": "Arrived Drogheda next stop Dundalk",
+   "lat": 53.712,
+   "lon": -6.33538,
+   "direction": "Northbound"
   },
   {
    "code": "A215",
@@ -211,6 +505,19 @@
    "where": "Departed Clondalkin next stop Dublin Heuston",
    "lat": 53.3334,
    "lon": -6.40628,
+   "direction": "To Dublin Heuston"
+  },
+  {
+   "code": "A201",
+   "type": "M",
+   "status": "R",
+   "origin": "Cork",
+   "destination": "Dublin Heuston",
+   "departs": "05:40",
+   "late_mins": -6,
+   "where": "Arrived LJ895 next stop Limerick Junction",
+   "lat": 0.0,
+   "lon": 0.0,
    "direction": "To Dublin Heuston"
   },
   {
@@ -240,6 +547,19 @@
    "direction": "To Dublin Heuston"
   },
   {
+   "code": "D201",
+   "type": "S",
+   "status": "R",
+   "origin": "Dublin Heuston",
+   "destination": "Newbridge",
+   "departs": "06:32",
+   "late_mins": -9,
+   "where": "Arrived Inchicore Advance Starter next stop Park West and Cherry Orchard",
+   "lat": 0.0,
+   "lon": 0.0,
+   "direction": "To Newbridge"
+  },
+  {
    "code": "A219",
    "type": "M",
    "status": "R",
@@ -253,14 +573,27 @@
    "direction": "To Dublin Heuston"
   },
   {
-   "code": "A100",
-   "type": "X",
+   "code": "D902",
+   "type": "S",
    "status": "R",
    "origin": "Dublin Connolly",
-   "destination": "Belfast",
-   "departs": "05:50",
-   "late_mins": -30,
-   "where": "Departed Dublin Connolly next stop Drogheda",
+   "destination": "Maynooth",
+   "departs": "06:32",
+   "late_mins": -43,
+   "where": "Departed Dublin Connolly next stop Drumcondra",
+   "lat": 53.3531,
+   "lon": -6.24591,
+   "direction": "Northbound"
+  },
+  {
+   "code": "A900",
+   "type": "M",
+   "status": "R",
+   "origin": "Dublin Connolly",
+   "destination": "Sligo",
+   "departs": "06:55",
+   "late_mins": -44,
+   "where": "Departed Dublin Connolly next stop Drumcondra",
    "lat": 53.3531,
    "lon": -6.24591,
    "direction": "Northbound"
