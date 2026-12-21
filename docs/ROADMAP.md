@@ -1,33 +1,111 @@
 # Roadmap
 
-## Now
-- Wasted wind: monthly dispatch-down north vs south since 2018, constraints vs curtailment (live wind share now sits on Carbon now).
-- Data gaps: running list of open vs missing datasets across the border.
-- Rivers now: every OPW gauge against its own history, rain, forecasts, warnings, RSS alerts and flood days since 1990 (moved in from its own repo).
-- Fewer children: primary intake against births, NI by council since 2009/10 and Ireland by county since 2020/21 (nationally since 2009/10), with an outlook from births.
-- Warnings now: Met Éireann and Met Office warnings live on one 32-county map, via a Cloudflare Worker.
-- This week on the island: an automatic Monday summary of electricity, trains, air and rivers.
-- Carbon now: CO2 intensity of electricity in Ireland, NI and all-island every 15 minutes, with the usually greenest hours.
-- Air now: every station north and south on one map, rated on the European Air Quality Index, hourly.
-- Trains now: live delays map and a 30-day punctuality record for Irish Rail; NI feed checked daily.
+Ireland Now is not meant to be a catalogue of open datasets. Its job is to answer questions people
+on this island actually have, north and south together, and to say something no single publisher
+can. This roadmap is organised around that.
 
-## Next
-- Warnings history: backfill Met Éireann's archive since 2012 into warning days by county, type and level.
-- Shared events record (warnings, high rivers, poor air, record wind) keyed by county; then a Storm file story per named storm.
-- This week on the island: add wind and air history once they hold a few weeks; an RSS feed and ready-to-post text if wanted.
-- Fewer children: each autumn, add the new Department of Education per-school file link in `pipelines/fewer_children_ie.py` (gov.ie blocks automated discovery).
-- Wasted wind: solar dispatch-down view (already in the data), and a 'what that energy could have powered' explainer.
-- Trains now: add Northern Ireland when its open feed returns; a monthly punctuality write-up once a full month is recorded.
-- Lightweight, cookie-free analytics so each tile can report its usage.
+## What makes it different
 
-## Later
-- Warnings now: warning days per county since 2012 from Met Éireann's archive (CC BY 4.0); NI has no open archive.
-- Carbon now: a proper greenest-time forecast once a few weeks of history exist (wind forecast plus past intensity).
-- Air now: add DAERA's council monitoring sites if an open live feed appears; a winter solid-fuel smoke story from the hourly history.
-- Rivers now: add Northern Ireland if DfI Rivers opens a live feed.
-- A short write-up per tile: what it shows, who it's for, what I learned.
+1. **One island, one scale.** Each public body publishes its own side of the border in its own
+   format. Ireland Now does the harmonising (common indexes, county and council lookups, per-person
+   rates) so north and south can be compared fairly. That work is the product.
+2. **Memory.** Most live feeds forget. Ireland Now keeps a record nobody else keeps openly:
+   punctuality checks, 15-minute carbon, every weather warning (the only open record for NI), air
+   readings by the hour. The longer it runs, the more valuable it gets.
+3. **Connections.** The insight is usually between datasets: wind turned away vs the price of
+   electricity, warnings vs how high rivers rose, births vs school places. New data is only added
+   when it connects to something already here.
+4. **Answers, not tables.** Every page opens with a sentence that answers its question, then shows
+   the evidence. Plain charts, both sides in the same colours everywhere (Ireland blue, NI orange).
+5. **Honest gaps.** When data is open on one side and not the other, it's shown, not hidden.
+
+## How a new idea gets in
+
+Every candidate is scored 1 to 3 on five tests; it needs at least 11 of 15 and must pass the first two.
+
+| Test | Question |
+|---|---|
+| Question | Does it answer something people ask repeatedly, or decide something with? |
+| Island | Is there a north-south comparison, or a gap worth showing? |
+| Connection | Does it link to at least two things already on the site? |
+| Memory | Does keeping its history create something new over time? |
+| Feasible | Open licence, stable source, runs at no cost? |
+
+## Now: make the site more than the sum of its pages (next 4 to 6 weeks)
+
+- **Shared foundations.**
+  - A county and council lookup for the whole island (26 counties, NI's 6 counties and 11
+    councils), so every dataset can be placed and compared.
+  - A shared events record: warnings, rivers high or above, poor air, record wind, bad days on the
+    railway; one row per event with where, when, how severe and the source.
+  - Cookie-free page analytics on every page (GoatCounter, already on Rivers now), to learn what
+    people use.
+- **Your area now.** A page for every county and council pulling everything together: warnings in
+  force, nearest rivers, nearest air station, electricity right now, school intake trend, and its
+  recent events. This is the clearest expression of the product: one place, everything that
+  matters, both sides of the border alike. It also gives each page a natural way in from search.
+- **Warnings history.** Met Éireann's archive since April 2012 (CC BY 4.0) loaded into warning
+  days by county, type and level: which counties get the most, whether red warnings are becoming
+  more frequent, whether the season is shifting. NI's record builds from Ireland Now's own log.
+- **Storm file.** For each named storm: warnings by county and level, how high rivers rose, wind
+  generated and turned away, rail delays, side by side north and south. Built from the events
+  record; first edition after the next named storm.
+- **Open the harmonised data back up.** A data page with tidy, documented CSV downloads of every
+  page's history, under the same licences. The harmonised island-wide data is a product in itself.
+
+## Next: three themes with real depth (the following quarter)
+
+### Energy: one grid, two stories
+The island shares one electricity market, which makes it the natural place for all-island analysis.
+- **Price.** Wholesale electricity price for the single market, set against wind, carbon and
+  dispatch-down: when wind is turned away, what was the price, and what did it cost? (Source:
+  SEMO and SEMOpx published market data; licence terms to confirm.)
+- **Interconnectors.** Flows on Moyle, EWIC and Greenlink (and Celtic when it opens): when the
+  island imports and exports, and what that does to carbon. (EirGrid Smart Grid Dashboard.)
+- **Better greenest-time forecast** for Carbon now from wind forecasts plus the history kept so far.
+- **Wasted wind, deeper:** solar dispatch-down (already in the data) and what the turned-away energy could have powered.
+
+### Housing: the same question, two systems
+- House prices (Ireland's CSO Residential Property Price Index monthly; NI House Price Index
+  quarterly), rents (Ireland's RTB index; NI's private rental index), and new homes completed.
+- Indexed to a common base so the two can be compared honestly, by county and council, with
+  earnings for affordability.
+- Connects to Fewer children (fewer young families, or fewer homes for them?) and Your area now.
+
+### Public services: waiting and travel
+- **Hospital waiting lists** north and south (NI Department of Health quarterly statistics;
+  Ireland's NTPF monthly lists): waits by specialty, set side by side carefully and neutrally.
+- **Buses.** Translink timetables (OpenDataNI) and the NTA's real-time feed (free registration) to
+  bring buses, and with them Northern Ireland, into transport; NI Railways when its feed returns.
+- **Schools, next stage.** Post-primary intake following the primary dip; births each month as an
+  early signal.
+
+## Later: ideas that pass the tests but wait their turn
+
+- **Coasts and sea.** Wave buoys and tide gauges (Marine Institute, open) for storms; bathing water
+  quality each summer (EPA and DAERA).
+- **Climate, this month vs normal.** Temperature and rainfall against the long-term average at
+  stations north and south (Met Éireann; Met Office station data).
+- **Getting around on electricity.** Public charge points north and south, and whether coverage
+  is keeping up with electric car registrations.
+- **Fuel prices.** NI forecourt prices if the UK's open fuel price data covers them; Ireland has no
+  equivalent, which is itself a data gap. (To check.)
+- **Across the border.** Cross-border trade and travel (CSO and NISRA), from the Census on commuting.
+- **Alerts.** Per-county RSS, and later email, for warnings and rivers.
+- **Air now:** a winter solid-fuel smoke story from the hourly history; DAERA council sites if they
+  open. **Rivers now:** NI if DfI Rivers opens a live feed. **Trains now:** NI when the feed returns.
+
+## Keeping it healthy
+
+- Each autumn: add the Department of Education's new per-school file link in
+  `pipelines/fewer_children_ie.py` (gov.ie blocks automated discovery).
+- Each spring: rebuild the river baselines; check every source's licence still holds.
+- Retire or merge any page that isn't used after six months of analytics.
+- A short write-up per page: what it shows, who it's for, what was learned.
 
 ## Measures of success
-- Visits and returning visitors per tile.
-- Mentions or reuse (links, journalists, public bodies).
+
+- Returning visitors and time on Your area now pages (is it useful, not just visited?).
+- Reuse: links, journalists, councils or public bodies citing it; downloads of the data.
 - Data gaps closed after being highlighted.
+- Depth of memory: days of history held that nobody else publishes.
