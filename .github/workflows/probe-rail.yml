@@ -1,0 +1,35 @@
+name: Probe rail feeds (temporary)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "pipelines/probe_rail.py"
+      - ".github/workflows/probe-rail.yml"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commits
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python pipelines/probe_rail.py
+      - name: Commit samples
+        run: |
+          git config user.name "ireland-now-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/raw/probe
+          git diff --cached --quiet && exit 0
+          git commit -m "data: rail feed samples (temporary)"
+          git pull --rebase origin main
+          git push
