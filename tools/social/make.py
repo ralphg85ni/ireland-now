@@ -1,0 +1,73 @@
+"""Rebuild the 1200x630 social preview images in assets/social/.
+Run: pip install playwright && playwright install chromium && python tools/social/make.py
+Fonts: Fraunces and Inter (SIL Open Font Licence), from Fontsource."""
+import json
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+OG=Path(__file__).parent
+REPO=Path(__file__).resolve().parents[2]
+OUT=REPO/"assets/social"; OUT.mkdir(parents=True,exist_ok=True)
+
+BASE="""<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:F;src:url(fraunces-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:I;src:url(inter-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:I;src:url(inter-latin-500-normal.woff2);font-weight:500}
+*{box-sizing:border-box;margin:0}
+body{width:1200px;height:630px;background:#f7f6f2;color:#1c1f1d;font-family:I;position:relative;overflow:hidden}
+.pad{position:absolute;inset:0;padding:64px 72px;display:flex;flex-direction:column}
+.brand{font-family:F;font-weight:600;font-size:30px;display:flex;align-items:center;gap:14px}
+.mark{width:14px;height:14px;border-radius:50%;background:#2f6fc0;box-shadow:20px 0 0 #c2571a}
+.brand span{margin-left:22px}
+h1{font-family:F;font-weight:600;font-size:76px;line-height:1.02;letter-spacing:-.5px;margin-top:38px}
+.sub{font-size:30px;line-height:1.35;color:#5b625e;margin-top:22px;max-width:900px}
+.foot{position:absolute;left:72px;right:72px;bottom:56px;display:flex;justify-content:space-between;align-items:center;font-size:24px;color:#5b625e}
+.foot b{font-weight:500;color:#1c1f1d}
+.pill{display:inline-block;font-size:22px;font-weight:500;padding:6px 16px;border-radius:999px}
+.ie{background:#e3edf9;color:#2f6fc0}.ni{background:#f8e7de;color:#c2571a}
+</style></head><body><div class="pad"><div class="brand"><div class="mark"></div><span>Ireland Now</span></div>%s</div>
+<div class="foot"><b>irelandnow.org</b><div>%s</div></div></body></html>"""
+PILLS='<span class="pill ie">Ireland</span>&nbsp;&nbsp;<span class="pill ni">Northern Ireland</span>'
+
+def wind_chart():
+    d=json.load(open(REPO/"data/wasted-wind/monthly.json"))
+    ys=sorted(k for k in d["year_to_date"] if "wind" in d["year_to_date"][k])
+    ie=[d["year_to_date"][y]["wind"]["IE"]["dd"] for y in ys]; ni=[d["year_to_date"][y]["wind"]["NI"]["dd"] for y in ys]
+    W,H,l,r,t,b=540,300,48,112,14,34; top=30
+    x=lambda i:l+i*(W-l-r)/(len(ys)-1); y=lambda v:t+(H-t-b)*(1-v/top)
+    g="".join(f'<line x1="{l}" x2="{W-r}" y1="{y(v)}" y2="{y(v)}" stroke="#e2e0d8"/><text x="{l-10}" y="{y(v)+6}" text-anchor="end">{v}%</text>' for v in (0,10,20,30))
+    path=lambda vs:" ".join(f"{'M' if i==0 else 'L'}{x(i):.1f},{y(v):.1f}" for i,v in enumerate(vs))
+    ticks="".join(f'<text x="{x(i)}" y="{H-6}" text-anchor="middle">{ys[i]}</text>' for i in (0,len(ys)-1))
+    end=lambda vs,lab,c:f'<circle cx="{x(len(vs)-1)}" cy="{y(vs[-1])}" r="6" fill="{c}"/><text x="{x(len(vs)-1)+12}" y="{y(vs[-1])+7}" style="fill:#1c1f1d;font-weight:500;font-size:20px">{lab} {vs[-1]:.0f}%</text>'
+    return f'''<svg width="{W}" height="{H}" style="font-family:I;font-size:17px;fill:#5b625e;position:absolute;right:36px;top:150px">{g}{ticks}
+<path d="{path(ie)}" fill="none" stroke="#2f6fc0" stroke-width="4" stroke-linejoin="round"/><path d="{path(ni)}" fill="none" stroke="#c2571a" stroke-width="4" stroke-linejoin="round"/>
+{end(ie,"IE","#2f6fc0")}{end(ni,"NI","#c2571a")}</svg>''', d["latest_month"]
+
+chart,latest=wind_chart()
+gaps=json.load(open(REPO/"data/data-gaps.json"))["rows"]
+def side(c): return {"open":("#2f6fc0","#e3edf9","Open"),"partial":("#8a5f0e","#f6ecd6","Partial"),"missing":("#a52a4a","#f5e1e6","Missing")}[c["status"]]
+def badge(c):
+    fg,bg,t=side(c); return f'<span class="pill" style="background:{bg};color:{fg};font-size:19px;padding:4px 12px">{t}</span>'
+gap_rows="".join(f'<tr><td style="padding:7px 24px 7px 0;font-size:24px;font-weight:500">{r["topic"].replace(" running and delays","")}</td><td style="padding:7px 18px">{badge(r["ireland"])}</td><td style="padding:7px 0">{badge(r["northern_ireland"])}</td></tr>' for r in gaps)
+gap_table=f'<table style="border-collapse:collapse;margin-top:30px"><tr><td></td><td style="padding:0 18px;font-size:18px;color:#5b625e">Ireland</td><td style="font-size:18px;color:#5b625e">Northern Ireland</td></tr>{gap_rows}</table>'
+
+cards={
+ "hub":( '<h1>The whole island,<br>right now.</h1><div class="sub">Live public data for Ireland and Northern Ireland, side by side and easy to read.</div>'
+         '<div style="display:flex;gap:16px;margin-top:30px">'+"".join(f'<div style="background:#fff;border:2px solid #e2e0d8;border-radius:16px;padding:16px 22px;font-size:24px;font-weight:500">{n}</div>' for n in ("Wasted wind","Trains now","Rivers now","Data gaps"))+'</div>', PILLS),
+ "wasted-wind":( '<h1 style="max-width:560px">Wasted<br>wind</h1><div class="sub" style="max-width:540px">Northern Ireland turns away nearly twice the share of its wind power that Ireland does.</div>'+chart,
+                 f'Share of wind dispatched down, 2018 to {["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][int(latest[5:])-1]} {latest[:4]}'),
+ "trains-now":( '<h1>Trains now</h1><div class="sub" style="max-width:620px">How many of Ireland\'s trains are late right now, and a punctuality record built every 15 minutes.</div>'
+   '<svg width="430" height="330" style="position:absolute;right:70px;top:140px"><path d="M30 300 C 120 240, 140 150, 230 130 S 360 60, 400 30" fill="none" stroke="#d9d6cc" stroke-width="10" stroke-linecap="round"/>'
+   '<path d="M60 40 C 140 90, 200 120, 230 130" fill="none" stroke="#d9d6cc" stroke-width="10" stroke-linecap="round"/>'
+   +"".join(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{c}" stroke="#f7f6f2" stroke-width="5"/>' for cx,cy,r,c in [(30,300,14,"#2f6fc0"),(108,250,14,"#2f6fc0"),(170,172,14,"#2f6fc0"),(230,130,18,"#c48a17"),(330,86,22,"#a52a4a"),(400,30,14,"#2f6fc0"),(60,40,14,"#2f6fc0"),(150,95,14,"#2f6fc0")])+'</svg>',
+   '<span class="pill ie">On time</span>&nbsp;&nbsp;<span class="pill" style="background:#f6ecd6;color:#8a5f0e">Late</span>&nbsp;&nbsp;<span class="pill" style="background:#f5e1e6;color:#a52a4a">Very late</span>'),
+ "data-gaps":( '<h1 style="font-size:64px">Where the data stops<br>at the border</h1>'+gap_table, "Which public data is open on each side of the border"),
+}
+with sync_playwright() as p:
+    b=p.chromium.launch()
+    pg=b.new_page(viewport={"width":1200,"height":630},device_scale_factor=1)
+    for name,(body,foot) in cards.items():
+        f=OG/f"{name}.html"; f.write_text(BASE.replace("%s",body,1).replace("%s",foot,1))
+        pg.goto(f.as_uri()); pg.wait_for_timeout(400)
+        pg.screenshot(path=str(OUT/f"{name}.png"))
+        print(name, (OUT/f"{name}.png").stat().st_size)
+    b.close()
