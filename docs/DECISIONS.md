@@ -2,6 +2,10 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-21 · Live wind moved to the dashboard's current endpoint
+**Context:** The older Smart Grid Dashboard endpoint now returns 503, so live wind had never loaded. The dashboard's current chart endpoint publishes wind and demand per region, but total generation only all-island.
+**Decision:** Show live wind as a share of demand, as EirGrid's dashboard does. Each run writes `data/wasted-wind/live-status.json` so feed failures are visible without the Action logs.
+
 ## 2026-12-21 · Trains: a punctuality record, not a departures board
 **Context:** Departure boards already exist (Irish Rail, Translink, Train Times NI). The NI Railways feed on OpenDataNI returned 503 errors on every check, and Translink's fallback host is a private web app with no documented data.
 **Decision:** Snapshot every running Irish Rail train every 30 minutes; show who is late now on a map, and build a day-by-day punctuality record that isn't published anywhere else. NI is shown as a gap, with a daily automatic check that records when the feed returns.

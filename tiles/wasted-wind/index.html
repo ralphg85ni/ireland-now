@@ -208,10 +208,10 @@
         return;
       }
       document.getElementById("live").innerHTML =
-        stat("ie", "Ireland wind share", `${ie.wind_share_pct}%`, `${ie.wind_mw.toLocaleString()} of ${ie.generation_mw.toLocaleString()} MW · today avg ${ie.today_avg_wind_share_pct}%`) +
-        stat("ni", "Northern Ireland wind share", `${ni.wind_share_pct}%`, `${ni.wind_mw.toLocaleString()} of ${ni.generation_mw.toLocaleString()} MW · today avg ${ni.today_avg_wind_share_pct}%`);
+        stat("ie", "Ireland wind share", `${ie.wind_share_pct}%`, `${ie.wind_mw.toLocaleString()} of ${ie.demand_mw.toLocaleString()} MW demand · today avg ${ie.today_avg_wind_share_pct}%`) +
+        stat("ni", "Northern Ireland wind share", `${ni.wind_share_pct}%`, `${ni.wind_mw.toLocaleString()} of ${ni.demand_mw.toLocaleString()} MW demand · today avg ${ni.today_avg_wind_share_pct}%`);
       document.getElementById("live-source").innerHTML =
-        `Share of electricity generated from wind. Latest reading ${ie.latest_time_local} (Irish time). Source: <a href="${d.source.url}">${d.source.name}</a>.`;
+        `Wind output as a share of electricity demand. Latest reading ${ie.latest_time_local} (Irish time). Source: <a href="${d.source.url}">${d.source.name}</a>.`;
     });
   </script>
 </body>
