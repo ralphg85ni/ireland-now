@@ -1,0 +1,475 @@
+{
+ "month": "2026-11",
+ "label": "November 2026",
+ "checked_by": "Claude (first check, by hand in the build session), reviewed by Ralph Graham",
+ "verified_utc": "2026-12-22T21:29:18+00:00",
+ "counts": {
+  "match": 28,
+  "close": 0,
+  "differs": 0,
+  "rejected": 0,
+  "not compared": 0
+ },
+ "context": [
+  {
+   "text": "Met Éireann's national summary: cooler and drier than average overall; coldest November since 2019 at most stations.",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   }
+  }
+ ],
+ "rows": [
+  {
+   "measure": "station.rain_mm",
+   "station": "Cork Airport",
+   "official": 140.5,
+   "unit": "mm",
+   "read_from": "text",
+   "quote": "111% (140.5 mm) at Cork Airport, Co Cork",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   },
+   "ours": 140.5,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": 0.0
+  },
+  {
+   "measure": "station.rain_pct",
+   "station": "Cork Airport",
+   "official": 111,
+   "unit": "%",
+   "read_from": "text",
+   "quote": "111% (140.5 mm) at Cork Airport, Co Cork",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   },
+   "ours": 110,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": -1
+  },
+  {
+   "measure": "station.rain_mm",
+   "station": "Valentia Observatory",
+   "official": 180.7,
+   "unit": "mm",
+   "read_from": "text",
+   "quote": "180.7 mm (96% of its LTA) at Valentia Observatory, Co Kerry",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   },
+   "ours": 180.7,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": 0.0
+  },
+  {
+   "measure": "station.rain_pct",
+   "station": "Valentia Observatory",
+   "official": 96,
+   "unit": "%",
+   "read_from": "text",
+   "quote": "180.7 mm (96% of its LTA) at Valentia Observatory, Co Kerry",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   },
+   "ours": 97,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": 1
+  },
+  {
+   "measure": "station.sun_hours",
+   "station": "Cork Airport",
+   "official": 64.9,
+   "unit": "hours",
+   "read_from": "text",
+   "quote": "64.9 hours at Cork Airport, Co Cork (87% of its LTA)",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   },
+   "ours": 64.9,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": 0.0
+  },
+  {
+   "measure": "station.sun_pct",
+   "station": "Cork Airport",
+   "official": 87,
+   "unit": "%",
+   "read_from": "text",
+   "quote": "64.9 hours at Cork Airport, Co Cork (87% of its LTA)",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   },
+   "ours": 87,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": 0
+  },
+  {
+   "measure": "station.rain_pct",
+   "station": "Shannon Airport",
+   "official": 85,
+   "unit": "%",
+   "read_from": "chart, page 2",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   },
+   "ours": 84,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": -1
+  },
+  {
+   "measure": "station.temp_diff",
+   "station": "Shannon Airport",
+   "official": -1.0,
+   "unit": "°C",
+   "read_from": "chart, page 2",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   },
+   "ours": -0.9,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": 0.1
+  },
+  {
+   "measure": "station.temp_diff",
+   "station": "Cork Airport",
+   "official": 0.1,
+   "unit": "°C",
+   "read_from": "chart, page 2",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   },
+   "ours": 0.1,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": 0.0
+  },
+  {
+   "measure": "station.rain_pct",
+   "station": "Malin Head",
+   "official": 54,
+   "unit": "%",
+   "read_from": "chart, page 2",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   },
+   "ours": 54,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": 0
+  },
+  {
+   "measure": "station.temp_diff",
+   "station": "Malin Head",
+   "official": -0.6,
+   "unit": "°C",
+   "read_from": "chart, page 2",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   },
+   "ours": -0.6,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": 0.0
+  },
+  {
+   "measure": "station.rain_pct",
+   "station": "Casement",
+   "official": 67,
+   "unit": "%",
+   "read_from": "chart, page 2",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   },
+   "ours": 67,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": 0
+  },
+  {
+   "measure": "station.temp_diff",
+   "station": "Casement",
+   "official": 0.0,
+   "unit": "°C",
+   "read_from": "chart, page 2",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   },
+   "ours": 0.0,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": 0.0
+  },
+  {
+   "measure": "station.rain_pct",
+   "station": "Dublin Airport",
+   "official": 75,
+   "unit": "%",
+   "read_from": "chart, page 2",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   },
+   "ours": 74,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": -1
+  },
+  {
+   "measure": "station.temp_diff",
+   "station": "Dublin Airport",
+   "official": 0.2,
+   "unit": "°C",
+   "read_from": "chart, page 2",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   },
+   "ours": 0.2,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": 0.0
+  },
+  {
+   "measure": "station.temp_diff",
+   "station": "Valentia Observatory",
+   "official": -0.1,
+   "unit": "°C",
+   "read_from": "chart, page 2",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   },
+   "ours": -0.1,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": 0.0
+  },
+  {
+   "measure": "station.rain_pct",
+   "station": "Knock Airport",
+   "official": 81,
+   "unit": "%",
+   "read_from": "chart, page 2",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   },
+   "ours": 80,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": -1
+  },
+  {
+   "measure": "station.temp_diff",
+   "station": "Knock Airport",
+   "official": -0.2,
+   "unit": "°C",
+   "read_from": "chart, page 2",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   },
+   "ours": -0.3,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": -0.1
+  },
+  {
+   "measure": "station.rain_pct",
+   "station": "Belmullet",
+   "official": 73,
+   "unit": "%",
+   "read_from": "chart, page 2",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   },
+   "ours": 72,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": -1
+  },
+  {
+   "measure": "station.temp_diff",
+   "station": "Belmullet",
+   "official": -0.8,
+   "unit": "°C",
+   "read_from": "chart, page 2",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   },
+   "ours": -0.8,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": 0.0
+  },
+  {
+   "measure": "station.rain_pct",
+   "station": "Mullingar",
+   "official": 72,
+   "unit": "%",
+   "read_from": "chart, page 2",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   },
+   "ours": 71,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": -1
+  },
+  {
+   "measure": "station.temp_diff",
+   "station": "Mullingar",
+   "official": -0.4,
+   "unit": "°C",
+   "read_from": "chart, page 2",
+   "source": {
+    "publisher": "Met Éireann",
+    "title": "Monthly weather summary, November 2026 (issued 2 December 2026)",
+    "url": "https://clidata.met.ie/cli/bulletin/data/2026/11/sum_112026.pdf"
+   },
+   "ours": -0.4,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": 0.0
+  },
+  {
+   "measure": "ni.rain_pct",
+   "official": 82,
+   "unit": "%",
+   "read_from": "text",
+   "quote": "Northern Ireland 82%.",
+   "source": {
+    "publisher": "Met Office",
+    "title": "Autumn rain and a colder November mark the shift towards winter (provisional table)",
+    "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/autumn-rain-and-a-colder-november-mark-the-shift-towards-winter"
+   },
+   "ours": 82,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": 0
+  },
+  {
+   "measure": "ni.temp_mean",
+   "official": 6.0,
+   "unit": "°C",
+   "read_from": "table",
+   "source": {
+    "publisher": "Met Office",
+    "title": "Autumn rain and a colder November mark the shift towards winter (provisional table)",
+    "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/autumn-rain-and-a-colder-november-mark-the-shift-towards-winter"
+   },
+   "ours": 6.0,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": 0.0
+  },
+  {
+   "measure": "ni.temp_diff",
+   "official": -0.7,
+   "unit": "°C",
+   "read_from": "table",
+   "source": {
+    "publisher": "Met Office",
+    "title": "Autumn rain and a colder November mark the shift towards winter (provisional table)",
+    "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/autumn-rain-and-a-colder-november-mark-the-shift-towards-winter"
+   },
+   "ours": -0.7,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": 0.0
+  },
+  {
+   "measure": "ni.rain_mm",
+   "official": 100.5,
+   "unit": "mm",
+   "read_from": "table",
+   "source": {
+    "publisher": "Met Office",
+    "title": "Autumn rain and a colder November mark the shift towards winter (provisional table)",
+    "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/autumn-rain-and-a-colder-november-mark-the-shift-towards-winter"
+   },
+   "ours": 100.5,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": 0.0
+  },
+  {
+   "measure": "ni.sun_hours",
+   "official": 60.6,
+   "unit": "hours",
+   "read_from": "table",
+   "source": {
+    "publisher": "Met Office",
+    "title": "Autumn rain and a colder November mark the shift towards winter (provisional table)",
+    "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/autumn-rain-and-a-colder-november-mark-the-shift-towards-winter"
+   },
+   "ours": 60.6,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": 0.0
+  },
+  {
+   "measure": "ni.sun_pct",
+   "official": 111,
+   "unit": "%",
+   "read_from": "table",
+   "source": {
+    "publisher": "Met Office",
+    "title": "Autumn rain and a colder November mark the shift towards winter (provisional table)",
+    "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/autumn-rain-and-a-colder-november-mark-the-shift-towards-winter"
+   },
+   "ours": 111,
+   "our_source": "data/climate/months/2026-11.json",
+   "verdict": "match",
+   "difference": 0
+  }
+ ],
+ "notes": []
+}

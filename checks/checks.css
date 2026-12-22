@@ -1,0 +1,15 @@
+.summary { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; margin: 16px 0; }
+.summary .big { font-family: var(--serif); font-size: 24px; font-weight: 600; margin: 0 0 4px; }
+.summary p { margin: 4px 0; }
+.titlebar { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; }
+.pick { font-size: 14px; color: var(--muted); }
+.pick select { font: inherit; padding: 4px 6px; margin-left: 4px; }
+.tablewrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); font-weight: 600; white-space: nowrap; }
+td.n, th.n { text-align: right; white-space: nowrap; }
+td small { color: var(--muted); }
+.v { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; white-space: nowrap; border: 1px solid var(--border); }
+.v.match::before { content: "✓ "; } .v.close::before { content: "≈ "; } .v.differs::before, .v.rejected::before { content: "✕ "; }
+.v.differs, .v.rejected { border-color: #d1352b; }

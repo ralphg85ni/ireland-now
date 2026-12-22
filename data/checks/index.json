@@ -1,0 +1,15 @@
+{
+ "months": [
+  {
+   "month": "2026-11",
+   "label": "November 2026",
+   "counts": {
+    "match": 28,
+    "close": 0,
+    "differs": 0,
+    "rejected": 0,
+    "not compared": 0
+   }
+  }
+ ]
+}

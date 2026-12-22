@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://irelandrivers.goatcounter.com; connect-src 'self' https://irelandrivers.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Accuracy checks</title>
+  <meta name="description" content="Every month, Ireland Now's figures are checked against Met Éireann's and the Met Office's own published figures, and the result is published here.">
+  <link rel="canonical" href="https://irelandnow.org/checks/">
+  <meta property="og:title" content="Accuracy checks · Ireland Now">
+  <meta property="og:description" content="Our figures, checked against the official ones every month.">
+  <meta property="og:image" content="https://irelandnow.org/assets/social/hub.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="checks.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="../">Ireland Now</a>
+      <nav><a href="../about/">About</a> <a href="../tiles/last-month/">Last month vs normal</a></nav>
+    </header>
+    <h1>Accuracy checks</h1>
+    <p class="lede">Every month we check our figures against the ones Met Éireann and the Met Office publish themselves, and show the result here, including anything that doesn't match.</p>
+
+    <section class="summary" id="summary" aria-live="polite"><p>Loading…</p></section>
+
+    <div class="titlebar"><h2 id="month-title">This month's check</h2>
+      <label class="pick">Month <select id="month" aria-label="Choose a month"></select></label></div>
+    <div class="tablewrap"><table id="rows"><thead><tr>
+      <th scope="col">Figure</th><th scope="col" class="n">Official</th><th scope="col" class="n">Ours</th><th scope="col">Result</th><th scope="col">Where the official figure comes from</th>
+    </tr></thead><tbody></tbody></table></div>
+    <p class="note" id="context"></p>
+
+    <h2>How the check works</h2>
+    <p class="note"><b>Reading the official figures.</b> Each month Claude, an AI model, reads Met Éireann's monthly weather summary and the Met Office's monthly figures, and records each official number with where it came from: the exact sentence, or the table or chart it was read from.</p>
+    <p class="note"><b>Checking, by code, not by a model.</b> A script confirms that every quoted figure really appears in its sentence (a figure that doesn't is rejected), works out our matching figure from the same files this site shows, and decides the result: a match within 1.5 percentage points or 0.15°C, or within 1% for millimetres and hours; close within 5 points, 0.3°C or 3%; otherwise it differs.</p>
+    <p class="note"><b>A person signs it off.</b> Nothing is published until Ralph has reviewed it, including every figure read from a chart.</p>
+    <p class="note"><b>Like for like only.</b> We compare the same station, or Northern Ireland as a whole with the Met Office's own Northern Ireland figure. Met Éireann's national averages use all its stations, so they're shown as context, not scored. Small differences in percentages usually come from how a station's 1991–2020 normal is worked out, or from Met Éireann's preliminary data being updated; the measurements themselves (millimetres, hours) usually match exactly.</p>
+    <p class="note">What's checked so far: Last month vs normal. Other pages will be added where an official figure exists to check against.</p>
+    <p class="maker">Made by <a href="https://www.linkedin.com/in/ralphgraham85">Ralph Graham</a> · <a href="../about/">About Ireland Now</a> · <a href="mailto:hello@irelandnow.org">hello@irelandnow.org</a></p>
+  </div>
+  <script src="checks.js"></script>
+  <script data-goatcounter="https://irelandrivers.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

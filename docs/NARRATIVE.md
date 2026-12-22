@@ -44,3 +44,22 @@ happened, in two to four short paragraphs (120 to 260 words in all).
   "written_utc": "2026-12-28T07:45:00+00:00"
 }
 ```
+
+## Pitch ideas (in the pull request, not on the site)
+
+After the narrative, read `data/leads/latest.json`: candidate leads that code found across all of
+Ireland Now's data (records, extremes, the same place standing out in related datasets, north/south
+contrasts, a recent storm). Pick the **three** most worth pitching or posting this week and add them to
+the pull request description under "Pitch ideas", each with:
+
+- **The finding**, one or two sentences, using only the numbers in the lead (no new calculations).
+- **Who it's for**: a kind of outlet or reader (regional press in that county, education or energy
+  correspondents, an all-island angle), from the lead's `audience` and your judgement. Never name a
+  journalist or individual.
+- **The page to link** on irelandnow.org, and the data file behind it (`sources`).
+- **One caution**: what to check before pitching (a provisional figure; a short record; a coincidence
+  rather than a connection, especially for `profile` leads).
+
+Prefer leads that connect related things in one place, records, and anything timely. Skip leads that
+are only a coincidence of unrelated measures unless nothing else is strong. These are suggestions for
+Ralph; they are never written into the site.
