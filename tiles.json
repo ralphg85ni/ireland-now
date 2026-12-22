@@ -114,6 +114,20 @@
       "group": "story"
     },
     {
+      "id": "last-month",
+      "title": "Last month vs normal",
+      "summary": "Temperature, rain and sunshine last month against the 1991–2020 normal, north and south: station records, and rain county by county.",
+      "path": "tiles/last-month/",
+      "status": "live",
+      "coverage": [
+        "IE",
+        "NI"
+      ],
+      "data": "data/climate/index.json",
+      "refresh": "Monthly, counties fill in over the following weeks",
+      "group": "story"
+    },
+    {
       "id": "data-gaps",
       "title": "Data gaps",
       "summary": "What's open on one side of the border but not the other.",

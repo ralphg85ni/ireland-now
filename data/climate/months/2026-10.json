@@ -1,0 +1,1396 @@
+{
+ "month": "2026-10",
+ "label": "October 2026",
+ "normal_period": "1991–2020",
+ "ireland": {
+  "stations": [
+   {
+    "id": "518",
+    "name": "Shannon Airport",
+    "county": "Clare",
+    "lat": 52.69028,
+    "lon": -8.91806,
+    "temp": {
+     "value": 11.75,
+     "normal": 11.22,
+     "years_of_record": 82,
+     "record_from": 1945,
+     "diff": 0.5,
+     "direction": "above",
+     "since": 2025
+    },
+    "rain": {
+     "value": 121.5,
+     "normal": 95.3,
+     "years_of_record": 82,
+     "record_from": 1945,
+     "pct": 128,
+     "direction": "above",
+     "since": 2023
+    },
+    "sun": {
+     "value": 94.4,
+     "normal": 93.4,
+     "years_of_record": 82,
+     "record_from": 1945,
+     "pct": 101,
+     "direction": "above",
+     "since": 2024
+    }
+   },
+   {
+    "id": "3904",
+    "name": "Cork Airport",
+    "county": "Cork",
+    "lat": 51.84722,
+    "lon": -8.48611,
+    "temp": {
+     "value": 11.22,
+     "normal": 10.54,
+     "years_of_record": 65,
+     "record_from": 1962,
+     "diff": 0.7,
+     "direction": "above",
+     "since": 2024
+    },
+    "rain": {
+     "value": 148.9,
+     "normal": 132.2,
+     "years_of_record": 65,
+     "record_from": 1962,
+     "pct": 113,
+     "direction": "above",
+     "since": 2025
+    },
+    "sun": {
+     "value": 117.0,
+     "normal": 99.0,
+     "years_of_record": 65,
+     "record_from": 1962,
+     "pct": 118,
+     "direction": "above",
+     "since": 2020
+    }
+   },
+   {
+    "id": "1575",
+    "name": "Malin Head",
+    "county": "Donegal",
+    "lat": 55.37194,
+    "lon": -7.33917,
+    "temp": {
+     "value": 11.44,
+     "normal": 10.89,
+     "years_of_record": 72,
+     "record_from": 1955,
+     "diff": 0.5,
+     "direction": "above",
+     "since": 2024
+    },
+    "rain": {
+     "value": 140.5,
+     "normal": 109.9,
+     "years_of_record": 72,
+     "record_from": 1955,
+     "pct": 128,
+     "direction": "above",
+     "since": 2022
+    }
+   },
+   {
+    "id": "3723",
+    "name": "Casement",
+    "county": "Dublin",
+    "lat": 53.30556,
+    "lon": -6.43889,
+    "temp": {
+     "value": 11.24,
+     "normal": 10.21,
+     "years_of_record": 63,
+     "record_from": 1964,
+     "diff": 1.0,
+     "direction": "above",
+     "since": 2024
+    },
+    "rain": {
+     "value": 86.8,
+     "normal": 81.8,
+     "years_of_record": 63,
+     "record_from": 1964,
+     "pct": 106,
+     "direction": "above",
+     "since": 2023
+    },
+    "sun": {
+     "value": 138.8,
+     "normal": 101.8,
+     "years_of_record": 63,
+     "record_from": 1964,
+     "pct": 136,
+     "direction": "above",
+     "since": null
+    }
+   },
+   {
+    "id": "532",
+    "name": "Dublin Airport",
+    "county": "Dublin",
+    "lat": 53.42778,
+    "lon": -6.24083,
+    "temp": {
+     "value": 11.4,
+     "normal": 10.2,
+     "years_of_record": 85,
+     "record_from": 1942,
+     "diff": 1.2,
+     "direction": "above",
+     "since": 2022
+    },
+    "rain": {
+     "value": 96.2,
+     "normal": 79.1,
+     "years_of_record": 85,
+     "record_from": 1942,
+     "pct": 122,
+     "direction": "above",
+     "since": 2023
+    },
+    "sun": {
+     "value": 137.8,
+     "normal": 104.2,
+     "years_of_record": 85,
+     "record_from": 1942,
+     "pct": 132,
+     "direction": "above",
+     "since": 1955
+    }
+   },
+   {
+    "id": "2275",
+    "name": "Valentia Observatory",
+    "county": "Kerry",
+    "lat": 51.93833,
+    "lon": -10.24083,
+    "temp": {
+     "value": 12.29,
+     "normal": 11.77,
+     "years_of_record": 85,
+     "record_from": 1942,
+     "diff": 0.5,
+     "direction": "above",
+     "since": 2024
+    },
+    "rain": {
+     "value": 179.7,
+     "normal": 171.2,
+     "years_of_record": 85,
+     "record_from": 1942,
+     "pct": 105,
+     "direction": "above",
+     "since": 2025
+    }
+   },
+   {
+    "id": "4935",
+    "name": "Knock Airport",
+    "county": "Mayo",
+    "lat": 53.90611,
+    "lon": -8.81722,
+    "temp": {
+     "value": 9.88,
+     "normal": 9.33,
+     "years_of_record": 30,
+     "record_from": 1997,
+     "diff": 0.6,
+     "direction": "above",
+     "since": 2025
+    },
+    "rain": {
+     "value": 181.0,
+     "normal": 129.1,
+     "years_of_record": 30,
+     "record_from": 1997,
+     "pct": 140,
+     "direction": "above",
+     "since": 2022
+    }
+   },
+   {
+    "id": "2375",
+    "name": "Belmullet",
+    "county": "Mayo",
+    "lat": 54.2275,
+    "lon": -10.00694,
+    "temp": {
+     "value": 11.64,
+     "normal": 11.17,
+     "years_of_record": 71,
+     "record_from": 1956,
+     "diff": 0.5,
+     "direction": "above",
+     "since": 2024
+    },
+    "rain": {
+     "value": 176.4,
+     "normal": 131.4,
+     "years_of_record": 71,
+     "record_from": 1956,
+     "pct": 134,
+     "direction": "above",
+     "since": 2022
+    }
+   },
+   {
+    "id": "875",
+    "name": "Mullingar",
+    "county": "Westmeath",
+    "lat": 53.53722,
+    "lon": -7.36222,
+    "temp": {
+     "value": 10.26,
+     "normal": 9.69,
+     "years_of_record": 53,
+     "record_from": 1974,
+     "diff": 0.6,
+     "direction": "above",
+     "since": 2025
+    },
+    "rain": {
+     "value": 118.2,
+     "normal": 99.4,
+     "years_of_record": 53,
+     "record_from": 1974,
+     "pct": 119,
+     "direction": "above",
+     "since": 2025
+    }
+   }
+  ],
+  "summary": {
+   "stations": 9,
+   "wetter": 7,
+   "drier": 0,
+   "warmer": 9,
+   "colder": 0
+  }
+ },
+ "northern_ireland": {
+  "stations": [
+   {
+    "id": "armagh",
+    "name": "Armagh",
+    "county": "Armagh",
+    "lat": 54.352,
+    "lon": -6.649,
+    "temp": {
+     "value": 11.0,
+     "normal": 10.34,
+     "years_of_record": 162,
+     "record_from": 1865,
+     "diff": 0.7,
+     "direction": "above",
+     "since": 2025
+    },
+    "rain": {
+     "value": 98.2,
+     "normal": 81.0,
+     "years_of_record": 174,
+     "record_from": 1853,
+     "pct": 121,
+     "direction": "above",
+     "since": 2023
+    },
+    "sun": {
+     "value": 109.8,
+     "normal": 92.0,
+     "years_of_record": 97,
+     "record_from": 1929,
+     "pct": 119,
+     "direction": "above",
+     "since": 2020
+    },
+    "provisional": true
+   },
+   {
+    "id": "ballypatrick",
+    "name": "Ballypatrick Forest",
+    "county": "Antrim",
+    "lat": 55.181,
+    "lon": -6.153,
+    "temp": {
+     "value": 10.25,
+     "normal": 9.74,
+     "years_of_record": 63,
+     "record_from": 1961,
+     "diff": 0.5,
+     "direction": "above",
+     "since": 2025
+    },
+    "rain": {
+     "value": 167.2,
+     "normal": 142.9,
+     "years_of_record": 37,
+     "record_from": 1989,
+     "pct": 117,
+     "direction": "above",
+     "since": 2023
+    },
+    "provisional": true
+   }
+  ],
+  "region": {
+   "temp": {
+    "value": 10.1,
+    "normal": 9.62,
+    "years_of_record": 143,
+    "record_from": 1884,
+    "diff": 0.5,
+    "direction": "above",
+    "since": 2025
+   },
+   "rain": {
+    "value": 135.6,
+    "normal": 114.3,
+    "years_of_record": 191,
+    "record_from": 1836,
+    "pct": 119,
+    "direction": "above",
+    "since": 2025
+   },
+   "sun": {
+    "value": 101.3,
+    "normal": 85.4,
+    "years_of_record": 117,
+    "record_from": 1910,
+    "pct": 119,
+    "direction": "above",
+    "since": 2019
+   }
+  }
+ },
+ "counties": {
+  "Carlow": {
+   "rain_pct": 98,
+   "stations": [
+    {
+     "id": "2115",
+     "name": "Hacketstown (Voc.Sch.)",
+     "lat": 52.86111,
+     "lon": -6.55278,
+     "value": 104.9,
+     "normal": 114.4,
+     "years_of_record": 78,
+     "record_from": 1949,
+     "pct": 92,
+     "direction": "below",
+     "since": 2024
+    },
+    {
+     "id": "6114",
+     "name": "Pollmounty Fish Farm",
+     "lat": 52.46667,
+     "lon": -6.90278,
+     "value": 128.7,
+     "normal": 124.3,
+     "years_of_record": 38,
+     "record_from": 1988,
+     "pct": 104,
+     "direction": "above",
+     "since": 2025
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": false
+  },
+  "Cavan": {
+   "rain_pct": 115,
+   "stations": [
+    {
+     "id": "4031",
+     "name": "Bailieboro (Duneena)",
+     "lat": 53.94389,
+     "lon": -7.01917,
+     "value": 134.0,
+     "normal": 116.1,
+     "years_of_record": 54,
+     "record_from": 1973,
+     "pct": 115,
+     "direction": "above",
+     "since": 2025
+    },
+    {
+     "id": "4131",
+     "name": "Bailieboro (Leiter)",
+     "lat": 53.9325,
+     "lon": -7.01333,
+     "value": 125.2,
+     "normal": 107.9,
+     "years_of_record": 54,
+     "record_from": 1973,
+     "pct": 116,
+     "direction": "above",
+     "since": 2025
+    },
+    {
+     "id": "4637",
+     "name": "Ballyconnell (Mullaghduff)",
+     "lat": 54.10722,
+     "lon": -7.56889,
+     "value": 115.8,
+     "normal": 114.7,
+     "years_of_record": 42,
+     "record_from": 1985,
+     "pct": 101,
+     "direction": "above",
+     "since": 2025
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": true
+  },
+  "Clare": {
+   "rain_pct": 144,
+   "stations": [
+    {
+     "id": "518",
+     "name": "Shannon Airport",
+     "lat": 52.69028,
+     "lon": -8.91806,
+     "value": 121.5,
+     "normal": 95.3,
+     "years_of_record": 82,
+     "record_from": 1945,
+     "pct": 128,
+     "direction": "above",
+     "since": 2023
+    },
+    {
+     "id": "1218",
+     "name": "Tulla",
+     "lat": 52.86833,
+     "lon": -8.76,
+     "value": 169.5,
+     "normal": 117.2,
+     "years_of_record": 83,
+     "record_from": 1943,
+     "pct": 145,
+     "direction": "above",
+     "since": 2023
+    },
+    {
+     "id": "718",
+     "name": "Corofin",
+     "lat": 52.94806,
+     "lon": -9.06861,
+     "value": 187.4,
+     "normal": 130.4,
+     "years_of_record": 79,
+     "record_from": 1943,
+     "pct": 144,
+     "direction": "above",
+     "since": 2023
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": true
+  },
+  "Cork": {
+   "rain_pct": 113,
+   "stations": [
+    {
+     "id": "3904",
+     "name": "Cork Airport",
+     "lat": 51.84722,
+     "lon": -8.48611,
+     "value": 148.9,
+     "normal": 132.2,
+     "years_of_record": 65,
+     "record_from": 1962,
+     "pct": 113,
+     "direction": "above",
+     "since": 2025
+    },
+    {
+     "id": "706",
+     "name": "Mallow (Hazelwood)",
+     "lat": 52.19028,
+     "lon": -8.65,
+     "value": 101.4,
+     "normal": 108.2,
+     "years_of_record": 86,
+     "record_from": 1941,
+     "pct": 94,
+     "direction": "below",
+     "since": 2018
+    },
+    {
+     "id": "9604",
+     "name": "M.Ballingeary (Meelin Mtn.)",
+     "lat": 51.89028,
+     "lon": -9.25,
+     "value": 256.0,
+     "normal": 213.1,
+     "years_of_record": 76,
+     "record_from": 1948,
+     "pct": 120,
+     "direction": "above",
+     "since": 2023
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": true
+  },
+  "Donegal": {
+   "rain_pct": 170,
+   "stations": [
+    {
+     "id": "1575",
+     "name": "Malin Head",
+     "lat": 55.37194,
+     "lon": -7.33917,
+     "value": 140.5,
+     "normal": 109.9,
+     "years_of_record": 72,
+     "record_from": 1955,
+     "pct": 128,
+     "direction": "above",
+     "since": 2022
+    },
+    {
+     "id": "2237",
+     "name": "Ballyshannon (Cathleen's Fall)",
+     "lat": 54.49833,
+     "lon": -8.17583,
+     "value": 204.8,
+     "normal": 120.6,
+     "years_of_record": 81,
+     "record_from": 1946,
+     "pct": 170,
+     "direction": "above",
+     "since": 2011
+    },
+    {
+     "id": "844",
+     "name": "Creeslough (Brockagh)",
+     "lat": 55.08,
+     "lon": -7.97528,
+     "value": 289.4,
+     "normal": 166.9,
+     "years_of_record": 79,
+     "record_from": 1948,
+     "pct": 173,
+     "direction": "above",
+     "since": 2020
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": true
+  },
+  "Dublin": {
+   "rain_pct": 106,
+   "stations": [
+    {
+     "id": "532",
+     "name": "Dublin Airport",
+     "lat": 53.42778,
+     "lon": -6.24083,
+     "value": 96.2,
+     "normal": 79.1,
+     "years_of_record": 85,
+     "record_from": 1942,
+     "pct": 122,
+     "direction": "above",
+     "since": 2023
+    },
+    {
+     "id": "3723",
+     "name": "Casement",
+     "lat": 53.30556,
+     "lon": -6.43889,
+     "value": 86.8,
+     "normal": 81.8,
+     "years_of_record": 63,
+     "record_from": 1964,
+     "pct": 106,
+     "direction": "above",
+     "since": 2023
+    },
+    {
+     "id": "2523",
+     "name": "Dublin (Ringsend)",
+     "lat": 53.34167,
+     "lon": -6.21389,
+     "value": 52.4,
+     "normal": 70.1,
+     "years_of_record": 77,
+     "record_from": 1941,
+     "pct": 75,
+     "direction": "below",
+     "since": 2024
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": true
+  },
+  "Galway": {
+   "rain_pct": 117,
+   "stations": [
+    {
+     "id": "1819",
+     "name": "Portumna OPW",
+     "lat": 53.09167,
+     "lon": -8.19167,
+     "value": 107.6,
+     "normal": 92.2,
+     "years_of_record": 86,
+     "record_from": 1941,
+     "pct": 117,
+     "direction": "above",
+     "since": 2025
+    },
+    {
+     "id": "2719",
+     "name": "Kiltormer",
+     "lat": 53.23889,
+     "lon": -8.27083,
+     "value": 110.7,
+     "normal": 107.5,
+     "years_of_record": 72,
+     "record_from": 1943,
+     "pct": 103,
+     "direction": "above",
+     "since": 2025
+    },
+    {
+     "id": "3027",
+     "name": "Milltown",
+     "lat": 53.61194,
+     "lon": -8.89306,
+     "value": 157.0,
+     "normal": 114.5,
+     "years_of_record": 68,
+     "record_from": 1944,
+     "pct": 137,
+     "direction": "above",
+     "since": 2025
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": true
+  },
+  "Kerry": {
+   "rain_pct": 115,
+   "stations": [
+    {
+     "id": "2275",
+     "name": "Valentia Observatory",
+     "lat": 51.93833,
+     "lon": -10.24083,
+     "value": 179.7,
+     "normal": 171.2,
+     "years_of_record": 85,
+     "record_from": 1942,
+     "pct": 105,
+     "direction": "above",
+     "since": 2025
+    },
+    {
+     "id": "603",
+     "name": "Kenmare (Derreen)",
+     "lat": 51.76944,
+     "lon": -9.78056,
+     "value": 253.2,
+     "normal": 215.3,
+     "years_of_record": 85,
+     "record_from": 1941,
+     "pct": 118,
+     "direction": "above",
+     "since": 2025
+    },
+    {
+     "id": "9103",
+     "name": "M.Cummeragh No.1",
+     "lat": 51.88056,
+     "lon": -10.01944,
+     "value": 261.9,
+     "normal": 227.8,
+     "years_of_record": 84,
+     "record_from": 1942,
+     "pct": 115,
+     "direction": "above",
+     "since": 2024
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": true
+  },
+  "Kildare": {
+   "rain_pct": 95,
+   "stations": [
+    {
+     "id": "5414",
+     "name": "Castledermot Kilkea House",
+     "lat": 52.93472,
+     "lon": -6.89194,
+     "value": 77.6,
+     "normal": 88.2,
+     "years_of_record": 43,
+     "record_from": 1984,
+     "pct": 88,
+     "direction": "below",
+     "since": 2024
+    },
+    {
+     "id": "6414",
+     "name": "Athy (Chanterlands)",
+     "lat": 52.98472,
+     "lon": -6.975,
+     "value": 95.8,
+     "normal": 93.9,
+     "years_of_record": 34,
+     "record_from": 1993,
+     "pct": 102,
+     "direction": "above",
+     "since": 2023
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": false
+  },
+  "Kilkenny": {
+   "rain_pct": 93,
+   "stations": [
+    {
+     "id": "4113",
+     "name": "Callan (Moonarche)",
+     "lat": 52.53417,
+     "lon": -7.42139,
+     "value": 93.9,
+     "normal": 100.9,
+     "years_of_record": 49,
+     "record_from": 1978,
+     "pct": 93,
+     "direction": "below",
+     "since": 2024
+    },
+    {
+     "id": "5214",
+     "name": "Coolgreany Castlewarren",
+     "lat": 52.70889,
+     "lon": -7.11861,
+     "value": 103.1,
+     "normal": 117.0,
+     "years_of_record": 43,
+     "record_from": 1983,
+     "pct": 88,
+     "direction": "below",
+     "since": 2024
+    },
+    {
+     "id": "4513",
+     "name": "Kilkenny (Lavistown House) II",
+     "lat": 52.63722,
+     "lon": -7.19833,
+     "value": 91.1,
+     "normal": 93.4,
+     "years_of_record": 43,
+     "record_from": 1984,
+     "pct": 98,
+     "direction": "below",
+     "since": 2024
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": true
+  },
+  "Laois": {
+   "rain_pct": 112,
+   "stations": [
+    {
+     "id": "3513",
+     "name": "Slieve Bloom Mtns.(Nealstown)",
+     "lat": 52.99306,
+     "lon": -7.70417,
+     "value": 132.7,
+     "normal": 118.7,
+     "years_of_record": 74,
+     "record_from": 1953,
+     "pct": 112,
+     "direction": "above",
+     "since": 2025
+    },
+    {
+     "id": "4213",
+     "name": "Parknahown Cullahill",
+     "lat": 52.81528,
+     "lon": -7.49167,
+     "value": 90.6,
+     "normal": 89.9,
+     "years_of_record": 44,
+     "record_from": 1982,
+     "pct": 101,
+     "direction": "above",
+     "since": 2023
+    },
+    {
+     "id": "3222",
+     "name": "Clonaslee Waterworks II",
+     "lat": 53.14194,
+     "lon": -7.52667,
+     "value": 138.7,
+     "normal": 117.3,
+     "years_of_record": 42,
+     "record_from": 1985,
+     "pct": 118,
+     "direction": "above",
+     "since": 2025
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": true
+  },
+  "Leitrim": {
+   "rain_pct": 128,
+   "stations": [
+    {
+     "id": "1729",
+     "name": "Drumshanbo",
+     "lat": 54.06111,
+     "lon": -8.06111,
+     "value": 148.4,
+     "normal": 123.5,
+     "years_of_record": 85,
+     "record_from": 1941,
+     "pct": 120,
+     "direction": "above",
+     "since": 2025
+    },
+    {
+     "id": "3937",
+     "name": "Aughnasheelan (Miskawn)",
+     "lat": 54.08472,
+     "lon": -7.86944,
+     "value": 181.5,
+     "normal": 138.6,
+     "years_of_record": 56,
+     "record_from": 1971,
+     "pct": 131,
+     "direction": "above",
+     "since": 2025
+    },
+    {
+     "id": "2236",
+     "name": "Manorhamilton (Amorset)",
+     "lat": 54.30694,
+     "lon": -8.18194,
+     "value": 190.7,
+     "normal": 149.2,
+     "years_of_record": 46,
+     "record_from": 1981,
+     "pct": 128,
+     "direction": "above",
+     "since": 2025
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": true
+  },
+  "Limerick": {
+   "rain_pct": 133,
+   "stations": [
+    {
+     "id": "4811",
+     "name": "Patrickswell (Dooneen)",
+     "lat": 52.595,
+     "lon": -8.67278,
+     "value": 111.3,
+     "normal": 89.5,
+     "years_of_record": 46,
+     "record_from": 1981,
+     "pct": 124,
+     "direction": "above",
+     "since": 2025
+    },
+    {
+     "id": "6419",
+     "name": "Cooga (Lower Doon)",
+     "lat": 52.60833,
+     "lon": -8.27194,
+     "value": 137.0,
+     "normal": 103.1,
+     "years_of_record": 43,
+     "record_from": 1984,
+     "pct": 133,
+     "direction": "above",
+     "since": 2023
+    },
+    {
+     "id": "2610",
+     "name": "Athea (Templeathea)",
+     "lat": 52.46806,
+     "lon": -9.24806,
+     "value": 171.1,
+     "normal": 127.1,
+     "years_of_record": 41,
+     "record_from": 1985,
+     "pct": 135,
+     "direction": "above",
+     "since": 2022
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": true
+  },
+  "Louth": {
+   "rain_pct": 113,
+   "stations": [
+    {
+     "id": "3338",
+     "name": "Clogher Head (Port)",
+     "lat": 53.84278,
+     "lon": -6.27778,
+     "value": 95.5,
+     "normal": 80.9,
+     "years_of_record": 38,
+     "record_from": 1986,
+     "pct": 118,
+     "direction": "above",
+     "since": 2023
+    },
+    {
+     "id": "3438",
+     "name": "Riverstown (Glenmore Upper)",
+     "lat": 54.03556,
+     "lon": -6.2375,
+     "value": 121.8,
+     "normal": 112.6,
+     "years_of_record": 41,
+     "record_from": 1986,
+     "pct": 108,
+     "direction": "above",
+     "since": 2025
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": false
+  },
+  "Mayo": {
+   "rain_pct": 140,
+   "stations": [
+    {
+     "id": "2375",
+     "name": "Belmullet",
+     "lat": 54.2275,
+     "lon": -10.00694,
+     "value": 176.4,
+     "normal": 131.4,
+     "years_of_record": 71,
+     "record_from": 1956,
+     "pct": 134,
+     "direction": "above",
+     "since": 2022
+    },
+    {
+     "id": "4935",
+     "name": "Knock Airport",
+     "lat": 53.90611,
+     "lon": -8.81722,
+     "value": 181.0,
+     "normal": 129.1,
+     "years_of_record": 30,
+     "record_from": 1997,
+     "pct": 140,
+     "direction": "above",
+     "since": 2022
+    },
+    {
+     "id": "2635",
+     "name": "Derryhillagh",
+     "lat": 54.03361,
+     "lon": -9.39139,
+     "value": 273.6,
+     "normal": 160.6,
+     "years_of_record": 83,
+     "record_from": 1944,
+     "pct": 170,
+     "direction": "above",
+     "since": 2022
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": true
+  },
+  "Meath": {
+   "rain_pct": 107,
+   "stations": [
+    {
+     "id": "3038",
+     "name": "Kingscourt Gypsum",
+     "lat": 53.8725,
+     "lon": -6.80472,
+     "value": 106.0,
+     "normal": 99.5,
+     "years_of_record": 46,
+     "record_from": 1981,
+     "pct": 107,
+     "direction": "above",
+     "since": 2025
+    }
+   ],
+   "gauges_expected": 1,
+   "complete": true
+  },
+  "Monaghan": {
+   "rain_pct": 103,
+   "stations": [
+    {
+     "id": "2038",
+     "name": "Carrickmacross (Dunoge)",
+     "lat": 53.97528,
+     "lon": -6.755,
+     "value": 97.7,
+     "normal": 94.6,
+     "years_of_record": 69,
+     "record_from": 1958,
+     "pct": 103,
+     "direction": "above",
+     "since": 2025
+    },
+    {
+     "id": "639",
+     "name": "Monaghan (Castleshane)",
+     "lat": 54.23611,
+     "lon": -6.89417,
+     "value": 85.3,
+     "normal": 95.1,
+     "years_of_record": 56,
+     "record_from": 1971,
+     "pct": 90,
+     "direction": "below",
+     "since": 2024
+    },
+    {
+     "id": "739",
+     "name": "Monaghan (Knockroe)",
+     "lat": 54.24528,
+     "lon": -6.98611,
+     "value": 113.9,
+     "normal": 99.4,
+     "years_of_record": 48,
+     "record_from": 1979,
+     "pct": 115,
+     "direction": "above",
+     "since": 2025
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": true
+  },
+  "Roscommon": {
+   "rain_pct": 115,
+   "stations": [
+    {
+     "id": "1529",
+     "name": "Drumsna (Albert Lock)",
+     "lat": 53.91111,
+     "lon": -8.0,
+     "value": 123.1,
+     "normal": 107.5,
+     "years_of_record": 84,
+     "record_from": 1941,
+     "pct": 115,
+     "direction": "above",
+     "since": 2023
+    },
+    {
+     "id": "1128",
+     "name": "Loughglinn",
+     "lat": 53.82222,
+     "lon": -8.55556,
+     "value": 171.5,
+     "normal": 126.0,
+     "years_of_record": 80,
+     "record_from": 1944,
+     "pct": 136,
+     "direction": "above",
+     "since": 2025
+    },
+    {
+     "id": "4129",
+     "name": "Lecarrow",
+     "lat": 53.54444,
+     "lon": -8.04722,
+     "value": 116.4,
+     "normal": 102.0,
+     "years_of_record": 75,
+     "record_from": 1952,
+     "pct": 114,
+     "direction": "above",
+     "since": 2025
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": true
+  },
+  "Sligo": {
+   "rain_pct": 147,
+   "stations": [
+    {
+     "id": "2736",
+     "name": "Ardtarmon",
+     "lat": 54.33833,
+     "lon": -8.62222,
+     "value": 154.3,
+     "normal": 105.2,
+     "years_of_record": 42,
+     "record_from": 1985,
+     "pct": 147,
+     "direction": "above",
+     "since": 2022
+    }
+   ],
+   "gauges_expected": 1,
+   "complete": true
+  },
+  "Tipperary": {
+   "rain_pct": 90,
+   "stations": [
+    {
+     "id": "4612",
+     "name": "Cahir (Voc.Sch.)",
+     "lat": 52.38083,
+     "lon": -7.91889,
+     "value": 95.0,
+     "normal": 111.4,
+     "years_of_record": 71,
+     "record_from": 1952,
+     "pct": 85,
+     "direction": "below",
+     "since": 2024
+    },
+    {
+     "id": "5012",
+     "name": "Bansha (Aherlow W.W.)",
+     "lat": 52.40694,
+     "lon": -8.12222,
+     "value": 179.5,
+     "normal": 170.8,
+     "years_of_record": 72,
+     "record_from": 1955,
+     "pct": 105,
+     "direction": "above",
+     "since": 2025
+    },
+    {
+     "id": "6812",
+     "name": "Carrick-On-Suir II",
+     "lat": 52.342,
+     "lon": -7.409,
+     "value": 114.9,
+     "normal": 127.1,
+     "years_of_record": 43,
+     "record_from": 1984,
+     "pct": 90,
+     "direction": "below",
+     "since": 2018
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": true
+  },
+  "Waterford": {
+   "rain_pct": 97,
+   "stations": [
+    {
+     "id": "4006",
+     "name": "Knockanore",
+     "lat": 52.06333,
+     "lon": -7.88778,
+     "value": 154.6,
+     "normal": 143.3,
+     "years_of_record": 63,
+     "record_from": 1964,
+     "pct": 108,
+     "direction": "above",
+     "since": 2025
+    },
+    {
+     "id": "1107",
+     "name": "Fenor (Islandtarsney)",
+     "lat": 52.15444,
+     "lon": -7.21,
+     "value": 113.0,
+     "normal": 116.6,
+     "years_of_record": 46,
+     "record_from": 1981,
+     "pct": 97,
+     "direction": "below",
+     "since": 2024
+    },
+    {
+     "id": "1407",
+     "name": "Dungarvan (Carriglea)",
+     "lat": 52.08722,
+     "lon": -7.6825,
+     "value": 123.1,
+     "normal": 130.3,
+     "years_of_record": 44,
+     "record_from": 1983,
+     "pct": 94,
+     "direction": "below",
+     "since": 2020
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": true
+  },
+  "Westmeath": {
+   "rain_pct": 119,
+   "stations": [
+    {
+     "id": "875",
+     "name": "Mullingar",
+     "lat": 53.53722,
+     "lon": -7.36222,
+     "value": 118.2,
+     "normal": 99.4,
+     "years_of_record": 53,
+     "record_from": 1974,
+     "pct": 119,
+     "direction": "above",
+     "since": 2025
+    },
+    {
+     "id": "1929",
+     "name": "Athlone OPW",
+     "lat": 53.42222,
+     "lon": -7.94167,
+     "value": 109.6,
+     "normal": 92.8,
+     "years_of_record": 84,
+     "record_from": 1941,
+     "pct": 118,
+     "direction": "above",
+     "since": 2023
+    },
+    {
+     "id": "4629",
+     "name": "Athlone (Glynnwood)",
+     "lat": 53.40556,
+     "lon": -7.84444,
+     "value": 133.6,
+     "normal": 93.9,
+     "years_of_record": 65,
+     "record_from": 1962,
+     "pct": 142,
+     "direction": "above",
+     "since": 2023
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": true
+  },
+  "Wexford": {
+   "rain_pct": 89,
+   "stations": [
+    {
+     "id": "108",
+     "name": "Foulkesmill (Longraigue)",
+     "lat": 52.31056,
+     "lon": -6.76639,
+     "value": 106.8,
+     "normal": 118.4,
+     "years_of_record": 86,
+     "record_from": 1941,
+     "pct": 90,
+     "direction": "below",
+     "since": 2024
+    },
+    {
+     "id": "4015",
+     "name": "Enniscorthy (Brownswood)",
+     "lat": 52.46306,
+     "lon": -6.56083,
+     "value": 96.0,
+     "normal": 109.2,
+     "years_of_record": 42,
+     "record_from": 1983,
+     "pct": 88,
+     "direction": "below",
+     "since": 2024
+    },
+    {
+     "id": "4115",
+     "name": "Kiltealy (Askinvillar)",
+     "lat": 52.55417,
+     "lon": -6.75722,
+     "value": 136.6,
+     "normal": 153.7,
+     "years_of_record": 37,
+     "record_from": 1984,
+     "pct": 89,
+     "direction": "below",
+     "since": 2024
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": true
+  },
+  "Wicklow": {
+   "rain_pct": 107,
+   "stations": [
+    {
+     "id": "1024",
+     "name": "Roundwood (Filter Beds)",
+     "lat": 53.04806,
+     "lon": -6.18861,
+     "value": 147.9,
+     "normal": 134.7,
+     "years_of_record": 82,
+     "record_from": 1943,
+     "pct": 110,
+     "direction": "above",
+     "since": 2025
+    },
+    {
+     "id": "1420",
+     "name": "Glenmacnass",
+     "lat": 53.05972,
+     "lon": -6.33333,
+     "value": 195.9,
+     "normal": 186.5,
+     "years_of_record": 62,
+     "record_from": 1965,
+     "pct": 105,
+     "direction": "above",
+     "since": 2025
+    },
+    {
+     "id": "3124",
+     "name": "Ashford (Glanmore Gardens)",
+     "lat": 53.02278,
+     "lon": -6.14222,
+     "value": 129.0,
+     "normal": 120.5,
+     "years_of_record": 42,
+     "record_from": 1984,
+     "pct": 107,
+     "direction": "above",
+     "since": 2025
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": true
+  }
+ },
+ "counties_reporting": 24,
+ "counties_complete": 21,
+ "standouts": [
+  "Casement: sunniest October in its record, back to 1964.",
+  "Dublin Airport: sunniest October since 1955."
+ ],
+ "sources": [
+  "Met Éireann daily station data (CC BY 4.0)",
+  "Contains Met Office data © Crown copyright, Open Government Licence v3.0: Armagh and Ballypatrick Forest station data, and the Northern Ireland areal series (HadUK-Grid)"
+ ]
+}

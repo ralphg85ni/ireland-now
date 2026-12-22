@@ -1,0 +1,28 @@
+{
+ "months": [
+  {
+   "month": "2026-11",
+   "label": "November 2026",
+   "main_stations": 9,
+   "ni": true,
+   "counties_reporting": 7,
+   "counties_complete": 0
+  },
+  {
+   "month": "2026-10",
+   "label": "October 2026",
+   "main_stations": 9,
+   "ni": true,
+   "counties_reporting": 24,
+   "counties_complete": 21
+  },
+  {
+   "month": "2026-09",
+   "label": "September 2026",
+   "main_stations": 9,
+   "ni": true,
+   "counties_reporting": 25,
+   "counties_complete": 23
+  }
+ ]
+}

@@ -82,7 +82,9 @@ def svg_paths(registry, shapes):
             if len(pts) >= 3:
                 d += "M" + "L".join(f"{px:.1f},{py:.1f}" for px, py in pts) + "Z"
         paths[a["id"]] = d
-    return {"width": round(w, 1), "height": 300, "paths": paths}
+    # proj: place a point (lon, lat) on the same map: x = (lon*k - x0)*scale, y = (-lat - y0)*scale
+    return {"width": round(w, 1), "height": 300, "paths": paths,
+            "proj": {"k": k, "x0": x0, "y0": y0, "scale": scale}}
 
 
 def main(site: Path) -> int:

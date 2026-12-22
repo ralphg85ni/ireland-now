@@ -1,0 +1,548 @@
+{
+ "month": "2026-11",
+ "label": "November 2026",
+ "normal_period": "1991–2020",
+ "ireland": {
+  "stations": [
+   {
+    "id": "518",
+    "name": "Shannon Airport",
+    "county": "Clare",
+    "lat": 52.69028,
+    "lon": -8.91806,
+    "temp": {
+     "value": 7.43,
+     "normal": 8.36,
+     "years_of_record": 82,
+     "record_from": 1945,
+     "diff": -0.9,
+     "direction": "below",
+     "since": 2019
+    },
+    "rain": {
+     "value": 90.3,
+     "normal": 106.9,
+     "years_of_record": 82,
+     "record_from": 1945,
+     "pct": 84,
+     "direction": "below",
+     "since": 2021
+    },
+    "sun": {
+     "value": 66.4,
+     "normal": 61.8,
+     "years_of_record": 82,
+     "record_from": 1945,
+     "pct": 107,
+     "direction": "above",
+     "since": 2025
+    }
+   },
+   {
+    "id": "3904",
+    "name": "Cork Airport",
+    "county": "Cork",
+    "lat": 51.84722,
+    "lon": -8.48611,
+    "temp": {
+     "value": 7.88,
+     "normal": 7.81,
+     "years_of_record": 65,
+     "record_from": 1962,
+     "diff": 0.1,
+     "direction": "above",
+     "since": 2025
+    },
+    "rain": {
+     "value": 140.5,
+     "normal": 127.4,
+     "years_of_record": 65,
+     "record_from": 1962,
+     "pct": 110,
+     "direction": "above",
+     "since": 2025
+    },
+    "sun": {
+     "value": 64.9,
+     "normal": 74.5,
+     "years_of_record": 65,
+     "record_from": 1962,
+     "pct": 87,
+     "direction": "below",
+     "since": 2024
+    }
+   },
+   {
+    "id": "1575",
+    "name": "Malin Head",
+    "county": "Donegal",
+    "lat": 55.37194,
+    "lon": -7.33917,
+    "temp": {
+     "value": 7.74,
+     "normal": 8.35,
+     "years_of_record": 72,
+     "record_from": 1955,
+     "diff": -0.6,
+     "direction": "below",
+     "since": 2019
+    },
+    "rain": {
+     "value": 66.1,
+     "normal": 121.7,
+     "years_of_record": 72,
+     "record_from": 1955,
+     "pct": 54,
+     "direction": "below",
+     "since": 1993
+    }
+   },
+   {
+    "id": "3723",
+    "name": "Casement",
+    "county": "Dublin",
+    "lat": 53.30556,
+    "lon": -6.43889,
+    "temp": {
+     "value": 7.31,
+     "normal": 7.31,
+     "years_of_record": 63,
+     "record_from": 1964,
+     "diff": 0.0,
+     "direction": "above",
+     "since": 2025
+    },
+    "rain": {
+     "value": 55.0,
+     "normal": 82.4,
+     "years_of_record": 63,
+     "record_from": 1964,
+     "pct": 67,
+     "direction": "below",
+     "since": 2024
+    },
+    "sun": {
+     "value": 70.4,
+     "normal": 66.9,
+     "years_of_record": 63,
+     "record_from": 1964,
+     "pct": 105,
+     "direction": "above",
+     "since": 2025
+    }
+   },
+   {
+    "id": "532",
+    "name": "Dublin Airport",
+    "county": "Dublin",
+    "lat": 53.42778,
+    "lon": -6.24083,
+    "temp": {
+     "value": 7.52,
+     "normal": 7.34,
+     "years_of_record": 85,
+     "record_from": 1942,
+     "diff": 0.2,
+     "direction": "above",
+     "since": 2025
+    },
+    "rain": {
+     "value": 61.7,
+     "normal": 83.3,
+     "years_of_record": 85,
+     "record_from": 1942,
+     "pct": 74,
+     "direction": "below",
+     "since": 2024
+    },
+    "sun": {
+     "value": 69.3,
+     "normal": 72.4,
+     "years_of_record": 85,
+     "record_from": 1942,
+     "pct": 96,
+     "direction": "below",
+     "since": 2024
+    }
+   },
+   {
+    "id": "2275",
+    "name": "Valentia Observatory",
+    "county": "Kerry",
+    "lat": 51.93833,
+    "lon": -10.24083,
+    "temp": {
+     "value": 9.35,
+     "normal": 9.42,
+     "years_of_record": 85,
+     "record_from": 1942,
+     "diff": -0.1,
+     "direction": "below",
+     "since": 2019
+    },
+    "rain": {
+     "value": 180.7,
+     "normal": 187.1,
+     "years_of_record": 85,
+     "record_from": 1942,
+     "pct": 97,
+     "direction": "below",
+     "since": 2023
+    }
+   },
+   {
+    "id": "4935",
+    "name": "Knock Airport",
+    "county": "Mayo",
+    "lat": 53.90611,
+    "lon": -8.81722,
+    "temp": {
+     "value": 6.17,
+     "normal": 6.49,
+     "years_of_record": 30,
+     "record_from": 1997,
+     "diff": -0.3,
+     "direction": "below",
+     "since": 2019
+    },
+    "rain": {
+     "value": 115.3,
+     "normal": 143.6,
+     "years_of_record": 30,
+     "record_from": 1997,
+     "pct": 80,
+     "direction": "below",
+     "since": 2021
+    }
+   },
+   {
+    "id": "2375",
+    "name": "Belmullet",
+    "county": "Mayo",
+    "lat": 54.2275,
+    "lon": -10.00694,
+    "temp": {
+     "value": 7.9,
+     "normal": 8.69,
+     "years_of_record": 71,
+     "record_from": 1956,
+     "diff": -0.8,
+     "direction": "below",
+     "since": 2019
+    },
+    "rain": {
+     "value": 100.7,
+     "normal": 139.5,
+     "years_of_record": 71,
+     "record_from": 1956,
+     "pct": 72,
+     "direction": "below",
+     "since": 2024
+    }
+   },
+   {
+    "id": "875",
+    "name": "Mullingar",
+    "county": "Westmeath",
+    "lat": 53.53722,
+    "lon": -7.36222,
+    "temp": {
+     "value": 6.4,
+     "normal": 6.77,
+     "years_of_record": 53,
+     "record_from": 1974,
+     "diff": -0.4,
+     "direction": "below",
+     "since": 2019
+    },
+    "rain": {
+     "value": 70.3,
+     "normal": 98.5,
+     "years_of_record": 53,
+     "record_from": 1974,
+     "pct": 71,
+     "direction": "below",
+     "since": 2021
+    }
+   }
+  ],
+  "summary": {
+   "stations": 9,
+   "wetter": 0,
+   "drier": 7,
+   "warmer": 0,
+   "colder": 3
+  }
+ },
+ "northern_ireland": {
+  "stations": [
+   {
+    "id": "armagh",
+    "name": "Armagh",
+    "county": "Armagh",
+    "lat": 54.352,
+    "lon": -6.649,
+    "temp": {
+     "value": 6.55,
+     "normal": 7.29,
+     "years_of_record": 162,
+     "record_from": 1865,
+     "diff": -0.7,
+     "direction": "below",
+     "since": 2019
+    },
+    "rain": {
+     "value": 67.2,
+     "normal": 81.8,
+     "years_of_record": 174,
+     "record_from": 1853,
+     "pct": 82,
+     "direction": "below",
+     "since": 2024
+    },
+    "sun": {
+     "value": 61.3,
+     "normal": 61.6,
+     "years_of_record": 97,
+     "record_from": 1929,
+     "pct": 99,
+     "direction": "below",
+     "since": 2025
+    },
+    "provisional": true
+   },
+   {
+    "id": "ballypatrick",
+    "name": "Ballypatrick Forest",
+    "county": "Antrim",
+    "lat": 55.181,
+    "lon": -6.153,
+    "temp": {
+     "value": 6.3,
+     "normal": 6.94,
+     "years_of_record": 62,
+     "record_from": 1962,
+     "diff": -0.6,
+     "direction": "below",
+     "since": 2019
+    },
+    "rain": {
+     "value": 161.0,
+     "normal": 150.8,
+     "years_of_record": 39,
+     "record_from": 1988,
+     "pct": 107,
+     "direction": "above",
+     "since": 2015
+    },
+    "provisional": true
+   }
+  ],
+  "region": {
+   "temp": {
+    "value": 6.0,
+    "normal": 6.71,
+    "years_of_record": 143,
+    "record_from": 1884,
+    "diff": -0.7,
+    "direction": "below",
+    "since": 2019
+   },
+   "rain": {
+    "value": 100.5,
+    "normal": 122.3,
+    "years_of_record": 191,
+    "record_from": 1836,
+    "pct": 82,
+    "direction": "below",
+    "since": 2024
+   },
+   "sun": {
+    "value": 60.6,
+    "normal": 54.5,
+    "years_of_record": 117,
+    "record_from": 1910,
+    "pct": 111,
+    "direction": "above",
+    "since": 2023
+   }
+  }
+ },
+ "counties": {
+  "Clare": {
+   "rain_pct": 84,
+   "stations": [
+    {
+     "id": "518",
+     "name": "Shannon Airport",
+     "lat": 52.69028,
+     "lon": -8.91806,
+     "value": 90.3,
+     "normal": 106.9,
+     "years_of_record": 82,
+     "record_from": 1945,
+     "pct": 84,
+     "direction": "below",
+     "since": 2021
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": false
+  },
+  "Cork": {
+   "rain_pct": 110,
+   "stations": [
+    {
+     "id": "3904",
+     "name": "Cork Airport",
+     "lat": 51.84722,
+     "lon": -8.48611,
+     "value": 140.5,
+     "normal": 127.4,
+     "years_of_record": 65,
+     "record_from": 1962,
+     "pct": 110,
+     "direction": "above",
+     "since": 2025
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": false
+  },
+  "Donegal": {
+   "rain_pct": 54,
+   "stations": [
+    {
+     "id": "1575",
+     "name": "Malin Head",
+     "lat": 55.37194,
+     "lon": -7.33917,
+     "value": 66.1,
+     "normal": 121.7,
+     "years_of_record": 72,
+     "record_from": 1955,
+     "pct": 54,
+     "direction": "below",
+     "since": 1993
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": false
+  },
+  "Dublin": {
+   "rain_pct": 70,
+   "stations": [
+    {
+     "id": "532",
+     "name": "Dublin Airport",
+     "lat": 53.42778,
+     "lon": -6.24083,
+     "value": 61.7,
+     "normal": 83.3,
+     "years_of_record": 85,
+     "record_from": 1942,
+     "pct": 74,
+     "direction": "below",
+     "since": 2024
+    },
+    {
+     "id": "3723",
+     "name": "Casement",
+     "lat": 53.30556,
+     "lon": -6.43889,
+     "value": 55.0,
+     "normal": 82.4,
+     "years_of_record": 63,
+     "record_from": 1964,
+     "pct": 67,
+     "direction": "below",
+     "since": 2024
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": false
+  },
+  "Kerry": {
+   "rain_pct": 97,
+   "stations": [
+    {
+     "id": "2275",
+     "name": "Valentia Observatory",
+     "lat": 51.93833,
+     "lon": -10.24083,
+     "value": 180.7,
+     "normal": 187.1,
+     "years_of_record": 85,
+     "record_from": 1942,
+     "pct": 97,
+     "direction": "below",
+     "since": 2023
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": false
+  },
+  "Mayo": {
+   "rain_pct": 76,
+   "stations": [
+    {
+     "id": "2375",
+     "name": "Belmullet",
+     "lat": 54.2275,
+     "lon": -10.00694,
+     "value": 100.7,
+     "normal": 139.5,
+     "years_of_record": 71,
+     "record_from": 1956,
+     "pct": 72,
+     "direction": "below",
+     "since": 2024
+    },
+    {
+     "id": "4935",
+     "name": "Knock Airport",
+     "lat": 53.90611,
+     "lon": -8.81722,
+     "value": 115.3,
+     "normal": 143.6,
+     "years_of_record": 30,
+     "record_from": 1997,
+     "pct": 80,
+     "direction": "below",
+     "since": 2021
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": false
+  },
+  "Westmeath": {
+   "rain_pct": 71,
+   "stations": [
+    {
+     "id": "875",
+     "name": "Mullingar",
+     "lat": 53.53722,
+     "lon": -7.36222,
+     "value": 70.3,
+     "normal": 98.5,
+     "years_of_record": 53,
+     "record_from": 1974,
+     "pct": 71,
+     "direction": "below",
+     "since": 2021
+    }
+   ],
+   "gauges_expected": 3,
+   "complete": false
+  }
+ },
+ "counties_reporting": 7,
+ "counties_complete": 0,
+ "standouts": [
+  "Malin Head: driest November since 1993."
+ ],
+ "sources": [
+  "Met Éireann daily station data (CC BY 4.0)",
+  "Contains Met Office data © Crown copyright, Open Government Licence v3.0: Armagh and Ballypatrick Forest station data, and the Northern Ireland areal series (HadUK-Grid)"
+ ]
+}

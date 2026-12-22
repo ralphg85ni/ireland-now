@@ -35,6 +35,11 @@
           "kind": "static"
         },
         {
+          "id": "climate_month",
+          "title": "Last month vs normal",
+          "kind": "static"
+        },
+        {
           "id": "schools",
           "title": "Children starting school",
           "kind": "static"

@@ -62,7 +62,7 @@ Scores 1 to 3. "Not done" scores 1 where someone already does it well, 2 where i
 | Warnings history (Met Éireann since 2012; NI from our log) | 2 | 3 | 3 | 3 | 3 | 3 | **17** | Now |
 | Storm file (each named storm, all sources) | 2 | 3 | 2 | 3 | 3 | 2 | **15** | Now |
 | Bus reliability by area (Translink and NTA live feeds) | 3 | 3 | 2 | 3 | 3 | 2 | **16** | Next |
-| This month vs normal (temperature and rain, both sides) | 2 | 3 | 2 | 3 | 3 | 2 | **15** | Next |
+| Last month vs normal (temperature, rain, sunshine, both sides) | 2 | 2 | 2 | 3 | 3 | 2 | **14** | Built |
 | Roads: lives lost north and south, by area | 2 | 3 | 3 | 2 | 3 | 2 | **15** | Next |
 | Post-primary intake (Fewer children, next stage) | 2 | 3 | 3 | 3 | 1 | 3 | **15** | Next |
 | Home affordability by county and council | 3 | 3 | 2 | 2 | 2 | 3 | **15** | Next |
@@ -104,10 +104,14 @@ lookup, the shared events record, page analytics, data downloads, and per-area a
 
 ## Next: the following quarter
 
-- **This month vs normal (15).** Temperature and rainfall against the long-term average at stations
-  north and south, on one map. Met Éireann and the Met Office each publish their own monthly
-  summary; nobody puts the island together. Feeds the weekly summary and the Storm file. (NI
-  station data to confirm; Armagh Observatory has one of the longest records in these islands.)
+- **Last month vs normal (14).** Built (Dec 2026): `/tiles/last-month/`. Rescored Island 3→2 once
+  the sources were checked: Met Éireann has dozens of long-record stations, but the Met Office's open
+  station data in NI is only Armagh and Ballypatrick Forest (plus NI as a whole). Two layers: Met
+  Éireann's 9 main stations with full normals and the Met Office files arrive in the first days of
+  the month; ~70 rain gauges (up to three per county) arrive four to six weeks later and fill in the
+  county map. Area card per county; NI councils get a note. Worth it mainly as a monthly, checkable
+  news hook. Next: a line in the weekly summary; Armagh Observatory's own record (to 1796) for NI;
+  a "this month so far" view if Met Éireann's hourly data allows.
 - **Bus reliability by area (16).** From the live feeds (Translink's Transport Information API on
   OpenDataNI; the NTA's real-time feed for Dublin Bus, Bus Éireann and Go-Ahead), keep what nobody
   keeps openly: the share of buses running on time per council and county, this week against the

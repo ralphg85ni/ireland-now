@@ -55,6 +55,7 @@ nearest area within 8 km), `site` (the built site folder) and `data` (the repo's
 
 - Both sides of the border get a card. If one side isn't published openly, say so in `missing`
   and link to the data gaps page; don't leave the card out.
+- Example of the note rule: `climate_month` is a card for Ireland's counties (their own rain gauges) and a note for NI councils (NI as a whole).
 - A card is for something local: the area's own figure, or its rank among areas. A figure that's the same
   for a whole side of the border, or borrowed from somewhere else, is a note.
 - Use the area's own figures where they exist; label anything borrowed (a nearest station, a

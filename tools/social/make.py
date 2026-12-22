@@ -98,6 +98,11 @@ cards={
      f'<div style="position:absolute;inset:0 auto 0 0;width:{r/o*100:.0f}%;background:#d1352b;border-radius:6px"></div></div></div>'
      for n,r,o in [("Éowyn",26,26),("Ophelia",26,26),("Debi",14,20),("Desmond",8,14),("Darragh",7,26),("Eunice",4,9)])+'</div>',
    'Counties under red, and orange or red'),
+ "last-month":( '<h1>Last month<br>vs normal</h1><div class="sub" style="max-width:540px">Temperature, rain and sunshine against 1991–2020, north and south, county by county.</div>'
+   '<div style="position:absolute;right:90px;top:150px;display:grid;grid-template-columns:repeat(5,64px);gap:10px">'+"".join(
+     f'<div style="height:64px;border-radius:12px;background:{c}"></div>' for c in ["#a6611a","#dfc27d","#e6e4dc","#92c5de","#2166ac"]*1+["#2166ac","#92c5de","#e6e4dc","#f4a582","#b2182b"])+
+   '<div style="grid-column:1/3;font-size:20px;color:#5b5a55">drier · colder</div><div></div><div style="grid-column:3/6;text-align:right;font-size:20px;color:#5b5a55;white-space:nowrap">wetter · warmer</div></div>',
+   'Met Éireann and Met Office stations, each against its own normal'),
  "data-gaps":( '<h1 style="font-size:64px">Where the data stops<br>at the border</h1>'+gap_table, "Which public data is open on each side of the border"),
 }
 with sync_playwright() as p:

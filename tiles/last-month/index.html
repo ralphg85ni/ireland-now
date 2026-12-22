@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://irelandrivers.goatcounter.com; connect-src 'self' https://irelandrivers.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Last month vs normal</title>
+  <meta name="description" content="Temperature, rain and sunshine last month against the 1991–2020 normal, north and south, county by county and station by station.">
+  <link rel="canonical" href="https://irelandnow.org/tiles/last-month/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ireland Now">
+  <meta property="og:title" content="Last month vs normal · Ireland Now">
+  <meta property="og:description" content="Temperature, rain and sunshine last month against the 1991–2020 normal, north and south.">
+  <meta property="og:url" content="https://irelandnow.org/tiles/last-month/">
+  <meta property="og:image" content="https://irelandnow.org/assets/social/last-month.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Last month vs normal: rain and temperature against 1991–2020, north and south.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="stylesheet" href="last-month.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="../../">Ireland Now</a>
+      <nav><a href="../rivers-now/">Rivers now</a> <a href="../storms/">Storms</a></nav>
+    </header>
+
+    <div class="titlebar">
+      <h1 id="title">Last month vs normal</h1>
+      <label class="pick">Month <select id="month" aria-label="Choose a month"></select></label>
+    </div>
+    <p class="lede">Temperature, rain and sunshine against the 1991–2020 normal, north and south. Each station is compared with its own normal and its own record.</p>
+
+    <section class="sides" id="sides" aria-live="polite"></section>
+
+    <section id="standouts-wrap" hidden>
+      <h2>Standouts</h2>
+      <ul id="standouts" class="standouts"></ul>
+    </section>
+
+    <h2 id="map-title">The island</h2>
+    <div class="toggle" role="tablist" aria-label="Show on the map">
+      <button type="button" role="tab" id="t-rain" aria-selected="true">Rain</button>
+      <button type="button" role="tab" id="t-temp" aria-selected="false">Temperature</button>
+    </div>
+    <div class="mapwrap"><svg id="map" role="img" aria-labelledby="map-title map-desc"></svg></div>
+    <p class="note" id="map-desc"></p>
+    <ul class="legend" id="legend"></ul>
+
+    <h2>Main stations</h2>
+    <p class="note">Met Éireann's stations with a full 1991–2020 record, plus the Met Office's two long-record stations in Northern Ireland. "Since" is the most recent year that was at least as extreme at that station.</p>
+    <div class="tablewrap"><table id="stations"><thead><tr>
+      <th scope="col">Station</th><th scope="col" class="n">Temperature</th><th scope="col" class="n">Rain</th><th scope="col" class="n">Sunshine</th><th scope="col">Notable</th>
+    </tr></thead><tbody></tbody></table></div>
+
+    <h2>Rain, county by county</h2>
+    <p class="note" id="county-note"></p>
+    <div class="tablewrap"><table id="counties"><thead><tr>
+      <th scope="col">County and gauges</th><th scope="col" class="n">Rain vs normal</th>
+    </tr></thead><tbody></tbody></table></div>
+
+    <h2>About this page</h2>
+    <p class="note">Why it exists: Met Éireann and the Met Office each publish a monthly summary for their own side. Nobody puts the island together, county by county, against each place's own normal.</p>
+    <p class="note">How it works: "normal" is the 1991–2020 average for that station and month, using only complete months and needing at least 24 of the 30 years. Rain and sunshine are shown as a share of normal; temperature as degrees above or below. For a county, the rain figure is the middle value of up to three long-record gauges. Northern Ireland as a whole is the Met Office's own figure from its 1 km climate grid. The main stations report in the first days of the month; rain gauges usually report four to six weeks later, so the county layer fills in through the following month. Recent Met Office figures are provisional.</p>
+    <p class="note">Nine main stations aren't a national figure. For Ireland's national averages, see <a href="https://www.met.ie/climate/past-weather-statements">Met Éireann's monthly statements</a>; for Northern Ireland's, the <a href="https://www.metoffice.gov.uk/research/climate/maps-and-data/summaries/index">Met Office's monthly summaries</a>.</p>
+    <p class="note">Sources: Met Éireann daily station data (CC BY 4.0). Contains Met Office data © Crown copyright, Open Government Licence v3.0: Armagh and Ballypatrick Forest station data, and the Northern Ireland areal series (HadUK-Grid).</p>
+
+    <p class="maker">Made by <a href="https://www.linkedin.com/in/ralphgraham85">Ralph Graham</a> · <a href="../../about/">About Ireland Now</a> · <a href="mailto:hello@irelandnow.org">hello@irelandnow.org</a></p>
+  </div>
+  <script src="page.js"></script>
+  <script data-goatcounter="https://irelandrivers.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

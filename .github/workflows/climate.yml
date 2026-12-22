@@ -1,0 +1,40 @@
+name: Last month vs normal
+
+on:
+  schedule:
+    - cron: "41 7 2-6 * *"   # first days of the month: main stations and Met Office files arrive
+    - cron: "41 7 * * 1"     # every Monday: rain gauges report through the following weeks
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - "pipelines/climate_month.py"
+      - "data/climate/stations.json"
+      - ".github/workflows/climate.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commits
+  cancel-in-progress: false
+
+jobs:
+  climate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - name: Compare the last three months with 1991–2020, north and south
+        run: python pipelines/climate_month.py
+      - name: Commit if changed
+        run: |
+          git config user.name "ireland-now-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/climate/
+          git diff --cached --quiet -- data/climate/months && exit 0
+          git commit -m "data: last month vs normal"
+          git pull --rebase origin main
+          git push
