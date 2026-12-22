@@ -143,12 +143,21 @@ def main(site: Path):
         name = areas[aid]["name"]
         firsts = [h for h in hs if h["rank"] == 1]
         jur = areas[aid]["jurisdiction"]
-        if len(hs) >= 2:
+        by_theme = {}
+        for h in hs:
+            by_theme.setdefault(h["measure"]["theme"], []).append(h)
+        for theme, th in by_theme.items():
+            if len(th) < 2:
+                continue
+            th = sorted(th, key=lambda h: h["rank"])
+            leads.append({"kind": "across", "score": 60 + 10 * len(th) - 3 * sum(h["rank"] for h in th),
+                          "fact": f"{name}: " + "; ".join(phrase(h, jur) for h in th) + ".",
+                          "areas": [aid], "sources": sorted({h["measure"]["source"] for h in th}),
+                          "audience": "; ".join(sorted({h["measure"]["audience"] for h in th})),
+                          "numbers": {h["measure"]["id"]: h["value"] for h in th}})
+        if len(by_theme) >= 2:
             hs = sorted(hs, key=lambda h: h["rank"])
-            themes = {h["measure"]["theme"] for h in hs}
-            # same theme (two weather measures, or now-and-later for schools) is a story; unrelated ones are a profile
-            base = 60 if len(themes) < len(hs) else 30
-            leads.append({"kind": "across" if base == 60 else "profile", "score": base + 10 * len(hs) - 3 * sum(h["rank"] for h in hs),
+            leads.append({"kind": "profile", "score": 25 + 3 * len(hs),
                           "fact": f"{name}: " + "; ".join(phrase(h, jur) for h in hs) + ".",
                           "areas": [aid], "sources": sorted({h["measure"]["source"] for h in hs}),
                           "audience": "; ".join(sorted({h["measure"]["audience"] for h in hs})),
