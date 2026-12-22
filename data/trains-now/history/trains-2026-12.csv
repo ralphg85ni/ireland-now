@@ -25,9 +25,16 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-21,A117,X,14:00,Belfast,Dublin Connolly,0,1
 2026-12-21,A118,X,14:50,Dublin Connolly,Belfast,5,2
 2026-12-21,A119,X,15:00,Belfast,Dublin Connolly,-2,1
-2026-12-21,A120,X,15:50,Dublin Connolly,Belfast,5,4
-2026-12-21,A121,X,16:00,Belfast,Dublin Connolly,0,3
-2026-12-21,A122,X,16:50,Dublin Connolly,Belfast,3,3
+2026-12-21,A120,X,15:50,Dublin Connolly,Belfast,5,8
+2026-12-21,A121,X,16:00,Belfast,Dublin Connolly,0,6
+2026-12-21,A122,X,16:50,Dublin Connolly,Belfast,3,11
+2026-12-21,A123,X,17:00,Belfast,Dublin Connolly,2,5
+2026-12-21,A124,X,17:50,Dublin Connolly,Belfast,17,11
+2026-12-21,A125,X,18:00,Belfast,Dublin Connolly,7,5
+2026-12-21,A126,X,18:50,Dublin Connolly,Belfast,3,10
+2026-12-21,A127,X,19:00,Belfast,Dublin Connolly,26,3
+2026-12-21,A130,X,20:50,Dublin Connolly,Belfast,4,9
+2026-12-21,A131,X,21:00,Belfast,Dublin Connolly,2,6
 2026-12-21,A200,M,06:00,Dublin Heuston,Cork,5,4
 2026-12-21,A201,M,05:40,Cork,Dublin Heuston,4,4
 2026-12-21,A202,M,07:00,Dublin Heuston,Cork,2,2
@@ -45,15 +52,19 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-21,A215,M,12:25,Cork,Dublin Heuston,3,7
 2026-12-21,A216,M,14:00,Dublin Heuston,Cork,2,4
 2026-12-21,A217,M,13:25,Cork,Dublin Heuston,3,7
-2026-12-21,A218,M,15:00,Dublin Heuston,Cork,6,5
+2026-12-21,A218,M,15:00,Dublin Heuston,Cork,6,7
 2026-12-21,A219,M,14:25,Cork,Dublin Heuston,0,7
-2026-12-21,A220,M,16:00,Dublin Heuston,Cork,3,4
-2026-12-21,A221,M,15:25,Cork,Dublin Heuston,0,8
-2026-12-21,A222,M,17:00,Dublin Heuston,Cork,4,3
-2026-12-21,A223,M,16:25,Cork,Dublin Heuston,1,7
-2026-12-21,A225,M,17:25,Cork,Dublin Heuston,-7,6
-2026-12-21,A227,M,18:25,Cork,Dublin Heuston,-2,3
-2026-12-21,A229,M,19:25,Cork,Dublin Heuston,1,5
+2026-12-21,A220,M,16:00,Dublin Heuston,Cork,4,10
+2026-12-21,A221,M,15:25,Cork,Dublin Heuston,3,12
+2026-12-21,A222,M,17:00,Dublin Heuston,Cork,10,14
+2026-12-21,A223,M,16:25,Cork,Dublin Heuston,1,15
+2026-12-21,A224,M,18:00,Dublin Heuston,Cork,7,12
+2026-12-21,A225,M,17:25,Cork,Dublin Heuston,3,17
+2026-12-21,A226,M,19:00,Dublin Heuston,Cork,7,10
+2026-12-21,A227,M,18:25,Cork,Dublin Heuston,2,17
+2026-12-21,A229,M,19:25,Cork,Dublin Heuston,6,15
+2026-12-21,A230,M,21:00,Dublin Heuston,Cork,0,10
+2026-12-21,A231,M,20:25,Cork,Dublin Heuston,6,9
 2026-12-21,A300,M,06:25,Cork,Tralee,0,2
 2026-12-21,A302,M,09:00,Cork,Tralee,0,3
 2026-12-21,A303,M,07:05,Tralee,Dublin Heuston,291,5
@@ -61,22 +72,32 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-21,A306,M,13:25,Mallow,Tralee,0,3
 2026-12-21,A308,M,15:25,Mallow,Tralee,0,2
 2026-12-21,A309,M,13:05,Tralee,Mallow,0,2
-2026-12-21,A310,M,17:25,Mallow,Tralee,0,2
-2026-12-21,A312,M,17:05,Dublin Heuston,Tralee,4,3
-2026-12-21,A313,M,17:05,Tralee,Cork,0,2
+2026-12-21,A310,M,17:25,Mallow,Tralee,0,10
+2026-12-21,A312,M,17:05,Dublin Heuston,Tralee,10,20
+2026-12-21,A313,M,17:05,Tralee,Cork,0,10
+2026-12-21,A314,M,20:55,Cork,Tralee,4,7
+2026-12-21,A315,M,19:05,Tralee,Cork,0,4
 2026-12-21,A401,M,05:25,Limerick,Dublin Heuston,11,3
 2026-12-21,A403,M,06:40,Limerick,Dublin Heuston,-1,1
 2026-12-21,A405,M,07:45,Limerick,Dublin Heuston,1,1
 2026-12-21,A407,M,08:55,Limerick,Dublin Heuston,-1,2
-2026-12-21,A408,M,15:30,Dublin Heuston,Limerick,0,5
-2026-12-21,A410,M,16:25,Dublin Heuston,Limerick,3,4
-2026-12-21,A412,M,17:25,Dublin Heuston,Limerick,0,2
+2026-12-21,A408,M,15:30,Dublin Heuston,Limerick,0,7
+2026-12-21,A410,M,16:25,Dublin Heuston,Limerick,4,11
+2026-12-21,A412,M,17:25,Dublin Heuston,Limerick,1,13
 2026-12-21,A420,M,07:32,Limerick Junction,Limerick,11,1
 2026-12-21,A434,M,13:37,Limerick Junction,Limerick,6,1
+2026-12-21,A442,M,17:32,Limerick Junction,Limerick,2,1
+2026-12-21,A444,M,18:32,Limerick Junction,Limerick,8,1
+2026-12-21,A452,M,22:40,Limerick Junction,Limerick,1,2
 2026-12-21,A462,M,09:00,Ballybrophy,Limerick,0,1
-2026-12-21,A463,M,17:10,Limerick,Ballybrophy,0,2
+2026-12-21,A463,M,17:10,Limerick,Ballybrophy,0,10
+2026-12-21,A464,M,19:05,Ballybrophy,Limerick,0,7
 2026-12-21,A472,M,11:38,Limerick Junction,Ennis,0,2
 2026-12-21,A474,M,15:42,Limerick Junction,Ennis,0,2
+2026-12-21,A477,M,17:25,Ennis,Limerick,0,4
+2026-12-21,A478,M,19:42,Limerick Junction,Ennis,6,6
+2026-12-21,A489,M,17:52,Galway,Limerick,0,3
+2026-12-21,A491,M,18:50,Galway,Ennis,0,5
 2026-12-21,A501,M,06:30,Carlow,Dublin Heuston,2,2
 2026-12-21,A502,M,07:20,Dublin Heuston,Waterford,5,2
 2026-12-21,A503,M,05:55,Waterford,Dublin Heuston,366,6
@@ -92,16 +113,25 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-21,A518,M,15:10,Dublin Heuston,Waterford,6,3
 2026-12-21,A519,M,15:15,Carlow,Dublin Heuston,0,1
 2026-12-21,A521,M,14:50,Waterford,Dublin Heuston,7,1
-2026-12-21,A522,M,16:40,Dublin Heuston,Waterford,10,3
-2026-12-21,A524,M,17:37,Dublin Heuston,Waterford,-1,2
+2026-12-21,A522,M,16:40,Dublin Heuston,Waterford,10,11
+2026-12-21,A524,M,17:37,Dublin Heuston,Waterford,5,13
+2026-12-21,A526,M,18:35,Dublin Heuston,Waterford,3,12
+2026-12-21,A527,M,18:25,Waterford,Dublin Heuston,2,5
+2026-12-21,A528,M,20:20,Dublin Heuston,Waterford,2,10
+2026-12-21,A531,M,20:20,Waterford,Dublin Heuston,3,5
+2026-12-21,A575,M,16:25,Waterford,Limerick Junction,0,2
 2026-12-21,A602,M,09:35,Dublin Connolly,Rosslare Europort,7,4
 2026-12-21,A603,M,05:45,Gorey,Dublin Connolly,1,1
 2026-12-21,A605,M,05:35,Rosslare Europort,Dublin Connolly,1,1
 2026-12-21,A606,M,13:28,Dublin Connolly,Rosslare Europort,3,5
 2026-12-21,A607,M,07:10,Rosslare Europort,Dublin Connolly,0,1
-2026-12-21,A610,M,16:28,Dublin Connolly,Rosslare Europort,6,4
-2026-12-21,A612,M,17:28,Dublin Connolly,Rosslare Europort,6,2
+2026-12-21,A610,M,16:28,Dublin Connolly,Rosslare Europort,6,15
+2026-12-21,A612,M,17:28,Dublin Connolly,Rosslare Europort,10,16
 2026-12-21,A613,M,12:50,Rosslare Europort,Dublin Connolly,3,1
+2026-12-21,A614,M,18:28,Dublin Connolly,Wexford,10,11
+2026-12-21,A616,M,20:08,Dublin Connolly,Gorey,3,7
+2026-12-21,A617,M,17:55,Rosslare Europort,Dublin Connolly,9,3
+2026-12-21,A623,M,21:35,Wexford,Dublin Connolly,1,2
 2026-12-21,A700,M,05:40,Dublin Heuston,Galway,1,4
 2026-12-21,A701,M,05:15,Athlone,Dublin Heuston,4,5
 2026-12-21,A702,M,07:35,Dublin Heuston,Galway,8,3
@@ -115,20 +145,34 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-21,A713,M,11:05,Galway,Dublin Heuston,2,2
 2026-12-21,A714,M,13:30,Dublin Heuston,Galway,11,4
 2026-12-21,A717,M,13:05,Galway,Dublin Heuston,9,4
-2026-12-21,A718,M,15:35,Dublin Heuston,Galway,9,5
-2026-12-21,A720,M,16:30,Dublin Heuston,Galway,0,3
-2026-12-21,A721,M,15:05,Galway,Dublin Heuston,8,4
-2026-12-21,A722,M,17:10,Dublin Heuston,Athlone,3,3
-2026-12-21,A724,M,17:31,Dublin Heuston,Galway,2,2
+2026-12-21,A718,M,15:35,Dublin Heuston,Galway,15,9
+2026-12-21,A720,M,16:30,Dublin Heuston,Galway,11,11
+2026-12-21,A721,M,15:05,Galway,Dublin Heuston,8,7
+2026-12-21,A722,M,17:10,Dublin Heuston,Athlone,7,10
+2026-12-21,A724,M,17:31,Dublin Heuston,Galway,13,16
+2026-12-21,A725,M,17:20,Galway,Dublin Heuston,14,8
+2026-12-21,A726,M,18:30,Dublin Heuston,Galway,11,13
+2026-12-21,A728,M,19:35,Dublin Heuston,Galway,17,10
+2026-12-21,A729,M,19:25,Galway,Dublin Heuston,15,8
+2026-12-21,A730,M,20:30,Dublin Heuston,Galway,11,12
+2026-12-21,A731,M,20:50,Galway,Dublin Heuston,5,7
+2026-12-21,A741,M,18:18,Galway,Athlone,0,3
 2026-12-21,A742,M,07:28,Tullamore,Galway,13,2
+2026-12-21,A743,M,22:25,Galway,Athlone,-2,2
+2026-12-21,A788,M,18:05,Limerick,Galway,0,7
+2026-12-21,A790,M,19:50,Limerick,Galway,0,5
 2026-12-21,A800,M,07:10,Athlone,Westport,1,1
 2026-12-21,A801,M,05:15,Westport,Dublin Heuston,3,1
 2026-12-21,A802,M,09:15,Athlone,Westport,2,3
 2026-12-21,A803,M,07:15,Westport,Dublin Heuston,1,2
 2026-12-21,A804,M,12:45,Dublin Heuston,Westport,3,5
 2026-12-21,A805,M,09:45,Westport,Dublin Heuston,0,2
-2026-12-21,A806,M,14:45,Dublin Heuston,Westport,10,6
+2026-12-21,A806,M,14:45,Dublin Heuston,Westport,10,10
 2026-12-21,A807,M,13:10,Westport,Dublin Heuston,9,4
+2026-12-21,A808,M,18:15,Dublin Heuston,Westport,4,14
+2026-12-21,A809,M,16:20,Westport,Athlone,0,2
+2026-12-21,A810,M,21:09,Athlone,Westport,12,9
+2026-12-21,A811,M,18:30,Westport,Dublin Heuston,20,10
 2026-12-21,A900,M,06:55,Dublin Connolly,Sligo,5,4
 2026-12-21,A901,M,05:40,Sligo,Dublin Connolly,7,4
 2026-12-21,A902,M,09:05,Dublin Connolly,Sligo,7,5
@@ -137,12 +181,14 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-21,A905,M,09:05,Sligo,Dublin Connolly,5,5
 2026-12-21,A906,M,13:05,Dublin Connolly,Sligo,2,4
 2026-12-21,A907,M,11:05,Sligo,Dublin Connolly,6,4
-2026-12-21,A908,M,15:05,Dublin Connolly,Sligo,3,5
+2026-12-21,A908,M,15:05,Dublin Connolly,Sligo,3,9
 2026-12-21,A909,M,13:05,Sligo,Dublin Connolly,7,5
-2026-12-21,A910,M,16:02,Dublin Connolly,Sligo,7,4
-2026-12-21,A911,M,15:05,Sligo,Dublin Connolly,6,5
-2026-12-21,A912,M,17:06,Dublin Connolly,Sligo,3,3
-2026-12-21,A913,M,17:05,Sligo,Dublin Connolly,0,3
+2026-12-21,A910,M,16:02,Dublin Connolly,Sligo,7,12
+2026-12-21,A911,M,15:05,Sligo,Dublin Connolly,7,9
+2026-12-21,A912,M,17:06,Dublin Connolly,Sligo,9,16
+2026-12-21,A913,M,17:05,Sligo,Dublin Connolly,12,18
+2026-12-21,A914,M,19:32,Dublin Connolly,Sligo,7,9
+2026-12-21,A915,M,19:05,Sligo,Dublin Connolly,5,10
 2026-12-21,D200,S,06:20,Dublin Heuston,Portlaoise,0,3
 2026-12-21,D201,S,06:32,Dublin Heuston,Newbridge,0,3
 2026-12-21,D202,S,07:23,Dublin Heuston,Portlaoise,1,1
@@ -161,13 +207,26 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-21,D215,S,14:37,Dublin Heuston,Newbridge,0,1
 2026-12-21,D216,S,15:25,Dublin Heuston,Portlaoise,3,2
 2026-12-21,D217,S,16:20,Dublin Heuston,Portlaoise,1,2
-2026-12-21,D218,S,17:27,Dublin Heuston,Portlaoise,0,2
+2026-12-21,D218,S,17:27,Dublin Heuston,Portlaoise,6,8
+2026-12-21,D219,S,18:05,Dublin Heuston,Portlaoise,4,5
+2026-12-21,D220,S,18:25,Dublin Heuston,Portlaoise,1,7
+2026-12-21,D221,S,19:08,Dublin Heuston,Portlaoise,17,6
+2026-12-21,D222,S,19:45,Dublin Heuston,Portlaoise,8,6
+2026-12-21,D224,S,21:05,Dublin Heuston,Portlaoise,2,1
+2026-12-21,D225,S,22:10,Dublin Heuston,Portlaoise,17,6
+2026-12-21,D226,S,23:10,Dublin Heuston,Kildare,0,3
 2026-12-21,D300,S,06:34,Clonsilla,M3 Parkway,1,1
 2026-12-21,D302,S,07:51,Docklands,M3 Parkway,0,1
 2026-12-21,D304,S,09:00,Docklands,M3 Parkway,2,1
 2026-12-21,D318,S,15:55,Docklands,M3 Parkway,5,1
 2026-12-21,D320,S,16:55,Docklands,M3 Parkway,6,1
-2026-12-21,D321,S,17:27,Docklands,M3 Parkway,2,2
+2026-12-21,D321,S,17:27,Docklands,M3 Parkway,3,5
+2026-12-21,D322,S,17:55,Docklands,M3 Parkway,13,4
+2026-12-21,D323,S,18:30,Docklands,M3 Parkway,14,3
+2026-12-21,D324,S,18:55,Docklands,M3 Parkway,2,4
+2026-12-21,D325,S,19:25,Docklands,M3 Parkway,3,2
+2026-12-21,D327,S,20:22,Clonsilla,M3 Parkway,1,1
+2026-12-21,D328,S,20:56,Clonsilla,M3 Parkway,1,2
 2026-12-21,D402,S,07:48,Grand Canal Dock,Hazelhatch,3,1
 2026-12-21,D404,S,08:31,Grand Canal Dock,Hazelhatch,4,1
 2026-12-21,D405,S,09:11,Grand Canal Dock,Hazelhatch,11,1
@@ -178,10 +237,21 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-21,D412,S,15:30,Grand Canal Dock,Hazelhatch,1,1
 2026-12-21,D413,S,16:17,Dublin Connolly,Hazelhatch,0,1
 2026-12-21,D414,S,16:28,Grand Canal Dock,Hazelhatch,4,1
-2026-12-21,D415,S,16:52,Dublin Connolly,Newbridge,7,3
-2026-12-21,D416,S,17:09,Dublin Connolly,Hazelhatch,12,3
-2026-12-21,D417,S,17:29,Grand Canal Dock,Newbridge,6,2
-2026-12-21,D531,S,17:30,Mallow,Cobh,0,2
+2026-12-21,D415,S,16:52,Dublin Connolly,Newbridge,7,5
+2026-12-21,D416,S,17:09,Dublin Connolly,Hazelhatch,13,6
+2026-12-21,D417,S,17:29,Grand Canal Dock,Newbridge,11,8
+2026-12-21,D418,S,18:11,Dublin Connolly,Hazelhatch,11,3
+2026-12-21,D419,S,18:32,Dublin Connolly,Newbridge,3,5
+2026-12-21,D420,S,18:40,Grand Canal Dock,Hazelhatch,10,5
+2026-12-21,D421,S,19:10,Grand Canal Dock,Hazelhatch,6,3
+2026-12-21,D422,S,19:47,Grand Canal Dock,Hazelhatch,1,3
+2026-12-21,D423,S,20:30,Grand Canal Dock,Hazelhatch,0,3
+2026-12-21,D425,S,22:30,Grand Canal Dock,Hazelhatch,1,5
+2026-12-21,D426,S,23:30,Grand Canal Dock,Hazelhatch,0,1
+2026-12-21,D531,S,17:30,Mallow,Cobh,0,7
+2026-12-21,D534,S,18:30,Mallow,Cobh,1,7
+2026-12-21,D537,S,19:30,Mallow,Cobh,0,4
+2026-12-21,D540,S,22:30,Mallow,Cork,1,2
 2026-12-21,D553,S,06:48,Mallow,Midleton,0,1
 2026-12-21,D555,S,07:48,Mallow,Midleton,0,1
 2026-12-21,D557,S,08:48,Mallow,Midleton,1,1
@@ -205,9 +275,19 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-21,D821,S,15:19,Grand Canal Dock,Drogheda,1,1
 2026-12-21,D822,S,16:01,Grand Canal Dock,Drogheda,2,1
 2026-12-21,D823,S,16:19,Grand Canal Dock,Drogheda,5,2
-2026-12-21,D824,S,16:53,Dublin Connolly,Drogheda,3,3
-2026-12-21,D825,S,16:40,Dun Laoghaire,Dundalk,8,3
-2026-12-21,D826,S,16:40,Bray,Drogheda,7,3
+2026-12-21,D824,S,16:53,Dublin Connolly,Drogheda,3,5
+2026-12-21,D825,S,16:40,Dun Laoghaire,Dundalk,8,8
+2026-12-21,D826,S,16:40,Bray,Drogheda,16,9
+2026-12-21,D827,S,17:53,Dublin Connolly,Drogheda,4,5
+2026-12-21,D828,S,17:59,Grand Canal Dock,Dundalk,3,8
+2026-12-21,D829,S,18:19,Grand Canal Dock,Drogheda,3,4
+2026-12-21,D830,S,18:59,Grand Canal Dock,Drogheda,3,3
+2026-12-21,D831,S,19:19,Grand Canal Dock,Drogheda,5,4
+2026-12-21,D833,S,20:09,Grand Canal Dock,Drogheda,4,6
+2026-12-21,D835,S,20:48,Grand Canal Dock,Drogheda,7,3
+2026-12-21,D837,S,21:40,Grand Canal Dock,Dundalk,1,7
+2026-12-21,D839,S,22:47,Grand Canal Dock,Dundalk,2,3
+2026-12-21,D841,S,23:40,Grand Canal Dock,Dundalk,0,1
 2026-12-21,D900,S,05:25,Dublin Connolly,Maynooth,1,1
 2026-12-21,D901,S,06:17,Dublin Connolly,Maynooth,3,3
 2026-12-21,D902,S,06:32,Dublin Connolly,Maynooth,6,3
@@ -231,9 +311,20 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-21,D922,S,16:01,Dublin Pearse,Maynooth,8,1
 2026-12-21,D923,S,16:12,Dublin Pearse,Maynooth,17,2
 2026-12-21,D924,S,16:39,Grand Canal Dock,Maynooth,4,1
-2026-12-21,D925,S,17:09,Grand Canal Dock,Longford,12,3
-2026-12-21,D926,S,17:31,Dublin Connolly,Maynooth,2,2
-2026-12-21,D930,S,17:29,Bray,Maynooth,0,2
+2026-12-21,D925,S,17:09,Grand Canal Dock,Longford,19,14
+2026-12-21,D926,S,17:31,Dublin Connolly,Maynooth,11,6
+2026-12-21,D927,S,17:39,Grand Canal Dock,Maynooth,10,4
+2026-12-21,D928,S,18:00,Docklands,Maynooth,11,4
+2026-12-21,D929,S,18:18,Dublin Connolly,Longford,15,8
+2026-12-21,D930,S,17:29,Bray,Maynooth,15,10
+2026-12-21,D931,S,18:46,Docklands,Maynooth,1,3
+2026-12-21,D932,S,19:17,Dublin Connolly,Maynooth,3,3
+2026-12-21,D933,S,19:47,Dublin Connolly,Maynooth,7,3
+2026-12-21,D934,S,20:17,Dublin Connolly,Maynooth,10,4
+2026-12-21,D935,S,20:55,Dublin Connolly,Mullingar,8,3
+2026-12-21,D936,S,21:12,Grand Canal Dock,Maynooth,4,1
+2026-12-21,D938,S,22:12,Grand Canal Dock,Maynooth,5,5
+2026-12-21,D940,S,23:18,Grand Canal Dock,Maynooth,3,1
 2026-12-21,E102,D,06:17,Malahide,Greystones,3,3
 2026-12-21,E103,D,06:49,Malahide,Greystones,8,1
 2026-12-21,E104,D,07:20,Howth,Greystones,5,1
@@ -254,9 +345,19 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-21,E119,D,14:55,Howth,Greystones,2,1
 2026-12-21,E120,D,15:24,Malahide,Greystones,4,2
 2026-12-21,E121,D,15:55,Howth,Greystones,1,1
-2026-12-21,E122,D,16:24,Malahide,Greystones,4,4
-2026-12-21,E123,D,16:55,Howth,Greystones,8,3
-2026-12-21,E124,D,17:24,Malahide,Greystones,0,2
+2026-12-21,E122,D,16:24,Malahide,Greystones,4,6
+2026-12-21,E123,D,16:55,Howth,Greystones,12,7
+2026-12-21,E124,D,17:24,Malahide,Greystones,5,9
+2026-12-21,E125,D,17:55,Howth,Greystones,10,6
+2026-12-21,E126,D,18:24,Malahide,Greystones,5,7
+2026-12-21,E127,D,18:55,Howth,Greystones,6,6
+2026-12-21,E128,D,19:34,Malahide,Greystones,4,4
+2026-12-21,E129,D,20:19,Howth,Greystones,5,5
+2026-12-21,E130,D,20:46,Howth,Greystones,1,3
+2026-12-21,E131,D,21:19,Howth,Greystones,4,5
+2026-12-21,E132,D,21:48,Howth,Greystones,2,5
+2026-12-21,E133,D,22:33,Malahide,Greystones,1,6
+2026-12-21,E134,D,23:05,Malahide,Greystones,1,4
 2026-12-21,E200,D,06:06,Dublin Connolly,Bray,5,3
 2026-12-21,E201,D,06:00,Howth,Bray,6,3
 2026-12-21,E204,D,06:38,Howth,Bray,2,2
@@ -298,11 +399,28 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-21,E241,D,15:44,Malahide,Bray,3,2
 2026-12-21,E242,D,16:04,Malahide,Bray,0,2
 2026-12-21,E243,D,16:15,Howth,Bray,4,2
-2026-12-21,E244,D,16:35,Howth,Bray,2,3
-2026-12-21,E245,D,16:44,Malahide,Bray,2,3
-2026-12-21,E246,D,17:04,Malahide,Bray,7,3
-2026-12-21,E247,D,17:15,Howth,Bray,3,2
-2026-12-21,E248,D,17:35,Howth,Bray,4,2
+2026-12-21,E244,D,16:35,Howth,Bray,2,5
+2026-12-21,E245,D,16:44,Malahide,Bray,3,6
+2026-12-21,E246,D,17:04,Malahide,Bray,9,7
+2026-12-21,E247,D,17:15,Howth,Bray,6,7
+2026-12-21,E248,D,17:35,Howth,Bray,8,9
+2026-12-21,E250,D,18:04,Malahide,Bray,11,6
+2026-12-21,E251,D,18:15,Howth,Bray,5,7
+2026-12-21,E252,D,18:35,Howth,Bray,9,6
+2026-12-21,E253,D,18:44,Malahide,Bray,4,5
+2026-12-21,E254,D,19:04,Malahide,Bray,1,5
+2026-12-21,E255,D,19:19,Howth,Bray,1,6
+2026-12-21,E256,D,19:46,Howth,Bray,2,5
+2026-12-21,E257,D,20:03,Malahide,Bray,4,6
+2026-12-21,E258,D,20:33,Malahide,Bray,0,4
+2026-12-21,E259,D,21:03,Malahide,Bray,2,1
+2026-12-21,E260,D,21:38,Malahide,Bray,2,5
+2026-12-21,E261,D,22:03,Malahide,Bray,1,7
+2026-12-21,E262,D,22:19,Howth,Bray,1,7
+2026-12-21,E263,D,22:46,Howth,Bray,1,4
+2026-12-21,E700,D,19:25,Bray,Dublin Connolly,5,2
+2026-12-21,E701,D,23:22,Greystones,Dublin Connolly,0,1
+2026-12-21,E703,D,23:40,Malahide,Dublin Connolly,1,1
 2026-12-21,E800,D,05:35,Bray,Malahide,8,3
 2026-12-21,E802,D,06:13,Bray,Malahide,4,3
 2026-12-21,E804,D,06:54,Greystones,Malahide,2,1
@@ -329,11 +447,22 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-21,E829,D,15:25,Bray,Malahide,5,2
 2026-12-21,E830,D,15:31,Greystones,Malahide,2,2
 2026-12-21,E831,D,16:05,Bray,Malahide,4,2
-2026-12-21,E832,D,16:25,Bray,Malahide,7,4
-2026-12-21,E833,D,16:31,Greystones,Malahide,6,2
-2026-12-21,E834,D,17:05,Bray,Malahide,3,3
-2026-12-21,E835,D,17:25,Bray,Malahide,0,2
-2026-12-21,E836,D,17:31,Greystones,Malahide,0,1
+2026-12-21,E832,D,16:25,Bray,Malahide,7,6
+2026-12-21,E833,D,16:31,Greystones,Malahide,8,5
+2026-12-21,E834,D,17:05,Bray,Malahide,6,6
+2026-12-21,E835,D,17:25,Bray,Malahide,1,7
+2026-12-21,E836,D,17:31,Greystones,Malahide,2,8
+2026-12-21,E837,D,18:05,Bray,Malahide,2,5
+2026-12-21,E838,D,18:25,Bray,Malahide,1,7
+2026-12-21,E839,D,18:31,Greystones,Malahide,5,6
+2026-12-21,E840,D,19:04,Bray,Malahide,3,5
+2026-12-21,E842,D,19:31,Greystones,Malahide,6,5
+2026-12-21,E843,D,20:20,Bray,Malahide,7,4
+2026-12-21,E844,D,20:31,Greystones,Malahide,7,4
+2026-12-21,E845,D,21:12,Bray,Malahide,1,1
+2026-12-21,E846,D,21:42,Bray,Malahide,0,4
+2026-12-21,E847,D,22:15,Bray,Malahide,1,7
+2026-12-21,E848,D,22:45,Bray,Malahide,1,4
 2026-12-21,E901,D,05:42,Greystones,Howth,7,2
 2026-12-21,E903,D,06:22,Greystones,Howth,0,2
 2026-12-21,E904,D,06:54,Bray,Howth,4,1
@@ -366,10 +495,23 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-21,E932,D,15:35,Bray,Howth,2,2
 2026-12-21,E933,D,15:55,Bray,Howth,1,1
 2026-12-21,E934,D,16:01,Greystones,Howth,6,2
-2026-12-21,E935,D,16:35,Bray,Howth,8,3
-2026-12-21,E936,D,16:55,Bray,Howth,4,3
-2026-12-21,E937,D,17:01,Greystones,Howth,0,3
-2026-12-21,E938,D,17:35,Bray,Howth,1,2
+2026-12-21,E935,D,16:35,Bray,Howth,9,5
+2026-12-21,E936,D,16:55,Bray,Howth,5,6
+2026-12-21,E937,D,17:01,Greystones,Howth,1,7
+2026-12-21,E938,D,17:35,Bray,Howth,5,9
+2026-12-21,E939,D,17:55,Bray,Howth,2,5
+2026-12-21,E940,D,18:01,Greystones,Howth,2,6
+2026-12-21,E941,D,18:35,Bray,Howth,6,5
+2026-12-21,E942,D,18:55,Bray,Howth,8,5
+2026-12-21,E943,D,19:01,Greystones,Howth,0,5
+2026-12-21,E944,D,19:35,Bray,Howth,4,4
+2026-12-21,E945,D,19:55,Bray,Howth,4,6
+2026-12-21,E946,D,20:27,Bray,Howth,5,4
+2026-12-21,E947,D,20:57,Bray,Howth,1,3
+2026-12-21,E948,D,21:15,Greystones,Howth,2,5
+2026-12-21,E949,D,21:50,Greystones,Howth,3,6
+2026-12-21,E950,D,22:20,Greystones,Howth,-1,5
+2026-12-21,E951,D,22:52,Greystones,Howth,0,3
 2026-12-21,E952,D,08:53,Greystones,Howth,4,1
 2026-12-21,P200,S,05:30,Portlaoise,Dublin Heuston,6,4
 2026-12-21,P201,S,06:30,Kildare,Dublin Heuston,1,2
@@ -391,13 +533,25 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-21,P219,S,14:28,Portlaoise,Dublin Heuston,3,2
 2026-12-21,P220,S,15:27,Newbridge,Dublin Heuston,0,1
 2026-12-21,P221,S,15:25,Portlaoise,Dublin Heuston,0,2
-2026-12-21,P222,S,16:25,Portlaoise,Dublin Heuston,8,4
-2026-12-21,P223,S,17:25,Portlaoise,Dublin Heuston,-2,2
+2026-12-21,P222,S,16:25,Portlaoise,Dublin Heuston,8,6
+2026-12-21,P223,S,17:25,Portlaoise,Dublin Heuston,3,9
+2026-12-21,P224,S,18:25,Portlaoise,Dublin Heuston,7,7
+2026-12-21,P225,S,19:25,Portlaoise,Dublin Heuston,21,8
+2026-12-21,P226,S,20:33,Portlaoise,Dublin Heuston,8,4
+2026-12-21,P227,S,21:30,Portlaoise,Dublin Heuston,8,6
+2026-12-21,P229,S,22:30,Portlaoise,Dublin Heuston,3,6
 2026-12-21,P300,S,06:17,M3 Parkway,Clonsilla,2,1
 2026-12-21,P303,S,07:40,M3 Parkway,Docklands,2,1
 2026-12-21,P306,S,09:08,M3 Parkway,Docklands,2,1
 2026-12-21,P319,S,15:42,M3 Parkway,Docklands,2,1
-2026-12-21,P322,S,17:10,M3 Parkway,Docklands,6,3
+2026-12-21,P322,S,17:10,M3 Parkway,Docklands,6,5
+2026-12-21,P323,S,17:35,M3 Parkway,Docklands,13,2
+2026-12-21,P324,S,18:10,M3 Parkway,Docklands,5,2
+2026-12-21,P325,S,18:40,M3 Parkway,Docklands,8,1
+2026-12-21,P329,S,20:07,M3 Parkway,Clonsilla,3,2
+2026-12-21,P330,S,20:39,M3 Parkway,Clonsilla,0,1
+2026-12-21,P333,S,22:15,M3 Parkway,Clonsilla,0,1
+2026-12-21,P335,S,23:15,M3 Parkway,Clonsilla,0,1
 2026-12-21,P400,S,06:10,Newbridge,Grand Canal Dock,3,3
 2026-12-21,P401,S,06:46,Hazelhatch,Grand Canal Dock,0,1
 2026-12-21,P402,S,06:58,Newbridge,Grand Canal Dock,5,1
@@ -411,6 +565,13 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-21,P411,S,14:35,Hazelhatch,Grand Canal Dock,0,1
 2026-12-21,P412,S,15:12,Newbridge,Grand Canal Dock,-2,1
 2026-12-21,P414,S,16:35,Hazelhatch,Grand Canal Dock,4,1
+2026-12-21,P417,S,17:53,Hazelhatch,Grand Canal Dock,16,4
+2026-12-21,P418,S,18:13,Newbridge,Grand Canal Dock,5,4
+2026-12-21,P419,S,18:52,Hazelhatch,Grand Canal Dock,9,3
+2026-12-21,P420,S,19:42,Hazelhatch,Grand Canal Dock,13,4
+2026-12-21,P421,S,20:42,Hazelhatch,Grand Canal Dock,0,2
+2026-12-21,P422,S,21:42,Hazelhatch,Grand Canal Dock,3,2
+2026-12-21,P423,S,22:42,Hazelhatch,Grand Canal Dock,1,3
 2026-12-21,P600,S,05:28,Dundalk,Grand Canal Dock,5,4
 2026-12-21,P601,S,06:25,Drogheda,Dublin Pearse,0,3
 2026-12-21,P602,S,06:40,Drogheda,Dublin Pearse,2,1
@@ -426,8 +587,12 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-21,P612,S,14:03,Drogheda,Grand Canal Dock,2,2
 2026-12-21,P613,S,14:43,Drogheda,Grand Canal Dock,0,2
 2026-12-21,P615,S,15:43,Drogheda,Grand Canal Dock,1,2
-2026-12-21,P617,S,16:43,Drogheda,Grand Canal Dock,2,3
-2026-12-21,P618,S,17:03,Drogheda,Grand Canal Dock,6,3
+2026-12-21,P617,S,16:43,Drogheda,Grand Canal Dock,3,5
+2026-12-21,P618,S,17:03,Drogheda,Grand Canal Dock,6,7
+2026-12-21,P619,S,17:43,Drogheda,Grand Canal Dock,4,6
+2026-12-21,P620,S,18:03,Drogheda,Grand Canal Dock,1,5
+2026-12-21,P621,S,18:50,Drogheda,Grand Canal Dock,6,4
+2026-12-21,P622,S,19:50,Drogheda,Grand Canal Dock,1,5
 2026-12-21,P651,S,05:38,Longford,Grand Canal Dock,2,3
 2026-12-21,P652,S,06:12,Longford,Dublin Pearse,1,4
 2026-12-21,P653,S,07:53,Maynooth,Bray,17,2
@@ -437,6 +602,10 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-21,P662,S,15:09,Maynooth,Dun Laoghaire,1,1
 2026-12-21,P663,S,15:30,Maynooth,Dublin Pearse,6,2
 2026-12-21,P665,S,16:39,Maynooth,Grand Canal Dock,6,1
+2026-12-21,P667,S,19:39,Maynooth,Grand Canal Dock,12,4
+2026-12-21,P668,S,20:39,Maynooth,Grand Canal Dock,0,3
+2026-12-21,P669,S,21:09,Maynooth,Grand Canal Dock,3,1
+2026-12-21,P670,S,22:17,Maynooth,Grand Canal Dock,1,5
 2026-12-21,P700,S,06:10,Drogheda,Dublin Connolly,0,3
 2026-12-21,P701,S,06:56,Dundalk,Dublin Connolly,1,1
 2026-12-21,P702,S,09:00,Drogheda,Dublin Connolly,6,1
@@ -446,6 +615,9 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-21,P708,S,12:43,Drogheda,Dublin Connolly,3,1
 2026-12-21,P709,S,13:43,Drogheda,Dublin Connolly,1,2
 2026-12-21,P710,S,15:58,Drogheda,Dublin Connolly,-2,1
+2026-12-21,P712,S,17:58,Drogheda,Dublin Connolly,3,4
+2026-12-21,P713,S,21:05,Drogheda,Dublin Connolly,3,3
+2026-12-21,P714,S,22:05,Drogheda,Dublin Connolly,1,4
 2026-12-21,P740,S,05:55,Maynooth,Dublin Connolly,5,2
 2026-12-21,P741,S,06:15,Maynooth,Dublin Connolly,2,3
 2026-12-21,P742,S,06:31,Maynooth,Docklands,0,2
@@ -459,9 +631,18 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-21,P752,S,12:39,Maynooth,Dublin Connolly,0,1
 2026-12-21,P754,S,13:49,Maynooth,Dublin Connolly,0,2
 2026-12-21,P760,S,16:20,Maynooth,Dublin Connolly,1,1
-2026-12-21,P761,S,16:59,Maynooth,Dublin Connolly,3,3
-2026-12-21,P762,S,17:12,Maynooth,Docklands,16,2
+2026-12-21,P761,S,16:59,Maynooth,Dublin Connolly,3,5
+2026-12-21,P762,S,17:12,Maynooth,Docklands,17,5
+2026-12-21,P763,S,17:51,Maynooth,Docklands,9,2
+2026-12-21,P764,S,18:22,Maynooth,Dublin Connolly,9,4
+2026-12-21,P765,S,18:41,Maynooth,Dublin Connolly,0,2
+2026-12-21,P766,S,18:57,Maynooth,Dublin Connolly,2,4
+2026-12-21,P767,S,19:24,Maynooth,Dublin Connolly,11,3
+2026-12-21,P768,S,20:15,Maynooth,Dublin Connolly,0,4
+2026-12-21,P769,S,23:15,Maynooth,Dublin Connolly,1,2
 2026-12-21,P775,S,09:00,Bray,Dublin Connolly,1,1
+2026-12-21,P782,S,19:15,M3 Parkway,Dublin Connolly,11,2
+2026-12-21,P783,S,19:39,M3 Parkway,Dublin Connolly,1,2
 2026-12-21,P790,S,15:55,Hazelhatch,Dublin Connolly,0,1
-2026-12-21,P791,S,17:05,Hazelhatch,Dublin Connolly,0,3
-2026-12-21,P792,S,17:30,Hazelhatch,Dublin Connolly,0,2
+2026-12-21,P791,S,17:05,Hazelhatch,Dublin Connolly,0,5
+2026-12-21,P792,S,17:30,Hazelhatch,Dublin Connolly,2,6
