@@ -24,6 +24,12 @@ function card(c) {
   </article>`;
 }
 
+// ---------- one note: context that isn't local enough for a card ----------
+function note(c) {
+  return `<li id="card-${esc(c.id)}"><span class="t">${esc(c.title)}</span> ${esc(c.headline)}` +
+    (c.link ? ` <a href="${ROOT}${esc(c.link)}">More →</a>` : "") + `</li>`;
+}
+
 // ---------- live: weather warnings for the area's counties ----------
 async function warningsCard(area) {
   const base = { id: "warnings", title: "Weather warnings", link: "tiles/warnings-now/" };
@@ -81,7 +87,12 @@ async function areaPage() {
   picker(ix.areas, AREA);
   locator(AREA, ix.areas);
   const render = groups => {
-    $("groups").innerHTML = groups.map(g => `<h2 class="group-title">${esc(g.title)}</h2><div class="cards">${g.cards.map(card).join("")}</div>`).join("");
+    // Full cards for what's local to the area; one-line notes underneath for context.
+    $("groups").innerHTML = groups.map(g => {
+      const full = g.cards.filter(c => !c.note), notes = g.cards.filter(c => c.note);
+      return `<h2 class="group-title">${esc(g.title)}</h2><div class="cards">${full.map(card).join("")}</div>` +
+        (notes.length ? `<ul class="notes">${notes.map(note).join("")}</ul>` : "");
+    }).join("");
   };
   render(d.groups.map(g => ({ ...g, cards: g.cards.map(c => c.kind === "live" ? { ...c, headline: "Checking…" } : c) })));
   $("updated").textContent = `Built ${when(d.generated_utc)} from each page's latest data.`;

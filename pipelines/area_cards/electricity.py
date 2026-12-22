@@ -1,4 +1,7 @@
-"""Electricity: how clean it is right now on this side of the grid, and how much is wind."""
+"""Electricity: how clean it is right now on this side of the grid.
+
+The same figure applies to every area on one side of the border, so it's a one-line note for
+context, not a card: area pages lead with what's local."""
 import json
 
 
@@ -33,8 +36,13 @@ def build(ctx):
             detail.append(f"Wind is meeting {wind['wind_share_pct']:.0f}% of {side}'s demand.")
         if r.get("greenest_hours"):
             detail.append("Usually cleanest around " + ", ".join(f"{h:02d}:00" for h in sorted(r["greenest_hours"])) + ".")
-        out[area["id"]] = {"headline": head, "value": f"{r['gco2_kwh']:.0f}", "unit": f"g CO₂ per kWh in {side}",
-                           "severity": "none", "detail": detail, "link": "tiles/carbon-now/",
+        line = f"Island context: electricity in {side} is running at {r['gco2_kwh']:.0f} g CO₂ per kWh"
+        line += f", cleaner than {pct:.0f}% of the past week." if pct is not None else "."
+        if wind.get("wind_share_pct") is not None:
+            line += f" Wind is meeting {wind['wind_share_pct']:.0f}% of demand."
+        if detail and detail[0].startswith("EirGrid"):
+            line += " " + detail[0]
+        out[area["id"]] = {"note": True, "headline": line, "severity": "none", "link": "tiles/carbon-now/",
                            "facts": {"side": side, "gco2_kwh": r["gco2_kwh"], "cleaner_than_pct_of_week": pct,
                                      "wind_share_pct": wind.get("wind_share_pct")}}
     return out

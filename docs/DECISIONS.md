@@ -2,6 +2,11 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-22 · Area pages lead with what's local
+**Context:** Some area cards were the same for a whole jurisdiction (electricity) or borrowed from a station 30 km away (air), which made the pages read as thin.
+**Decision:** A module can return a one-line note (`note: true`) instead of a card. Electricity is always a note ("island context"); air is a card only where the area has its own station. New: a warnings-history card from Met Éireann's archive (warnings covering each county per year, 2013–2025, ranked among the 26 counties and set against the county's own typical year). The Met Office has no usable archive, so NI shows a note counting our own log until it holds a year. Area pages stay low-key until each has at least four local cards.
+**Counting:** a warning covers a county when the county, its province or all of Ireland is named; flag rows are counted as Met Éireann's own totals count them (our county totals match theirs plus province-wide and national warnings). Built by `tools/warnings_history/build.py`, run by hand when a new year is published.
+
 ## 2026-12-22 · Cookie-free page counts on every page
 **Decision:** GoatCounter (no cookies, no personal data) on every page, including all 37 area pages, using the counter that Rivers now already had (irelandrivers.goatcounter.com); each page's Content Security Policy allows only gc.zgo.at for the script and that counter for the count. Gives the "which pages are used" measure the roadmap needs. The counter's name is historical; switching to a new one is a find-and-replace of the address.
 

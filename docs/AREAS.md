@@ -30,7 +30,9 @@ all 37 pages is one small module and one line of configuration.
 }
 ```
 
-or, where the data doesn't exist for that area, `{"missing": "Why, in one sentence.", "link": "tiles/data-gaps/"}`.
+or, where the data doesn't exist for that area, `{"missing": "Why, in one sentence.", "link": "tiles/data-gaps/"}`,
+or, where the figure isn't local to the area, a one-line note: `{"note": true, "headline": "…", "link": "…", "facts": {…}}`.
+Notes sit in a list under the group's cards and never raise a flag.
 
 - `headline` is required and should add to `value`, not repeat it.
 - `severity` drives the colour at the top of the card and the flags on the list of areas: use
@@ -53,6 +55,8 @@ nearest area within 8 km), `site` (the built site folder) and `data` (the repo's
 
 - Both sides of the border get a card. If one side isn't published openly, say so in `missing`
   and link to the data gaps page; don't leave the card out.
+- A card is for something local: the area's own figure, or its rank among areas. A figure that's the same
+  for a whole side of the border, or borrowed from somewhere else, is a note.
 - Use the area's own figures where they exist; label anything borrowed (a nearest station, a
   whole-of-NI figure) as such, and never let a neighbour's reading raise this area's severity to high.
 - Keep the same sources and licences as the full page the card links to.

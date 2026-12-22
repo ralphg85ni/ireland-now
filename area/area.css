@@ -27,3 +27,7 @@ select { font: inherit; font-size: 15px; padding: 8px 10px; min-height: 40px; bo
 .area-list { columns: 2 220px; padding: 0; list-style: none; }
 .area-list li { break-inside: avoid; padding: 4px 0; }
 .area-list .flag { font-size: 13px; color: var(--muted); display: block; }
+.notes { list-style: none; padding: 0; margin: 12px 0 0; }
+.notes li { font-size: 14px; color: var(--muted); padding: 8px 0; border-top: 1px solid var(--border); }
+.notes li:last-child { border-bottom: 1px solid var(--border); }
+.notes .t { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; font-weight: 600; margin-right: 4px; }

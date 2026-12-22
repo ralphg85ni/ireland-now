@@ -1,14 +1,45 @@
 {
-  "about": "Cards shown on each Your area now page, in this order. 'live' cards are filled in the browser; 'static' cards come from pipelines/area_cards/<id>.py.",
+  "about": "Cards shown on each Your area now page, in this order. 'live' cards are filled in the browser; 'static' cards come from pipelines/area_cards/<id>.py. A static module can return a one-line note instead of a card (note: true) where its figure isn't local to the area; notes sit below the group's cards.",
   "groups": [
-    {"title": "Right now", "modules": [
-      {"id": "warnings", "title": "Weather warnings", "kind": "live"},
-      {"id": "rivers", "title": "Rivers", "kind": "static"},
-      {"id": "air", "title": "Air", "kind": "static"},
-      {"id": "electricity", "title": "Electricity", "kind": "static"}
-    ]},
-    {"title": "The bigger picture", "modules": [
-      {"id": "schools", "title": "Children starting school", "kind": "static"}
-    ]}
+    {
+      "title": "Right now",
+      "modules": [
+        {
+          "id": "warnings",
+          "title": "Weather warnings",
+          "kind": "live"
+        },
+        {
+          "id": "rivers",
+          "title": "Rivers",
+          "kind": "static"
+        },
+        {
+          "id": "air",
+          "title": "Air",
+          "kind": "static"
+        },
+        {
+          "id": "electricity",
+          "title": "Electricity",
+          "kind": "static"
+        }
+      ]
+    },
+    {
+      "title": "The bigger picture",
+      "modules": [
+        {
+          "id": "warnings_history",
+          "title": "Weather warnings over the years",
+          "kind": "static"
+        },
+        {
+          "id": "schools",
+          "title": "Children starting school",
+          "kind": "static"
+        }
+      ]
+    }
   ]
 }

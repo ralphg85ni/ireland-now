@@ -16,7 +16,8 @@ def build(ctx):
         ahead = a["outlook"]["intake"][-1] if a["outlook"]["intake"] else None
         cls = jur["entry_class"]
         since = (now / first - 1) * 100
-        head = f"{abs(since):.0f}% {'fewer' if since < 0 else 'more'} than in {ys[0]}"
+        head = (f"About the same as in {ys[0]}" if abs(since) < 0.5
+                else f"{abs(since):.0f}% {'fewer' if since < 0 else 'more'} than in {ys[0]}")
         detail = []
         if ahead:
             out_pct = (ahead / now - 1) * 100

@@ -1,0 +1,2106 @@
+{
+ "about": "Weather warnings covering each county, per year, counted from Met Éireann's archive. A warning covers a county when the county, its province or all of Ireland is named.",
+ "source": "Met Éireann, archived weather warnings, via data.gov.ie (CC BY 4.0)",
+ "source_url": "https://data.gov.ie/dataset/archived-weather-warnings",
+ "years": [
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "types_years": [
+  2021,
+  2025
+ ],
+ "counties": {
+  "Carlow": {
+   "years": {
+    "2013": {
+     "total": 68,
+     "orange": 19,
+     "red": 0
+    },
+    "2014": {
+     "total": 90,
+     "orange": 17,
+     "red": 1
+    },
+    "2015": {
+     "total": 106,
+     "orange": 15,
+     "red": 0
+    },
+    "2016": {
+     "total": 41,
+     "orange": 9,
+     "red": 0
+    },
+    "2017": {
+     "total": 76,
+     "orange": 11,
+     "red": 5
+    },
+    "2018": {
+     "total": 126,
+     "orange": 20,
+     "red": 6
+    },
+    "2019": {
+     "total": 66,
+     "orange": 3,
+     "red": 0
+    },
+    "2020": {
+     "total": 86,
+     "orange": 4,
+     "red": 0
+    },
+    "2021": {
+     "total": 70,
+     "orange": 0,
+     "red": 1
+    },
+    "2022": {
+     "total": 82,
+     "orange": 11,
+     "red": 2
+    },
+    "2023": {
+     "total": 96,
+     "orange": 9,
+     "red": 0
+    },
+    "2024": {
+     "total": 67,
+     "orange": 6,
+     "red": 0
+    },
+    "2025": {
+     "total": 72,
+     "orange": 9,
+     "red": 3
+    }
+   },
+   "types": {
+    "Wind": 87,
+    "Rain": 84,
+    "Thunderstorm": 72,
+    "Low temperature and ice": 55,
+    "Snow and ice": 32,
+    "Fog": 26,
+    "Other": 16,
+    "High temperature": 11,
+    "Wind and rain": 4
+   }
+  },
+  "Cavan": {
+   "years": {
+    "2013": {
+     "total": 67,
+     "orange": 21,
+     "red": 0
+    },
+    "2014": {
+     "total": 77,
+     "orange": 15,
+     "red": 0
+    },
+    "2015": {
+     "total": 106,
+     "orange": 21,
+     "red": 0
+    },
+    "2016": {
+     "total": 45,
+     "orange": 14,
+     "red": 0
+    },
+    "2017": {
+     "total": 68,
+     "orange": 15,
+     "red": 5
+    },
+    "2018": {
+     "total": 113,
+     "orange": 20,
+     "red": 3
+    },
+    "2019": {
+     "total": 66,
+     "orange": 1,
+     "red": 0
+    },
+    "2020": {
+     "total": 88,
+     "orange": 7,
+     "red": 0
+    },
+    "2021": {
+     "total": 72,
+     "orange": 2,
+     "red": 1
+    },
+    "2022": {
+     "total": 70,
+     "orange": 7,
+     "red": 2
+    },
+    "2023": {
+     "total": 100,
+     "orange": 8,
+     "red": 0
+    },
+    "2024": {
+     "total": 64,
+     "orange": 4,
+     "red": 0
+    },
+    "2025": {
+     "total": 52,
+     "orange": 8,
+     "red": 4
+    }
+   },
+   "types": {
+    "Wind": 71,
+    "Thunderstorm": 71,
+    "Low temperature and ice": 59,
+    "Rain": 52,
+    "Snow and ice": 44,
+    "Fog": 29,
+    "Other": 15,
+    "High temperature": 13,
+    "Wind and rain": 4
+   }
+  },
+  "Clare": {
+   "years": {
+    "2013": {
+     "total": 67,
+     "orange": 16,
+     "red": 2
+    },
+    "2014": {
+     "total": 100,
+     "orange": 25,
+     "red": 2
+    },
+    "2015": {
+     "total": 150,
+     "orange": 38,
+     "red": 6
+    },
+    "2016": {
+     "total": 55,
+     "orange": 12,
+     "red": 0
+    },
+    "2017": {
+     "total": 110,
+     "orange": 14,
+     "red": 8
+    },
+    "2018": {
+     "total": 137,
+     "orange": 23,
+     "red": 6
+    },
+    "2019": {
+     "total": 84,
+     "orange": 10,
+     "red": 1
+    },
+    "2020": {
+     "total": 120,
+     "orange": 12,
+     "red": 3
+    },
+    "2021": {
+     "total": 72,
+     "orange": 4,
+     "red": 1
+    },
+    "2022": {
+     "total": 84,
+     "orange": 8,
+     "red": 3
+    },
+    "2023": {
+     "total": 116,
+     "orange": 14,
+     "red": 2
+    },
+    "2024": {
+     "total": 89,
+     "orange": 12,
+     "red": 1
+    },
+    "2025": {
+     "total": 77,
+     "orange": 11,
+     "red": 4
+    }
+   },
+   "types": {
+    "Wind": 145,
+    "Rain": 72,
+    "Thunderstorm": 72,
+    "Low temperature and ice": 55,
+    "Snow and ice": 37,
+    "Fog": 26,
+    "Other": 15,
+    "High temperature": 10,
+    "Wind and rain": 6
+   }
+  },
+  "Cork": {
+   "years": {
+    "2013": {
+     "total": 78,
+     "orange": 23,
+     "red": 1
+    },
+    "2014": {
+     "total": 110,
+     "orange": 26,
+     "red": 3
+    },
+    "2015": {
+     "total": 140,
+     "orange": 29,
+     "red": 1
+    },
+    "2016": {
+     "total": 63,
+     "orange": 13,
+     "red": 0
+    },
+    "2017": {
+     "total": 99,
+     "orange": 17,
+     "red": 8
+    },
+    "2018": {
+     "total": 148,
+     "orange": 26,
+     "red": 7
+    },
+    "2019": {
+     "total": 83,
+     "orange": 9,
+     "red": 0
+    },
+    "2020": {
+     "total": 128,
+     "orange": 10,
+     "red": 1
+    },
+    "2021": {
+     "total": 81,
+     "orange": 4,
+     "red": 1
+    },
+    "2022": {
+     "total": 100,
+     "orange": 8,
+     "red": 3
+    },
+    "2023": {
+     "total": 119,
+     "orange": 19,
+     "red": 0
+    },
+    "2024": {
+     "total": 99,
+     "orange": 15,
+     "red": 2
+    },
+    "2025": {
+     "total": 94,
+     "orange": 11,
+     "red": 5
+    }
+   },
+   "types": {
+    "Rain": 164,
+    "Wind": 128,
+    "Thunderstorm": 62,
+    "Low temperature and ice": 53,
+    "Snow and ice": 33,
+    "Fog": 23,
+    "Other": 15,
+    "High temperature": 9,
+    "Wind and rain": 6
+   }
+  },
+  "Donegal": {
+   "years": {
+    "2013": {
+     "total": 67,
+     "orange": 21,
+     "red": 2
+    },
+    "2014": {
+     "total": 92,
+     "orange": 24,
+     "red": 0
+    },
+    "2015": {
+     "total": 149,
+     "orange": 42,
+     "red": 6
+    },
+    "2016": {
+     "total": 62,
+     "orange": 18,
+     "red": 0
+    },
+    "2017": {
+     "total": 104,
+     "orange": 17,
+     "red": 5
+    },
+    "2018": {
+     "total": 127,
+     "orange": 22,
+     "red": 3
+    },
+    "2019": {
+     "total": 91,
+     "orange": 7,
+     "red": 0
+    },
+    "2020": {
+     "total": 147,
+     "orange": 17,
+     "red": 0
+    },
+    "2021": {
+     "total": 88,
+     "orange": 2,
+     "red": 1
+    },
+    "2022": {
+     "total": 107,
+     "orange": 11,
+     "red": 2
+    },
+    "2023": {
+     "total": 103,
+     "orange": 8,
+     "red": 0
+    },
+    "2024": {
+     "total": 83,
+     "orange": 11,
+     "red": 2
+    },
+    "2025": {
+     "total": 68,
+     "orange": 10,
+     "red": 4
+    }
+   },
+   "types": {
+    "Wind": 159,
+    "Rain": 82,
+    "Thunderstorm": 56,
+    "Low temperature and ice": 53,
+    "Snow and ice": 50,
+    "Fog": 18,
+    "Other": 16,
+    "High temperature": 9,
+    "Wind and rain": 6
+   }
+  },
+  "Dublin": {
+   "years": {
+    "2013": {
+     "total": 80,
+     "orange": 23,
+     "red": 0
+    },
+    "2014": {
+     "total": 96,
+     "orange": 24,
+     "red": 1
+    },
+    "2015": {
+     "total": 119,
+     "orange": 18,
+     "red": 0
+    },
+    "2016": {
+     "total": 41,
+     "orange": 10,
+     "red": 0
+    },
+    "2017": {
+     "total": 87,
+     "orange": 10,
+     "red": 5
+    },
+    "2018": {
+     "total": 127,
+     "orange": 24,
+     "red": 9
+    },
+    "2019": {
+     "total": 59,
+     "orange": 2,
+     "red": 0
+    },
+    "2020": {
+     "total": 90,
+     "orange": 4,
+     "red": 0
+    },
+    "2021": {
+     "total": 69,
+     "orange": 2,
+     "red": 1
+    },
+    "2022": {
+     "total": 74,
+     "orange": 8,
+     "red": 2
+    },
+    "2023": {
+     "total": 97,
+     "orange": 8,
+     "red": 1
+    },
+    "2024": {
+     "total": 61,
+     "orange": 3,
+     "red": 0
+    },
+    "2025": {
+     "total": 61,
+     "orange": 8,
+     "red": 4
+    }
+   },
+   "types": {
+    "Wind": 95,
+    "Rain": 68,
+    "Thunderstorm": 57,
+    "Low temperature and ice": 51,
+    "Snow and ice": 34,
+    "Fog": 27,
+    "Other": 16,
+    "High temperature": 10,
+    "Wind and rain": 4
+   }
+  },
+  "Galway": {
+   "years": {
+    "2013": {
+     "total": 62,
+     "orange": 15,
+     "red": 4
+    },
+    "2014": {
+     "total": 103,
+     "orange": 26,
+     "red": 1
+    },
+    "2015": {
+     "total": 152,
+     "orange": 46,
+     "red": 7
+    },
+    "2016": {
+     "total": 69,
+     "orange": 17,
+     "red": 0
+    },
+    "2017": {
+     "total": 117,
+     "orange": 19,
+     "red": 8
+    },
+    "2018": {
+     "total": 145,
+     "orange": 25,
+     "red": 5
+    },
+    "2019": {
+     "total": 96,
+     "orange": 13,
+     "red": 0
+    },
+    "2020": {
+     "total": 133,
+     "orange": 16,
+     "red": 3
+    },
+    "2021": {
+     "total": 94,
+     "orange": 6,
+     "red": 0
+    },
+    "2022": {
+     "total": 98,
+     "orange": 6,
+     "red": 2
+    },
+    "2023": {
+     "total": 129,
+     "orange": 15,
+     "red": 5
+    },
+    "2024": {
+     "total": 101,
+     "orange": 16,
+     "red": 4
+    },
+    "2025": {
+     "total": 82,
+     "orange": 11,
+     "red": 3
+    }
+   },
+   "types": {
+    "Wind": 179,
+    "Rain": 107,
+    "Thunderstorm": 69,
+    "Low temperature and ice": 58,
+    "Snow and ice": 35,
+    "Fog": 25,
+    "Other": 15,
+    "High temperature": 10,
+    "Wind and rain": 6
+   }
+  },
+  "Kerry": {
+   "years": {
+    "2013": {
+     "total": 77,
+     "orange": 21,
+     "red": 2
+    },
+    "2014": {
+     "total": 105,
+     "orange": 26,
+     "red": 3
+    },
+    "2015": {
+     "total": 152,
+     "orange": 36,
+     "red": 6
+    },
+    "2016": {
+     "total": 71,
+     "orange": 15,
+     "red": 0
+    },
+    "2017": {
+     "total": 114,
+     "orange": 17,
+     "red": 8
+    },
+    "2018": {
+     "total": 139,
+     "orange": 21,
+     "red": 6
+    },
+    "2019": {
+     "total": 91,
+     "orange": 8,
+     "red": 2
+    },
+    "2020": {
+     "total": 132,
+     "orange": 10,
+     "red": 0
+    },
+    "2021": {
+     "total": 80,
+     "orange": 4,
+     "red": 1
+    },
+    "2022": {
+     "total": 96,
+     "orange": 8,
+     "red": 3
+    },
+    "2023": {
+     "total": 123,
+     "orange": 15,
+     "red": 1
+    },
+    "2024": {
+     "total": 90,
+     "orange": 15,
+     "red": 0
+    },
+    "2025": {
+     "total": 96,
+     "orange": 10,
+     "red": 5
+    }
+   },
+   "types": {
+    "Rain": 155,
+    "Wind": 147,
+    "Low temperature and ice": 53,
+    "Thunderstorm": 48,
+    "Snow and ice": 30,
+    "Fog": 22,
+    "Other": 15,
+    "High temperature": 9,
+    "Wind and rain": 6
+   }
+  },
+  "Kildare": {
+   "years": {
+    "2013": {
+     "total": 72,
+     "orange": 21,
+     "red": 0
+    },
+    "2014": {
+     "total": 90,
+     "orange": 20,
+     "red": 1
+    },
+    "2015": {
+     "total": 105,
+     "orange": 15,
+     "red": 0
+    },
+    "2016": {
+     "total": 39,
+     "orange": 9,
+     "red": 0
+    },
+    "2017": {
+     "total": 79,
+     "orange": 12,
+     "red": 5
+    },
+    "2018": {
+     "total": 127,
+     "orange": 23,
+     "red": 9
+    },
+    "2019": {
+     "total": 64,
+     "orange": 3,
+     "red": 0
+    },
+    "2020": {
+     "total": 84,
+     "orange": 4,
+     "red": 0
+    },
+    "2021": {
+     "total": 67,
+     "orange": 0,
+     "red": 1
+    },
+    "2022": {
+     "total": 69,
+     "orange": 9,
+     "red": 2
+    },
+    "2023": {
+     "total": 99,
+     "orange": 6,
+     "red": 1
+    },
+    "2024": {
+     "total": 64,
+     "orange": 2,
+     "red": 0
+    },
+    "2025": {
+     "total": 56,
+     "orange": 6,
+     "red": 4
+    }
+   },
+   "types": {
+    "Wind": 76,
+    "Thunderstorm": 72,
+    "Low temperature and ice": 57,
+    "Rain": 52,
+    "Snow and ice": 37,
+    "Fog": 30,
+    "Other": 16,
+    "High temperature": 11,
+    "Wind and rain": 4
+   }
+  },
+  "Kilkenny": {
+   "years": {
+    "2013": {
+     "total": 69,
+     "orange": 19,
+     "red": 0
+    },
+    "2014": {
+     "total": 91,
+     "orange": 17,
+     "red": 1
+    },
+    "2015": {
+     "total": 105,
+     "orange": 14,
+     "red": 0
+    },
+    "2016": {
+     "total": 43,
+     "orange": 9,
+     "red": 0
+    },
+    "2017": {
+     "total": 76,
+     "orange": 11,
+     "red": 5
+    },
+    "2018": {
+     "total": 127,
+     "orange": 18,
+     "red": 6
+    },
+    "2019": {
+     "total": 71,
+     "orange": 3,
+     "red": 0
+    },
+    "2020": {
+     "total": 91,
+     "orange": 4,
+     "red": 0
+    },
+    "2021": {
+     "total": 70,
+     "orange": 0,
+     "red": 1
+    },
+    "2022": {
+     "total": 82,
+     "orange": 12,
+     "red": 2
+    },
+    "2023": {
+     "total": 100,
+     "orange": 12,
+     "red": 0
+    },
+    "2024": {
+     "total": 66,
+     "orange": 6,
+     "red": 0
+    },
+    "2025": {
+     "total": 71,
+     "orange": 9,
+     "red": 3
+    }
+   },
+   "types": {
+    "Wind": 88,
+    "Rain": 83,
+    "Thunderstorm": 75,
+    "Low temperature and ice": 56,
+    "Snow and ice": 31,
+    "Fog": 25,
+    "Other": 16,
+    "High temperature": 11,
+    "Wind and rain": 4
+   }
+  },
+  "Laois": {
+   "years": {
+    "2013": {
+     "total": 68,
+     "orange": 18,
+     "red": 0
+    },
+    "2014": {
+     "total": 85,
+     "orange": 17,
+     "red": 1
+    },
+    "2015": {
+     "total": 103,
+     "orange": 15,
+     "red": 0
+    },
+    "2016": {
+     "total": 41,
+     "orange": 10,
+     "red": 0
+    },
+    "2017": {
+     "total": 74,
+     "orange": 11,
+     "red": 5
+    },
+    "2018": {
+     "total": 115,
+     "orange": 21,
+     "red": 6
+    },
+    "2019": {
+     "total": 61,
+     "orange": 3,
+     "red": 0
+    },
+    "2020": {
+     "total": 85,
+     "orange": 4,
+     "red": 0
+    },
+    "2021": {
+     "total": 61,
+     "orange": 0,
+     "red": 1
+    },
+    "2022": {
+     "total": 68,
+     "orange": 8,
+     "red": 2
+    },
+    "2023": {
+     "total": 94,
+     "orange": 6,
+     "red": 1
+    },
+    "2024": {
+     "total": 58,
+     "orange": 2,
+     "red": 0
+    },
+    "2025": {
+     "total": 52,
+     "orange": 8,
+     "red": 4
+    }
+   },
+   "types": {
+    "Wind": 75,
+    "Thunderstorm": 68,
+    "Low temperature and ice": 57,
+    "Rain": 44,
+    "Snow and ice": 30,
+    "Fog": 28,
+    "Other": 16,
+    "High temperature": 11,
+    "Wind and rain": 4
+   }
+  },
+  "Leitrim": {
+   "years": {
+    "2013": {
+     "total": 60,
+     "orange": 16,
+     "red": 2
+    },
+    "2014": {
+     "total": 94,
+     "orange": 24,
+     "red": 1
+    },
+    "2015": {
+     "total": 133,
+     "orange": 38,
+     "red": 5
+    },
+    "2016": {
+     "total": 63,
+     "orange": 17,
+     "red": 0
+    },
+    "2017": {
+     "total": 92,
+     "orange": 15,
+     "red": 5
+    },
+    "2018": {
+     "total": 125,
+     "orange": 18,
+     "red": 3
+    },
+    "2019": {
+     "total": 85,
+     "orange": 6,
+     "red": 0
+    },
+    "2020": {
+     "total": 113,
+     "orange": 14,
+     "red": 0
+    },
+    "2021": {
+     "total": 82,
+     "orange": 3,
+     "red": 0
+    },
+    "2022": {
+     "total": 91,
+     "orange": 9,
+     "red": 2
+    },
+    "2023": {
+     "total": 103,
+     "orange": 6,
+     "red": 0
+    },
+    "2024": {
+     "total": 83,
+     "orange": 9,
+     "red": 1
+    },
+    "2025": {
+     "total": 72,
+     "orange": 12,
+     "red": 3
+    }
+   },
+   "types": {
+    "Wind": 119,
+    "Rain": 83,
+    "Thunderstorm": 61,
+    "Low temperature and ice": 58,
+    "Snow and ice": 50,
+    "Fog": 27,
+    "Other": 16,
+    "High temperature": 11,
+    "Wind and rain": 6
+   }
+  },
+  "Limerick": {
+   "years": {
+    "2013": {
+     "total": 65,
+     "orange": 16,
+     "red": 0
+    },
+    "2014": {
+     "total": 94,
+     "orange": 23,
+     "red": 2
+    },
+    "2015": {
+     "total": 120,
+     "orange": 31,
+     "red": 3
+    },
+    "2016": {
+     "total": 48,
+     "orange": 11,
+     "red": 0
+    },
+    "2017": {
+     "total": 89,
+     "orange": 7,
+     "red": 7
+    },
+    "2018": {
+     "total": 124,
+     "orange": 15,
+     "red": 6
+    },
+    "2019": {
+     "total": 72,
+     "orange": 10,
+     "red": 0
+    },
+    "2020": {
+     "total": 98,
+     "orange": 8,
+     "red": 0
+    },
+    "2021": {
+     "total": 64,
+     "orange": 2,
+     "red": 0
+    },
+    "2022": {
+     "total": 77,
+     "orange": 8,
+     "red": 2
+    },
+    "2023": {
+     "total": 89,
+     "orange": 3,
+     "red": 1
+    },
+    "2024": {
+     "total": 67,
+     "orange": 7,
+     "red": 0
+    },
+    "2025": {
+     "total": 67,
+     "orange": 9,
+     "red": 5
+    }
+   },
+   "types": {
+    "Wind": 99,
+    "Thunderstorm": 62,
+    "Rain": 60,
+    "Low temperature and ice": 54,
+    "Snow and ice": 32,
+    "Fog": 26,
+    "Other": 15,
+    "High temperature": 10,
+    "Wind and rain": 6
+   }
+  },
+  "Longford": {
+   "years": {
+    "2013": {
+     "total": 68,
+     "orange": 18,
+     "red": 0
+    },
+    "2014": {
+     "total": 88,
+     "orange": 19,
+     "red": 1
+    },
+    "2015": {
+     "total": 105,
+     "orange": 15,
+     "red": 0
+    },
+    "2016": {
+     "total": 44,
+     "orange": 12,
+     "red": 0
+    },
+    "2017": {
+     "total": 73,
+     "orange": 16,
+     "red": 5
+    },
+    "2018": {
+     "total": 113,
+     "orange": 20,
+     "red": 6
+    },
+    "2019": {
+     "total": 73,
+     "orange": 1,
+     "red": 0
+    },
+    "2020": {
+     "total": 84,
+     "orange": 5,
+     "red": 0
+    },
+    "2021": {
+     "total": 74,
+     "orange": 2,
+     "red": 1
+    },
+    "2022": {
+     "total": 68,
+     "orange": 7,
+     "red": 2
+    },
+    "2023": {
+     "total": 102,
+     "orange": 9,
+     "red": 0
+    },
+    "2024": {
+     "total": 60,
+     "orange": 4,
+     "red": 0
+    },
+    "2025": {
+     "total": 49,
+     "orange": 8,
+     "red": 4
+    }
+   },
+   "types": {
+    "Wind": 75,
+    "Thunderstorm": 65,
+    "Low temperature and ice": 61,
+    "Rain": 51,
+    "Snow and ice": 34,
+    "Fog": 34,
+    "Other": 16,
+    "High temperature": 13,
+    "Wind and rain": 4
+   }
+  },
+  "Louth": {
+   "years": {
+    "2013": {
+     "total": 82,
+     "orange": 25,
+     "red": 0
+    },
+    "2014": {
+     "total": 88,
+     "orange": 24,
+     "red": 1
+    },
+    "2015": {
+     "total": 112,
+     "orange": 17,
+     "red": 0
+    },
+    "2016": {
+     "total": 39,
+     "orange": 11,
+     "red": 0
+    },
+    "2017": {
+     "total": 82,
+     "orange": 14,
+     "red": 5
+    },
+    "2018": {
+     "total": 120,
+     "orange": 23,
+     "red": 9
+    },
+    "2019": {
+     "total": 64,
+     "orange": 1,
+     "red": 0
+    },
+    "2020": {
+     "total": 88,
+     "orange": 4,
+     "red": 0
+    },
+    "2021": {
+     "total": 76,
+     "orange": 1,
+     "red": 1
+    },
+    "2022": {
+     "total": 71,
+     "orange": 7,
+     "red": 2
+    },
+    "2023": {
+     "total": 97,
+     "orange": 7,
+     "red": 1
+    },
+    "2024": {
+     "total": 56,
+     "orange": 3,
+     "red": 0
+    },
+    "2025": {
+     "total": 59,
+     "orange": 7,
+     "red": 4
+    }
+   },
+   "types": {
+    "Wind": 87,
+    "Rain": 71,
+    "Thunderstorm": 55,
+    "Low temperature and ice": 54,
+    "Snow and ice": 33,
+    "Fog": 29,
+    "Other": 16,
+    "High temperature": 10,
+    "Wind and rain": 4
+   }
+  },
+  "Mayo": {
+   "years": {
+    "2013": {
+     "total": 63,
+     "orange": 18,
+     "red": 4
+    },
+    "2014": {
+     "total": 98,
+     "orange": 24,
+     "red": 1
+    },
+    "2015": {
+     "total": 152,
+     "orange": 43,
+     "red": 7
+    },
+    "2016": {
+     "total": 70,
+     "orange": 21,
+     "red": 0
+    },
+    "2017": {
+     "total": 116,
+     "orange": 21,
+     "red": 8
+    },
+    "2018": {
+     "total": 133,
+     "orange": 21,
+     "red": 3
+    },
+    "2019": {
+     "total": 98,
+     "orange": 13,
+     "red": 0
+    },
+    "2020": {
+     "total": 134,
+     "orange": 17,
+     "red": 0
+    },
+    "2021": {
+     "total": 91,
+     "orange": 3,
+     "red": 0
+    },
+    "2022": {
+     "total": 93,
+     "orange": 6,
+     "red": 2
+    },
+    "2023": {
+     "total": 106,
+     "orange": 8,
+     "red": 0
+    },
+    "2024": {
+     "total": 90,
+     "orange": 15,
+     "red": 2
+    },
+    "2025": {
+     "total": 71,
+     "orange": 11,
+     "red": 3
+    }
+   },
+   "types": {
+    "Wind": 162,
+    "Rain": 94,
+    "Low temperature and ice": 56,
+    "Thunderstorm": 47,
+    "Snow and ice": 40,
+    "Fog": 22,
+    "Other": 15,
+    "High temperature": 9,
+    "Wind and rain": 6
+   }
+  },
+  "Meath": {
+   "years": {
+    "2013": {
+     "total": 80,
+     "orange": 25,
+     "red": 0
+    },
+    "2014": {
+     "total": 90,
+     "orange": 24,
+     "red": 1
+    },
+    "2015": {
+     "total": 111,
+     "orange": 18,
+     "red": 0
+    },
+    "2016": {
+     "total": 41,
+     "orange": 13,
+     "red": 0
+    },
+    "2017": {
+     "total": 82,
+     "orange": 17,
+     "red": 5
+    },
+    "2018": {
+     "total": 121,
+     "orange": 23,
+     "red": 9
+    },
+    "2019": {
+     "total": 63,
+     "orange": 3,
+     "red": 0
+    },
+    "2020": {
+     "total": 82,
+     "orange": 4,
+     "red": 0
+    },
+    "2021": {
+     "total": 77,
+     "orange": 2,
+     "red": 1
+    },
+    "2022": {
+     "total": 76,
+     "orange": 8,
+     "red": 2
+    },
+    "2023": {
+     "total": 117,
+     "orange": 9,
+     "red": 2
+    },
+    "2024": {
+     "total": 65,
+     "orange": 2,
+     "red": 0
+    },
+    "2025": {
+     "total": 61,
+     "orange": 10,
+     "red": 4
+    }
+   },
+   "types": {
+    "Wind": 85,
+    "Thunderstorm": 80,
+    "Rain": 68,
+    "Low temperature and ice": 60,
+    "Snow and ice": 40,
+    "Fog": 30,
+    "Other": 16,
+    "High temperature": 13,
+    "Wind and rain": 4
+   }
+  },
+  "Monaghan": {
+   "years": {
+    "2013": {
+     "total": 69,
+     "orange": 19,
+     "red": 0
+    },
+    "2014": {
+     "total": 76,
+     "orange": 16,
+     "red": 0
+    },
+    "2015": {
+     "total": 105,
+     "orange": 18,
+     "red": 0
+    },
+    "2016": {
+     "total": 45,
+     "orange": 14,
+     "red": 0
+    },
+    "2017": {
+     "total": 68,
+     "orange": 15,
+     "red": 5
+    },
+    "2018": {
+     "total": 108,
+     "orange": 19,
+     "red": 3
+    },
+    "2019": {
+     "total": 65,
+     "orange": 1,
+     "red": 0
+    },
+    "2020": {
+     "total": 81,
+     "orange": 6,
+     "red": 0
+    },
+    "2021": {
+     "total": 72,
+     "orange": 2,
+     "red": 1
+    },
+    "2022": {
+     "total": 66,
+     "orange": 6,
+     "red": 2
+    },
+    "2023": {
+     "total": 89,
+     "orange": 5,
+     "red": 0
+    },
+    "2024": {
+     "total": 61,
+     "orange": 3,
+     "red": 0
+    },
+    "2025": {
+     "total": 52,
+     "orange": 8,
+     "red": 4
+    }
+   },
+   "types": {
+    "Wind": 68,
+    "Low temperature and ice": 59,
+    "Thunderstorm": 58,
+    "Rain": 51,
+    "Snow and ice": 44,
+    "Fog": 29,
+    "Other": 15,
+    "High temperature": 12,
+    "Wind and rain": 4
+   }
+  },
+  "Offaly": {
+   "years": {
+    "2013": {
+     "total": 67,
+     "orange": 17,
+     "red": 0
+    },
+    "2014": {
+     "total": 83,
+     "orange": 18,
+     "red": 1
+    },
+    "2015": {
+     "total": 103,
+     "orange": 15,
+     "red": 0
+    },
+    "2016": {
+     "total": 40,
+     "orange": 9,
+     "red": 0
+    },
+    "2017": {
+     "total": 75,
+     "orange": 11,
+     "red": 5
+    },
+    "2018": {
+     "total": 113,
+     "orange": 18,
+     "red": 6
+    },
+    "2019": {
+     "total": 66,
+     "orange": 3,
+     "red": 0
+    },
+    "2020": {
+     "total": 83,
+     "orange": 4,
+     "red": 0
+    },
+    "2021": {
+     "total": 64,
+     "orange": 0,
+     "red": 1
+    },
+    "2022": {
+     "total": 68,
+     "orange": 8,
+     "red": 2
+    },
+    "2023": {
+     "total": 98,
+     "orange": 7,
+     "red": 2
+    },
+    "2024": {
+     "total": 59,
+     "orange": 2,
+     "red": 0
+    },
+    "2025": {
+     "total": 53,
+     "orange": 9,
+     "red": 4
+    }
+   },
+   "types": {
+    "Wind": 76,
+    "Thunderstorm": 71,
+    "Low temperature and ice": 58,
+    "Rain": 42,
+    "Fog": 33,
+    "Snow and ice": 31,
+    "Other": 16,
+    "High temperature": 11,
+    "Wind and rain": 4
+   }
+  },
+  "Roscommon": {
+   "years": {
+    "2013": {
+     "total": 53,
+     "orange": 13,
+     "red": 0
+    },
+    "2014": {
+     "total": 83,
+     "orange": 17,
+     "red": 1
+    },
+    "2015": {
+     "total": 111,
+     "orange": 21,
+     "red": 3
+    },
+    "2016": {
+     "total": 49,
+     "orange": 11,
+     "red": 0
+    },
+    "2017": {
+     "total": 71,
+     "orange": 16,
+     "red": 5
+    },
+    "2018": {
+     "total": 109,
+     "orange": 14,
+     "red": 3
+    },
+    "2019": {
+     "total": 79,
+     "orange": 2,
+     "red": 0
+    },
+    "2020": {
+     "total": 89,
+     "orange": 7,
+     "red": 0
+    },
+    "2021": {
+     "total": 65,
+     "orange": 2,
+     "red": 0
+    },
+    "2022": {
+     "total": 71,
+     "orange": 7,
+     "red": 2
+    },
+    "2023": {
+     "total": 100,
+     "orange": 6,
+     "red": 3
+    },
+    "2024": {
+     "total": 60,
+     "orange": 4,
+     "red": 0
+    },
+    "2025": {
+     "total": 53,
+     "orange": 9,
+     "red": 4
+    }
+   },
+   "types": {
+    "Wind": 76,
+    "Rain": 61,
+    "Low temperature and ice": 58,
+    "Thunderstorm": 58,
+    "Snow and ice": 37,
+    "Fog": 27,
+    "Other": 15,
+    "High temperature": 13,
+    "Wind and rain": 4
+   }
+  },
+  "Sligo": {
+   "years": {
+    "2013": {
+     "total": 59,
+     "orange": 16,
+     "red": 2
+    },
+    "2014": {
+     "total": 94,
+     "orange": 22,
+     "red": 1
+    },
+    "2015": {
+     "total": 141,
+     "orange": 41,
+     "red": 7
+    },
+    "2016": {
+     "total": 62,
+     "orange": 16,
+     "red": 0
+    },
+    "2017": {
+     "total": 96,
+     "orange": 15,
+     "red": 5
+    },
+    "2018": {
+     "total": 122,
+     "orange": 21,
+     "red": 3
+    },
+    "2019": {
+     "total": 84,
+     "orange": 6,
+     "red": 0
+    },
+    "2020": {
+     "total": 116,
+     "orange": 14,
+     "red": 0
+    },
+    "2021": {
+     "total": 77,
+     "orange": 1,
+     "red": 0
+    },
+    "2022": {
+     "total": 88,
+     "orange": 8,
+     "red": 2
+    },
+    "2023": {
+     "total": 96,
+     "orange": 5,
+     "red": 0
+    },
+    "2024": {
+     "total": 75,
+     "orange": 9,
+     "red": 1
+    },
+    "2025": {
+     "total": 70,
+     "orange": 11,
+     "red": 3
+    }
+   },
+   "types": {
+    "Wind": 122,
+    "Rain": 80,
+    "Low temperature and ice": 56,
+    "Thunderstorm": 49,
+    "Snow and ice": 44,
+    "Fog": 24,
+    "Other": 16,
+    "High temperature": 9,
+    "Wind and rain": 6
+   }
+  },
+  "Tipperary": {
+   "years": {
+    "2013": {
+     "total": 69,
+     "orange": 18,
+     "red": 0
+    },
+    "2014": {
+     "total": 92,
+     "orange": 18,
+     "red": 2
+    },
+    "2015": {
+     "total": 101,
+     "orange": 14,
+     "red": 0
+    },
+    "2016": {
+     "total": 42,
+     "orange": 7,
+     "red": 0
+    },
+    "2017": {
+     "total": 77,
+     "orange": 11,
+     "red": 5
+    },
+    "2018": {
+     "total": 123,
+     "orange": 17,
+     "red": 6
+    },
+    "2019": {
+     "total": 70,
+     "orange": 6,
+     "red": 0
+    },
+    "2020": {
+     "total": 100,
+     "orange": 5,
+     "red": 0
+    },
+    "2021": {
+     "total": 63,
+     "orange": 3,
+     "red": 0
+    },
+    "2022": {
+     "total": 80,
+     "orange": 10,
+     "red": 2
+    },
+    "2023": {
+     "total": 102,
+     "orange": 8,
+     "red": 1
+    },
+    "2024": {
+     "total": 69,
+     "orange": 8,
+     "red": 0
+    },
+    "2025": {
+     "total": 69,
+     "orange": 10,
+     "red": 4
+    }
+   },
+   "types": {
+    "Wind": 86,
+    "Thunderstorm": 82,
+    "Rain": 67,
+    "Low temperature and ice": 56,
+    "Snow and ice": 34,
+    "Fog": 27,
+    "Other": 16,
+    "High temperature": 11,
+    "Wind and rain": 4
+   }
+  },
+  "Waterford": {
+   "years": {
+    "2013": {
+     "total": 77,
+     "orange": 20,
+     "red": 2
+    },
+    "2014": {
+     "total": 110,
+     "orange": 26,
+     "red": 2
+    },
+    "2015": {
+     "total": 122,
+     "orange": 19,
+     "red": 0
+    },
+    "2016": {
+     "total": 51,
+     "orange": 10,
+     "red": 0
+    },
+    "2017": {
+     "total": 84,
+     "orange": 16,
+     "red": 7
+    },
+    "2018": {
+     "total": 136,
+     "orange": 26,
+     "red": 7
+    },
+    "2019": {
+     "total": 76,
+     "orange": 8,
+     "red": 0
+    },
+    "2020": {
+     "total": 113,
+     "orange": 9,
+     "red": 0
+    },
+    "2021": {
+     "total": 79,
+     "orange": 4,
+     "red": 0
+    },
+    "2022": {
+     "total": 99,
+     "orange": 14,
+     "red": 3
+    },
+    "2023": {
+     "total": 105,
+     "orange": 17,
+     "red": 0
+    },
+    "2024": {
+     "total": 86,
+     "orange": 15,
+     "red": 0
+    },
+    "2025": {
+     "total": 83,
+     "orange": 8,
+     "red": 3
+    }
+   },
+   "types": {
+    "Rain": 138,
+    "Wind": 118,
+    "Thunderstorm": 59,
+    "Low temperature and ice": 51,
+    "Snow and ice": 31,
+    "Fog": 24,
+    "Other": 16,
+    "High temperature": 9,
+    "Wind and rain": 6
+   }
+  },
+  "Westmeath": {
+   "years": {
+    "2013": {
+     "total": 68,
+     "orange": 18,
+     "red": 0
+    },
+    "2014": {
+     "total": 87,
+     "orange": 19,
+     "red": 1
+    },
+    "2015": {
+     "total": 104,
+     "orange": 15,
+     "red": 0
+    },
+    "2016": {
+     "total": 42,
+     "orange": 10,
+     "red": 0
+    },
+    "2017": {
+     "total": 75,
+     "orange": 16,
+     "red": 5
+    },
+    "2018": {
+     "total": 112,
+     "orange": 20,
+     "red": 6
+    },
+    "2019": {
+     "total": 69,
+     "orange": 3,
+     "red": 0
+    },
+    "2020": {
+     "total": 80,
+     "orange": 4,
+     "red": 0
+    },
+    "2021": {
+     "total": 74,
+     "orange": 2,
+     "red": 1
+    },
+    "2022": {
+     "total": 67,
+     "orange": 7,
+     "red": 2
+    },
+    "2023": {
+     "total": 106,
+     "orange": 9,
+     "red": 2
+    },
+    "2024": {
+     "total": 58,
+     "orange": 2,
+     "red": 0
+    },
+    "2025": {
+     "total": 49,
+     "orange": 8,
+     "red": 4
+    }
+   },
+   "types": {
+    "Wind": 76,
+    "Thunderstorm": 66,
+    "Low temperature and ice": 60,
+    "Rain": 50,
+    "Snow and ice": 36,
+    "Fog": 33,
+    "Other": 16,
+    "High temperature": 13,
+    "Wind and rain": 4
+   }
+  },
+  "Wexford": {
+   "years": {
+    "2013": {
+     "total": 78,
+     "orange": 20,
+     "red": 2
+    },
+    "2014": {
+     "total": 99,
+     "orange": 24,
+     "red": 2
+    },
+    "2015": {
+     "total": 130,
+     "orange": 21,
+     "red": 0
+    },
+    "2016": {
+     "total": 52,
+     "orange": 10,
+     "red": 0
+    },
+    "2017": {
+     "total": 87,
+     "orange": 16,
+     "red": 7
+    },
+    "2018": {
+     "total": 136,
+     "orange": 26,
+     "red": 7
+    },
+    "2019": {
+     "total": 71,
+     "orange": 3,
+     "red": 0
+    },
+    "2020": {
+     "total": 103,
+     "orange": 7,
+     "red": 0
+    },
+    "2021": {
+     "total": 79,
+     "orange": 3,
+     "red": 1
+    },
+    "2022": {
+     "total": 89,
+     "orange": 13,
+     "red": 2
+    },
+    "2023": {
+     "total": 94,
+     "orange": 9,
+     "red": 0
+    },
+    "2024": {
+     "total": 64,
+     "orange": 6,
+     "red": 0
+    },
+    "2025": {
+     "total": 76,
+     "orange": 6,
+     "red": 3
+    }
+   },
+   "types": {
+    "Wind": 112,
+    "Rain": 106,
+    "Thunderstorm": 55,
+    "Low temperature and ice": 50,
+    "Snow and ice": 28,
+    "Fog": 21,
+    "Other": 16,
+    "High temperature": 9,
+    "Wind and rain": 5
+   }
+  },
+  "Wicklow": {
+   "years": {
+    "2013": {
+     "total": 80,
+     "orange": 23,
+     "red": 0
+    },
+    "2014": {
+     "total": 98,
+     "orange": 22,
+     "red": 1
+    },
+    "2015": {
+     "total": 124,
+     "orange": 20,
+     "red": 0
+    },
+    "2016": {
+     "total": 44,
+     "orange": 9,
+     "red": 0
+    },
+    "2017": {
+     "total": 90,
+     "orange": 13,
+     "red": 5
+    },
+    "2018": {
+     "total": 133,
+     "orange": 23,
+     "red": 9
+    },
+    "2019": {
+     "total": 67,
+     "orange": 3,
+     "red": 0
+    },
+    "2020": {
+     "total": 104,
+     "orange": 4,
+     "red": 0
+    },
+    "2021": {
+     "total": 72,
+     "orange": 2,
+     "red": 1
+    },
+    "2022": {
+     "total": 91,
+     "orange": 14,
+     "red": 2
+    },
+    "2023": {
+     "total": 105,
+     "orange": 13,
+     "red": 1
+    },
+    "2024": {
+     "total": 73,
+     "orange": 3,
+     "red": 1
+    },
+    "2025": {
+     "total": 83,
+     "orange": 12,
+     "red": 4
+    }
+   },
+   "types": {
+    "Wind": 112,
+    "Rain": 103,
+    "Thunderstorm": 63,
+    "Low temperature and ice": 54,
+    "Snow and ice": 40,
+    "Fog": 23,
+    "Other": 16,
+    "High temperature": 9,
+    "Wind and rain": 4
+   }
+  }
+ }
+}

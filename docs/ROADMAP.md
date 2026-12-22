@@ -83,11 +83,13 @@ lookup, the shared events record, page analytics, data downloads, and per-area a
 - **Enablers.** The island-wide county and council lookup (26 counties; NI's 6 counties and 11
   councils); the shared events record (warnings, rivers high or above, poor air, record wind, bad
   days on the railway); cookie-free analytics on every page.
-- **Your area now (17).** Built (prototype, Dec 2026): `/area/`, with cards for warnings, rivers, air, electricity and schools; how to add a card is in `docs/AREAS.md`. A page for every county and council: warnings in force, nearest rivers and
+- **Your area now (17).** Built (prototype, Dec 2026): `/area/`, with cards for warnings, rivers, air, warnings history and schools, and one-line notes where a figure isn't local (electricity; air where there's no station). Kept low-key until every area has at least four local cards; how to add a card is in `docs/AREAS.md`. A page for every county and council: warnings in force, nearest rivers and
   air station, electricity right now, school intake trend, recent events. One place, everything that
   matters, both sides alike. Per-area RSS alerts follow from it.
-- **Warnings history (17).** Met Éireann's archive since April 2012 (CC BY 4.0) as warning days by
-  county, type and level; NI from Ireland Now's own log, which is the only open record there is.
+- **Warnings history (17).** Built (Dec 2026) as an area card: warnings covering each county per year
+  from Met Éireann's archive (2013–2025, CC BY 4.0), with rank of 26, a typical year and the commonest
+  types; NI from Ireland Now's own log, a note until it holds a year. Next: a full page (by county,
+  year and type) and warning days rather than warning counts.
 - **Storm file (15).** For each named storm: warnings, how high rivers rose, wind generated and
   turned away, rail delays, and wave heights from the Marine Institute's buoys, north and south.
   First edition after the next named storm.

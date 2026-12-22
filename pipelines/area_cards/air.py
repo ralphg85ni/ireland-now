@@ -1,4 +1,7 @@
-"""Air: stations in the area on the European Air Quality Index, or the nearest one."""
+"""Air: stations in the area on the European Air Quality Index.
+
+A full card only where the area has its own station; elsewhere a one-line note naming the
+nearest, since a reading 30 km away says little about this area's air."""
 import json
 import math
 
@@ -36,13 +39,13 @@ def build(ctx):
                 out[aid] = {"missing": "No air quality readings available right now.", "link": "tiles/air-now/"}
                 continue
             dist = km(cx, (near["lat"], near["lon"]))
-            worst = near
-            head = f"No monitoring station here. The nearest, {near['name']} (about {dist:.0f} km away), reads {near['band_label'].lower()}."
-            detail = []
-            facts = {"stations": 0, "nearest_station": near["name"], "nearest_km": round(dist), "nearest_band": near["band_label"]}
+            out[aid] = {"note": True, "severity": "none", "link": "tiles/air-now/",
+                        "headline": f"No air monitoring station in {area['name']}. The nearest, {near['name']} "
+                                    f"(about {dist:.0f} km away), reads {near['band_label'].lower()}.",
+                        "facts": {"stations": 0, "nearest_station": near["name"], "nearest_km": round(dist),
+                                  "nearest_band": near["band_label"]}}
+            continue
         sev = "high" if worst["band"] >= 3 else "low" if worst["band"] == 2 else "none"
-        if not ss and sev == "high":
-            sev = "low"        # a neighbour's reading is context, not this area's alarm
         out[aid] = {"headline": head, "severity": sev, "detail": detail, "link": "tiles/air-now/",
-                    "value": worst["band_label"], "unit": "worst reading" if ss else "nearest station", "facts": facts}
+                    "value": worst["band_label"], "unit": "worst reading", "facts": facts}
     return out
