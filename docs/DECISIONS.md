@@ -2,6 +2,10 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-22 · A "now" line on each live tile
+**Context:** The homepage only described each live page; you had to open it to see what was happening.
+**Decision:** Each live tile (Carbon now, Trains now, Air now, Rivers now, Warnings now, plus Wasted wind and, in storm mode, Storms) shows one line on what's happening now, with its time. Calm by default: a grey dot normally, orange when something is worth a look (a river high for the time of year beyond 10% of gauges or any very high; poor air somewhere; a third of trains late), red when it's unusual (an exceptional river, very poor air, half the trains late, a red warning). A source that hasn't updated in its normal window says "Out of date" and when it last did, rather than showing old figures as current. Lines come from one small file (`data/hub/status.json`, `pipelines/hub_status.py`) written every 15 minutes; warnings come straight from the live feed.
+
 ## 2026-12-22 · Storms: rank every named storm by its warnings
 **Context:** When a storm arrives the first question after "how bad?" is "worse than the last one?". Nobody answers it for the island.
 **Decision:** A storms page (`/tiles/storms/`) measures every named storm since 2015 the same way: counties in Ireland under red, under orange or red, and under any Met Éireann warning, ranked in that order (ties to the longer storm). A warning belongs to a storm when its text names the storm, or, naming none, when it's a wind or rain warning in force on the storm's impact dates (names and dates from the Met Office's UK Storm Centre). While orange/amber or red warnings are in force anywhere, the page switches to storm mode and the homepage shows a banner. NI counts only from our own log. Carbon intensity is left out: in a storm it is predictably low and not news; wind generated and turned away is the energy story.

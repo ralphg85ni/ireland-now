@@ -8,13 +8,14 @@ function tileCard(t) {
   const body = `
     <h3>${t.title}</h3>
     <p>${t.summary}</p>
+    <p class="now" data-now="${t.id}" hidden></p>
     <div class="meta">${coverage}${status}${refresh}</div>`;
   return t.path && t.status !== "planned"
     ? `<a class="card" href="${t.path}">${body}</a>`
     : `<div class="card" aria-disabled="true">${body}</div>`;
 }
 
-fetch("tiles.json")
+const tilesReady = fetch("tiles.json")
   .then(r => r.json())
   .then(cfg => {
     if (cfg.site && cfg.site.tagline) document.getElementById("tagline").textContent = cfg.site.tagline;
@@ -27,6 +28,7 @@ fetch("tiles.json")
       const head = g.title ? `<h2 class="group-title">${g.title}</h2>${g.intro ? `<p class="group-intro">${g.intro}</p>` : ""}` : "";
       return `<section>${head}<div class="grid">${inGroup.map(tileCard).join("")}</div></section>`;
     }).join("");
+    return true;
   })
   .catch(() => {
     document.getElementById("tiles").innerHTML = `<p class="note">Couldn't load the tile list. Try refreshing.</p>`;
@@ -78,8 +80,11 @@ fetch("data/areas/index.json", { cache: "no-store" })
   .catch(() => {});
 
 // Storm mode: while an orange/amber or red warning is in force anywhere, show a banner to the storm page.
-fetch("https://api.irelandnow.org/warnings", { cache: "no-store" })
+const warningsNow = fetch("https://api.irelandnow.org/warnings", { cache: "no-store" })
   .then(r => r.ok ? r.json() : null)
+  .catch(() => null);
+
+warningsNow
   .then(d => {
     if (!d) return;
     const strong = d.warnings.filter(w => ["orange", "amber", "red"].includes(w.level));
@@ -99,3 +104,36 @@ fetch("https://api.irelandnow.org/warnings", { cache: "no-store" })
     b.hidden = false;
   })
   .catch(() => {});
+
+// What's happening now: one line on each live tile (data/hub/status.json, written by
+// pipelines/hub_status.py every 15 minutes), plus Warnings and Storms from the live feed.
+// Calm by default: a coloured dot only when something is notable, and a stale source says so.
+function setNow(id, st) {
+  const el = document.querySelector(`[data-now="${id}"]`);
+  if (!el || !st) return;
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const label = st.tone === "stale" ? "Out of date" : "Now";
+  el.className = `now ${st.tone || "none"}`;
+  el.innerHTML = `<span class="dot" aria-hidden="true"></span><span class="when">${label}${st.at ? ` · ${esc(st.at)}` : ""}</span> ${esc(st.line)}`;
+  el.hidden = false;
+}
+
+Promise.all([tilesReady, fetch("data/hub/status.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null)])
+  .then(([ok, s]) => { if (ok && s) for (const [id, st] of Object.entries(s.tiles || {})) setNow(id, st); });
+
+Promise.all([tilesReady, warningsNow]).then(([ok, d]) => {
+  if (!ok || !d) return;
+  const at = new Date(d.generated_utc || Date.now()).toLocaleTimeString("en-IE", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Dublin" });
+  const n = { yellow: 0, orange: 0, red: 0 };
+  for (const w of d.warnings) n[w.level === "amber" ? "orange" : w.level] = (n[w.level === "amber" ? "orange" : w.level] || 0) + 1;
+  const total = d.warnings.length;
+  const parts = [["red", n.red], ["orange or amber", n.orange], ["yellow", n.yellow]].filter(x => x[1]).map(([l, k]) => `${k} ${l}`);
+  const down = Object.entries(d.sources || {}).filter(([, v]) => v && v.ok === false).map(([k]) => k === "met-office" ? "the Met Office" : "Met Éireann");
+  setNow("warnings-now", {
+    line: total ? (parts.length === 1 ? `${parts[0]} warning${total === 1 ? "" : "s"} in force.`
+                 : `${total} warnings in force: ${parts.join(", ")}.`) : "No weather warnings in force anywhere on the island." +
+      (down.length ? ` (Couldn't reach ${down.join(" or ")}.)` : ""),
+    tone: n.red ? "alert" : n.orange ? "notable" : "none", at,
+  });
+  if (n.red || n.orange) setNow("storms", { line: "Orange or red warnings in force: see how this compares with past storms.", tone: n.red ? "alert" : "notable", at });
+});

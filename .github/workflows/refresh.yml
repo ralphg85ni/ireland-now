@@ -160,6 +160,11 @@ jobs:
         if: steps.rivers.outputs.ok == 'true'
         continue-on-error: true
         run: python pipelines/areas.py _site
+      # One line per live tile for the homepage: what's happening now.
+      - name: Homepage status lines
+        id: hubstatus
+        continue-on-error: true
+        run: python pipelines/hub_status.py _site
 
       - name: Commit data
         if: ${{ !cancelled() && steps.state.outcome == 'success' }}

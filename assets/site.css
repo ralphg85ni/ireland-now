@@ -126,3 +126,13 @@ details { margin-top: 16px; } summary { cursor: pointer; color: var(--accent); f
 .storm-banner.orange { background: #f08a24; color: #1c1f1d; }
 .storm-banner:hover { text-decoration: underline; }
 .storm-banner[hidden] { display: none; }
+
+/* Hub: what's happening now on each live tile */
+.card .now { display: block; margin: 10px 0 0; padding-top: 10px; border-top: 1px solid var(--border); font-size: 14px; line-height: 1.45; color: var(--ink); }
+.card .now[hidden] { display: none; }
+.card .now .when { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin-right: 4px; }
+.card .now .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; background: var(--muted); opacity: .5; }
+.card .now.notable .dot { background: #f08a24; opacity: 1; }
+.card .now.alert .dot { background: #d1352b; opacity: 1; }
+.card .now.stale { color: var(--muted); }
+.card .now.stale .dot { background: transparent; border: 1.5px solid var(--muted); width: 7px; height: 7px; }
