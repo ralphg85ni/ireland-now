@@ -46,6 +46,7 @@ takes a different angle.
 | [InterTradeIreland](https://intertradeireland.com/insights/trade-statistics) | Cross-border trade statistics | Not covered here; link to them |
 | [CSO: Ireland and Northern Ireland regional comparison](https://www.cso.ie/en/releasesandpublications/fp/fp-inirec/irelandandnorthernireland-aregionaleconomiccomparison2023-2024/keyfindings/) | A yearly side-by-side of the two economies, including house price affordability | Local detail (county and council), kept current, connected to other pages |
 | [FactCheckNI](https://factcheckni.org/articles/are-nis-hospital-waiting-lists-over-twice-as-long-as-they-are-in-ireland/), ESRI | Careful one-off comparisons of things like waiting lists | Learn from their caveats before any comparison of public services |
+| [bout.](https://belfast-bus-live.belfastbuses.workers.dev) (unofficial) | Live Belfast Metro, Glider, Ulsterbus and Goldline buses on a map, with arrival times at your stop | No live bus map or stop times here. Ireland Now keeps the record instead: how reliable buses are, by area, over time |
 | ESB, Zapmap, pumps.ie and similar apps | Live charge point and fuel price lookups | Not rebuilt here |
 
 Before building anything new, check who already covers it.
@@ -60,6 +61,7 @@ Scores 1 to 3. "Not done" scores 1 where someone already does it well, 2 where i
 | Your area now (a page per county and council) | 3 | 3 | 3 | 3 | 2 | 3 | **17** | Now |
 | Warnings history (Met Éireann since 2012; NI from our log) | 2 | 3 | 3 | 3 | 3 | 3 | **17** | Now |
 | Storm file (each named storm, all sources) | 2 | 3 | 2 | 3 | 3 | 2 | **15** | Now |
+| Bus reliability by area (Translink and NTA live feeds) | 3 | 3 | 2 | 3 | 3 | 2 | **16** | Next |
 | This month vs normal (temperature and rain, both sides) | 2 | 3 | 2 | 3 | 3 | 2 | **15** | Next |
 | Roads: lives lost north and south, by area | 2 | 3 | 3 | 2 | 3 | 2 | **15** | Next |
 | Post-primary intake (Fewer children, next stage) | 2 | 3 | 3 | 3 | 1 | 3 | **15** | Next |
@@ -102,6 +104,13 @@ lookup, the shared events record, page analytics, data downloads, and per-area a
   north and south, on one map. Met Éireann and the Met Office each publish their own monthly
   summary; nobody puts the island together. Feeds the weekly summary and the Storm file. (NI
   station data to confirm; Armagh Observatory has one of the longest records in these islands.)
+- **Bus reliability by area (16).** From the live feeds (Translink's Transport Information API on
+  OpenDataNI; the NTA's real-time feed for Dublin Bus, Bus Éireann and Go-Ahead), keep what nobody
+  keeps openly: the share of buses running on time per council and county, this week against the
+  past few months, north and south side by side, like Trains now. Gives NI council pages a local card.
+  Before building: read Translink's fair-usage agreement (polling every 15 minutes and keeping a
+  history), find out whether its real-time part needs a key, and check the NTA's own punctuality
+  reports so this adds to them rather than repeats them.
 - **Roads (15).** Lives lost on the roads north and south, year to date and by area, from the
   Garda's running count and PSNI and NISRA's monthly figures, with long-run context. Handled with
   care: counts and rates, no individual incidents.
