@@ -1,0 +1,523 @@
+{
+ "about": "Named storms affecting Ireland and the UK, with impact dates, as listed by the Met Office's UK Storm Centre (season pages). Storms named by other services (Météo-France, AEMET, DMI, KNMI) appear when listed there. Add each new storm here as it is named.",
+ "source": "Met Office, UK Storm Centre",
+ "source_url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-storm-centre/index",
+ "storms": [
+  {
+   "season": "2015/16",
+   "name": "Abigail",
+   "start": "2015-11-12",
+   "end": "2015-11-13"
+  },
+  {
+   "season": "2015/16",
+   "name": "Barney",
+   "start": "2015-11-17",
+   "end": "2015-11-18"
+  },
+  {
+   "season": "2015/16",
+   "name": "Clodagh",
+   "start": "2015-11-29",
+   "end": "2015-11-29"
+  },
+  {
+   "season": "2015/16",
+   "name": "Desmond",
+   "start": "2015-12-05",
+   "end": "2015-12-06"
+  },
+  {
+   "season": "2015/16",
+   "name": "Eva",
+   "start": "2015-12-24",
+   "end": "2015-12-24"
+  },
+  {
+   "season": "2015/16",
+   "name": "Frank",
+   "start": "2015-12-29",
+   "end": "2015-12-30"
+  },
+  {
+   "season": "2015/16",
+   "name": "Gertrude",
+   "start": "2016-01-29",
+   "end": "2016-01-29"
+  },
+  {
+   "season": "2015/16",
+   "name": "Henry",
+   "start": "2016-02-01",
+   "end": "2016-02-02"
+  },
+  {
+   "season": "2015/16",
+   "name": "Imogen",
+   "start": "2016-02-08",
+   "end": "2016-02-08"
+  },
+  {
+   "season": "2015/16",
+   "name": "Jake",
+   "start": "2016-03-02",
+   "end": "2016-03-02"
+  },
+  {
+   "season": "2015/16",
+   "name": "Katie",
+   "start": "2016-03-27",
+   "end": "2016-03-28"
+  },
+  {
+   "season": "2016/17",
+   "name": "Angus",
+   "start": "2016-11-20",
+   "end": "2016-11-20"
+  },
+  {
+   "season": "2016/17",
+   "name": "Barbara",
+   "start": "2016-12-23",
+   "end": "2016-12-24"
+  },
+  {
+   "season": "2016/17",
+   "name": "Conor",
+   "start": "2016-12-25",
+   "end": "2016-12-26"
+  },
+  {
+   "season": "2016/17",
+   "name": "Doris",
+   "start": "2017-02-23",
+   "end": "2017-02-23"
+  },
+  {
+   "season": "2016/17",
+   "name": "Ewan",
+   "start": "2017-02-26",
+   "end": "2017-02-26"
+  },
+  {
+   "season": "2017/18",
+   "name": "Aileen",
+   "start": "2017-09-12",
+   "end": "2017-09-13"
+  },
+  {
+   "season": "2017/18",
+   "name": "Ophelia",
+   "start": "2017-10-16",
+   "end": "2017-10-17"
+  },
+  {
+   "season": "2017/18",
+   "name": "Brian",
+   "start": "2017-10-21",
+   "end": "2017-10-21"
+  },
+  {
+   "season": "2017/18",
+   "name": "Caroline",
+   "start": "2017-12-07",
+   "end": "2017-12-07"
+  },
+  {
+   "season": "2017/18",
+   "name": "Dylan",
+   "start": "2017-12-30",
+   "end": "2017-12-31"
+  },
+  {
+   "season": "2017/18",
+   "name": "Eleanor",
+   "start": "2018-01-02",
+   "end": "2018-01-03"
+  },
+  {
+   "season": "2017/18",
+   "name": "Fionn",
+   "start": "2018-01-16",
+   "end": "2018-01-16"
+  },
+  {
+   "season": "2017/18",
+   "name": "David",
+   "start": "2018-01-18",
+   "end": "2018-01-18"
+  },
+  {
+   "season": "2017/18",
+   "name": "Georgina",
+   "start": "2018-01-24",
+   "end": "2018-01-24"
+  },
+  {
+   "season": "2017/18",
+   "name": "Hector",
+   "start": "2018-06-13",
+   "end": "2018-06-14"
+  },
+  {
+   "season": "2018/19",
+   "name": "Ali",
+   "start": "2018-09-19",
+   "end": "2018-09-19"
+  },
+  {
+   "season": "2018/19",
+   "name": "Bronagh",
+   "start": "2018-09-20",
+   "end": "2018-09-21"
+  },
+  {
+   "season": "2018/19",
+   "name": "Callum",
+   "start": "2018-10-12",
+   "end": "2018-10-13"
+  },
+  {
+   "season": "2018/19",
+   "name": "Deirdre",
+   "start": "2018-12-15",
+   "end": "2018-12-16"
+  },
+  {
+   "season": "2018/19",
+   "name": "Erik",
+   "start": "2019-02-08",
+   "end": "2019-02-09"
+  },
+  {
+   "season": "2018/19",
+   "name": "Freya",
+   "start": "2019-03-03",
+   "end": "2019-03-04"
+  },
+  {
+   "season": "2018/19",
+   "name": "Gareth",
+   "start": "2019-03-12",
+   "end": "2019-03-13"
+  },
+  {
+   "season": "2018/19",
+   "name": "Hannah",
+   "start": "2019-04-27",
+   "end": "2019-04-27"
+  },
+  {
+   "season": "2019/20",
+   "name": "Atiyah",
+   "start": "2019-12-08",
+   "end": "2019-12-09"
+  },
+  {
+   "season": "2019/20",
+   "name": "Brendan",
+   "start": "2020-01-13",
+   "end": "2020-01-14"
+  },
+  {
+   "season": "2019/20",
+   "name": "Ciara",
+   "start": "2020-02-08",
+   "end": "2020-02-09"
+  },
+  {
+   "season": "2019/20",
+   "name": "Dennis",
+   "start": "2020-02-15",
+   "end": "2020-02-16"
+  },
+  {
+   "season": "2019/20",
+   "name": "Jorge",
+   "start": "2020-02-28",
+   "end": "2020-03-01"
+  },
+  {
+   "season": "2019/20",
+   "name": "Ellen",
+   "start": "2020-08-19",
+   "end": "2020-08-20"
+  },
+  {
+   "season": "2019/20",
+   "name": "Francis",
+   "start": "2020-08-25",
+   "end": "2020-08-25"
+  },
+  {
+   "season": "2020/21",
+   "name": "Alex",
+   "start": "2020-10-02",
+   "end": "2020-10-04"
+  },
+  {
+   "season": "2020/21",
+   "name": "Barbara",
+   "start": "2020-10-21",
+   "end": "2020-10-21"
+  },
+  {
+   "season": "2020/21",
+   "name": "Aiden",
+   "start": "2020-10-31",
+   "end": "2020-10-31"
+  },
+  {
+   "season": "2020/21",
+   "name": "Bella",
+   "start": "2020-12-26",
+   "end": "2020-12-27"
+  },
+  {
+   "season": "2020/21",
+   "name": "Christoph",
+   "start": "2021-01-19",
+   "end": "2021-01-22"
+  },
+  {
+   "season": "2020/21",
+   "name": "Darcy",
+   "start": "2021-02-06",
+   "end": "2021-02-08"
+  },
+  {
+   "season": "2020/21",
+   "name": "Evert",
+   "start": "2021-07-30",
+   "end": "2021-07-30"
+  },
+  {
+   "season": "2021/22",
+   "name": "Arwen",
+   "start": "2021-11-26",
+   "end": "2021-11-27"
+  },
+  {
+   "season": "2021/22",
+   "name": "Barra",
+   "start": "2021-12-07",
+   "end": "2021-12-08"
+  },
+  {
+   "season": "2021/22",
+   "name": "Malik",
+   "start": "2022-01-29",
+   "end": "2022-01-29"
+  },
+  {
+   "season": "2021/22",
+   "name": "Corrie",
+   "start": "2022-01-30",
+   "end": "2022-01-31"
+  },
+  {
+   "season": "2021/22",
+   "name": "Dudley",
+   "start": "2022-02-16",
+   "end": "2022-02-17"
+  },
+  {
+   "season": "2021/22",
+   "name": "Eunice",
+   "start": "2022-02-18",
+   "end": "2022-02-18"
+  },
+  {
+   "season": "2021/22",
+   "name": "Franklin",
+   "start": "2022-02-20",
+   "end": "2022-02-21"
+  },
+  {
+   "season": "2022/23",
+   "name": "Otto",
+   "start": "2023-02-17",
+   "end": "2023-02-17"
+  },
+  {
+   "season": "2022/23",
+   "name": "Noa",
+   "start": "2023-04-12",
+   "end": "2023-04-12"
+  },
+  {
+   "season": "2022/23",
+   "name": "Antoni",
+   "start": "2023-08-05",
+   "end": "2023-08-05"
+  },
+  {
+   "season": "2022/23",
+   "name": "Betty",
+   "start": "2023-08-18",
+   "end": "2023-08-19"
+  },
+  {
+   "season": "2023/24",
+   "name": "Agnes",
+   "start": "2023-09-27",
+   "end": "2023-09-28"
+  },
+  {
+   "season": "2023/24",
+   "name": "Babet",
+   "start": "2023-10-18",
+   "end": "2023-10-21"
+  },
+  {
+   "season": "2023/24",
+   "name": "Ciarán",
+   "start": "2023-11-01",
+   "end": "2023-11-02"
+  },
+  {
+   "season": "2023/24",
+   "name": "Debi",
+   "start": "2023-11-13",
+   "end": "2023-11-13"
+  },
+  {
+   "season": "2023/24",
+   "name": "Elin",
+   "start": "2023-12-09",
+   "end": "2023-12-09"
+  },
+  {
+   "season": "2023/24",
+   "name": "Fergus",
+   "start": "2023-12-10",
+   "end": "2023-12-10"
+  },
+  {
+   "season": "2023/24",
+   "name": "Gerrit",
+   "start": "2023-12-27",
+   "end": "2023-12-28"
+  },
+  {
+   "season": "2023/24",
+   "name": "Henk",
+   "start": "2024-01-02",
+   "end": "2024-01-02"
+  },
+  {
+   "season": "2023/24",
+   "name": "Isha",
+   "start": "2024-01-21",
+   "end": "2024-01-22"
+  },
+  {
+   "season": "2023/24",
+   "name": "Jocelyn",
+   "start": "2024-01-23",
+   "end": "2024-01-24"
+  },
+  {
+   "season": "2023/24",
+   "name": "Kathleen",
+   "start": "2024-04-06",
+   "end": "2024-04-07"
+  },
+  {
+   "season": "2023/24",
+   "name": "Lilian",
+   "start": "2024-08-22",
+   "end": "2024-08-23"
+  },
+  {
+   "season": "2024/25",
+   "name": "Ashley",
+   "start": "2024-10-20",
+   "end": "2024-10-21"
+  },
+  {
+   "season": "2024/25",
+   "name": "Bert",
+   "start": "2024-11-22",
+   "end": "2024-11-25"
+  },
+  {
+   "season": "2024/25",
+   "name": "Conall",
+   "start": "2024-11-27",
+   "end": "2024-11-27"
+  },
+  {
+   "season": "2024/25",
+   "name": "Darragh",
+   "start": "2024-12-06",
+   "end": "2024-12-07"
+  },
+  {
+   "season": "2024/25",
+   "name": "Éowyn",
+   "start": "2025-01-24",
+   "end": "2025-01-24"
+  },
+  {
+   "season": "2024/25",
+   "name": "Floris",
+   "start": "2025-08-04",
+   "end": "2025-08-05"
+  },
+  {
+   "season": "2025/26",
+   "name": "Amy",
+   "start": "2025-10-03",
+   "end": "2025-10-04"
+  },
+  {
+   "season": "2025/26",
+   "name": "Benjamin",
+   "start": "2025-10-22",
+   "end": "2025-10-23"
+  },
+  {
+   "season": "2025/26",
+   "name": "Claudia",
+   "start": "2025-11-14",
+   "end": "2025-11-14"
+  },
+  {
+   "season": "2025/26",
+   "name": "Bram",
+   "start": "2025-12-08",
+   "end": "2025-12-10"
+  },
+  {
+   "season": "2025/26",
+   "name": "Goretti",
+   "start": "2026-01-08",
+   "end": "2026-01-09"
+  },
+  {
+   "season": "2025/26",
+   "name": "Chandra",
+   "start": "2026-01-26",
+   "end": "2026-01-27"
+  },
+  {
+   "season": "2025/26",
+   "name": "Dave",
+   "start": "2026-04-04",
+   "end": "2026-04-05"
+  },
+  {
+   "season": "2026/27",
+   "name": "Austen",
+   "start": "2026-10-23",
+   "end": "2026-10-23"
+  },
+  {
+   "season": "2026/27",
+   "name": "Boelo",
+   "start": "2026-10-24",
+   "end": "2026-10-25"
+  }
+ ]
+}

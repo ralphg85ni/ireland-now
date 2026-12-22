@@ -100,6 +100,20 @@
       "refresh": "Yearly"
     },
     {
+      "id": "storms",
+      "title": "Storms",
+      "summary": "Every named storm since 2015, ranked by the warnings it brought. When orange or red warnings are in force it becomes a live storm page: where this one ranks, with rivers, wind and trains.",
+      "path": "tiles/storms/",
+      "status": "live",
+      "coverage": [
+        "IE",
+        "NI"
+      ],
+      "data": "data/storms/history.json",
+      "refresh": "Live during storms",
+      "group": "story"
+    },
+    {
       "id": "data-gaps",
       "title": "Data gaps",
       "summary": "What's open on one side of the border but not the other.",

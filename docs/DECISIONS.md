@@ -2,6 +2,11 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-22 · Storms: rank every named storm by its warnings
+**Context:** When a storm arrives the first question after "how bad?" is "worse than the last one?". Nobody answers it for the island.
+**Decision:** A storms page (`/tiles/storms/`) measures every named storm since 2015 the same way: counties in Ireland under red, under orange or red, and under any Met Éireann warning, ranked in that order (ties to the longer storm). A warning belongs to a storm when its text names the storm, or, naming none, when it's a wind or rain warning in force on the storm's impact dates (names and dates from the Met Office's UK Storm Centre). While orange/amber or red warnings are in force anywhere, the page switches to storm mode and the homepage shows a banner. NI counts only from our own log. Carbon intensity is left out: in a storm it is predictably low and not news; wind generated and turned away is the energy story.
+**Correction (same day):** Met Éireann's yearly archive files (2021 onward) set their "Ireland" column, and sometimes county columns, when a message merely mentions a place ("track over Ireland"). Reading those as coverage made some county warnings national. The builder now trusts flags only on lines that state coverage, skips advisories, and reads counties from the region line when a warning has no flags. County totals on the warnings-history card fell by up to 10 a year (mostly 2021–2023); Storm Eunice's red warning now covers Clare, Cork, Kerry and Waterford, as issued, not all 26 counties.
+
 ## 2026-12-22 · Area pages lead with what's local
 **Context:** Some area cards were the same for a whole jurisdiction (electricity) or borrowed from a station 30 km away (air), which made the pages read as thin.
 **Decision:** A module can return a one-line note (`note: true`) instead of a card. Electricity is always a note ("island context"); air is a card only where the area has its own station. New: a warnings-history card from Met Éireann's archive (warnings covering each county per year, 2013–2025, ranked among the 26 counties and set against the county's own typical year). The Met Office has no usable archive, so NI shows a note counting our own log until it holds a year. Area pages stay low-key until each has at least four local cards.

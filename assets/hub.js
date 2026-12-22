@@ -76,3 +76,26 @@ fetch("data/areas/index.json", { cache: "no-store" })
     sel.addEventListener("change", () => { if (sel.value) location.href = `area/${sel.value}/`; });
   })
   .catch(() => {});
+
+// Storm mode: while an orange/amber or red warning is in force anywhere, show a banner to the storm page.
+fetch("https://api.irelandnow.org/warnings", { cache: "no-store" })
+  .then(r => r.ok ? r.json() : null)
+  .then(d => {
+    if (!d) return;
+    const strong = d.warnings.filter(w => ["orange", "amber", "red"].includes(w.level));
+    if (!strong.length) return;
+    const redC = new Set(strong.filter(w => w.level === "red").flatMap(w => w.counties || []));
+    const allC = new Set(strong.flatMap(w => w.counties || []));
+    const red = redC.size > 0, more = [...allC].filter(c => !redC.has(c)).length;
+    const named = strong.map(w => (w.headline || "").match(/Storm\s+([A-ZÁÉÍÓÚ][a-záéíóú]+)/)).find(Boolean);
+    const b = document.getElementById("storm-banner");
+    const cty = n => `${n} ${n === 1 ? "county" : "counties"}`;
+    const lead = named ? `Storm ${named[1]}: ` : "";
+    const what = red ? `red warnings for ${cty(redC.size)}${more ? `, orange or amber for ${more} more` : ""}. `
+                     : `orange or amber warnings for ${cty(allC.size)}. `;
+    b.textContent = lead + (lead ? what : what[0].toUpperCase() + what.slice(1)) +
+      "See how this storm compares, with rivers, wind and trains →";
+    b.classList.toggle("orange", !red);
+    b.hidden = false;
+  })
+  .catch(() => {});

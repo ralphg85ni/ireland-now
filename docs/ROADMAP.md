@@ -92,9 +92,13 @@ lookup, the shared events record, page analytics, data downloads, and per-area a
   from Met Éireann's archive (2013–2025, CC BY 4.0), with rank of 26, a typical year and the commonest
   types; NI from Ireland Now's own log, a note until it holds a year. Next: a full page (by county,
   year and type) and warning days rather than warning counts.
-- **Storm file (15).** For each named storm: warnings, how high rivers rose, wind generated and
-  turned away, rail delays, and wave heights from the Marine Institute's buoys, north and south.
-  First edition after the next named storm.
+- **Storm file (15).** First part built (Dec 2026): `/tiles/storms/` ranks every named storm since
+  2015 by the counties Met Éireann put under red, orange or any warning, and becomes a live storm page
+  (with a homepage banner) while orange or red warnings are in force, showing where the storm ranks
+  alongside rivers, wind and trains. NI joins the ranking from our own log (21 Dec 2026). Next:
+  record each storm's peak river levels, wind and train delays as it happens; peak gusts (Met
+  Éireann observations); waves and storm surge (Marine Institute buoys and tide gauges); homes
+  without power if ESB Networks and NIE Networks agree.
 - **Written narrative (enabler).** Built: a weekly Claude-written read on the week, checked against the facts and approved before publishing (`docs/NARRATIVE.md`). Next: the same for each area page.
 - **Data downloads (enabler).** Tidy, documented CSVs of every page's history under the same licences.
 

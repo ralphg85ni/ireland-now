@@ -66,6 +66,10 @@ jobs:
         id: warnlog
         continue-on-error: true
         run: python pipelines/warnings_log.py
+      - name: Storms (named storms measured by their warnings, including any in our log)
+        id: storms
+        continue-on-error: true
+        run: python pipelines/storms.py
 
       # Air readings are hourly and reach the EEA late, so fetch once an hour, from :35 on.
       - name: Is air quality due?

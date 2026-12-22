@@ -91,6 +91,13 @@ cards={
    '<div style="position:absolute;right:80px;top:170px;display:grid;gap:14px">'+"".join(f'<div style="background:#fff;border:2px solid #e2e0d8;border-radius:16px;padding:14px 22px;font-size:24px;font-weight:500;width:300px">{n}</div>' for n in ("Electricity","Trains","Air","Rivers"))+'</div>', PILLS),
  "your-area":( '<h1>Your area<br>now</h1><div class="sub" style="max-width:560px">Every county and council on the island, one page each: warnings, rivers, air, electricity and schools.</div>'
    '<div style="position:absolute;right:80px;top:150px;display:grid;gap:12px;width:330px">'+"".join(f'<div style="background:#fff;border:2px solid #e2e0d8;border-top:6px solid {c};border-radius:14px;padding:12px 18px;font-size:22px;font-weight:500">{n}</div>' for n,c in (("Weather warnings","#f6d23c"),("Rivers","#e2e0d8"),("Air","#f6d23c"),("Children starting school","#e2e0d8")))+'</div>', PILLS),
+ "storms":( '<h1>Storms</h1><div class="sub" style="max-width:520px">Every named storm since 2015, ranked by its warnings, and how the next one compares.</div>'
+   '<div style="position:absolute;right:80px;top:140px;display:grid;gap:12px;width:420px">'+"".join(
+     f'<div style="display:grid;grid-template-columns:110px 1fr;align-items:center;gap:12px;font-size:22px;font-weight:500">{n}'
+     f'<div style="height:26px;background:#f08a24;border-radius:6px;width:{o/26*100:.0f}%;position:relative">'
+     f'<div style="position:absolute;inset:0 auto 0 0;width:{r/o*100:.0f}%;background:#d1352b;border-radius:6px"></div></div></div>'
+     for n,r,o in [("Éowyn",26,26),("Ophelia",26,26),("Debi",14,20),("Desmond",8,14),("Darragh",7,26),("Eunice",4,9)])+'</div>',
+   'Counties under red, and orange or red'),
  "data-gaps":( '<h1 style="font-size:64px">Where the data stops<br>at the border</h1>'+gap_table, "Which public data is open on each side of the border"),
 }
 with sync_playwright() as p:

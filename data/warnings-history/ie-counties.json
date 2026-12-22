@@ -65,22 +65,22 @@
      "red": 0
     },
     "2021": {
-     "total": 70,
+     "total": 64,
      "orange": 0,
      "red": 1
     },
     "2022": {
-     "total": 82,
+     "total": 74,
      "orange": 11,
-     "red": 2
+     "red": 0
     },
     "2023": {
-     "total": 96,
+     "total": 92,
      "orange": 9,
      "red": 0
     },
     "2024": {
-     "total": 67,
+     "total": 66,
      "orange": 6,
      "red": 0
     },
@@ -91,15 +91,15 @@
     }
    },
    "types": {
-    "Wind": 87,
     "Rain": 84,
-    "Thunderstorm": 72,
-    "Low temperature and ice": 55,
-    "Snow and ice": 32,
-    "Fog": 26,
-    "Other": 16,
-    "High temperature": 11,
-    "Wind and rain": 4
+    "Wind": 83,
+    "Thunderstorm": 71,
+    "Low temperature and ice": 54,
+    "Snow and ice": 31,
+    "Fog": 25,
+    "High temperature": 10,
+    "Other": 8,
+    "Wind and rain": 2
    }
   },
   "Cavan": {
@@ -145,22 +145,22 @@
      "red": 0
     },
     "2021": {
-     "total": 72,
+     "total": 68,
      "orange": 2,
      "red": 1
     },
     "2022": {
-     "total": 70,
+     "total": 63,
      "orange": 7,
-     "red": 2
+     "red": 0
     },
     "2023": {
-     "total": 100,
+     "total": 96,
      "orange": 8,
      "red": 0
     },
     "2024": {
-     "total": 64,
+     "total": 63,
      "orange": 4,
      "red": 0
     },
@@ -171,15 +171,15 @@
     }
    },
    "types": {
-    "Wind": 71,
     "Thunderstorm": 71,
-    "Low temperature and ice": 59,
+    "Wind": 67,
+    "Low temperature and ice": 58,
     "Rain": 52,
-    "Snow and ice": 44,
+    "Snow and ice": 43,
     "Fog": 29,
-    "Other": 15,
-    "High temperature": 13,
-    "Wind and rain": 4
+    "High temperature": 12,
+    "Other": 8,
+    "Wind and rain": 2
    }
   },
   "Clare": {
@@ -225,17 +225,17 @@
      "red": 3
     },
     "2021": {
-     "total": 72,
+     "total": 68,
      "orange": 4,
      "red": 1
     },
     "2022": {
-     "total": 84,
+     "total": 75,
      "orange": 8,
-     "red": 3
+     "red": 1
     },
     "2023": {
-     "total": 116,
+     "total": 111,
      "orange": 14,
      "red": 2
     },
@@ -245,21 +245,21 @@
      "red": 1
     },
     "2025": {
-     "total": 77,
+     "total": 75,
      "orange": 11,
      "red": 4
     }
    },
    "types": {
-    "Wind": 145,
-    "Rain": 72,
-    "Thunderstorm": 72,
-    "Low temperature and ice": 55,
-    "Snow and ice": 37,
-    "Fog": 26,
-    "Other": 15,
-    "High temperature": 10,
-    "Wind and rain": 6
+    "Wind": 142,
+    "Thunderstorm": 71,
+    "Rain": 69,
+    "Low temperature and ice": 54,
+    "Snow and ice": 36,
+    "Fog": 25,
+    "High temperature": 9,
+    "Other": 8,
+    "Wind and rain": 4
    }
   },
   "Cork": {
@@ -305,41 +305,41 @@
      "red": 1
     },
     "2021": {
-     "total": 81,
+     "total": 76,
      "orange": 4,
      "red": 1
     },
     "2022": {
-     "total": 100,
+     "total": 91,
      "orange": 8,
-     "red": 3
+     "red": 1
     },
     "2023": {
-     "total": 119,
+     "total": 114,
      "orange": 19,
      "red": 0
     },
     "2024": {
-     "total": 99,
+     "total": 96,
      "orange": 15,
-     "red": 2
+     "red": 1
     },
     "2025": {
-     "total": 94,
-     "orange": 11,
+     "total": 90,
+     "orange": 10,
      "red": 5
     }
    },
    "types": {
-    "Rain": 164,
-    "Wind": 128,
-    "Thunderstorm": 62,
-    "Low temperature and ice": 53,
-    "Snow and ice": 33,
-    "Fog": 23,
-    "Other": 15,
-    "High temperature": 9,
-    "Wind and rain": 6
+    "Rain": 157,
+    "Wind": 123,
+    "Thunderstorm": 61,
+    "Low temperature and ice": 52,
+    "Snow and ice": 32,
+    "Fog": 22,
+    "Other": 8,
+    "High temperature": 8,
+    "Wind and rain": 4
    }
   },
   "Donegal": {
@@ -385,22 +385,22 @@
      "red": 0
     },
     "2021": {
-     "total": 88,
-     "orange": 2,
+     "total": 85,
+     "orange": 3,
      "red": 1
     },
     "2022": {
-     "total": 107,
-     "orange": 11,
-     "red": 2
+     "total": 97,
+     "orange": 10,
+     "red": 0
     },
     "2023": {
-     "total": 103,
+     "total": 98,
      "orange": 8,
      "red": 0
     },
     "2024": {
-     "total": 83,
+     "total": 82,
      "orange": 11,
      "red": 2
     },
@@ -411,15 +411,15 @@
     }
    },
    "types": {
-    "Wind": 159,
-    "Rain": 82,
-    "Thunderstorm": 56,
-    "Low temperature and ice": 53,
-    "Snow and ice": 50,
+    "Wind": 154,
+    "Rain": 81,
+    "Thunderstorm": 55,
+    "Low temperature and ice": 52,
+    "Snow and ice": 49,
     "Fog": 18,
-    "Other": 16,
-    "High temperature": 9,
-    "Wind and rain": 6
+    "Other": 9,
+    "High temperature": 8,
+    "Wind and rain": 4
    }
   },
   "Dublin": {
@@ -465,22 +465,22 @@
      "red": 0
     },
     "2021": {
-     "total": 69,
+     "total": 63,
      "orange": 2,
      "red": 1
     },
     "2022": {
-     "total": 74,
+     "total": 66,
      "orange": 8,
-     "red": 2
+     "red": 0
     },
     "2023": {
-     "total": 97,
+     "total": 93,
      "orange": 8,
      "red": 1
     },
     "2024": {
-     "total": 61,
+     "total": 59,
      "orange": 3,
      "red": 0
     },
@@ -491,15 +491,15 @@
     }
    },
    "types": {
-    "Wind": 95,
+    "Wind": 91,
     "Rain": 68,
-    "Thunderstorm": 57,
-    "Low temperature and ice": 51,
-    "Snow and ice": 34,
-    "Fog": 27,
-    "Other": 16,
-    "High temperature": 10,
-    "Wind and rain": 4
+    "Thunderstorm": 55,
+    "Low temperature and ice": 50,
+    "Snow and ice": 33,
+    "Fog": 26,
+    "High temperature": 9,
+    "Other": 8,
+    "Wind and rain": 2
    }
   },
   "Galway": {
@@ -545,41 +545,41 @@
      "red": 3
     },
     "2021": {
-     "total": 94,
+     "total": 89,
      "orange": 6,
      "red": 0
     },
     "2022": {
-     "total": 98,
+     "total": 90,
      "orange": 6,
-     "red": 2
+     "red": 0
     },
     "2023": {
-     "total": 129,
-     "orange": 15,
-     "red": 5
-    },
-    "2024": {
-     "total": 101,
-     "orange": 16,
+     "total": 123,
+     "orange": 14,
      "red": 4
     },
+    "2024": {
+     "total": 99,
+     "orange": 16,
+     "red": 3
+    },
     "2025": {
-     "total": 82,
+     "total": 81,
      "orange": 11,
      "red": 3
     }
    },
    "types": {
-    "Wind": 179,
-    "Rain": 107,
+    "Wind": 173,
+    "Rain": 102,
     "Thunderstorm": 69,
     "Low temperature and ice": 58,
-    "Snow and ice": 35,
+    "Snow and ice": 34,
     "Fog": 25,
-    "Other": 15,
-    "High temperature": 10,
-    "Wind and rain": 6
+    "High temperature": 9,
+    "Other": 8,
+    "Wind and rain": 4
    }
   },
   "Kerry": {
@@ -625,41 +625,41 @@
      "red": 0
     },
     "2021": {
-     "total": 80,
+     "total": 75,
      "orange": 4,
      "red": 1
     },
     "2022": {
-     "total": 96,
+     "total": 87,
      "orange": 8,
-     "red": 3
+     "red": 1
     },
     "2023": {
-     "total": 123,
+     "total": 118,
      "orange": 15,
      "red": 1
     },
     "2024": {
-     "total": 90,
+     "total": 89,
      "orange": 15,
      "red": 0
     },
     "2025": {
-     "total": 96,
-     "orange": 10,
+     "total": 93,
+     "orange": 9,
      "red": 5
     }
    },
    "types": {
-    "Rain": 155,
-    "Wind": 147,
-    "Low temperature and ice": 53,
-    "Thunderstorm": 48,
-    "Snow and ice": 30,
-    "Fog": 22,
-    "Other": 15,
-    "High temperature": 9,
-    "Wind and rain": 6
+    "Rain": 150,
+    "Wind": 143,
+    "Low temperature and ice": 52,
+    "Thunderstorm": 47,
+    "Snow and ice": 29,
+    "Fog": 21,
+    "Other": 8,
+    "High temperature": 8,
+    "Wind and rain": 4
    }
   },
   "Kildare": {
@@ -705,22 +705,22 @@
      "red": 0
     },
     "2021": {
-     "total": 67,
+     "total": 61,
      "orange": 0,
      "red": 1
     },
     "2022": {
-     "total": 69,
+     "total": 61,
      "orange": 9,
-     "red": 2
+     "red": 0
     },
     "2023": {
-     "total": 99,
+     "total": 95,
      "orange": 6,
      "red": 1
     },
     "2024": {
-     "total": 64,
+     "total": 62,
      "orange": 2,
      "red": 0
     },
@@ -731,15 +731,15 @@
     }
    },
    "types": {
-    "Wind": 76,
-    "Thunderstorm": 72,
-    "Low temperature and ice": 57,
+    "Wind": 72,
+    "Thunderstorm": 70,
+    "Low temperature and ice": 56,
     "Rain": 52,
-    "Snow and ice": 37,
-    "Fog": 30,
-    "Other": 16,
-    "High temperature": 11,
-    "Wind and rain": 4
+    "Snow and ice": 36,
+    "Fog": 29,
+    "High temperature": 10,
+    "Other": 8,
+    "Wind and rain": 2
    }
   },
   "Kilkenny": {
@@ -785,22 +785,22 @@
      "red": 0
     },
     "2021": {
-     "total": 70,
+     "total": 64,
      "orange": 0,
      "red": 1
     },
     "2022": {
-     "total": 82,
+     "total": 74,
      "orange": 12,
-     "red": 2
+     "red": 0
     },
     "2023": {
-     "total": 100,
+     "total": 96,
      "orange": 12,
      "red": 0
     },
     "2024": {
-     "total": 66,
+     "total": 65,
      "orange": 6,
      "red": 0
     },
@@ -811,15 +811,15 @@
     }
    },
    "types": {
-    "Wind": 88,
+    "Wind": 84,
     "Rain": 83,
-    "Thunderstorm": 75,
-    "Low temperature and ice": 56,
-    "Snow and ice": 31,
-    "Fog": 25,
-    "Other": 16,
-    "High temperature": 11,
-    "Wind and rain": 4
+    "Thunderstorm": 74,
+    "Low temperature and ice": 55,
+    "Snow and ice": 30,
+    "Fog": 24,
+    "High temperature": 10,
+    "Other": 8,
+    "Wind and rain": 2
    }
   },
   "Laois": {
@@ -865,22 +865,22 @@
      "red": 0
     },
     "2021": {
-     "total": 61,
+     "total": 55,
      "orange": 0,
      "red": 1
     },
     "2022": {
-     "total": 68,
+     "total": 60,
      "orange": 8,
-     "red": 2
+     "red": 0
     },
     "2023": {
-     "total": 94,
+     "total": 90,
      "orange": 6,
      "red": 1
     },
     "2024": {
-     "total": 58,
+     "total": 57,
      "orange": 2,
      "red": 0
     },
@@ -891,15 +891,15 @@
     }
    },
    "types": {
-    "Wind": 75,
-    "Thunderstorm": 68,
-    "Low temperature and ice": 57,
+    "Wind": 71,
+    "Thunderstorm": 67,
+    "Low temperature and ice": 56,
     "Rain": 44,
-    "Snow and ice": 30,
-    "Fog": 28,
-    "Other": 16,
-    "High temperature": 11,
-    "Wind and rain": 4
+    "Snow and ice": 29,
+    "Fog": 27,
+    "High temperature": 10,
+    "Other": 8,
+    "Wind and rain": 2
    }
   },
   "Leitrim": {
@@ -945,17 +945,17 @@
      "red": 0
     },
     "2021": {
-     "total": 82,
+     "total": 77,
      "orange": 3,
      "red": 0
     },
     "2022": {
-     "total": 91,
+     "total": 83,
      "orange": 9,
-     "red": 2
+     "red": 0
     },
     "2023": {
-     "total": 103,
+     "total": 99,
      "orange": 6,
      "red": 0
     },
@@ -971,15 +971,15 @@
     }
    },
    "types": {
-    "Wind": 119,
-    "Rain": 83,
+    "Wind": 115,
+    "Rain": 81,
     "Thunderstorm": 61,
     "Low temperature and ice": 58,
-    "Snow and ice": 50,
+    "Snow and ice": 49,
     "Fog": 27,
-    "Other": 16,
-    "High temperature": 11,
-    "Wind and rain": 6
+    "High temperature": 10,
+    "Other": 9,
+    "Wind and rain": 4
    }
   },
   "Limerick": {
@@ -1025,17 +1025,17 @@
      "red": 0
     },
     "2021": {
-     "total": 64,
+     "total": 59,
      "orange": 2,
      "red": 0
     },
     "2022": {
-     "total": 77,
+     "total": 68,
      "orange": 8,
-     "red": 2
+     "red": 0
     },
     "2023": {
-     "total": 89,
+     "total": 84,
      "orange": 3,
      "red": 1
     },
@@ -1045,21 +1045,21 @@
      "red": 0
     },
     "2025": {
-     "total": 67,
+     "total": 66,
      "orange": 9,
      "red": 5
     }
    },
    "types": {
-    "Wind": 99,
-    "Thunderstorm": 62,
-    "Rain": 60,
-    "Low temperature and ice": 54,
-    "Snow and ice": 32,
-    "Fog": 26,
-    "Other": 15,
-    "High temperature": 10,
-    "Wind and rain": 6
+    "Wind": 96,
+    "Thunderstorm": 61,
+    "Rain": 57,
+    "Low temperature and ice": 53,
+    "Snow and ice": 31,
+    "Fog": 25,
+    "High temperature": 9,
+    "Other": 8,
+    "Wind and rain": 4
    }
   },
   "Longford": {
@@ -1105,22 +1105,22 @@
      "red": 0
     },
     "2021": {
-     "total": 74,
+     "total": 68,
      "orange": 2,
      "red": 1
     },
     "2022": {
-     "total": 68,
+     "total": 59,
      "orange": 7,
-     "red": 2
+     "red": 0
     },
     "2023": {
-     "total": 102,
+     "total": 98,
      "orange": 9,
      "red": 0
     },
     "2024": {
-     "total": 60,
+     "total": 59,
      "orange": 4,
      "red": 0
     },
@@ -1131,15 +1131,15 @@
     }
    },
    "types": {
-    "Wind": 75,
-    "Thunderstorm": 65,
-    "Low temperature and ice": 61,
-    "Rain": 51,
-    "Snow and ice": 34,
-    "Fog": 34,
-    "Other": 16,
-    "High temperature": 13,
-    "Wind and rain": 4
+    "Wind": 71,
+    "Thunderstorm": 64,
+    "Low temperature and ice": 60,
+    "Rain": 50,
+    "Snow and ice": 33,
+    "Fog": 33,
+    "High temperature": 12,
+    "Other": 8,
+    "Wind and rain": 2
    }
   },
   "Louth": {
@@ -1185,22 +1185,22 @@
      "red": 0
     },
     "2021": {
-     "total": 76,
+     "total": 70,
      "orange": 1,
      "red": 1
     },
     "2022": {
-     "total": 71,
+     "total": 63,
      "orange": 7,
-     "red": 2
+     "red": 0
     },
     "2023": {
-     "total": 97,
+     "total": 93,
      "orange": 7,
      "red": 1
     },
     "2024": {
-     "total": 56,
+     "total": 55,
      "orange": 3,
      "red": 0
     },
@@ -1211,15 +1211,15 @@
     }
    },
    "types": {
-    "Wind": 87,
+    "Wind": 83,
     "Rain": 71,
-    "Thunderstorm": 55,
-    "Low temperature and ice": 54,
-    "Snow and ice": 33,
-    "Fog": 29,
-    "Other": 16,
-    "High temperature": 10,
-    "Wind and rain": 4
+    "Thunderstorm": 54,
+    "Low temperature and ice": 53,
+    "Snow and ice": 32,
+    "Fog": 28,
+    "High temperature": 9,
+    "Other": 8,
+    "Wind and rain": 2
    }
   },
   "Mayo": {
@@ -1265,17 +1265,17 @@
      "red": 0
     },
     "2021": {
-     "total": 91,
+     "total": 86,
      "orange": 3,
      "red": 0
     },
     "2022": {
-     "total": 93,
+     "total": 85,
      "orange": 6,
-     "red": 2
+     "red": 0
     },
     "2023": {
-     "total": 106,
+     "total": 102,
      "orange": 8,
      "red": 0
     },
@@ -1291,15 +1291,15 @@
     }
    },
    "types": {
-    "Wind": 162,
-    "Rain": 94,
+    "Wind": 158,
+    "Rain": 92,
     "Low temperature and ice": 56,
     "Thunderstorm": 47,
-    "Snow and ice": 40,
+    "Snow and ice": 39,
     "Fog": 22,
-    "Other": 15,
-    "High temperature": 9,
-    "Wind and rain": 6
+    "Other": 8,
+    "High temperature": 8,
+    "Wind and rain": 4
    }
   },
   "Meath": {
@@ -1345,22 +1345,22 @@
      "red": 0
     },
     "2021": {
-     "total": 77,
+     "total": 70,
      "orange": 2,
      "red": 1
     },
     "2022": {
-     "total": 76,
+     "total": 68,
      "orange": 8,
-     "red": 2
+     "red": 0
     },
     "2023": {
-     "total": 117,
+     "total": 113,
      "orange": 9,
      "red": 2
     },
     "2024": {
-     "total": 65,
+     "total": 62,
      "orange": 2,
      "red": 0
     },
@@ -1371,15 +1371,15 @@
     }
    },
    "types": {
-    "Wind": 85,
-    "Thunderstorm": 80,
-    "Rain": 68,
-    "Low temperature and ice": 60,
-    "Snow and ice": 40,
-    "Fog": 30,
-    "Other": 16,
-    "High temperature": 13,
-    "Wind and rain": 4
+    "Wind": 81,
+    "Thunderstorm": 77,
+    "Rain": 67,
+    "Low temperature and ice": 59,
+    "Snow and ice": 39,
+    "Fog": 29,
+    "High temperature": 12,
+    "Other": 8,
+    "Wind and rain": 2
    }
   },
   "Monaghan": {
@@ -1425,22 +1425,22 @@
      "red": 0
     },
     "2021": {
-     "total": 72,
+     "total": 67,
      "orange": 2,
      "red": 1
     },
     "2022": {
-     "total": 66,
+     "total": 59,
      "orange": 6,
-     "red": 2
+     "red": 0
     },
     "2023": {
-     "total": 89,
+     "total": 85,
      "orange": 5,
      "red": 0
     },
     "2024": {
-     "total": 61,
+     "total": 60,
      "orange": 3,
      "red": 0
     },
@@ -1451,15 +1451,15 @@
     }
    },
    "types": {
-    "Wind": 68,
-    "Low temperature and ice": 59,
+    "Wind": 64,
+    "Low temperature and ice": 58,
     "Thunderstorm": 58,
     "Rain": 51,
-    "Snow and ice": 44,
+    "Snow and ice": 42,
     "Fog": 29,
-    "Other": 15,
-    "High temperature": 12,
-    "Wind and rain": 4
+    "High temperature": 11,
+    "Other": 8,
+    "Wind and rain": 2
    }
   },
   "Offaly": {
@@ -1505,22 +1505,22 @@
      "red": 0
     },
     "2021": {
-     "total": 64,
+     "total": 58,
      "orange": 0,
      "red": 1
     },
     "2022": {
-     "total": 68,
+     "total": 60,
      "orange": 8,
-     "red": 2
+     "red": 0
     },
     "2023": {
-     "total": 98,
+     "total": 94,
      "orange": 7,
      "red": 2
     },
     "2024": {
-     "total": 59,
+     "total": 58,
      "orange": 2,
      "red": 0
     },
@@ -1531,15 +1531,15 @@
     }
    },
    "types": {
-    "Wind": 76,
-    "Thunderstorm": 71,
-    "Low temperature and ice": 58,
+    "Wind": 72,
+    "Thunderstorm": 70,
+    "Low temperature and ice": 57,
     "Rain": 42,
-    "Fog": 33,
-    "Snow and ice": 31,
-    "Other": 16,
-    "High temperature": 11,
-    "Wind and rain": 4
+    "Fog": 32,
+    "Snow and ice": 30,
+    "High temperature": 10,
+    "Other": 8,
+    "Wind and rain": 2
    }
   },
   "Roscommon": {
@@ -1585,17 +1585,17 @@
      "red": 0
     },
     "2021": {
-     "total": 65,
+     "total": 60,
      "orange": 2,
      "red": 0
     },
     "2022": {
-     "total": 71,
+     "total": 63,
      "orange": 7,
-     "red": 2
+     "red": 0
     },
     "2023": {
-     "total": 100,
+     "total": 96,
      "orange": 6,
      "red": 3
     },
@@ -1611,15 +1611,15 @@
     }
    },
    "types": {
-    "Wind": 76,
-    "Rain": 61,
+    "Wind": 72,
+    "Rain": 59,
     "Low temperature and ice": 58,
     "Thunderstorm": 58,
-    "Snow and ice": 37,
+    "Snow and ice": 36,
     "Fog": 27,
-    "Other": 15,
-    "High temperature": 13,
-    "Wind and rain": 4
+    "High temperature": 12,
+    "Other": 8,
+    "Wind and rain": 2
    }
   },
   "Sligo": {
@@ -1665,17 +1665,17 @@
      "red": 0
     },
     "2021": {
-     "total": 77,
+     "total": 72,
      "orange": 1,
      "red": 0
     },
     "2022": {
-     "total": 88,
+     "total": 80,
      "orange": 8,
-     "red": 2
+     "red": 0
     },
     "2023": {
-     "total": 96,
+     "total": 92,
      "orange": 5,
      "red": 0
     },
@@ -1691,15 +1691,15 @@
     }
    },
    "types": {
-    "Wind": 122,
-    "Rain": 80,
+    "Wind": 118,
+    "Rain": 78,
     "Low temperature and ice": 56,
     "Thunderstorm": 49,
-    "Snow and ice": 44,
+    "Snow and ice": 43,
     "Fog": 24,
-    "Other": 16,
-    "High temperature": 9,
-    "Wind and rain": 6
+    "Other": 9,
+    "High temperature": 8,
+    "Wind and rain": 4
    }
   },
   "Tipperary": {
@@ -1745,17 +1745,17 @@
      "red": 0
     },
     "2021": {
-     "total": 63,
+     "total": 57,
      "orange": 3,
      "red": 0
     },
     "2022": {
-     "total": 80,
+     "total": 72,
      "orange": 10,
-     "red": 2
+     "red": 0
     },
     "2023": {
-     "total": 102,
+     "total": 97,
      "orange": 8,
      "red": 1
     },
@@ -1771,15 +1771,15 @@
     }
    },
    "types": {
-    "Wind": 86,
-    "Thunderstorm": 82,
+    "Wind": 82,
+    "Thunderstorm": 81,
     "Rain": 67,
-    "Low temperature and ice": 56,
-    "Snow and ice": 34,
-    "Fog": 27,
-    "Other": 16,
-    "High temperature": 11,
-    "Wind and rain": 4
+    "Low temperature and ice": 55,
+    "Snow and ice": 33,
+    "Fog": 26,
+    "High temperature": 10,
+    "Other": 8,
+    "Wind and rain": 2
    }
   },
   "Waterford": {
@@ -1825,17 +1825,17 @@
      "red": 0
     },
     "2021": {
-     "total": 79,
+     "total": 74,
      "orange": 4,
      "red": 0
     },
     "2022": {
-     "total": 99,
+     "total": 90,
      "orange": 14,
-     "red": 3
+     "red": 1
     },
     "2023": {
-     "total": 105,
+     "total": 100,
      "orange": 17,
      "red": 0
     },
@@ -1851,15 +1851,15 @@
     }
    },
    "types": {
-    "Rain": 138,
-    "Wind": 118,
+    "Rain": 137,
+    "Wind": 114,
     "Thunderstorm": 59,
-    "Low temperature and ice": 51,
-    "Snow and ice": 31,
-    "Fog": 24,
-    "Other": 16,
-    "High temperature": 9,
-    "Wind and rain": 6
+    "Low temperature and ice": 50,
+    "Snow and ice": 30,
+    "Fog": 23,
+    "Other": 8,
+    "High temperature": 8,
+    "Wind and rain": 4
    }
   },
   "Westmeath": {
@@ -1905,22 +1905,22 @@
      "red": 0
     },
     "2021": {
-     "total": 74,
+     "total": 67,
      "orange": 2,
      "red": 1
     },
     "2022": {
-     "total": 67,
+     "total": 58,
      "orange": 7,
-     "red": 2
+     "red": 0
     },
     "2023": {
-     "total": 106,
+     "total": 102,
      "orange": 9,
      "red": 2
     },
     "2024": {
-     "total": 58,
+     "total": 57,
      "orange": 2,
      "red": 0
     },
@@ -1931,15 +1931,15 @@
     }
    },
    "types": {
-    "Wind": 76,
-    "Thunderstorm": 66,
-    "Low temperature and ice": 60,
-    "Rain": 50,
-    "Snow and ice": 36,
-    "Fog": 33,
-    "Other": 16,
-    "High temperature": 13,
-    "Wind and rain": 4
+    "Wind": 72,
+    "Thunderstorm": 65,
+    "Low temperature and ice": 59,
+    "Rain": 48,
+    "Snow and ice": 35,
+    "Fog": 32,
+    "High temperature": 12,
+    "Other": 8,
+    "Wind and rain": 2
    }
   },
   "Wexford": {
@@ -1985,22 +1985,22 @@
      "red": 0
     },
     "2021": {
-     "total": 79,
+     "total": 73,
      "orange": 3,
      "red": 1
     },
     "2022": {
-     "total": 89,
+     "total": 79,
      "orange": 13,
-     "red": 2
+     "red": 0
     },
     "2023": {
-     "total": 94,
+     "total": 90,
      "orange": 9,
      "red": 0
     },
     "2024": {
-     "total": 64,
+     "total": 63,
      "orange": 6,
      "red": 0
     },
@@ -2011,15 +2011,15 @@
     }
    },
    "types": {
-    "Wind": 112,
-    "Rain": 106,
-    "Thunderstorm": 55,
-    "Low temperature and ice": 50,
-    "Snow and ice": 28,
-    "Fog": 21,
-    "Other": 16,
-    "High temperature": 9,
-    "Wind and rain": 5
+    "Wind": 107,
+    "Rain": 105,
+    "Thunderstorm": 54,
+    "Low temperature and ice": 49,
+    "Snow and ice": 27,
+    "Fog": 20,
+    "Other": 8,
+    "High temperature": 8,
+    "Wind and rain": 3
    }
   },
   "Wicklow": {
@@ -2065,22 +2065,22 @@
      "red": 0
     },
     "2021": {
-     "total": 72,
+     "total": 66,
      "orange": 2,
      "red": 1
     },
     "2022": {
-     "total": 91,
+     "total": 81,
      "orange": 14,
-     "red": 2
+     "red": 0
     },
     "2023": {
-     "total": 105,
+     "total": 101,
      "orange": 13,
      "red": 1
     },
     "2024": {
-     "total": 73,
+     "total": 71,
      "orange": 3,
      "red": 1
     },
@@ -2091,15 +2091,15 @@
     }
    },
    "types": {
-    "Wind": 112,
-    "Rain": 103,
-    "Thunderstorm": 63,
-    "Low temperature and ice": 54,
-    "Snow and ice": 40,
-    "Fog": 23,
-    "Other": 16,
-    "High temperature": 9,
-    "Wind and rain": 4
+    "Wind": 107,
+    "Rain": 102,
+    "Thunderstorm": 61,
+    "Low temperature and ice": 53,
+    "Snow and ice": 39,
+    "Fog": 22,
+    "Other": 8,
+    "High temperature": 8,
+    "Wind and rain": 2
    }
   }
  }
