@@ -44,7 +44,10 @@ def chart(params: dict) -> list[dict]:
             body = r.read()
     except urllib.error.HTTPError as exc:
         raise RuntimeError(f"HTTP {exc.code} for {params.get('chartType')}/{params.get('region')}") from None
-    return json.loads(body).get("Rows", [])
+    rows = json.loads(body).get("Rows", [])
+    if not rows:   # say what came back, so an empty answer can be diagnosed from the log
+        print(f"  {params.get('chartType')}/{params.get('region')} {params.get('dateFrom')}: no rows ({len(body)} bytes)", file=sys.stderr)
+    return rows
 
 
 def co2_day(region: str, day: datetime) -> dict[str, float]:
@@ -122,9 +125,10 @@ def main() -> int:
     months = sorted({now.strftime("%Y-%m"), (now - timedelta(days=8)).strftime("%Y-%m")})
     hist = read_history(months)
 
-    # Fetch today; on a fresh start, backfill the last 7 days so comparisons work at once.
+    # Fetch today and yesterday (today's readings can be late, especially after midnight);
+    # on a fresh start, backfill the last 7 days so comparisons work at once.
     have_days = {t[:10] for (t, _) in hist}
-    days = [now - timedelta(days=d) for d in range(8)] if len(have_days) < 3 else [now, now - timedelta(hours=3)]
+    days = [now - timedelta(days=d) for d in range(8)] if len(have_days) < 3 else [now, now - timedelta(days=1)]
     fetched = 0
     try:
         for day in {d.strftime("%Y-%m-%d"): d for d in days}.values():

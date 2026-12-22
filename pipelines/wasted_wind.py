@@ -20,7 +20,7 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -51,7 +51,10 @@ def fetch(region: str, day: datetime) -> list[dict]:
         payload = json.loads(body)
     except ValueError:
         raise RuntimeError(f"Not JSON for {region}: {body[:200]!r}") from None
-    return payload.get("Rows", [])
+    rows = payload.get("Rows", [])
+    if not rows:   # say what came back, so an empty answer can be diagnosed from the log
+        print(f"  {region} {day:%d-%b-%Y}: no rows (keys {sorted(payload)[:6]}, {len(body)} bytes)", file=sys.stderr)
+    return rows
 
 
 def to_series(rows: list[dict], field: str) -> dict[str, float]:
@@ -70,8 +73,10 @@ def to_series(rows: list[dict], field: str) -> dict[str, float]:
 def summarise(wind: dict[str, float], demand: dict[str, float]) -> dict:
     times = sorted(set(wind) & set(demand), key=lambda t: datetime.strptime(t, "%d-%b-%Y %H:%M:%S"))
     if not times:
-        raise ValueError("no overlapping wind and demand readings")
+        raise ValueError("no overlapping wind and demand readings for yesterday or today")
     latest = times[-1]
+    # "Today" is the day of the newest reading: just after midnight, or if EirGrid runs late, that's yesterday.
+    times = [t for t in times if t[:11] == latest[:11]]
     shares = [wind[t] / demand[t] * 100 for t in times if demand[t] > 0]
     return {
         "latest_time_local": latest,
@@ -95,7 +100,8 @@ def main() -> int:
     }
     try:
         for key, region in REGIONS.items():
-            rows = fetch(region, today)
+            # Yesterday as well as today, so the newest readings are used even when today's are late.
+            rows = fetch(region, today - timedelta(days=1)) + fetch(region, today)
             result["regions"][key] = summarise(to_series(rows, "WIND_ACTUAL"), to_series(rows, "SYSTEM_DEMAND"))
     except Exception as exc:  # keep last good file, record why
         print(f"Fetch failed, keeping previous data: {exc}", file=sys.stderr)

@@ -189,11 +189,19 @@ jobs:
         with:
           path: _site
 
-      - name: Flag any failed source
-        if: ${{ !cancelled() && (steps.wind.outcome == 'failure' || steps.trains.outcome == 'failure' || steps.carbon.outcome == 'failure' || steps.air.outcome == 'failure' || steps.areas.outcome == 'failure' || steps.rivers.outputs.ok != 'true') }}
+      # A source failing once is only a warning (the site keeps its last good data); the run
+      # fails only when a source's newest reading is too old, or the rivers refresh failed.
+      - name: Check every source is fresh
+        if: ${{ !cancelled() }}
+        env:
+          OUTCOMES: "wind=${{ steps.wind.outcome }} trains=${{ steps.trains.outcome }} carbon=${{ steps.carbon.outcome }} air=${{ steps.air.outcome }} areas=${{ steps.areas.outcome }}"
+          RIVERS_OK: ${{ steps.rivers.outputs.ok }}
         run: |
-          echo "wind: ${{ steps.wind.outcome }}, trains: ${{ steps.trains.outcome }}, carbon: ${{ steps.carbon.outcome }}, air: ${{ steps.air.outcome }}, rivers ok: ${{ steps.rivers.outputs.ok }}"
-          exit 1
+          [ "${{ steps.areas.outcome }}" = "failure" ] && echo "::warning::Your area now pages didn't rebuild this run"
+          ok=0
+          python pipelines/health.py "$OUTCOMES" || ok=1
+          if [ "$RIVERS_OK" != "true" ]; then echo "::error::Rivers refresh failed, so nothing was published"; ok=1; fi
+          exit $ok
 
   # The site is only published after a successful river refresh, so the live rivers page
   # (and its history, restored next run) is never replaced by an incomplete copy.
