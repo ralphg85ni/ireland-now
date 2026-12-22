@@ -138,6 +138,12 @@ fetch("../../data/carbon-now/live.json", { cache: "no-store" }).then(r => r.json
     (R.NI ? stat("ni", "Northern Ireland", R.NI.gco2_kwh, "g/kWh", sub("NI")) : "") +
     (R.ALL ? stat("", "All-island", R.ALL.gco2_kwh, "g/kWh", sub("ALL")) : "");
   const t = R.ALL?.latest_time_local;
+  const ageH = t ? (Date.now() - new Date(t + ":00Z").getTime()) / 3.6e6 : 0;   // Irish time = UTC in winter; close enough for a 6-hour check
+  if (ageH > 6) {
+    const when = new Date(t + ":00Z").toLocaleString("en-IE", { weekday: "long", hour: "2-digit", minute: "2-digit", timeZone: "UTC" });
+    document.getElementById("now-note").insertAdjacentHTML("beforebegin",
+      `<p class="note" style="background:var(--ie-soft);padding:10px 12px;border-radius:8px">EirGrid's dashboard hasn't published new figures since ${when}. These are the latest available; the page will catch up when it does.</p>`);
+  }
   document.getElementById("now-note").textContent = t
     ? `Reading for ${t.slice(11, 16)} Irish time (EirGrid publishes carbon figures an hour or two behind). Last 7 days, all-island: lowest ${R.ALL.week_min}, highest ${R.ALL.week_max}, average ${R.ALL.week_avg} g/kWh.`
     : "No reading available right now.";

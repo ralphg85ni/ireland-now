@@ -21,6 +21,14 @@ def build(ctx):
         head = (f"Cleaner than {pct:.0f}% of the past week in {side}." if pct is not None
                 else f"Carbon intensity of electricity in {side} right now.")
         detail = []
+        try:
+            from datetime import datetime, timezone
+            from zoneinfo import ZoneInfo
+            t = datetime.strptime(r["latest_time_local"], "%Y-%m-%dT%H:%M").replace(tzinfo=ZoneInfo("Europe/Dublin"))
+            if (datetime.now(timezone.utc) - t).total_seconds() > 6 * 3600:
+                detail.append(f"EirGrid hasn't published newer figures since {t:%A %H:%M}; these are the latest available.")
+        except Exception:
+            pass
         if wind.get("wind_share_pct") is not None:
             detail.append(f"Wind is meeting {wind['wind_share_pct']:.0f}% of {side}'s demand.")
         if r.get("greenest_hours"):

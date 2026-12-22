@@ -1,8 +1,9 @@
 """Is each live source fresh enough? Run at the end of the 15-minute workflow.
 
 A source failing once or twice (a feed's brief outage, a late publish) only raises a warning,
-because the site keeps its last good data. The run fails, and so sends a notification, only when a
-source's newest reading is older than its limit below, meaning something needs looking at.
+because the site keeps its last good data. The run fails, and so sends a notification, when a
+source's newest reading first passes its limit below, and again if it's still stale a day later;
+in between, runs pass with a warning so a long outage doesn't notify every 15 minutes.
 
   python pipelines/health.py "wind=failure trains=success ..."   (step outcomes, for the warnings)
 """
@@ -59,7 +60,13 @@ def main() -> int:
         if age is None:
             stale.append(f"{name}: no readable data ({err})")
         elif age > limit:
-            stale.append(f"{name}: newest reading is {age:.1f} h old (limit {limit} h)")
+            msg = f"{name}: newest reading is {age:.1f} h old (limit {limit} h)"
+            # Notify when it first goes stale and again if it's still stale a day later;
+            # in between, a warning is enough (the outage is already known).
+            if age < limit + 0.5 or 24 <= age < 24.5:
+                stale.append(msg)
+            else:
+                print(f"::warning::{msg}; still stale, already notified")
         else:
             print(f"{name}: newest reading {age:.1f} h old")
     if stale:
