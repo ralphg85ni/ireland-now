@@ -2,6 +2,9 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-22 · Cookie-free page counts on every page
+**Decision:** GoatCounter (no cookies, no personal data) on every page, including all 37 area pages, using the counter that Rivers now already had (irelandrivers.goatcounter.com); each page's Content Security Policy allows only gc.zgo.at for the script and that counter for the count. Gives the "which pages are used" measure the roadmap needs. The counter's name is historical; switching to a new one is a find-and-replace of the address.
+
 ## 2026-12-21 · Written narrative with Claude: facts in, checked, approved
 **Context:** The weekly summary reads like a template. A short written read on the week would be more useful, but generated text must not undermine trust in the numbers.
 **Decision:** A weekly Claude scheduled task (on Ralph's Claude plan, so no API cost) reads the week's computed facts and `docs/NARRATIVE.md`, writes two to four paragraphs, and runs `tools/narrative/check.py`: every number must appear in the facts, length and tone rules apply, and causes, predictions, opinions and politics are ruled out. A draft that passes is opened as a pull request; it's published only when Ralph merges it. The page labels it as written with Claude, checked and reviewed. If drafting or checking fails, the plain summary stands.
