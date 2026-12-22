@@ -7,7 +7,7 @@ Writes _site/data/hub/status.json:
 
 Tone rules, kept deliberately calm (most of the time nothing is notable):
   stale    the source hasn't updated within its normal window; the line says so
-  alert    something unusual for the whole tile (an exceptional river; very poor air; half the trains late)
+  alert    something unusual for the whole tile (an exceptional river; very poor air at 3+ stations; half the trains late)
   notable  worth a look (rivers high for the time of year; poor air somewhere; a third of trains late)
   none     everything else
 Warnings come straight from the live feed in the browser (assets/hub.js), not from here.
@@ -123,7 +123,8 @@ def air(site, data):
     if worst["band"] >= 2:
         where = worst["name"] if n_worst == 1 else f"{n_worst} stations"
         line += f" Worst: {where}, {worst['band_label'].lower()}."
-    tone = "alert" if worst["band"] >= 4 else "notable" if worst["band"] >= 3 else "none"
+    # one station very poor on a winter evening (solid fuel) is common: worth a look, not an alert
+    tone = "alert" if sum(1 for s in ss if s["band"] >= 4) >= 3 else "notable" if worst["band"] >= 3 else "none"
     return {"line": line, "tone": tone, "at": hm(t)}
 
 
