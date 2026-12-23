@@ -218,6 +218,7 @@ def summarise(feed: dict, net: dict, today: dict) -> tuple[dict, dict]:
     by_op, by_area, isl = defaultdict(blank), defaultdict(blank), blank()
     by_route = defaultdict(blank)
     unknown_route = no_delay = 0
+    delays = []
     day = NOW.astimezone(TZ).date().isoformat()
     if today.get("date") != day:
         today = {"date": day, "cancelled": {}}
@@ -247,6 +248,7 @@ def summarise(feed: dict, net: dict, today: dict) -> tuple[dict, dict]:
             continue
         first = stus[0]
         area = stops.get(g(first, "stop_id", "stopId")) or (r[3][0] if r[3] else None)
+        delays.append(d)
         k = "late" if d >= LATE else "early" if d <= EARLY else "on_time"
         for b in (isl, by_op[r[0]], by_route[rid]) + ((by_area[area],) if area else ()):
             b["running"] += 1
@@ -280,6 +282,8 @@ def summarise(feed: dict, net: dict, today: dict) -> tuple[dict, dict]:
         "routes_most_cancelled": [{"route": routes[rid][1], "name": routes[rid][2], "operator": routes[rid][0], "cancelled": n}
                                   for rid, n in canc_route.most_common(10)],
         "skipped": {"not_a_bus_route": unknown_route, "no_prediction": no_delay},
+        "delay_minutes": ({"median": round(sorted(delays)[len(delays) // 2] / 60, 1),
+                           "p90": round(sorted(delays)[int(len(delays) * .9)] / 60, 1)} if delays else None),
         "coverage": "Dublin Bus, Go-Ahead Ireland and Bus Éireann. Not TFI Local Link or private operators.",
     }
     return live, today
@@ -382,7 +386,7 @@ def main() -> int:
     (OUT / "summary.json").write_text(json.dumps(build_summary(), ensure_ascii=False, separators=(",", ":")))
     a = live["all"]
     print(f"Buses: {a['running']} running, {a['late']} late ({a['very_late']} very late), {a['early']} early; "
-          f"{a['cancelled_today']} trips cancelled today; skipped {live['skipped']}")
+          f"{a['cancelled_today']} trips cancelled today; delay (min) {live['delay_minutes']}; skipped {live['skipped']}")
     return 0
 
 

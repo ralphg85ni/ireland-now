@@ -36,7 +36,7 @@
       "title": "Buses now",
       "summary": "How late Dublin Bus, Go-Ahead Ireland and Bus Éireann buses are right now, county by county, with trips cancelled today and a punctuality record built every 15 minutes.",
       "path": "tiles/buses-now/",
-      "status": "planned",
+      "status": "live",
       "coverage": [
         "IE"
       ],
