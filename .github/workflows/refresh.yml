@@ -185,6 +185,15 @@ jobs:
         id: leads
         continue-on-error: true
         run: python pipelines/leads.py _site
+      # The /status/ page: each source's newest reading against its limit, same rules as the health check.
+      - name: Status page data
+        if: ${{ !cancelled() && steps.state.outcome == 'success' }}
+        continue-on-error: true
+        env:
+          OUTCOMES: "wind=${{ steps.wind.outcome }} trains=${{ steps.trains.outcome }} carbon=${{ steps.carbon.outcome }} air=${{ steps.air.outcome }}"
+          SANITY_FAILED: ${{ steps.sanity.outputs.failed }}
+          RIVERS_OK: ${{ steps.rivers.outputs.ok }}
+        run: python pipelines/status.py _site
 
       - name: Commit data
         if: ${{ !cancelled() && steps.state.outcome == 'success' }}

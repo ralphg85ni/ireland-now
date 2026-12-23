@@ -2,6 +2,10 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-23 · A status page, and a check from outside
+**Context:** The health check runs inside the refresh, so if the refresh stops entirely, nothing complains; and there was no single place to see whether each source is current.
+**Decision:** `/status/` shows each live source's newest reading against its limit, using the health check's own rules (`pipelines/status.py` writes `data/status.json` every run), plus a live check of the warnings API from the visitor's browser and the latest weekly, monthly and accuracy-check issues. The refresh-timer Worker now also reads that file, the homepage and the warnings API every 15 minutes and emails through Cloudflare Email Routing: once when the site passes 75 minutes without updating and once a day after, and at most every three hours while the homepage or API doesn't answer. Stateless timing rules instead of storage; no third-party monitor.
+
 ## 2026-12-23 · Catch problems before visitors do
 **Context:** Code reached `main` with no automatic checks (an invisible toggle and script slips were caught only by eye), and only two pipelines rejected implausible data.
 **Decision:** Three layers, plus a runbook (`docs/RUNBOOK.md`).

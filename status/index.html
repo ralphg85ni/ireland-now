@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://irelandrivers.goatcounter.com; connect-src 'self' https://api.irelandnow.org https://irelandrivers.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Status</title>
+  <meta name="description" content="Is every source behind Ireland Now up to date? Each feed's newest reading, checked every 15 minutes.">
+  <link rel="canonical" href="https://irelandnow.org/status/">
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="status.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="../">Ireland Now</a>
+      <nav><a href="../about/">About</a> <a href="../checks/">Accuracy checks</a></nav>
+    </header>
+    <h1>Status</h1>
+    <p class="lede">Is every source up to date? The site refreshes every 15 minutes; each feed's newest reading is checked against how fresh it should be.</p>
+
+    <section class="summary" id="summary" aria-live="polite"><p>Checking…</p></section>
+
+    <h2>Live sources</h2>
+    <div class="tablewrap"><table id="sources"><thead><tr>
+      <th scope="col">Source</th><th scope="col">Status</th><th scope="col">Newest reading</th><th scope="col">From</th>
+    </tr></thead><tbody></tbody></table></div>
+
+    <h2>Monthly and weekly</h2>
+    <ul class="periodic" id="periodic"></ul>
+
+    <h2>About this page</h2>
+    <p class="note">"Up to date" means the newest reading is within the limit for that source: 3 hours for trains and rivers, 6 hours for EirGrid's wind and carbon figures (which normally run an hour or two behind), 8 hours for air quality (readings reach the European Environment Agency a few hours late). When a source is down, its page keeps showing its last good data and says how old it is.</p>
+    <p class="note">Each run also checks new data against sanity limits, so a broken feed is never published: the last good copy is kept instead. What to do when something here goes wrong is in the <a href="https://github.com/ralphg85ni/ireland-now/blob/main/docs/RUNBOOK.md">runbook</a>.</p>
+    <p class="maker">Made by <a href="https://www.linkedin.com/in/ralphgraham85">Ralph Graham</a> · <a href="../about/">About Ireland Now</a> · <a href="mailto:hello@irelandnow.org">hello@irelandnow.org</a></p>
+  </div>
+  <script src="status.js"></script>
+  <script data-goatcounter="https://irelandrivers.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

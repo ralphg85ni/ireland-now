@@ -14,6 +14,12 @@ rivers refreshed. Data is archived to git once a day. Live warnings come from a 
 down**, **Fewer children**, and two Claude scheduled tasks (weekly narrative, monthly accuracy check)
 that only ever open pull requests.
 
+## Where to look first
+
+https://irelandnow.org/status/ shows every live source's newest reading against its limit, and when
+the site last updated. Alert emails from `monitor@irelandnow.org` come from the refresh-timer Worker
+(site not updating for 75+ minutes, or the homepage or warnings API not answering).
+
 ## Starting a run by hand
 
 GitHub → Actions → the workflow → Run workflow (branch main). From a Claude session:

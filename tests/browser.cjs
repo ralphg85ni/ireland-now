@@ -24,6 +24,7 @@ const PAGES = [
   ["/tiles/this-week/", "main, .wrap"],
   ["/tiles/data-gaps/", "main, .wrap"],
   ["/checks/", "#rows tbody tr", 10],
+  ["/status/", "#sources tbody tr", 6],
   ["/area/", "main, .wrap"],
   ["/area/cork/", ".card, .cards > *", 3],
   ["/area/belfast/", ".card, .cards > *", 2],

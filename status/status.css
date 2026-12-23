@@ -1,0 +1,15 @@
+.summary { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; margin: 16px 0; }
+.summary .big { font-family: var(--serif); font-size: 24px; font-weight: 600; margin: 0 0 4px; }
+.summary p { margin: 4px 0; }
+.summary.bad { border-color: #d1352b; }
+.tablewrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); font-weight: 600; white-space: nowrap; }
+td small { color: var(--muted); }
+.st { display: inline-flex; align-items: center; gap: 6px; font-weight: 500; white-space: nowrap; }
+.st::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: #2e8b57; }
+.st.stale::before, .st.failed::before { background: #d1352b; }
+.st.unknown::before { background: var(--muted); }
+.periodic { padding-left: 18px; }
+.periodic li { margin: 4px 0; }
