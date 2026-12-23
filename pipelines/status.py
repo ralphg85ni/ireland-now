@@ -26,6 +26,7 @@ LABELS = {
     "carbon": ("Electricity carbon", "tiles/carbon-now/", "EirGrid and SONI"),
     "trains": ("Trains", "tiles/trains-now/", "Irish Rail"),
     "ev": ("EV chargers", "tiles/ev-now/", "TII Data Exchange Platform"),
+    "buses": ("Buses", "tiles/buses-now/", "National Transport Authority"),
     "air": ("Air quality (whole file)", "tiles/air-now/", "EEA and UK-AIR"),
     "air_ireland": ("Air quality, Ireland", "tiles/air-now/", "EPA Ireland via the EEA"),
     "air_northern_ireland": ("Air quality, Northern Ireland", "tiles/air-now/", "UK-AIR"),
@@ -69,10 +70,14 @@ def main(site: Path):
         row = {"id": key, "name": name, "page": page, "provider": provider, "limit_h": limit}
         try:
             t = newest()
-            age = (now - t).total_seconds() / 3600
-            row.update(newest_utc=iso(t), age_h=round(age, 1), state="ok" if age <= limit else "stale")
+        except health.NotStarted:
+            continue
         except Exception as e:
             row.update(state="stale", note=f"no recent readings ({e})")
+            t = None
+        if t is not None:
+            age = (now - t).total_seconds() / 3600
+            row.update(newest_utc=iso(t), age_h=round(age, 1), state="ok" if age <= limit else "stale")
         base = key.split("_")[0]
         if base in rejected:
             row["note"] = "this run's data failed the sanity limits; showing the last good copy"

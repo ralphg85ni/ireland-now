@@ -33,7 +33,8 @@ The **Check every source is fresh** step failed. Notifications come once when a 
 once a day later; in between, runs pass with a warning.
 
 - **Which source?** The error line names it: wind, carbon (both EirGrid/SONI), trains (Irish Rail),
-  air (EEA and UK-AIR), ev (TII's Data Exchange Platform).
+  air (EEA and UK-AIR), ev (TII's Data Exchange Platform),
+  buses (NTA; not checked until its first data arrives).
 - **Is it them or us?** Open the run log for that source's step. An empty answer, a timeout or HTTP 5xx
   is them: wait. EirGrid's Smart Grid Dashboard has had outages of several hours (21 Dec 2026). The
   pages already say how old their data is.
@@ -49,6 +50,19 @@ side's readings couldn't be fetched. Each side keeps its last good stations (`da
   midday: the European Environment Agency's download service refusing our requests).
 - Their outage: wait. A lasting block or a changed API: check the EEA download service pages for notices,
   and consider EPA Ireland's own data as an alternative source (licence and terms first).
+
+## Buses now isn't updating
+
+- **"NTA_API_KEY isn't set" or HTTP 401/403:** the repository secret `NTA_API_KEY` is missing or
+  wrong. Settings → Secrets and variables → Actions → update it with the primary key from
+  developer.nationaltransport.ie. Never put the key in a file or a chat.
+- **HTTP 429:** we're over the NTA's limit (one call a minute per key). Each run calls once; check
+  nothing else is using the same key.
+- **The first log line** ("feed: … entities …") describes the feed's shape each run. If trips stop
+  having `route_id` or stop updates stop having `stop_id`, the NTA changed the format: buses fall back
+  to each route's main county, and `pipelines/buses_now.py` needs a look.
+- **Timetable rebuild failed:** the step keeps the earlier `network.json`. To force a rebuild, delete
+  it from the live data (or locally) and start a run.
 
 ## EV chargers now looks wrong
 

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://irelandrivers.goatcounter.com; connect-src 'self' https://irelandrivers.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Buses Now</title>
+  <meta name="description" content="How late Ireland's buses are right now, county by county: Dublin Bus, Go-Ahead Ireland and Bus Éireann, with trips cancelled today and a punctuality record.">
+  <link rel="canonical" href="https://irelandnow.org/tiles/buses-now/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ireland Now">
+  <meta property="og:title" content="Buses Now · Ireland Now">
+  <meta property="og:description" content="How late Ireland's buses are right now, county by county, with trips cancelled today.">
+  <meta property="og:url" content="https://irelandnow.org/tiles/buses-now/">
+  <meta property="og:image" content="https://irelandnow.org/assets/social/buses-now.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Buses Now: how late Ireland's buses are right now.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <style>
+    :root { --op1: #257de0; --op2: #f47230; --op3: #00b894; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --op1: #338ced; --op2: #e76624; --op3: #00a888; } }
+    :root[data-theme="dark"] { --op1: #338ced; --op2: #e76624; --op3: #00a888; }
+    #now { grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    th button { all: unset; cursor: pointer; } th button:focus-visible { outline: 2px solid var(--accent); border-radius: 3px; }
+    th button[aria-sort]::after { content: " ↓"; color: var(--muted); }
+    .sw { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+    .legend .op1 { color: var(--op1); } .legend .op2 { color: var(--op2); } .legend .op3 { color: var(--op3); }
+    .legend span { font-weight: 500; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="../../">Ireland Now</a>
+      <nav><a href="../data-gaps/">Data gaps</a></nav>
+    </header>
+
+    <h1>Buses now</h1>
+    <p class="lede">How late Ireland's buses are right now, county by county, and how many trips have been cancelled today. Dublin Bus, Go-Ahead Ireland and Bus Éireann, updated every 15 minutes.</p>
+
+    <h2>Right now</h2>
+    <div class="stats" id="now"></div>
+    <p class="note" id="now-note"></p>
+
+    <h2>The last 48 hours</h2>
+    <p class="note">Share of buses running 5 minutes or more late, every 15 minutes. Gaps are hours with too few buses to say.</p>
+    <div class="controls"><div class="legend" aria-hidden="true" id="legend"></div></div>
+    <div class="chart" id="recent"></div>
+
+    <h2>By operator</h2>
+    <div class="table-scroll"><table id="operators"></table></div>
+
+    <h2>County by county</h2>
+    <p class="note" id="county-note"></p>
+    <div class="table-scroll"><table id="counties"></table></div>
+
+    <h2>Routes with the most late buses now</h2>
+    <p class="note">Routes with at least 3 buses running.</p>
+    <div class="table-scroll"><table id="late-routes"></table></div>
+
+    <h2>Routes with the most trips cancelled today</h2>
+    <div class="table-scroll"><table id="cancelled-routes"></table></div>
+
+    <h2>About this page</h2>
+    <p class="note">Why it exists: journey planners tell you when your next bus is due. Nobody shows how late buses are across the country at once, or keeps a public record of punctuality and cancellations county by county. This page does both, and the record grows every 15 minutes.</p>
+    <p class="note">How it's measured: the National Transport Authority's live feed predicts each bus's delay at its next stop. A bus counts as running when its trip has started and isn't cancelled. Late means 5 minutes or more behind the timetable (very late: 10 or more); early means 2 minutes or more ahead, since buses shouldn't leave stops early. A bus is counted in the county of its next stop. A cancelled trip counts once, against every county its route serves.</p>
+    <p class="note">What's not included: TFI Local Link and private operators (they're not in the live feed), rail and Luas (trains have <a href="../trains-now/">their own page</a>). Northern Ireland's Translink buses will be added once we have access to its live data. The delays are the NTA's predictions, provided as is.</p>
+
+    <footer>Data: National Transport Authority, GTFS and GTFS-Realtime (CC BY 4.0), provided "as is"; the NTA isn't responsible for errors or inaccuracies.</footer>
+    <p class="maker">Made by <a href="https://www.linkedin.com/in/ralphgraham85">Ralph Graham</a> · <a href="../../about/">About Ireland Now</a> · <a href="mailto:hello@irelandnow.org">hello@irelandnow.org</a></p>
+  </div>
+
+  <div class="tip" id="tip" role="presentation"></div>
+
+  <script src="page.js"></script>
+  <script data-goatcounter="https://irelandrivers.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

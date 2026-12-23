@@ -1,6 +1,6 @@
 name: Refresh and deploy
 
-# Every 15 minutes: refresh wind, trains, carbon, EV chargers, air (hourly) and rivers, then build and
+# Every 15 minutes: refresh wind, trains, buses, carbon, EV chargers, air (hourly) and rivers, then build and
 # publish the whole site to GitHub Pages.
 # Started on time by the Cloudflare Worker "irelandnow-refresh-timer" (workers/refresh-timer/),
 # because GitHub's own schedule runs late or only hourly on busy days. The schedule below is the
@@ -71,6 +71,12 @@ jobs:
         id: ev
         continue-on-error: true
         run: python pipelines/ev_now.py
+      - name: Buses now
+        id: buses
+        continue-on-error: true
+        env:
+          NTA_API_KEY: ${{ secrets.NTA_API_KEY }}
+        run: python pipelines/buses_now.py
       - name: Warnings log
         id: warnlog
         continue-on-error: true
@@ -199,7 +205,7 @@ jobs:
         if: ${{ !cancelled() && steps.state.outcome == 'success' }}
         continue-on-error: true
         env:
-          OUTCOMES: "wind=${{ steps.wind.outcome }} trains=${{ steps.trains.outcome }} carbon=${{ steps.carbon.outcome }} air=${{ steps.air.outcome }} ev=${{ steps.ev.outcome }}"
+          OUTCOMES: "wind=${{ steps.wind.outcome }} trains=${{ steps.trains.outcome }} carbon=${{ steps.carbon.outcome }} air=${{ steps.air.outcome }} ev=${{ steps.ev.outcome }} buses=${{ steps.buses.outcome }}"
           SANITY_FAILED: ${{ steps.sanity.outputs.failed }}
           RIVERS_OK: ${{ steps.rivers.outputs.ok }}
         run: python pipelines/status.py _site
@@ -241,7 +247,7 @@ jobs:
       - name: Check every source is fresh
         if: ${{ !cancelled() }}
         env:
-          OUTCOMES: "wind=${{ steps.wind.outcome }} trains=${{ steps.trains.outcome }} carbon=${{ steps.carbon.outcome }} air=${{ steps.air.outcome }} ev=${{ steps.ev.outcome }} areas=${{ steps.areas.outcome }}"
+          OUTCOMES: "wind=${{ steps.wind.outcome }} trains=${{ steps.trains.outcome }} carbon=${{ steps.carbon.outcome }} air=${{ steps.air.outcome }} ev=${{ steps.ev.outcome }} buses=${{ steps.buses.outcome }} areas=${{ steps.areas.outcome }}"
           RIVERS_OK: ${{ steps.rivers.outputs.ok }}
           SANITY_FAILED: ${{ steps.sanity.outputs.failed }}
         run: |

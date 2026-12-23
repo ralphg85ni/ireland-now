@@ -78,6 +78,17 @@
         "status": "partial",
         "detail": "Each operator publishes its own feed under UK rules; no single feed"
       }
+    },
+    {
+      "topic": "Live bus delays",
+      "ireland": {
+        "status": "open",
+        "detail": "NTA GTFS-Realtime (free key): Dublin Bus, Go-Ahead, Bus Éireann"
+      },
+      "northern_ireland": {
+        "status": "partial",
+        "detail": "Translink's API on request; access applied for"
+      }
     }
   ]
 }

@@ -59,9 +59,20 @@ def ev():
     return datetime.fromisoformat(d["updated_utc"].replace("Z", "+00:00"))
 
 
+class NotStarted(Exception):
+    """A source that hasn't produced data yet (e.g. waiting for an API key): skipped, not stale."""
+
+
+def buses():
+    p = DATA / "buses-now" / "live.json"
+    if not p.exists():
+        raise NotStarted("no bus data yet")
+    return datetime.fromisoformat(json.loads(p.read_text())["updated_utc"].replace("Z", "+00:00"))
+
+
 # name: (newest reading, hours allowed). EirGrid figures normally run an hour or two behind;
 # air readings reach the EEA a few hours late.
-SOURCES = {"wind": (wind, 6), "carbon": (carbon, 6), "air": (air, 8), "trains": (trains, 3), "ev": (ev, 3),
+SOURCES = {"wind": (wind, 6), "carbon": (carbon, 6), "air": (air, 8), "trains": (trains, 3), "ev": (ev, 3), "buses": (buses, 3),
            "air_ireland": (air_side("IE"), 8), "air_northern_ireland": (air_side("NI"), 8)}
 
 
@@ -72,6 +83,9 @@ def main() -> int:
     for name, (newest, limit) in SOURCES.items():
         try:
             age = (now - newest()).total_seconds() / 3600
+        except NotStarted as e:
+            print(f"{name}: not started ({e})")
+            continue
         except Exception as e:
             age, err = None, e
         if outcomes.get(name) == "failure":

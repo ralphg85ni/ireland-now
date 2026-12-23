@@ -1,0 +1,58 @@
+"""Buses now: lateness at the next stop, which trips count as running, cancellations once per trip."""
+import importlib
+import os
+
+import pytest
+
+NET = {"built_utc": "2026-12-23T10:00Z", "feed_version": "v",
+       "routes": {"R1": ["Dublin Bus", "39A", "Ongar - UCD", ["dublin"]],
+                  "R2": ["Bus Éireann", "X30", "Dublin - Limerick", ["limerick", "kildare", "dublin"]]},
+       "stops": {"S1": "dublin", "S2": "kildare"}}
+
+
+@pytest.fixture
+def b(monkeypatch):
+    monkeypatch.setenv("BUS_NOW", "2026-12-23T12:00:00+00:00")
+    import buses_now
+    return importlib.reload(buses_now)
+
+
+def trip(tid, rid, start, delay=None, stop="S1", rel="SCHEDULED", camel=False):
+    t = {"tripId": tid, "routeId": rid, "startTime": start, "startDate": "20261223", "scheduleRelationship": rel} if camel \
+        else {"trip_id": tid, "route_id": rid, "start_time": start, "start_date": "20261223", "schedule_relationship": rel}
+    stus = [] if delay is None else [{"stop_id" if not camel else "stopId": stop, "arrival": {"delay": delay}}]
+    return {"id": tid, ("tripUpdate" if camel else "trip_update"): {"trip": t, ("stopTimeUpdate" if camel else "stop_time_update"): stus}}
+
+
+def test_lateness_and_areas(b):
+    feed = {"header": {"timestamp": "1798027200"}, "entity": [
+        trip("a", "R1", "11:30:00", 60),                     # on time
+        trip("b", "R1", "11:40:00", 420),                    # late
+        trip("c", "R2", "10:00:00", 720, stop="S2"),         # very late, in Kildare
+        trip("d", "R2", "11:50:00", -180, camel=True),       # early (camelCase encoder)
+        trip("e", "R1", "12:30:00", 0),                      # not started: left out
+        trip("f", "R1", "06:00:00", 0),                      # started over 4 h ago: left out
+        trip("g", "RAIL", "11:00:00", 0),                    # not a bus route
+    ]}
+    live, today = b.summarise(feed, NET, {})
+    a = live["all"]
+    assert (a["running"], a["on_time"], a["late"], a["very_late"], a["early"]) == (4, 1, 2, 1, 1)
+    assert live["areas"]["kildare"]["late"] == 1 and live["areas"]["dublin"]["running"] == 3
+    assert live["operators"]["Bus Éireann"]["running"] == 2
+    assert live["skipped"]["not_a_bus_route"] == 1
+
+
+def test_cancellations_once_per_trip_and_per_day(b):
+    feed = {"entity": [trip("x", "R2", "13:00:00", rel="CANCELED"), trip("y", "R1", "09:00:00", rel="CANCELED")]}
+    live, today = b.summarise(feed, NET, {"date": "2026-12-22", "cancelled": {"old": ["R1", "08:00"]}})
+    assert set(today["cancelled"]) == {"x", "y"}              # yesterday's list was reset
+    live, today = b.summarise(feed, NET, today)               # seen again next run: still one each
+    assert live["all"]["cancelled_today"] == 2
+    assert live["areas"]["limerick"]["cancelled_today"] == 1 and live["areas"]["dublin"]["cancelled_today"] == 2
+    assert live["routes_most_cancelled"][0]["cancelled"] == 1
+
+
+def test_no_key_stops_cleanly(b, monkeypatch):
+    monkeypatch.delenv("NTA_API_KEY", raising=False)
+    with pytest.raises(SystemExit):
+        b.fetch_feed()

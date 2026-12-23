@@ -32,6 +32,19 @@
       "group": "now"
     },
     {
+      "id": "buses-now",
+      "title": "Buses now",
+      "summary": "How late Dublin Bus, Go-Ahead Ireland and Bus Éireann buses are right now, county by county, with trips cancelled today and a punctuality record built every 15 minutes.",
+      "path": "tiles/buses-now/",
+      "status": "planned",
+      "coverage": [
+        "IE"
+      ],
+      "data": "data/buses-now/live.json",
+      "refresh": "Every 15 minutes",
+      "group": "now"
+    },
+    {
       "id": "air-now",
       "title": "Air now",
       "summary": "Every air quality station on the island, north and south, on one map and one scale.",

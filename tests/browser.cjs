@@ -17,6 +17,7 @@ const PAGES = [
   ["/tiles/trains-now/", "main, .wrap"],
   ["/tiles/air-now/", "main, .wrap"],
   ["/tiles/ev-now/", "#counties tbody tr", 20],
+  ["/tiles/buses-now/", "main, .wrap"],
   ["/tiles/rivers-now/", "main, .wrap"],
   ["/tiles/warnings-now/", "main, .wrap"],
   ["/tiles/storms/", "#table tbody tr", 15],

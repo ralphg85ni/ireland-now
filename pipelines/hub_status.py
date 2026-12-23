@@ -142,6 +142,20 @@ def ev(site, data):
     return {"line": line, "tone": tone, "at": hm(t)}
 
 
+def buses(site, data):
+    d = load(site / "data/buses-now/live.json", data / "buses-now/live.json")
+    t = local(d["updated_utc"].replace("Z", "+00:00"))
+    if hours_since(t) > 3:
+        return {"line": f"The NTA's bus feed hasn't updated since {when(t)}.", "tone": "stale", "at": hm(t)}
+    a = d["all"]
+    canc = f"{a['cancelled_today']:,} trip{'s' if a['cancelled_today'] != 1 else ''} cancelled today."
+    if a["running"] < 30:
+        return {"line": f"Few buses running now. {canc}", "tone": "none", "at": hm(t)}
+    late = a["late"] / a["running"] * 100
+    tone = "alert" if late >= 50 else "notable" if late >= 35 else "none"
+    return {"line": f"{late:.0f}% of {a['running']:,} buses running are 5 minutes or more late. {canc}", "tone": tone, "at": hm(t)}
+
+
 def rivers(site, data):
     d = load(site / "tiles/rivers-now/data.json", data / "rivers-now/data.json")
     gs = [g for g in d["gauges"] if not g.get("stale") and g.get("band") is not None]
@@ -159,7 +173,7 @@ def rivers(site, data):
     return {"line": line, "tone": tone, "at": hm(t)}
 
 
-TILES = {"carbon-now": carbon, "wasted-wind": wind, "trains-now": trains, "air-now": air, "rivers": rivers, "ev-now": ev}
+TILES = {"carbon-now": carbon, "wasted-wind": wind, "trains-now": trains, "air-now": air, "rivers": rivers, "ev-now": ev, "buses-now": buses}
 
 
 def main(site: Path):

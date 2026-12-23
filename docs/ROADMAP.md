@@ -61,7 +61,7 @@ Scores 1 to 3. "Not done" scores 1 where someone already does it well, 2 where i
 | Your area now (a page per county and council) | 3 | 3 | 3 | 3 | 2 | 3 | **17** | Now |
 | Warnings history (Met Éireann since 2012; NI from our log) | 2 | 3 | 3 | 3 | 3 | 3 | **17** | Now |
 | Storm file (each named storm, all sources) | 2 | 3 | 2 | 3 | 3 | 2 | **15** | Now |
-| Bus reliability by area (Translink and NTA live feeds) | 3 | 3 | 2 | 3 | 3 | 2 | **16** | Next |
+| Bus reliability by area (Translink and NTA live feeds) | 3 | 3 | 2 | 3 | 3 | 2 | **16** | Building: Ireland first (NTA), NI when Translink grants access |
 | Last month vs normal (temperature, rain, sunshine, both sides) | 2 | 2 | 2 | 3 | 3 | 2 | **14** | Built |
 | Roads: lives lost north and south, by area | 2 | 3 | 3 | 2 | 3 | 2 | **15** | Next |
 | Post-primary intake (Fewer children, next stage) | 2 | 3 | 3 | 3 | 1 | 3 | **15** | Next |

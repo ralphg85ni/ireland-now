@@ -2,6 +2,11 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-23 · Buses now: punctuality and cancellations by county, from the NTA feed
+**Context:** Journey planners and bout. show the next bus. Nobody publishes how late buses are across the country, or keeps a public punctuality and cancellation record by county.
+**Decision:** One call to the NTA's GTFS-Realtime TripUpdates per run (the key allows one a minute; we use one every 15). A bus is running when its trip has started (scheduled start in the last 4 hours) and isn't cancelled; its lateness is the predicted delay at its next stop: late 5+ minutes, very late 10+, early 2+ minutes ahead. It's counted in the county of that stop. Cancelled trips are kept for the service day (`data/buses-now/today.json`) and count once, against every county the route serves. The timetable (120 MB zip) is read only when its feed_version changes, checked daily with range requests (a few KB), to map stops and routes to areas. Buses only: rail and Luas are left out.
+**Limits:** Dublin Bus, Go-Ahead Ireland and Bus Éireann only; TFI Local Link and private operators aren't in the live feed. Delays are the NTA's predictions. Translink is added when its API access arrives. The tile shows "Coming soon" until the first successful run with the key.
+
 ## 2026-12-23 · EV chargers now: the network and its reliability, not a charger finder
 **Context:** Charge point "lookups" were scored out (12) because apps cover them. Then TII's Data Exchange Platform turned out to publish the live status of every public charger in Ireland (about 4,100 across 13 operators), open, no key, CC BY 4.0, because AFIR obliges operators to report status changes within a minute.
 **Decision:** Read the status feed every 15 minutes (0.7 MB) and the site list once a day (3.5 MB). Show the whole network at once, by county and by operator, with a map, the last 48 hours, and the sites where nothing works. Keep the record nobody publishes: each county's share out of order, day by day, and how long chargers stay broken. A full card on every Irish county page; a note on NI council pages.

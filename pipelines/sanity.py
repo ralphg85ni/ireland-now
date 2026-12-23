@@ -155,6 +155,20 @@ def ev(new, old):
     return p
 
 
+def buses(new, old):
+    p = []
+    a = new.get("all") or {}
+    between(p, "buses running", a.get("running"), 0, 5000)
+    if a.get("running"):
+        if a.get("on_time", 0) + a.get("late", 0) + a.get("early", 0) != a["running"]:
+            p.append("bus counts don't add up to the buses running")
+        between(p, "buses late (share)", a.get("late", 0) / a["running"], 0, 0.95)
+    between(p, "trips cancelled today", a.get("cancelled_today"), 0, 20000)
+    if old and not p:
+        not_backwards(p, "bus time", new.get("updated_utc"), old.get("updated_utc"))
+    return p
+
+
 # source: (folder under data/, [(file, rule)], step name in the workflow)
 SOURCES = {
     "carbon": ("carbon-now", [("live.json", carbon)]),
@@ -162,6 +176,7 @@ SOURCES = {
     "air": ("air-now", [("live.json", air)]),
     "trains": ("trains-now", [("live.json", trains), ("summary.json", trains_summary)]),
     "ev": ("ev-now", [("live.json", ev)]),
+    "buses": ("buses-now", [("live.json", buses)]),
 }
 
 
