@@ -2,6 +2,10 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-23 · A Cloudflare timer starts the refresh
+**Context:** GitHub runs scheduled workflows on a best-effort basis. On 22–23 December the "every 15 minutes" refresh ran about once an hour at random minutes, and Air now went eight hours without updating (it only fetched after :35 past).
+**Decision:** A small Cloudflare Worker (`irelandnow-refresh-timer`, cron `7,22,37,52 * * * *`) starts the refresh through GitHub's API; its first run started eight seconds after its slot. Its token is fine-grained, for this repository only, with Actions read and write and nothing else, stored as a Worker secret; it expires after a year. GitHub's own schedule is now an hourly fallback at :44. Air also now fetches whenever it has fallen behind, not only after :35.
+
 ## 2026-12-22 · Claude reads and finds; code checks; a person publishes
 **Context:** The aim is for AI to add real value without becoming a chatbot on a dashboard or a source of unchecked claims.
 **Decision:** Two uses, both with the same guard rails as the weekly narrative.

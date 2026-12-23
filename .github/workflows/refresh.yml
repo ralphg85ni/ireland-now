@@ -2,6 +2,9 @@ name: Refresh and deploy
 
 # Every 15 minutes: refresh wind, trains, carbon, air (hourly) and rivers, then build and
 # publish the whole site to GitHub Pages.
+# Started on time by the Cloudflare Worker "irelandnow-refresh-timer" (workers/refresh-timer/),
+# because GitHub's own schedule runs late or only hourly on busy days. The schedule below is the
+# hourly fallback in case the Worker stops (e.g. its token expires).
 # The live site is the store for data between runs: each run reads the last published data
 # back (pipelines/state.py) instead of committing every 15 minutes. Git gets one daily
 # archive commit, plus a safety commit whenever a run can't publish.
@@ -9,7 +12,7 @@ name: Refresh and deploy
 
 on:
   schedule:
-    - cron: "7,22,37,52 * * * *"   # every 15 minutes (GitHub may run a few minutes late)
+    - cron: "44 * * * *"   # hourly fallback; the Worker starts the 15-minute runs
   workflow_dispatch:
     inputs:
       first_run:
