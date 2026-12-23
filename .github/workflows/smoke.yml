@@ -1,0 +1,47 @@
+name: Live smoke test
+
+# Loads the main pages on irelandnow.org in a browser and checks they show real data: no script
+# errors, nothing stuck on "Loading…" or a load error, key tables filled, live tiles showing a line.
+# Runs after a refresh that published new code (not after every data-only refresh) and every four
+# hours. A failure means visitors see a broken page: see docs/RUNBOOK.md.
+on:
+  workflow_run:
+    workflows: ["Refresh and deploy"]
+    types: [completed]
+  schedule:
+    - cron: "17 */4 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  actions: read
+  contents: read
+
+concurrency:
+  group: smoke
+  cancel-in-progress: true
+
+jobs:
+  smoke:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - name: Did this refresh publish new code?
+        id: changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+          SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          if [ "$EVENT" != "workflow_run" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          # the commit the previous successful refresh deployed; data-only refreshes share it
+          prev=$(gh api "repos/${{ github.repository }}/actions/workflows/refresh.yml/runs?status=success&per_page=2" -q '.workflow_runs[1].head_sha')
+          if [ "$SHA" != "$prev" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; echo "New code: $prev → $SHA"; else echo "Data-only refresh; skipping"; fi
+      - name: Load the live pages
+        if: steps.changed.outputs.run == 'true'
+        run: |
+          sleep 60   # let GitHub Pages finish publishing
+          mkdir -p /tmp/pw && (cd /tmp/pw && npm install --silent --no-save "playwright@1.63.0")
+          (cd /tmp/pw && npx --yes playwright@1.63.0 install --with-deps chromium >/dev/null)
+          NODE_PATH=/tmp/pw/node_modules node tests/browser.cjs https://irelandnow.org --live

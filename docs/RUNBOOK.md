@@ -1,0 +1,139 @@
+# Runbook: what to do when something breaks
+
+For the person (or Claude session) keeping Ireland Now running. Each entry: what you see, what to
+check, what to do. Why things are built this way is in DECISIONS.md.
+
+## How it runs, in one paragraph
+
+A Cloudflare Worker (`irelandnow-refresh-timer`) starts **Refresh and deploy** every 15 minutes
+(GitHub's own schedule is an hourly fallback at :44). Each run reads the last published data back from
+the live site, refreshes each source (a source that fails keeps its last good data), checks the new
+data against sanity limits, rebuilds rivers and the area pages, and publishes to GitHub Pages only if
+rivers refreshed. Data is archived to git once a day. Live warnings come from a second Worker
+(`irelandnow-api`, api.irelandnow.org). Monthly and weekly jobs: **Last month vs normal**, **Dispatch
+down**, **Fewer children**, and two Claude scheduled tasks (weekly narrative, monthly accuracy check)
+that only ever open pull requests.
+
+## Starting a run by hand
+
+GitHub → Actions → the workflow → Run workflow (branch main). From a Claude session:
+`gh api -X POST repos/Ralphg85ni/ireland-now/actions/workflows/refresh.yml/dispatches -f ref=main`.
+
+---
+
+## A source is stale ("newest reading is N h old")
+
+The **Check every source is fresh** step failed. Notifications come once when a source goes stale and
+once a day later; in between, runs pass with a warning.
+
+- **Which source?** The error line names it: wind, carbon (both EirGrid/SONI), trains (Irish Rail),
+  air (EEA and UK-AIR).
+- **Is it them or us?** Open the run log for that source's step. An empty answer, a timeout or HTTP 5xx
+  is them: wait. EirGrid's Smart Grid Dashboard has had outages of several hours (21 Dec 2026). The
+  pages already say how old their data is.
+- **Their format changed?** The step fails with a KeyError or similar, or the **Sanity limits** step
+  rejects it (below). Fix the pipeline in `pipelines/`, run the tests, push.
+
+## "New data failed the sanity limits, so the last good copy is kept"
+
+`pipelines/sanity.py` rejected a source's new files and put the last good copy back. The site is fine.
+
+- Read the reason in the line (a value out of range, time going backwards, stations collapsing).
+- **A real but unusual value** (the limits are too tight): loosen that rule in `sanity.py` and add a
+  test in `tests/test_sanity.py`. Example: air monitors report small negatives around zero.
+- **A broken or changed feed**: fix the pipeline. Until then the source stays on its last good data
+  and goes stale, which the freshness check will report.
+
+## "Rivers refresh failed, so nothing was published"
+
+Nothing deploys without a good river refresh (so the river history is never replaced by a partial copy).
+
+- "Could not read the river history": the live site couldn't be read (GitHub Pages down, or the site
+  was replaced). Check irelandnow.org/tiles/rivers-now/history.json loads. If the history is truly lost,
+  run Refresh and deploy by hand with **First run** ticked: it restarts from the seed history.
+- An OPW error: waterlevel.ie is down or changed. Wait, or fix `pipelines/rivers/`.
+
+## Live pages update only about once an hour
+
+The refresh timer has stopped and GitHub's hourly fallback is running.
+
+- Actions → Refresh and deploy: recent runs show event `schedule` instead of `workflow_dispatch`.
+- Cloudflare → Workers → `irelandnow-refresh-timer` → Logs. `HTTP 401`: the GitHub token expired
+  (it was made on 23 Dec 2026 for one year; a reminder is set for 1 Dec 2027). `HTTP 403/404`: the token
+  lost "Actions: Read and write" on ireland-now. Regenerate it and replace the **Secret** `GITHUB_TOKEN`.
+  No log lines at all: the cron trigger is missing (Settings → Trigger events: `7,22,37,52 * * * *`).
+  Full steps: `workers/refresh-timer/README.md`.
+
+## Warnings now is empty or says it can't reach the warnings
+
+- Open https://api.irelandnow.org/warnings. Error 1101 or 5xx: the Worker is broken; Cloudflare →
+  Workers → `irelandnow-api` → Logs. Redeploy `workers/warnings/worker.js` (dashboard: Edit code, paste,
+  Deploy).
+- The JSON loads but `sources` shows one side `ok: false`: Met Éireann or the Met Office feed is down
+  or changed; the page says which side. The Met Office licence requires its warnings to be shown in
+  near real time (within 10 minutes), so if its side is down for long, the page must not show old ones
+  (the Worker keeps its last good copy for at most 7 minutes, then drops it).
+
+## Checks are red (on a push or pull request)
+
+Something that reached `main` breaks a test, a page rule or a page. The site still publishes.
+
+- Open the run: the failing step says which. `pages.py` lists the page and the rule (a missing
+  security policy, credit or GoatCounter tag; a broken local link; a script from another site).
+  `pytest` names the test. The browser step lists pages with script errors.
+- Fix it and push. If the change is wrong rather than broken, revert it: `git revert <commit>`.
+  Never force-push `main` (once the `main` ruleset is set, GitHub blocks it).
+
+## Live smoke test is red
+
+Visitors see a broken page right now.
+
+- The log lists each page: a script error, a page stuck on "Loading…" or "couldn't be loaded", or a
+  table that should have rows and doesn't.
+- If one source is down, its page may show a load error: check the freshness step first.
+- If a code change caused it: `git revert` the commit and push; the next refresh publishes the fix
+  (or start one by hand).
+
+## A weekly narrative pull request looks wrong
+
+It only publishes if merged. Close it to skip the week. If the narrative check itself let something
+through (a cause, a prediction, a made-up number), add a rule or banned phrase to
+`tools/narrative/check.py` and a test to `tests/test_narrative.py`.
+
+## An accuracy check pull request shows figures that differ
+
+- Compare every chart-read figure listed in the pull request with the image (page 2 of Met Éireann's
+  monthly summary). A misread figure: fix it in `data/checks/claims/<month>.json`, rerun
+  `python tools/checks/verify.py <month>`.
+- A real difference: the claim's `note` should say why. If our data is wrong, fix the pipeline (not the
+  claim) in a separate change, rebuild the month (`python pipelines/climate_month.py`), then rerun the
+  check. Merge only when the page tells the truth, including about the difference.
+- Met Éireann moved its bulletin: update the URL pattern in `docs/CHECKS.md`.
+
+## Last month vs normal hasn't updated
+
+- Actions → **Last month vs normal**: runs on the 2nd to 6th and every Monday. Met Éireann's daily
+  files update monthly, in the first days of the month; rain gauges follow four to six weeks later.
+- A station closed: rerun `python tools/climate/pick_stations.py <cache dir>` (slow: about 500 files)
+  and commit `data/climate/stations.json`.
+
+## A source changes its licence or terms
+
+Pause that page's refresh (comment out its step), show a notice on the page, update `docs/DECISIONS.md`
+and the page's credits. Sources and licences are listed on each page and in the About page.
+
+## Things that renew
+
+- **GitHub token** for the refresh timer: yearly, next by 23 Dec 2027 (reminder set).
+- **irelandnow.org** domain: check auto-renew is on at the registrar.
+- **Pinned versions** (actions by commit, wrangler, playwright, pytest, pandas): update deliberately,
+  one at a time, and let Checks run.
+
+## Where things are
+
+| What | Where |
+|---|---|
+| Secrets | GitHub → Settings → Secrets (Cloudflare deploy, if set); Cloudflare → Worker → Settings → Variables and Secrets (`GITHUB_TOKEN`) |
+| Scheduled Claude tasks | claude.ai → Scheduled tasks: weekly narrative (Mon 07:41), accuracy check (4th, 08:54), token reminder (1 Dec 2027) |
+| Visitor counts | GoatCounter: irelandrivers.goatcounter.com |
+| Email | hello@irelandnow.org (Cloudflare Email Routing) |

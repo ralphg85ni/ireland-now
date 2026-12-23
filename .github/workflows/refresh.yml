@@ -51,6 +51,8 @@ jobs:
         env:
           BASE: ${{ steps.pages.outputs.base_url }}
         run: python pipelines/state.py restore "$BASE"
+      - name: Keep a copy of the last good data
+        run: python pipelines/sanity.py snapshot
 
       # Each source keeps its last good data if it's down, so one failure never blocks the rest.
       - name: Wasted wind (live grid)
@@ -95,6 +97,13 @@ jobs:
         run: |
           pip install -q "pyarrow==27.0.0"
           python pipelines/air_now.py
+
+      # Never publish implausible data: a source whose new files fail its limits gets its last good
+      # copy back (pipelines/sanity.py), and the health check below reports it.
+      - name: Sanity limits
+        id: sanity
+        if: ${{ !cancelled() && steps.state.outcome == 'success' }}
+        run: python pipelines/sanity.py check
 
       # Monday mornings: write last week's summary from the restored and refreshed records.
       - name: This week on the island
@@ -216,8 +225,10 @@ jobs:
         env:
           OUTCOMES: "wind=${{ steps.wind.outcome }} trains=${{ steps.trains.outcome }} carbon=${{ steps.carbon.outcome }} air=${{ steps.air.outcome }} areas=${{ steps.areas.outcome }}"
           RIVERS_OK: ${{ steps.rivers.outputs.ok }}
+          SANITY_FAILED: ${{ steps.sanity.outputs.failed }}
         run: |
           [ "${{ steps.areas.outcome }}" = "failure" ] && echo "::warning::Your area now pages didn't rebuild this run"
+          for n in $SANITY_FAILED; do OUTCOMES=$(echo "$OUTCOMES" | sed "s/\b$n=[a-z]*/$n=failure/"); done
           ok=0
           python pipelines/health.py "$OUTCOMES" || ok=1
           if [ "$RIVERS_OK" != "true" ]; then echo "::error::Rivers refresh failed, so nothing was published"; ok=1; fi

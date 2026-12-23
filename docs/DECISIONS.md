@@ -2,6 +2,13 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-23 · Catch problems before visitors do
+**Context:** Code reached `main` with no automatic checks (an invisible toggle and script slips were caught only by eye), and only two pipelines rejected implausible data.
+**Decision:** Three layers, plus a runbook (`docs/RUNBOOK.md`).
+- **Sanity limits** (`pipelines/sanity.py`): each run snapshots every source's folder after restoring the live data; new files are checked against loose limits (values in range, time not going backwards, stations not collapsing). A source that fails gets its folder back, so the site keeps its last good data and any bad history rows are undone; the health check reports it. Limits catch broken feeds, not unusual days: air allows small negative readings, which monitors report around zero. The climate pipeline leaves out implausible station values.
+- **Checks on every push and pull request** (`.github/workflows/checks.yml`): Python compiles, scripts parse, page rules (`tools/qa/pages.py`: security policy, credits, GoatCounter, scripts only from this site and the counter, local links), 23 unit tests (`tests/`, including regressions for the archive flag bug, November's accuracy check and the narrative guard), then a local build of the whole site loaded page by page in a browser (`tests/browser.cjs`). It doesn't block publishing; red means fix.
+- **Live smoke test** (`.github/workflows/smoke.yml`): the same browser test against irelandnow.org, stricter (no page stuck loading, key tables filled, live tiles showing a line), after any refresh that publishes new code and every four hours.
+
 ## 2026-12-23 · A Cloudflare timer starts the refresh
 **Context:** GitHub runs scheduled workflows on a best-effort basis. On 22–23 December the "every 15 minutes" refresh ran about once an hour at random minutes, and Air now went eight hours without updating (it only fetched after :35 past).
 **Decision:** A small Cloudflare Worker (`irelandnow-refresh-timer`, cron `7,22,37,52 * * * *`) starts the refresh through GitHub's API; its first run started eight seconds after its slot. Its token is fine-grained, for this repository only, with Actions read and write and nothing else, stored as a Worker secret; it expires after a year. GitHub's own schedule is now an hourly fallback at :44. Air also now fetches whenever it has fallen behind, not only after :35.

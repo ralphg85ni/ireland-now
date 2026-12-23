@@ -2,7 +2,7 @@
  "month": "2026-11",
  "label": "November 2026",
  "checked_by": "Claude (first check, by hand in the build session), reviewed by Ralph Graham",
- "verified_utc": "2026-12-22T21:29:18+00:00",
+ "verified_utc": "2026-12-23T15:12:01+00:00",
  "counts": {
   "match": 28,
   "close": 0,

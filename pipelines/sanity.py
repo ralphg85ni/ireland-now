@@ -1,0 +1,209 @@
+"""Sanity limits: never publish implausible data; keep the last good copy instead.
+
+  python pipelines/sanity.py snapshot        (after the live data is restored, before sources refresh)
+  python pipelines/sanity.py check           (after the sources refresh)
+
+`snapshot` copies each source's folder under data/ (its live file and its history) aside.
+`check` tests each source's new files against the limits below. If a source fails, its whole folder
+is put back as it was, so the site keeps showing the last good data (and the pages say how old it
+is), any bad rows appended to its history are undone, and the run reports it: a ::error:: line and
+a "failed" output listing the sources, which the health check turns into a warning or a failure.
+
+The limits are deliberately loose: they catch a broken or changed feed (empty, wrong units, a
+format change, time going backwards), not an unusual day. Add a rule here whenever a source is added.
+"""
+from __future__ import annotations
+
+import json
+import os
+import shutil
+import sys
+from datetime import datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+SNAP = Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "irelandnow-sanity"
+
+
+def load(p: Path):
+    return json.loads(p.read_text())
+
+
+def between(problems, label, v, lo, hi):
+    if v is None:
+        problems.append(f"{label} is missing")
+    elif not isinstance(v, (int, float)) or not lo <= v <= hi:
+        problems.append(f"{label} = {v!r}, outside {lo}–{hi}")
+
+
+def not_backwards(problems, label, new, old):
+    if new is not None and old is not None and new < old:
+        problems.append(f"{label} went backwards: {old} → {new}")
+
+
+def eirgrid_time(s):
+    return datetime.strptime(s, "%d-%b-%Y %H:%M:%S")
+
+
+# ---------- one function per source: (new data, previous data or None) → list of problems ----------
+def carbon(new, old):
+    p = []
+    regs = new.get("regions") or {}
+    for r in ("IE", "NI", "ALL"):
+        x = regs.get(r)
+        if not x:
+            p.append(f"region {r} missing")
+            continue
+        between(p, f"{r} carbon intensity (g/kWh)", x.get("gco2_kwh"), 0, 1200)
+        between(p, f"{r} cleaner-than share (%)", x.get("greener_than_pct_of_week"), 0, 100)
+        try:
+            datetime.fromisoformat(x["latest_time_local"])
+        except Exception:
+            p.append(f"{r} time unreadable: {x.get('latest_time_local')!r}")
+    if old and not p:
+        not_backwards(p, "carbon time", regs["ALL"]["latest_time_local"], old["regions"]["ALL"]["latest_time_local"])
+    return p
+
+
+def wind(new, old):
+    p = []
+    regs = new.get("regions") or {}
+    for r in ("ireland", "northern_ireland"):
+        x = regs.get(r)
+        if not x:
+            p.append(f"region {r} missing")
+            continue
+        between(p, f"{r} wind (MW)", x.get("wind_mw"), 0, 10000)
+        between(p, f"{r} demand (MW)", x.get("demand_mw"), 1, 15000)
+        between(p, f"{r} wind share (%)", x.get("wind_share_pct"), 0, 200)   # can pass 100%: exports and storage
+        try:
+            eirgrid_time(x["latest_time_local"])
+        except Exception:
+            p.append(f"{r} time unreadable: {x.get('latest_time_local')!r}")
+    if old and not p:
+        try:
+            not_backwards(p, "wind time", eirgrid_time(regs["ireland"]["latest_time_local"]),
+                          eirgrid_time(old["regions"]["ireland"]["latest_time_local"]))
+        except Exception:
+            pass
+    return p
+
+
+def air(new, old):
+    p = []
+    ss = new.get("stations") or []
+    fresh = [s for s in ss if s.get("fresh")]
+    if len(ss) < 20:
+        p.append(f"only {len(ss)} stations listed")
+    if old:
+        before = sum(1 for s in old.get("stations", []) if s.get("fresh"))
+        if before >= 20 and len(fresh) < before * 0.5:
+            p.append(f"fresh stations fell from {before} to {len(fresh)}")
+    for s in fresh:
+        if s.get("band") not in range(0, 6):
+            p.append(f"{s.get('name')}: band {s.get('band')!r} not 0–5")
+            break
+        for k, v in (s.get("values") or {}).items():
+            # monitors report small negatives around zero (instrument noise): normal, not broken
+            if v is not None and not -20 <= v <= 2000:
+                p.append(f"{s.get('name')}: {k} = {v} µg/m³, outside −20–2000")
+                break
+    if old and not p:
+        not_backwards(p, "air hour", new.get("hour_utc"), old.get("hour_utc"))
+    return p
+
+
+def trains(new, old):
+    p = []
+    o = new.get("overall") or {}
+    between(p, "trains running", o.get("running"), 0, 400)
+    if o.get("running"):
+        late = o.get("late")
+        between(p, "trains late", late, 0, o["running"])
+        between(p, "average lateness (min)", o.get("avg_late_mins"), 0, 600)
+    if old and not p:
+        not_backwards(p, "trains time", new.get("generated_utc"), old.get("generated_utc"))
+    return p
+
+
+def trains_summary(new, old):
+    p = []
+    for c in (new.get("today_checks") or [])[-5:]:
+        between(p, f"late share at {c.get('time')} (%)", c.get("late_pct"), 0, 100)
+    for d in (new.get("daily") or [])[-3:]:
+        between(p, f"late share on {d.get('date')} (%)", (d.get("ALL") or {}).get("late_pct"), 0, 100)
+    return p
+
+
+# source: (folder under data/, [(file, rule)], step name in the workflow)
+SOURCES = {
+    "carbon": ("carbon-now", [("live.json", carbon)]),
+    "wind": ("wasted-wind", [("live.json", wind)]),
+    "air": ("air-now", [("live.json", air)]),
+    "trains": ("trains-now", [("live.json", trains), ("summary.json", trains_summary)]),
+}
+
+
+def snapshot():
+    if SNAP.exists():
+        shutil.rmtree(SNAP)
+    SNAP.mkdir(parents=True)
+    for name, (folder, _) in SOURCES.items():
+        src = DATA / folder
+        if src.exists():
+            shutil.copytree(src, SNAP / folder)
+    print(f"Snapshot of {len(SOURCES)} sources taken")
+
+
+def check_one(name):
+    folder, rules = SOURCES[name]
+    problems = []
+    for fname, rule in rules:
+        new_p, old_p = DATA / folder / fname, SNAP / folder / fname
+        try:
+            new = load(new_p)
+        except FileNotFoundError:
+            continue        # a source that hasn't produced this file yet: nothing to judge
+        except Exception as e:
+            problems.append(f"{fname} unreadable: {e}")
+            continue
+        try:
+            old = load(old_p) if old_p.exists() else None
+        except Exception:
+            old = None
+        try:
+            problems += [f"{fname}: {x}" for x in rule(new, old)]
+        except Exception as e:
+            problems.append(f"{fname}: shape changed ({type(e).__name__}: {e})")
+    return problems
+
+
+def check():
+    failed = []
+    for name, (folder, _) in SOURCES.items():
+        problems = check_one(name)
+        if not problems:
+            print(f"  {name}: ok")
+            continue
+        failed.append(name)
+        print(f"::error::{name}: new data failed the sanity limits, so the last good copy is kept: " + "; ".join(problems[:4]))
+        dest = DATA / folder
+        if (SNAP / folder).exists():
+            shutil.rmtree(dest, ignore_errors=True)
+            shutil.copytree(SNAP / folder, dest)
+    out = os.environ.get("GITHUB_OUTPUT")
+    if out:
+        with open(out, "a") as fh:
+            fh.write(f"failed={' '.join(failed)}\n")
+    return 0
+
+
+if __name__ == "__main__":
+    cmd = sys.argv[1] if len(sys.argv) > 1 else ""
+    if cmd == "snapshot":
+        snapshot()
+    elif cmd == "check":
+        sys.exit(check())
+    else:
+        sys.exit("usage: sanity.py snapshot|check")

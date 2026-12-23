@@ -138,6 +138,10 @@ def compare(series, y, m, kind):
     past = sorted(yy for (yy, mm) in series if mm == m and yy < y)
     first = past[0] if past else y
     res = {"value": v, "normal": round(normal, 1 if kind != "temp" else 2), "years_of_record": len(past) + 1, "record_from": first}
+    # sanity limits: a value this far from normal means a broken file, not weather; leave it out
+    if kind == "temp" and abs(v - normal) > 8 or kind != "temp" and normal and not 0 <= v / normal <= 10:
+        print(f"  left out: {kind} {v} against normal {normal:.1f} is implausible")
+        return None
     if kind == "temp":
         res["diff"] = round(v - normal, 1)
         hi = v >= normal

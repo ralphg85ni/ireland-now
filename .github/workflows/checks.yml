@@ -1,0 +1,46 @@
+name: Checks
+
+# On every push and pull request: unit tests, page rules, script syntax, then a local build of the
+# whole site loaded page by page in a browser. Doesn't block publishing (the refresh runs on its own
+# schedule); a red run here means something reached main that needs fixing. See docs/RUNBOOK.md.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - name: Install test tools
+        run: pip install -q "pytest==9.1.1" "pandas==3.0.5"
+      - name: Python files compile
+        run: git ls-files '*.py' | xargs python -m py_compile
+      - name: Scripts parse
+        run: for f in $(git ls-files '*.js' '*.cjs'); do node --check "$f" || exit 1; done
+      - name: Page rules (security policy, credits, local links)
+        run: python tools/qa/pages.py
+      - name: Unit tests
+        run: python -m pytest -q tests
+      - name: Build the site from the repo
+        run: tools/qa/build_local.sh _site
+      - name: Load every page in a browser
+        run: |
+          mkdir -p /tmp/pw && (cd /tmp/pw && npm install --silent --no-save "playwright@1.63.0")
+          (cd /tmp/pw && npx --yes playwright@1.63.0 install --with-deps chromium >/dev/null)
+          (cd _site && python -m http.server 8080 >/dev/null 2>&1 &)
+          sleep 2
+          NODE_PATH=/tmp/pw/node_modules node tests/browser.cjs http://localhost:8080
