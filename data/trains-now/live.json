@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-22T00:23:18+00:00",
- "time_local": "2026-12-22T00:23+00:00",
+ "generated_utc": "2026-12-23T00:09:43+00:00",
+ "time_local": "2026-12-23T00:09+00:00",
  "source": {
   "name": "Irish Rail real-time API",
   "url": "http://api.irishrail.ie/realtime/"
@@ -10,43 +10,82 @@
   "very_late_mins": 10
  },
  "overall": {
-  "running": 2,
-  "on_time": 2,
-  "late": 0,
-  "very_late": 0,
-  "avg_late_mins": 0.0,
-  "max_late_mins": 0
+  "running": 8,
+  "on_time": 4,
+  "late": 4,
+  "very_late": 1,
+  "avg_late_mins": 6.1,
+  "max_late_mins": 28
  },
  "by_type": {
   "DART": {
-   "running": 1,
-   "on_time": 1,
-   "late": 0,
+   "running": 4,
+   "on_time": 2,
+   "late": 2,
    "very_late": 0,
-   "avg_late_mins": 0.0,
-   "max_late_mins": 0
+   "avg_late_mins": 3.5,
+   "max_late_mins": 7
   },
   "Commuter": {
-   "running": 1,
-   "on_time": 1,
-   "late": 0,
-   "very_late": 0,
-   "avg_late_mins": 0.0,
-   "max_late_mins": 0
+   "running": 4,
+   "on_time": 2,
+   "late": 2,
+   "very_late": 1,
+   "avg_late_mins": 8.8,
+   "max_late_mins": 28
   }
  },
  "trains": [
   {
-   "code": "E134",
+   "code": "D940",
+   "type": "S",
+   "status": "R",
+   "origin": "Grand Canal Dock",
+   "destination": "Maynooth",
+   "departs": "23:18",
+   "late_mins": 28,
+   "where": "Departed Ashtown next stop Navan Road Parkway",
+   "lat": 53.3755,
+   "lon": -6.33135,
+   "direction": "To Maynooth"
+  },
+  {
+   "code": "E951",
    "type": "D",
    "status": "R",
-   "origin": "Malahide",
-   "destination": "Greystones",
-   "departs": "23:05",
-   "late_mins": 0,
-   "where": "Departed Bray next stop Greystones",
-   "lat": 53.2043,
-   "lon": -6.10046,
+   "origin": "Greystones",
+   "destination": "Howth",
+   "departs": "22:52",
+   "late_mins": 7,
+   "where": "Departed Harmonstown next stop Raheny",
+   "lat": 53.3786,
+   "lon": -6.19131,
+   "direction": "Northbound"
+  },
+  {
+   "code": "E701",
+   "type": "D",
+   "status": "R",
+   "origin": "Greystones",
+   "destination": "Dublin Connolly",
+   "departs": "23:22",
+   "late_mins": 5,
+   "where": "Departed Booterstown next stop Sydney Parade",
+   "lat": 53.3099,
+   "lon": -6.19498,
+   "direction": "Northbound"
+  },
+  {
+   "code": "D426",
+   "type": "S",
+   "status": "R",
+   "origin": "Grand Canal Dock",
+   "destination": "Hazelhatch",
+   "departs": "23:30",
+   "late_mins": 5,
+   "where": "Arrived Inchicore Advance Starter next stop Park West and Cherry Orchard",
+   "lat": 0.0,
+   "lon": 0.0,
    "direction": "Southbound"
   },
   {
@@ -56,10 +95,49 @@
    "origin": "Grand Canal Dock",
    "destination": "Dundalk",
    "departs": "23:40",
+   "late_mins": 2,
+   "where": "Arrived Portmarnock next stop Malahide",
+   "lat": 53.4169,
+   "lon": -6.1512,
+   "direction": "To Dundalk"
+  },
+  {
+   "code": "E134",
+   "type": "D",
+   "status": "R",
+   "origin": "Malahide",
+   "destination": "Greystones",
+   "departs": "23:05",
+   "late_mins": 1,
+   "where": "Departed Dalkey next stop Killiney",
+   "lat": 53.2756,
+   "lon": -6.10333,
+   "direction": "Southbound"
+  },
+  {
+   "code": "E704",
+   "type": "D",
+   "status": "R",
+   "origin": "Howth",
+   "destination": "Dublin Connolly",
+   "departs": "23:55",
+   "late_mins": 1,
+   "where": "Departed Raheny next stop Harmonstown",
+   "lat": 53.3815,
+   "lon": -6.17699,
+   "direction": "Southbound"
+  },
+  {
+   "code": "D839",
+   "type": "S",
+   "status": "R",
+   "origin": "Grand Canal Dock",
+   "destination": "Dundalk",
+   "departs": "22:47",
    "late_mins": 0,
-   "where": "Arrived Rush and Lusk next stop Skerries",
-   "lat": 53.5201,
-   "lon": -6.1439,
+   "where": "Departed Drogheda next stop Dundalk",
+   "lat": 53.712,
+   "lon": -6.33538,
    "direction": "To Dundalk"
   }
  ],

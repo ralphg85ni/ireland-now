@@ -1,0 +1,418 @@
+{
+ "about": "Candidate leads found by code across Ireland Now's data, strongest first. A person judges them; nothing here is published or written by a model. See pipelines/leads.py.",
+ "generated_utc": "2026-12-23T00:10:01+00:00",
+ "count": 30,
+ "leads": [
+  {
+   "kind": "across",
+   "score": 74,
+   "fact": "Donegal: the wettest of 22 counties in October 2026 (170% of normal rain); the furthest below its typical year for warnings of 26 counties (-26 warnings against its typical year).",
+   "areas": [
+    "donegal"
+   ],
+   "sources": [
+    "data/climate/months/2026-10.json",
+    "data/warnings-history/ie-counties.json"
+   ],
+   "audience": "weather, regional press",
+   "numbers": {
+    "rain": 170,
+    "warnings_vs_typical": -26
+   },
+   "rank": 1
+  },
+  {
+   "kind": "across",
+   "score": 74,
+   "fact": "Mid Ulster: the strongest of 11 council areas for school intake since 2020/21 (up 10.6%); the weakest of 11 council areas for expected intake to 2029/30 (down 17.6%).",
+   "areas": [
+    "mid-ulster"
+   ],
+   "sources": [
+    "data/fewer-children/"
+   ],
+   "audience": "education press, councillors",
+   "numbers": {
+    "intake_change": 10.6,
+    "intake_outlook": -17.6
+   },
+   "rank": 2
+  },
+  {
+   "kind": "across",
+   "score": 74,
+   "fact": "Ards and North Down: the weakest of 11 council areas for school intake since 2020/21 (down 13.7%); the strongest of 11 council areas for expected intake to 2029/30 (down 1.9%).",
+   "areas": [
+    "ards-and-north-down"
+   ],
+   "sources": [
+    "data/fewer-children/"
+   ],
+   "audience": "education press, councillors",
+   "numbers": {
+    "intake_change": -13.7,
+    "intake_outlook": -1.9
+   },
+   "rank": 3
+  },
+  {
+   "kind": "across",
+   "score": 68,
+   "fact": "Wicklow: the strongest of 26 counties for expected intake to 2029/30 (down 0.9%); the 3rd weakest of 26 counties for school intake since 2020/21 (down 10.4%).",
+   "areas": [
+    "wicklow"
+   ],
+   "sources": [
+    "data/fewer-children/"
+   ],
+   "audience": "education press, councillors",
+   "numbers": {
+    "intake_outlook": -0.9,
+    "intake_change": -10.4
+   },
+   "rank": 4
+  },
+  {
+   "kind": "across",
+   "score": 68,
+   "fact": "Longford: the joint least warned of 26 counties in 2025 (49 weather warnings); the 3rd furthest below its typical year for warnings of 26 counties (-21 warnings against its typical year).",
+   "areas": [
+    "longford"
+   ],
+   "sources": [
+    "data/warnings-history/ie-counties.json"
+   ],
+   "audience": "weather, regional press",
+   "numbers": {
+    "warnings": 49,
+    "warnings_vs_typical": -21
+   },
+   "rank": 5
+  },
+  {
+   "kind": "across",
+   "score": 68,
+   "fact": "Westmeath: the weakest of 26 counties for expected intake to 2029/30 (down 12%); the 3rd strongest of 26 counties for school intake since 2020/21 (up 1.4%).",
+   "areas": [
+    "westmeath"
+   ],
+   "sources": [
+    "data/fewer-children/"
+   ],
+   "audience": "education press, councillors",
+   "numbers": {
+    "intake_outlook": -12.0,
+    "intake_change": 1.4
+   },
+   "rank": 6
+  },
+  {
+   "kind": "across",
+   "score": 68,
+   "fact": "Lisburn and Castlereagh: the 2nd strongest of 11 council areas for school intake since 2020/21 (up 6.9%); the 2nd strongest of 11 council areas for expected intake to 2029/30 (down 2.2%).",
+   "areas": [
+    "lisburn-and-castlereagh"
+   ],
+   "sources": [
+    "data/fewer-children/"
+   ],
+   "audience": "education press, councillors",
+   "numbers": {
+    "intake_change": 6.9,
+    "intake_outlook": -2.2
+   },
+   "rank": 7
+  },
+  {
+   "kind": "across",
+   "score": 65,
+   "fact": "Fermanagh and Omagh: the 2nd weakest of 11 council areas for expected intake to 2029/30 (down 14.5%); the 3rd strongest of 11 council areas for school intake since 2020/21 (down 0.3%).",
+   "areas": [
+    "fermanagh-and-omagh"
+   ],
+   "sources": [
+    "data/fewer-children/"
+   ],
+   "audience": "education press, councillors",
+   "numbers": {
+    "intake_outlook": -14.5,
+    "intake_change": -0.3
+   },
+   "rank": 8
+  },
+  {
+   "kind": "record",
+   "score": 45,
+   "fact": "Malin Head: driest November since 1993 (November 2026).",
+   "areas": [],
+   "sources": [
+    "data/climate/months/2026-11.json"
+   ],
+   "audience": "weather, regional press",
+   "numbers": {},
+   "rank": 9
+  },
+  {
+   "kind": "extreme",
+   "score": 40,
+   "fact": "Donegal: the wettest of 22 counties in October 2026 (170% of normal rain).",
+   "areas": [
+    "donegal"
+   ],
+   "sources": [
+    "data/climate/months/2026-10.json"
+   ],
+   "audience": "weather, regional press",
+   "numbers": {
+    "rain": 170
+   },
+   "rank": 10
+  },
+  {
+   "kind": "extreme",
+   "score": 40,
+   "fact": "Donegal: the furthest below its typical year for warnings of 26 counties (-26 warnings against its typical year).",
+   "areas": [
+    "donegal"
+   ],
+   "sources": [
+    "data/warnings-history/ie-counties.json"
+   ],
+   "audience": "weather, regional press",
+   "numbers": {
+    "warnings_vs_typical": -26
+   },
+   "rank": 11
+  },
+  {
+   "kind": "extreme",
+   "score": 40,
+   "fact": "Wexford: the driest of 22 counties in October 2026 (89% of normal rain).",
+   "areas": [
+    "wexford"
+   ],
+   "sources": [
+    "data/climate/months/2026-10.json"
+   ],
+   "audience": "weather, regional press",
+   "numbers": {
+    "rain": 89
+   },
+   "rank": 12
+  },
+  {
+   "kind": "extreme",
+   "score": 40,
+   "fact": "Kerry: the most warned of 26 counties in 2025 (93 weather warnings).",
+   "areas": [
+    "kerry"
+   ],
+   "sources": [
+    "data/warnings-history/ie-counties.json"
+   ],
+   "audience": "weather, regional press",
+   "numbers": {
+    "warnings": 93
+   },
+   "rank": 13
+  },
+  {
+   "kind": "extreme",
+   "score": 40,
+   "fact": "Wicklow: the strongest of 26 counties for expected intake to 2029/30 (down 0.9%).",
+   "areas": [
+    "wicklow"
+   ],
+   "sources": [
+    "data/fewer-children/"
+   ],
+   "audience": "education press, councillors",
+   "numbers": {
+    "intake_outlook": -0.9
+   },
+   "rank": 14
+  },
+  {
+   "kind": "extreme",
+   "score": 40,
+   "fact": "Longford: the joint least warned of 26 counties in 2025 (49 weather warnings).",
+   "areas": [
+    "longford"
+   ],
+   "sources": [
+    "data/warnings-history/ie-counties.json"
+   ],
+   "audience": "weather, regional press",
+   "numbers": {
+    "warnings": 49
+   },
+   "rank": 15
+  },
+  {
+   "kind": "extreme",
+   "score": 40,
+   "fact": "Westmeath: the joint least warned of 26 counties in 2025 (49 weather warnings).",
+   "areas": [
+    "westmeath"
+   ],
+   "sources": [
+    "data/warnings-history/ie-counties.json"
+   ],
+   "audience": "weather, regional press",
+   "numbers": {
+    "warnings": 49
+   },
+   "rank": 16
+  },
+  {
+   "kind": "extreme",
+   "score": 40,
+   "fact": "Westmeath: the weakest of 26 counties for expected intake to 2029/30 (down 12%).",
+   "areas": [
+    "westmeath"
+   ],
+   "sources": [
+    "data/fewer-children/"
+   ],
+   "audience": "education press, councillors",
+   "numbers": {
+    "intake_outlook": -12.0
+   },
+   "rank": 17
+  },
+  {
+   "kind": "extreme",
+   "score": 40,
+   "fact": "Leitrim: the strongest of 26 counties for school intake since 2020/21 (up 6.9%).",
+   "areas": [
+    "leitrim"
+   ],
+   "sources": [
+    "data/fewer-children/"
+   ],
+   "audience": "education press, councillors",
+   "numbers": {
+    "intake_change": 6.9
+   },
+   "rank": 18
+  },
+  {
+   "kind": "extreme",
+   "score": 40,
+   "fact": "Dublin: the weakest of 26 counties for school intake since 2020/21 (down 12.4%).",
+   "areas": [
+    "dublin"
+   ],
+   "sources": [
+    "data/fewer-children/"
+   ],
+   "audience": "education press, councillors",
+   "numbers": {
+    "intake_change": -12.4
+   },
+   "rank": 19
+  },
+  {
+   "kind": "extreme",
+   "score": 40,
+   "fact": "Mid Ulster: the strongest of 11 council areas for school intake since 2020/21 (up 10.6%).",
+   "areas": [
+    "mid-ulster"
+   ],
+   "sources": [
+    "data/fewer-children/"
+   ],
+   "audience": "education press, councillors",
+   "numbers": {
+    "intake_change": 10.6
+   },
+   "rank": 20
+  },
+  {
+   "kind": "extreme",
+   "score": 40,
+   "fact": "Mid Ulster: the weakest of 11 council areas for expected intake to 2029/30 (down 17.6%).",
+   "areas": [
+    "mid-ulster"
+   ],
+   "sources": [
+    "data/fewer-children/"
+   ],
+   "audience": "education press, councillors",
+   "numbers": {
+    "intake_outlook": -17.6
+   },
+   "rank": 21
+  },
+  {
+   "kind": "extreme",
+   "score": 40,
+   "fact": "Ards and North Down: the weakest of 11 council areas for school intake since 2020/21 (down 13.7%).",
+   "areas": [
+    "ards-and-north-down"
+   ],
+   "sources": [
+    "data/fewer-children/"
+   ],
+   "audience": "education press, councillors",
+   "numbers": {
+    "intake_change": -13.7
+   },
+   "rank": 22
+  },
+  {
+   "kind": "extreme",
+   "score": 40,
+   "fact": "Ards and North Down: the strongest of 11 council areas for expected intake to 2029/30 (down 1.9%).",
+   "areas": [
+    "ards-and-north-down"
+   ],
+   "sources": [
+    "data/fewer-children/"
+   ],
+   "audience": "education press, councillors",
+   "numbers": {
+    "intake_outlook": -1.9
+   },
+   "rank": 23
+  },
+  {
+   "kind": "profile",
+   "score": 34,
+   "fact": "Wicklow: the strongest of 26 counties for expected intake to 2029/30 (down 0.9%); the joint 3rd most warned of 26 counties in 2025 (83 weather warnings); the 3rd weakest of 26 counties for school intake since 2020/21 (down 10.4%).",
+   "areas": [
+    "wicklow"
+   ],
+   "sources": [
+    "data/fewer-children/",
+    "data/warnings-history/ie-counties.json"
+   ],
+   "audience": "education press, councillors; weather, regional press",
+   "numbers": {
+    "intake_outlook": -0.9,
+    "warnings": 83,
+    "intake_change": -10.4
+   },
+   "rank": 24
+  },
+  {
+   "kind": "profile",
+   "score": 34,
+   "fact": "Longford: the joint least warned of 26 counties in 2025 (49 weather warnings); the joint 2nd weakest of 26 counties for expected intake to 2029/30 (down 11.3%); the 3rd furthest below its typical year for warnings of 26 counties (-21 warnings against its typical year).",
+   "areas": [
+    "longford"
+   ],
+   "sources": [
+    "data/fewer-children/",
+    "data/warnings-history/ie-counties.json"
+   ],
+   "audience": "education press, councillors; weather, regional press",
+   "numbers": {
+    "warnings": 49,
+    "intake_outlook": -11.3,
+    "warnings_vs_typical": -21
+   },
+   "rank": 25
+  }
+ ]
+}
