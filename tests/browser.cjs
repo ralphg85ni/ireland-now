@@ -9,15 +9,17 @@ const base = (process.argv[2] || "http://localhost:8080").replace(/\/$/, "");
 const live = process.argv.includes("--live");
 const STUCK = /couldn't be loaded|Loading…|Checking for warnings…/;
 
-// path, a selector that must exist, [live only] a minimum count of that selector
+// path, a selector that must exist, [live only] a minimum count of that selector,
+// and "live" where the selector needs live data that a build from the repo may not have yet
+// (a new source has no data in git until its first daily archive)
 const PAGES = [
   ["/", "#tiles .card", 11],         // the weekly summary and data gaps have their own sections
   ["/tiles/carbon-now/", "main, .wrap"],
   ["/tiles/wasted-wind/", "main, .wrap"],
   ["/tiles/trains-now/", "main, .wrap"],
   ["/tiles/air-now/", "main, .wrap"],
-  ["/tiles/ev-now/", "#counties tbody tr", 20],
-  ["/tiles/buses-now/", "#counties tbody tr", 10],
+  ["/tiles/ev-now/", "#counties tbody tr", 20, "live"],
+  ["/tiles/buses-now/", "#counties tbody tr", 10, "live"],
   ["/tiles/rivers-now/", "main, .wrap"],
   ["/tiles/warnings-now/", "main, .wrap"],
   ["/tiles/storms/", "#table tbody tr", 15],
@@ -36,7 +38,8 @@ const PAGES = [
 (async () => {
 const browser = await chromium.launch();
 let failures = 0;
-for (const [path, sel, min] of PAGES) {
+for (const [path, wanted, min, needsLive] of PAGES) {
+  const sel = needsLive && !live ? "main, .wrap" : wanted;
   const page = await browser.newPage({ viewport: { width: 1100, height: 900 } });
   const errors = [];
   page.on("pageerror", e => errors.push(`script error: ${e.message}`));
