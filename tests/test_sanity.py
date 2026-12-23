@@ -44,11 +44,14 @@ def test_small_negative_air_readings_are_normal():
     assert sanity.air(a, None) == []
 
 
-def test_air_station_collapse_is_caught():
-    old = live("air-now"); new = copy.deepcopy(old)
-    for s in new["stations"][: int(len(new["stations"]) * 0.8)]:
-        s["fresh"] = False
-    assert any("fell" in p for p in sanity.air(new, old))
+def test_air_stations_vanishing_is_caught_but_going_stale_is_not():
+    old = live("air-now")
+    vanished = copy.deepcopy(old); vanished["stations"] = vanished["stations"][: len(old["stations"]) // 3]
+    assert any("fell" in p for p in sanity.air(vanished, old))
+    stale = copy.deepcopy(old)
+    for s in stale["stations"][: int(len(stale["stations"]) * 0.8)]:
+        s.update(fresh=False, band=None, band_label=None, driver=None)
+    assert sanity.air(stale, old) == []        # an outage on one side: reported by health, not rejected
 
 
 def test_failure_restores_last_good(tmp_path, monkeypatch):
