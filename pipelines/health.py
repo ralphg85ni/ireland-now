@@ -35,6 +35,20 @@ def air():
     return datetime.strptime(d["hour_utc"], "%Y-%m-%dT%H:%MZ").replace(tzinfo=timezone.utc)
 
 
+def air_side(region):
+    """Newest fresh reading on one side, so Northern Ireland updating can't hide Ireland going stale."""
+    def newest():
+        d = json.loads((DATA / "air-now" / "live.json").read_text())
+        times = [s["time_utc"] for s in d["stations"] if s["region"] == region and s.get("fresh")]
+        if not times:
+            since = (d.get("unavailable") or {}).get(region, {}).get("since_utc")
+            if not since:
+                raise ValueError(f"no recent {region} readings")
+            return datetime.fromisoformat(since)
+        return datetime.strptime(max(times), "%Y-%m-%dT%H:%MZ").replace(tzinfo=timezone.utc)
+    return newest
+
+
 def trains():
     d = json.loads((DATA / "trains-now" / "live.json").read_text())
     return datetime.fromisoformat(d["generated_utc"])
@@ -42,7 +56,8 @@ def trains():
 
 # name: (newest reading, hours allowed). EirGrid figures normally run an hour or two behind;
 # air readings reach the EEA a few hours late.
-SOURCES = {"wind": (wind, 6), "carbon": (carbon, 6), "air": (air, 8), "trains": (trains, 3)}
+SOURCES = {"wind": (wind, 6), "carbon": (carbon, 6), "air": (air, 8), "trains": (trains, 3),
+           "air_ireland": (air_side("IE"), 8), "air_northern_ireland": (air_side("NI"), 8)}
 
 
 def main() -> int:

@@ -41,6 +41,7 @@ def state_files() -> dict[str, str]:
         "wasted-wind/live.json", "wasted-wind/live-status.json",
         "trains-now/live.json", "trains-now/summary.json", "trains-now/ni-status.json",
         "air-now/live.json", "air-now/status.json", "air-now/history.json",
+        "air-now/stations-IE.json", "air-now/stations-NI.json",
         "carbon-now/live.json",
     ]
     for m in months():

@@ -11,7 +11,7 @@ const STUCK = /couldn't be loaded|Loading…|Checking for warnings…/;
 
 // path, a selector that must exist, [live only] a minimum count of that selector
 const PAGES = [
-  ["/", "#tiles .card", 10],
+  ["/", "#tiles .card", 9],          // the weekly summary and data gaps have their own sections
   ["/tiles/carbon-now/", "main, .wrap"],
   ["/tiles/wasted-wind/", "main, .wrap"],
   ["/tiles/trains-now/", "main, .wrap"],

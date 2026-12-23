@@ -278,17 +278,32 @@ def main() -> int:
               "timezone_note": "EEA does not document the timezone of its Start/End fields; "
                                "they are treated as UTC. Compare latest_end_raw with checked_utc to confirm."}
     stations: list[dict] = []
-    for key, fn in (("ireland", ireland), ("northern_ireland", northern_ireland)):
+    unavailable = {}
+    for key, region, fn in (("ireland", "IE", ireland), ("northern_ireland", "NI", northern_ireland)):
+        last_good = OUT / f"stations-{region}.json"
         try:
             got, info = fn(now)
+            if not got:
+                raise RuntimeError("no stations returned")
             stations += got
             status["sources"][key] = {"ok": True, "stations": len(got), **info}
+            last_good.write_text(json.dumps({"fetched_utc": status["checked_utc"], "stations": got}) + "\n")
         except Exception as exc:
             status["sources"][key] = {"ok": False, "error": str(exc)[:300]}
             print(f"{key} failed: {exc}", file=sys.stderr)
+            # Keep that side's stations on the page, marked as having no recent reading, rather
+            # than letting them vanish; the page says which side couldn't be fetched, and since when.
+            try:
+                prev = json.loads(last_good.read_text())
+                for st in prev["stations"]:
+                    stations.append({**st, "fresh": False, "band": None, "band_label": None, "driver": None})
+                unavailable[region] = {"since_utc": prev["fetched_utc"], "error": str(exc)[:120]}
+                print(f"{key}: showing {len(prev['stations'])} stations from {prev['fetched_utc']} as not recent", file=sys.stderr)
+            except Exception:
+                unavailable[region] = {"since_utc": None, "error": str(exc)[:120]}
     (OUT / "status.json").write_text(json.dumps(status, indent=1) + "\n")
-    if not stations:
-        print("No stations from either source; keeping previous live.json", file=sys.stderr)
+    if not any(s.get("fresh") for s in stations):
+        print("No recent readings from either source; keeping previous live.json", file=sys.stderr)
         return 1
 
     stations.sort(key=lambda s: (s["band"] is None, -(s["band"] or 0), s["name"]))
@@ -305,6 +320,7 @@ def main() -> int:
                    "url": "https://uk-air.defra.gov.uk/"},
         },
         "summary": {"island": summarise(stations), **regions},
+        "unavailable": unavailable,          # a side that couldn't be fetched this hour, and since when
         "stations": stations,
     }
     (OUT / "live.json").write_text(json.dumps(live, indent=1) + "\n")

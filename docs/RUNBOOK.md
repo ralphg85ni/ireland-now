@@ -34,6 +34,16 @@ once a day later; in between, runs pass with a warning.
 - **Their format changed?** The step fails with a KeyError or similar, or the **Sanity limits** step
   rejects it (below). Fix the pipeline in `pipelines/`, run the tests, push.
 
+## Air now: one side "couldn't be fetched"
+
+`air_ireland` or `air_northern_ireland` is stale in the freshness check, and the Air now page says that
+side's readings couldn't be fetched. Each side keeps its last good stations (`data/air-now/stations-IE.json`,
+`stations-NI.json`), shown as having no recent reading, while the other side carries on.
+- The Air now step's log says why (`ireland failed: HTTP Error 403: Forbidden` from 23 Dec 2026 at about
+  midday: the European Environment Agency's download service refusing our requests).
+- Their outage: wait. A lasting block or a changed API: check the EEA download service pages for notices,
+  and consider EPA Ireland's own data as an alternative source (licence and terms first).
+
 ## "New data failed the sanity limits, so the last good copy is kept"
 
 `pipelines/sanity.py` rejected a source's new files and put the last good copy back. The site is fine.

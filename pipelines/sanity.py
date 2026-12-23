@@ -94,12 +94,14 @@ def air(new, old):
     p = []
     ss = new.get("stations") or []
     fresh = [s for s in ss if s.get("fresh")]
+    # Stations vanishing from the list means a broken file: reject. Stations going stale is an
+    # outage on one side: the page marks them, and the health check reports each side separately.
     if len(ss) < 20:
         p.append(f"only {len(ss)} stations listed")
     if old:
-        before = sum(1 for s in old.get("stations", []) if s.get("fresh"))
-        if before >= 20 and len(fresh) < before * 0.5:
-            p.append(f"fresh stations fell from {before} to {len(fresh)}")
+        before = len(old.get("stations", []))
+        if before >= 20 and len(ss) < before * 0.5:
+            p.append(f"stations listed fell from {before} to {len(ss)}")
     for s in fresh:
         if s.get("band") not in range(0, 6):
             p.append(f"{s.get('name')}: band {s.get('band')!r} not 0–5")

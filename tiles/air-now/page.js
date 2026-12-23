@@ -33,9 +33,13 @@ fetch("../../data/air-now/live.json", { cache: "no-store" }).then(r => r.json())
     stat("", "Stations reporting", S.island.reporting, `of ${S.island.stations} on the island`) +
     stat("ie", "Ireland: good or fair", S.IE.reporting ? `${pct(S.IE.good_or_fair, S.IE.reporting)}%` : "–", `${S.IE.reporting} stations`) +
     stat("ni", "Northern Ireland: good or fair", S.NI.reporting ? `${pct(S.NI.good_or_fair, S.NI.reporting)}%` : "–", `${S.NI.reporting} stations`);
-  document.getElementById("now-note").textContent = newest
+  const down = Object.entries(d.unavailable || {}).map(([r, u]) =>
+    `${REGION[r]}'s readings couldn't be fetched${u.since_utc ? ` since ${new Date(u.since_utc).toLocaleString("en-IE", { weekday: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Dublin" })}` : ""}` +
+    (r === "IE" ? " (the European Environment Agency's service isn't responding to us)" : "") +
+    "; its stations show as having no recent reading.");
+  document.getElementById("now-note").textContent = (newest
     ? `Latest readings up to ${timeOf(newest)}, Irish time. Worst rating on the island right now: ${S.island.worst_band}.`
-    : "No stations have reported in the last few hours.";
+    : "No stations have reported in the last few hours.") + (down.length ? " " + down.join(" ") : "");
 
   document.getElementById("scale").innerHTML = bands.map((b, i) => `<span>${sw(i)}${b}</span>`).join("");
 
