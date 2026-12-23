@@ -80,7 +80,10 @@ jobs:
           n = d.datetime.now(d.timezone.utc)
           try: last = json.load(open('data/air-now/live.json'))['hour_utc']
           except Exception: last = ''
-          print('true' if last != n.strftime('%Y-%m-%dT%H:00Z') and n.minute >= 35 else 'false')")
+          this = n.strftime('%Y-%m-%dT%H:00Z'); prev = (n - d.timedelta(hours=1)).strftime('%Y-%m-%dT%H:00Z')
+          # once per clock hour: from :35 (when the new hour is out), or at any minute if we've fallen behind
+          # (GitHub's 15-minute schedule often runs late and irregularly, so a run may never land after :35)
+          print('true' if last != this and (n.minute >= 35 or last < prev) else 'false')")
           echo "due=$due" >> "$GITHUB_OUTPUT"; echo "air due: $due"
       - name: Air now
         id: air
