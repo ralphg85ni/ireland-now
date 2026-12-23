@@ -153,6 +153,33 @@ function drawQuiet(d) {
     (last ? `The most recent measured, Storm ${last.name} (${monthYear(last.start)}), ranks ${ordinal(last.rank)} of ${H.measured}.` : "");
 }
 
+// ---------- storms recorded as they happened (data/storms/as-it-happened.json, pipelines/storm_record.py) ----------
+const at = t => new Date(t).toLocaleString("en-IE", { weekday: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Dublin" });
+const pk = (p, unit = "") => p && p.value != null ? `${Math.round(p.value)}${unit}<br><small>${at(p.t)}</small>` : "–";
+function recordRow(e) {
+  const p = e.peaks || {};
+  const top = (p.top_rivers || [])[0];
+  const name = e.name ? `Storm ${e.name}` : `Storm of ${new Date(e.started).toLocaleDateString("en-IE", { day: "numeric", month: "short" })}`;
+  const days = e.ended ? dates(e.started.slice(0, 10), e.ended.slice(0, 10)) : `since ${at(e.started)}`;
+  return `<tr><td>${esc(name)}${e.ended ? "" : " (now)"}</td><td>${esc(days)}</td>
+    <td class="n">${p.ie_red ? Math.round(p.ie_red.value) : "–"} / ${p.ie_orange_or_red ? Math.round(p.ie_orange_or_red.value) : "–"}</td>
+    <td class="n">${pk(p.rivers_high)}${p.rivers_very_high && p.rivers_very_high.value ? `<br><small>${Math.round(p.rivers_very_high.value)} very high</small>` : ""}</td>
+    <td class="n">${pk(p.wind_ie_share_pct, "%")}</td><td class="n">${pk(p.trains_late_pct, "%")}</td>
+    <td>${top ? `${esc(top.name)}, ${esc(top.river)}<br><small>${esc(top.band.toLowerCase())}, ${at(top.t)}</small>` : "–"}</td></tr>`;
+}
+async function drawRecord() {
+  let r;
+  try { r = await get(ROOT + "data/storms/as-it-happened.json"); } catch (e) { return; }
+  const rows = [...(r.current ? [r.current] : []), ...[...(r.episodes || [])].reverse()];
+  if (!rows.length) return;
+  $("record").hidden = false;
+  $("record-title").textContent = r.current ? "As it happens" : "As it happened";
+  $("record-note").textContent = (r.current
+    ? `Recording since ${at(r.current.started)}: ${r.current.snapshots.length} snapshot${r.current.snapshots.length === 1 ? "" : "s"} so far. Each figure is the peak so far, with when it happened. `
+    : "") + "Every 15 minutes while orange or red warnings are in force, the site records its own measures: counties under warnings, river gauges high for the time of year (OPW), wind's share of demand in Ireland (EirGrid), and the share of trains running five minutes or more late (Irish Rail). Recording began on 23 December 2026.";
+  $("record-table").querySelector("tbody").innerHTML = rows.map(recordRow).join("");
+}
+
 async function load() {
   if (!H) {
     try { H = await get(ROOT + "data/storms/history.json"); }
@@ -163,6 +190,7 @@ async function load() {
   const strong = d ? d.warnings.filter(w => (LV[w.level] || 0) >= 2) : [];
   if (strong.length) drawLive(d); else drawQuiet(d);
   drawTable();
+  drawRecord();
 }
 
 load();

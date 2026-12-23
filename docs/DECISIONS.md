@@ -2,6 +2,10 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-23 · Record each storm as it happens
+**Context:** Storms are when the site is most useful, but its live picture (how high rivers rose, how much wind, how late the trains) disappeared once the storm passed: only warnings could be compared afterwards.
+**Decision:** While an orange/amber or red warning is in force anywhere, and for six hours after, every refresh snapshots what the site already measures: counties under orange+ and red on both sides, OPW gauges high / very high / exceptional for the time of year and the highest ones, wind generation and share both sides, and the share of trains late. Each storm keeps its peaks with when they happened. One small file (`data/storms/as-it-happened.json`, restored from the live site and archived daily); nothing is recorded between storms. Storms are named when Met Éireann's warnings name them, otherwise by start date. New sources (gusts, buoys, power cuts) are added as fields, not new pages.
+
 ## 2026-12-23 · A status page, and a check from outside
 **Context:** The health check runs inside the refresh, so if the refresh stops entirely, nothing complains; and there was no single place to see whether each source is current.
 **Decision:** `/status/` shows each live source's newest reading against its limit, using the health check's own rules (`pipelines/status.py` writes `data/status.json` every run), plus a live check of the warnings API from the visitor's browser and the latest weekly, monthly and accuracy-check issues. The refresh-timer Worker now also reads that file, the homepage and the warnings API every 15 minutes and emails through Cloudflare Email Routing: once when the site passes 75 minutes without updating and once a day after, and at most every three hours while the homepage or API doesn't answer. Stateless timing rules instead of storage; no third-party monitor.

@@ -185,6 +185,11 @@ jobs:
         id: leads
         continue-on-error: true
         run: python pipelines/leads.py _site
+      # Storm file, part 2: while orange/red warnings are in force, snapshot rivers, wind, trains and warnings.
+      - name: Storm recorder
+        if: ${{ !cancelled() && steps.state.outcome == 'success' }}
+        continue-on-error: true
+        run: python pipelines/storm_record.py _site
       # The /status/ page: each source's newest reading against its limit, same rules as the health check.
       - name: Status page data
         if: ${{ !cancelled() && steps.state.outcome == 'success' }}

@@ -95,8 +95,10 @@ lookup, the shared events record, page analytics, data downloads, and per-area a
 - **Storm file (15).** First part built (Dec 2026): `/tiles/storms/` ranks every named storm since
   2015 by the counties Met Éireann put under red, orange or any warning, and becomes a live storm page
   (with a homepage banner) while orange or red warnings are in force, showing where the storm ranks
-  alongside rivers, wind and trains. NI joins the ranking from our own log (21 Dec 2026). Next:
-  record each storm's peak river levels, wind and train delays as it happens; peak gusts (Met
+  alongside rivers, wind and trains. NI joins the ranking from our own log (21 Dec 2026). Part 2
+  built (23 Dec 2026): each storm is recorded as it happens (`pipelines/storm_record.py`): every
+  refresh while orange/red warnings are in force, counties under warnings both sides, rivers high,
+  wind and trains, with each storm's peaks and when they happened, shown on the storms page. Next: peak gusts (Met
   Éireann observations); waves and storm surge (Marine Institute buoys and tide gauges); homes
   without power if ESB Networks and NIE Networks agree.
 - **Written narrative (enabler).** Built: a weekly Claude-written read on the week, checked against the facts and approved before publishing (`docs/NARRATIVE.md`). Next: the same for each area page.
