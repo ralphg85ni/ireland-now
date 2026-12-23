@@ -18,10 +18,16 @@ def build(ctx):
     for area in ctx.registry:
         aid = area["id"]
         if area["jurisdiction"] == "NI":
+            a = d["areas"].get(aid) or {}
+            extra = ""
+            if a.get("running"):
+                n = a["running"]
+                extra = (f" Right now {n} Bus Éireann bus{'es' if n != 1 else ''} on cross-border routes "
+                         f"{'are' if n != 1 else 'is'} here, {a['late']} running 5 minutes or more late.")
             out[aid] = {"note": True, "severity": "none", "link": "tiles/buses-now/",
-                        "headline": "Translink's buses aren't included yet: we're waiting for access to its live data. "
-                                    "The bus figures cover Dublin Bus, Go-Ahead Ireland and Bus Éireann.",
-                        "facts": {"covered": False}}
+                        "headline": "Translink's buses aren't included yet: we're waiting for access to its live data." + extra,
+                        "facts": {"covered": False, "cross_border_running": a.get("running", 0),
+                                  "cross_border_late": a.get("late", 0)}}
             continue
         a = d["areas"].get(aid)
         if not a or (not a["running"] and not a["cancelled_today"]):

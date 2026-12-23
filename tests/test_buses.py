@@ -56,3 +56,21 @@ def test_no_key_stops_cleanly(b, monkeypatch):
     monkeypatch.delenv("NTA_API_KEY", raising=False)
     with pytest.raises(SystemExit):
         b.fetch_feed()
+
+
+def test_ni_council_note_mentions_cross_border_buses(tmp_path):
+    import json
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pipelines"))
+    from area_cards import buses as card
+    (tmp_path / "buses-now").mkdir()
+    (tmp_path / "buses-now" / "live.json").write_text(json.dumps({"areas": {
+        "derry-city-and-strabane": {"running": 2, "late": 1, "very_late": 0, "early": 0, "cancelled_today": 0}}}))
+    class Ctx:
+        data = tmp_path
+        registry = [{"id": "derry-city-and-strabane", "name": "Derry City and Strabane", "jurisdiction": "NI"},
+                    {"id": "belfast", "name": "Belfast", "jurisdiction": "NI"}]
+    out = card.build(Ctx())
+    assert "2 Bus Éireann buses on cross-border routes are here, 1 running" in out["derry-city-and-strabane"]["headline"]
+    assert "cross-border" not in out["belfast"]["headline"]

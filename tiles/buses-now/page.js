@@ -44,10 +44,11 @@ Promise.all([get("live.json"), get("summary.json").catch(() => null)]).then(([d,
       return `<tr><td>${esc(op)}</td><td class="num">${fmt(b.running)}</td><td class="num">${fmt(b.on_time)}</td><td class="num">${fmt(b.late)}</td><td class="num">${fmt(b.early)}</td><td class="num">${share(b)}</td><td class="num">${fmt(b.cancelled_today)}</td>${showHist ? `<td class="num">${h && h.late_pct != null ? h.late_pct.toFixed(0) + "%" : "–"}</td>` : ""}</tr>`; }).join("")}</tbody>`;
 
   // Counties
-  const rows = Object.entries(d.areas).filter(([, a]) => a.jurisdiction === "IE").map(([id, a]) => ({ id, ...a,
+  const rows = Object.entries(d.areas).map(([id, a]) => ({ id, ...a,
     late_pct: a.running >= 5 ? a.late / a.running * 100 : null, avg: showHist && hist[`area:${id}`] ? hist[`area:${id}`].late_pct : null }));
   const cols = [
-    ["name", "County", r => `<a href="../../area/${r.id}/">${esc(r.name)}</a>`, false],
+    ["name", "County or council", r => `<a href="../../area/${r.id}/">${esc(r.name)}</a>` +
+      (r.jurisdiction === "NI" ? `<div class="note">Northern Ireland: cross-border Bus Éireann routes only</div>` : ""), false],
     ["running", "Running", r => fmt(r.running), true],
     ["on_time", "On time", r => fmt(r.on_time), true],
     ["late", "Late", r => fmt(r.late), true],
@@ -65,7 +66,8 @@ Promise.all([get("live.json"), get("summary.json").catch(() => null)]).then(([d,
     table.querySelectorAll("th button").forEach(b => b.addEventListener("click", () => { sortKey = b.dataset.k; draw(); }));
   };
   draw();
-  document.getElementById("county-note").textContent = "On time, late and early add up to the buses running. A late share needs at least 5 buses running. " +
+  document.getElementById("county-note").textContent = "On time, late and early add up to the buses running, and the rows add up to the island total. A late share needs at least 5 buses running. " +
+    "Northern Ireland's council areas appear when a cross-border Bus Éireann bus is there; Translink's buses aren't included yet. " +
     "Cancelled trips count against every county their route serves. Tap a column heading to sort." +
     (showHist ? "" : " A column with each county's record over the last 30 days appears once a few days have built up.");
 
