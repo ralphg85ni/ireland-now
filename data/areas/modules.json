@@ -23,6 +23,11 @@
           "id": "electricity",
           "title": "Electricity",
           "kind": "static"
+        },
+        {
+          "id": "ev",
+          "title": "EV chargers",
+          "kind": "static"
         }
       ]
     },

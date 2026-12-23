@@ -54,9 +54,14 @@ def trains():
     return datetime.fromisoformat(d["generated_utc"])
 
 
+def ev():
+    d = json.loads((DATA / "ev-now" / "live.json").read_text())
+    return datetime.fromisoformat(d["updated_utc"].replace("Z", "+00:00"))
+
+
 # name: (newest reading, hours allowed). EirGrid figures normally run an hour or two behind;
 # air readings reach the EEA a few hours late.
-SOURCES = {"wind": (wind, 6), "carbon": (carbon, 6), "air": (air, 8), "trains": (trains, 3),
+SOURCES = {"wind": (wind, 6), "carbon": (carbon, 6), "air": (air, 8), "trains": (trains, 3), "ev": (ev, 3),
            "air_ireland": (air_side("IE"), 8), "air_northern_ireland": (air_side("NI"), 8)}
 
 

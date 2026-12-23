@@ -33,7 +33,7 @@ The **Check every source is fresh** step failed. Notifications come once when a 
 once a day later; in between, runs pass with a warning.
 
 - **Which source?** The error line names it: wind, carbon (both EirGrid/SONI), trains (Irish Rail),
-  air (EEA and UK-AIR).
+  air (EEA and UK-AIR), ev (TII's Data Exchange Platform).
 - **Is it them or us?** Open the run log for that source's step. An empty answer, a timeout or HTTP 5xx
   is them: wait. EirGrid's Smart Grid Dashboard has had outages of several hours (21 Dec 2026). The
   pages already say how old their data is.
@@ -49,6 +49,18 @@ side's readings couldn't be fetched. Each side keeps its last good stations (`da
   midday: the European Environment Agency's download service refusing our requests).
 - Their outage: wait. A lasting block or a changed API: check the EEA download service pages for notices,
   and consider EPA Ireland's own data as an alternative source (licence and terms first).
+
+## EV chargers now looks wrong
+
+- **Stale:** TII's endpoint (`https://dxp.tii.ie/ocpi/dynamic`) is down or rate-limiting us. The step
+  keeps the last good data. TII says it applies rate limits to "excessive polling"; every 15 minutes
+  is well inside normal use, but if they block us, contact AFIRdata@tii.ie.
+- **Chargers "not in the site list" climbing:** the site list (`data/ev-now/sites.json`) rebuilds
+  once a day. To force it, delete that file and start a run by hand.
+- **A big jump in out of order:** usually one operator's whole network reporting a fault. The
+  operator table on the page shows which. It's real data, not ours to fix.
+- **Rejected by the sanity limits:** fewer than half as many chargers as last run, or counts that
+  don't add up. Check the feed by hand before loosening anything.
 
 ## "New data failed the sanity limits, so the last good copy is kept"
 

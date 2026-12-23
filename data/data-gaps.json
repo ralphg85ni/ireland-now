@@ -67,6 +67,17 @@
         "status": "missing",
         "detail": "No open archive of Met Office warnings; Ireland Now's own log starts 21 Dec 2026"
       }
+    },
+    {
+      "topic": "EV charger status",
+      "ireland": {
+        "status": "open",
+        "detail": "TII Data Exchange Platform: every public charger, live, under EU AFIR rules"
+      },
+      "northern_ireland": {
+        "status": "partial",
+        "detail": "Each operator publishes its own feed under UK rules; no single feed"
+      }
     }
   ]
 }

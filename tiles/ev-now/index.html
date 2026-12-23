@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://tile.openstreetmap.org https://irelandrivers.goatcounter.com; connect-src 'self' https://irelandrivers.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>EV Chargers Now</title>
+  <meta name="description" content="Every public EV charger in Ireland, live: how many are free, in use or out of order, county by county, with a record of how reliable they are.">
+  <link rel="canonical" href="https://irelandnow.org/tiles/ev-now/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ireland Now">
+  <meta property="og:title" content="EV Chargers Now · Ireland Now">
+  <meta property="og:description" content="Every public EV charger in Ireland, live: free, in use or out of order, county by county.">
+  <meta property="og:url" content="https://irelandnow.org/tiles/ev-now/">
+  <meta property="og:image" content="https://irelandnow.org/assets/social/ev-now.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="EV Chargers Now: every public charger in Ireland, live.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <style>
+    :root { --s-out: #dc3c3d; --s-some: #f18a59; --s-use: #257de0; --s-free: #9aa19d; --l-use: #257de0; --l-out: #e0621f; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --s-use: #338ced; --s-free: #6b726e; --l-use: #338ced; --l-out: #ef7a3a; } }
+    :root[data-theme="dark"] { --s-use: #338ced; --s-free: #6b726e; --l-use: #338ced; --l-out: #ef7a3a; }
+    #now { grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
+    #map { height: 480px; border-radius: var(--radius); border: 1px solid var(--border); background: var(--surface); }
+    @media (max-width: 600px) { #map { height: 380px; } }
+    #map .leaflet-tile-pane { filter: grayscale(1) contrast(.85) brightness(1.08); opacity: .85; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #map .leaflet-tile-pane { filter: grayscale(1) invert(1) brightness(.85) contrast(.9); opacity: .9; } }
+    :root[data-theme="dark"] #map .leaflet-tile-pane { filter: grayscale(1) invert(1) brightness(.85) contrast(.9); opacity: .9; }
+    .leaflet-popup-content { font-family: var(--font); font-size: 13px; line-height: 1.5; }
+    .scale { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 14px; color: var(--muted); margin: 12px 0 0; }
+    .sw { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+    .bar { display: flex; height: 26px; border-radius: 4px; overflow: hidden; gap: 2px; background: var(--bg); margin: 16px 0 6px; }
+    .bar div { height: 100%; min-width: 2px; }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    th button { all: unset; cursor: pointer; } th button:focus-visible { outline: 2px solid var(--accent); border-radius: 3px; }
+    th button[aria-sort]::after { content: " ↓"; color: var(--muted); }
+    .list { display: grid; gap: 8px; }
+    .item { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .item .name { font-weight: 500; } .item .meta { font-size: 13px; color: var(--muted); }
+    .more { justify-self: start; font: inherit; font-size: 14px; color: var(--accent); background: none; border: 1px solid var(--border); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+    .legend .use { color: var(--l-use); } .legend .out { color: var(--l-out); }
+    .legend .use, .legend .out { font-weight: 500; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="../../">Ireland Now</a>
+      <nav><a href="../data-gaps/">Data gaps</a></nav>
+    </header>
+
+    <h1>EV chargers now</h1>
+    <p class="lede">Every public electric car charger in Ireland, live: how many are free, in use or out of order right now, county by county. Updated every 15 minutes.</p>
+
+    <h2>Right now</h2>
+    <div class="stats" id="now"></div>
+    <div class="bar" id="bar" role="img"></div>
+    <div class="scale" id="bar-key"></div>
+    <p class="note" id="now-note"></p>
+
+    <h2>Every charging site</h2>
+    <p class="note">One dot per site. Sites with chargers out of order are drawn on top. Tap a dot for its chargers.</p>
+    <div id="map" role="img" aria-label="Map of public EV charging sites in Ireland, coloured by whether their chargers are free, in use or out of order."></div>
+    <div class="scale" id="map-key"></div>
+
+    <h2>The last 48 hours</h2>
+    <p class="note">Chargers in use and out of order, every 15 minutes.</p>
+    <div class="controls"><div class="legend" aria-hidden="true"><span class="use">In use</span><span class="out">Out of order</span></div></div>
+    <div class="chart" id="recent"></div>
+
+    <h2>County by county</h2>
+    <p class="note" id="county-note">Tap a column heading to sort.</p>
+    <div class="table-scroll"><table id="counties"></table></div>
+
+    <h2>Sites with every charger out of order</h2>
+    <p class="note" id="dead-note"></p>
+    <div class="list" id="dead"></div>
+
+    <h2>By operator</h2>
+    <p class="note">Share of each operator's chargers reporting out of order right now. A snapshot, not a verdict: one broken site can move a small network's figure a lot.</p>
+    <div class="table-scroll"><table id="operators"></table></div>
+
+    <h2>About this page</h2>
+    <p class="note">Why it exists: charging apps show one charger at a time. Nobody shows the whole public network at once, or keeps a record of how reliable it is from county to county. This page does both, and the record grows every 15 minutes.</p>
+    <p class="note">Where the data comes from: under the EU's Alternative Fuels Infrastructure Regulation (AFIR), every public charge point operator in Ireland must report each charger's status to Transport Infrastructure Ireland's Data Exchange Platform within a minute of it changing. We read that feed every 15 minutes. "Free" means available; "in use" means charging, or a car parked in the bay; "out of order" means the operator reports it out of order or inoperative; "not reporting" means the operator can't currently see it.</p>
+    <p class="note">How long a charger has been out of order is our own record, counted from the first time we saw it out of order (the feed's own timestamps change whenever an operator re-sends its data). Our record started on 23 December 2026. A charger counts once per bay; a site with four bays counts as four.</p>
+    <p class="note">Northern Ireland isn't covered: its chargers report under UK rules, where each operator publishes its own feed and there's no single one yet. A few chargers have no power rating in the feed, so they aren't counted as fast or slow.</p>
+
+    <footer>Data: Transport Infrastructure Ireland, Data Exchange Platform (CC BY 4.0). Map © OpenStreetMap contributors.</footer>
+    <p class="maker">Made by <a href="https://www.linkedin.com/in/ralphgraham85">Ralph Graham</a> · <a href="../../about/">About Ireland Now</a> · <a href="mailto:hello@irelandnow.org">hello@irelandnow.org</a></p>
+  </div>
+
+  <div class="tip" id="tip" role="presentation"></div>
+
+  <script src="../../assets/vendor/leaflet/leaflet.js"></script>
+  <script src="page.js"></script>
+  <script data-goatcounter="https://irelandrivers.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,3 +1,7 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# EV chargers now: rebuilt every run/day and restored from the live site; too big to archive daily
+data/ev-now/sites.json
+data/ev-now/map.json

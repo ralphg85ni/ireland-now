@@ -1,0 +1,667 @@
+{
+ "updated_utc": "2026-12-23T22:32Z",
+ "newest_change_utc": "2026-12-23T22:32Z",
+ "sites_built_utc": "2026-12-23T22:31Z",
+ "island": {
+  "free": 3619,
+  "in_use": 239,
+  "out": 125,
+  "unknown": 137,
+  "total": 4120,
+  "long_out": 0
+ },
+ "fast": {
+  "free": 1171,
+  "in_use": 98,
+  "out": 63,
+  "unknown": 27,
+  "total": 1359,
+  "long_out": 0
+ },
+ "fast_kw": 50,
+ "long_out_days": 7,
+ "areas": {
+  "carlow": {
+   "free": 68,
+   "in_use": 2,
+   "out": 0,
+   "unknown": 0,
+   "total": 70,
+   "long_out": 0,
+   "name": "Carlow",
+   "jurisdiction": "IE"
+  },
+  "cavan": {
+   "free": 60,
+   "in_use": 4,
+   "out": 4,
+   "unknown": 6,
+   "total": 74,
+   "long_out": 0,
+   "name": "Cavan",
+   "jurisdiction": "IE"
+  },
+  "clare": {
+   "free": 105,
+   "in_use": 3,
+   "out": 14,
+   "unknown": 4,
+   "total": 126,
+   "long_out": 0,
+   "name": "Clare",
+   "jurisdiction": "IE"
+  },
+  "cork": {
+   "free": 377,
+   "in_use": 16,
+   "out": 12,
+   "unknown": 13,
+   "total": 418,
+   "long_out": 0,
+   "name": "Cork",
+   "jurisdiction": "IE"
+  },
+  "donegal": {
+   "free": 102,
+   "in_use": 8,
+   "out": 6,
+   "unknown": 11,
+   "total": 127,
+   "long_out": 0,
+   "name": "Donegal",
+   "jurisdiction": "IE"
+  },
+  "dublin": {
+   "free": 766,
+   "in_use": 93,
+   "out": 22,
+   "unknown": 32,
+   "total": 913,
+   "long_out": 0,
+   "name": "Dublin",
+   "jurisdiction": "IE"
+  },
+  "galway": {
+   "free": 192,
+   "in_use": 15,
+   "out": 3,
+   "unknown": 4,
+   "total": 214,
+   "long_out": 0,
+   "name": "Galway",
+   "jurisdiction": "IE"
+  },
+  "kerry": {
+   "free": 126,
+   "in_use": 8,
+   "out": 1,
+   "unknown": 4,
+   "total": 139,
+   "long_out": 0,
+   "name": "Kerry",
+   "jurisdiction": "IE"
+  },
+  "kildare": {
+   "free": 179,
+   "in_use": 16,
+   "out": 14,
+   "unknown": 7,
+   "total": 216,
+   "long_out": 0,
+   "name": "Kildare",
+   "jurisdiction": "IE"
+  },
+  "kilkenny": {
+   "free": 99,
+   "in_use": 6,
+   "out": 3,
+   "unknown": 4,
+   "total": 112,
+   "long_out": 0,
+   "name": "Kilkenny",
+   "jurisdiction": "IE"
+  },
+  "laois": {
+   "free": 80,
+   "in_use": 4,
+   "out": 2,
+   "unknown": 0,
+   "total": 86,
+   "long_out": 0,
+   "name": "Laois",
+   "jurisdiction": "IE"
+  },
+  "leitrim": {
+   "free": 12,
+   "in_use": 0,
+   "out": 0,
+   "unknown": 0,
+   "total": 12,
+   "long_out": 0,
+   "name": "Leitrim",
+   "jurisdiction": "IE"
+  },
+  "limerick": {
+   "free": 163,
+   "in_use": 6,
+   "out": 13,
+   "unknown": 7,
+   "total": 189,
+   "long_out": 0,
+   "name": "Limerick",
+   "jurisdiction": "IE"
+  },
+  "longford": {
+   "free": 55,
+   "in_use": 1,
+   "out": 0,
+   "unknown": 2,
+   "total": 58,
+   "long_out": 0,
+   "name": "Longford",
+   "jurisdiction": "IE"
+  },
+  "louth": {
+   "free": 109,
+   "in_use": 8,
+   "out": 7,
+   "unknown": 4,
+   "total": 128,
+   "long_out": 0,
+   "name": "Louth",
+   "jurisdiction": "IE"
+  },
+  "mayo": {
+   "free": 164,
+   "in_use": 3,
+   "out": 1,
+   "unknown": 4,
+   "total": 172,
+   "long_out": 0,
+   "name": "Mayo",
+   "jurisdiction": "IE"
+  },
+  "meath": {
+   "free": 153,
+   "in_use": 6,
+   "out": 1,
+   "unknown": 4,
+   "total": 164,
+   "long_out": 0,
+   "name": "Meath",
+   "jurisdiction": "IE"
+  },
+  "monaghan": {
+   "free": 37,
+   "in_use": 6,
+   "out": 0,
+   "unknown": 2,
+   "total": 45,
+   "long_out": 0,
+   "name": "Monaghan",
+   "jurisdiction": "IE"
+  },
+  "offaly": {
+   "free": 67,
+   "in_use": 2,
+   "out": 0,
+   "unknown": 3,
+   "total": 72,
+   "long_out": 0,
+   "name": "Offaly",
+   "jurisdiction": "IE"
+  },
+  "roscommon": {
+   "free": 60,
+   "in_use": 6,
+   "out": 0,
+   "unknown": 3,
+   "total": 69,
+   "long_out": 0,
+   "name": "Roscommon",
+   "jurisdiction": "IE"
+  },
+  "sligo": {
+   "free": 61,
+   "in_use": 2,
+   "out": 0,
+   "unknown": 2,
+   "total": 65,
+   "long_out": 0,
+   "name": "Sligo",
+   "jurisdiction": "IE"
+  },
+  "tipperary": {
+   "free": 135,
+   "in_use": 7,
+   "out": 10,
+   "unknown": 3,
+   "total": 155,
+   "long_out": 0,
+   "name": "Tipperary",
+   "jurisdiction": "IE"
+  },
+  "waterford": {
+   "free": 97,
+   "in_use": 3,
+   "out": 4,
+   "unknown": 0,
+   "total": 104,
+   "long_out": 0,
+   "name": "Waterford",
+   "jurisdiction": "IE"
+  },
+  "westmeath": {
+   "free": 110,
+   "in_use": 2,
+   "out": 4,
+   "unknown": 2,
+   "total": 118,
+   "long_out": 0,
+   "name": "Westmeath",
+   "jurisdiction": "IE"
+  },
+  "wexford": {
+   "free": 123,
+   "in_use": 5,
+   "out": 0,
+   "unknown": 5,
+   "total": 133,
+   "long_out": 0,
+   "name": "Wexford",
+   "jurisdiction": "IE"
+  },
+  "wicklow": {
+   "free": 119,
+   "in_use": 7,
+   "out": 4,
+   "unknown": 11,
+   "total": 141,
+   "long_out": 0,
+   "name": "Wicklow",
+   "jurisdiction": "IE"
+  }
+ },
+ "operators": [
+  {
+   "name": "ESB ecars",
+   "free": 952,
+   "in_use": 116,
+   "out": 40,
+   "unknown": 32,
+   "total": 1140,
+   "long_out": 0
+  },
+  {
+   "name": "EZO",
+   "free": 940,
+   "in_use": 23,
+   "out": 24,
+   "unknown": 33,
+   "total": 1020,
+   "long_out": 0
+  },
+  {
+   "name": "ePower",
+   "free": 839,
+   "in_use": 40,
+   "out": 22,
+   "unknown": 50,
+   "total": 951,
+   "long_out": 0
+  },
+  {
+   "name": "Circle K Energy Ltd (RoI)",
+   "free": 171,
+   "in_use": 10,
+   "out": 5,
+   "unknown": 0,
+   "total": 186,
+   "long_out": 0
+  },
+  {
+   "name": "Applegreen Electric",
+   "free": 162,
+   "in_use": 9,
+   "out": 5,
+   "unknown": 0,
+   "total": 176,
+   "long_out": 0
+  },
+  {
+   "name": "Weev",
+   "free": 135,
+   "in_use": 11,
+   "out": 10,
+   "unknown": 9,
+   "total": 165,
+   "long_out": 0
+  },
+  {
+   "name": "Q-Park",
+   "free": 137,
+   "in_use": 3,
+   "out": 0,
+   "unknown": 5,
+   "total": 145,
+   "long_out": 0
+  },
+  {
+   "name": "Lidl Ireland GmbH",
+   "free": 103,
+   "in_use": 4,
+   "out": 18,
+   "unknown": 8,
+   "total": 133,
+   "long_out": 0
+  },
+  {
+   "name": "Tesla Motors Ireland Limited",
+   "free": 101,
+   "in_use": 11,
+   "out": 0,
+   "unknown": 0,
+   "total": 112,
+   "long_out": 0
+  },
+  {
+   "name": "IONITY",
+   "free": 40,
+   "in_use": 8,
+   "out": 0,
+   "unknown": 0,
+   "total": 48,
+   "long_out": 0
+  },
+  {
+   "name": "InstaVolt Europe Ltd",
+   "free": 26,
+   "in_use": 3,
+   "out": 0,
+   "unknown": 0,
+   "total": 29,
+   "long_out": 0
+  },
+  {
+   "name": "Blink Charging",
+   "free": 12,
+   "in_use": 1,
+   "out": 0,
+   "unknown": 0,
+   "total": 13,
+   "long_out": 0
+  },
+  {
+   "name": "Porsche Sales & Marketplace GmbH",
+   "free": 1,
+   "in_use": 0,
+   "out": 1,
+   "unknown": 0,
+   "total": 2,
+   "long_out": 0
+  }
+ ],
+ "sites_all_out": [
+  {
+   "name": "ePower EV Charging Irish Rail - Cork Kent Station",
+   "town": "Cork",
+   "operator": "ePower",
+   "area": "cork",
+   "chargers": 6,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 51.901614,
+   "lon": -8.458172
+  },
+  {
+   "name": "ESB ecars Shannon Town Centre, Tullyvarraga, Shannon, Clare",
+   "town": "Shannon",
+   "operator": "ESB ecars",
+   "area": "clare",
+   "chargers": 6,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 52.710999,
+   "lon": -8.880958
+  },
+  {
+   "name": "ePower EV Charging Kildare Innovation Campus",
+   "town": "Leixlip",
+   "operator": "ePower",
+   "area": "kildare",
+   "chargers": 4,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 53.355853,
+   "lon": -6.514719
+  },
+  {
+   "name": "ESB ecars Ennis Road Retail Centre Hub, Ennis Road, Coolraine, Limerick",
+   "town": "Coolraine",
+   "operator": "ESB ecars",
+   "area": "limerick",
+   "chargers": 4,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 52.670041,
+   "lon": -8.658858
+  },
+  {
+   "name": "Circle K Circle K M6 Athlone",
+   "town": "Moate",
+   "operator": "Circle K Energy Ltd (RoI)",
+   "area": "westmeath",
+   "chargers": 3,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 53.400792,
+   "lon": -7.827737
+  },
+  {
+   "name": "Lidl Tipperary Town",
+   "town": "Tipperay",
+   "operator": "Lidl Ireland GmbH",
+   "area": "tipperary",
+   "chargers": 3,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 52.475202,
+   "lon": -8.157822
+  },
+  {
+   "name": "Lidl Dublin - Tyrrellstown",
+   "town": "Dublin",
+   "operator": "Lidl Ireland GmbH",
+   "area": "dublin",
+   "chargers": 3,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 53.419856,
+   "lon": -6.381082
+  },
+  {
+   "name": "ESB ecars Abbey Court Hotel, Dublin Road, Nenagh, Tipperary",
+   "town": "Nenagh",
+   "operator": "ESB ecars",
+   "area": "tipperary",
+   "chargers": 2,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 52.864558,
+   "lon": -8.189447
+  },
+  {
+   "name": "ESB ecars Saint Michael's Square, Ballinasloe, Galway",
+   "town": "Ballinasloe",
+   "operator": "ESB ecars",
+   "area": "galway",
+   "chargers": 2,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 53.329333,
+   "lon": -8.220936
+  },
+  {
+   "name": "ESB ecars Gordon Place Car Park, Wolfe Tone Street, Clonmel, Tipperary",
+   "town": "Clonmel",
+   "operator": "ESB ecars",
+   "area": "tipperary",
+   "chargers": 2,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 52.353099,
+   "lon": -7.7068
+  },
+  {
+   "name": "ESB ecars Garvey's Centra Service Station, St.Marys Road, Newcastlewest, Limerick",
+   "town": "Newcastlewest",
+   "operator": "ESB ecars",
+   "area": "limerick",
+   "chargers": 2,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 52.44862,
+   "lon": -9.053228
+  },
+  {
+   "name": "ESB ecars Merchant's Quay, Limerick City, Limerick",
+   "town": "Limerick City",
+   "operator": "ESB ecars",
+   "area": "limerick",
+   "chargers": 2,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 52.667322,
+   "lon": -8.623874
+  },
+  {
+   "name": "ESB ecars Circle K Ennis, Limerick Road, Ennis, Clare",
+   "town": "Ennis",
+   "operator": "ESB ecars",
+   "area": "clare",
+   "chargers": 2,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 52.83078,
+   "lon": -8.979003
+  },
+  {
+   "name": "ESB ecars Public Car Park, N67-Milltown Malbay Road, Lahinch, Clare",
+   "town": "Lahinch",
+   "operator": "ESB ecars",
+   "area": "clare",
+   "chargers": 2,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 52.928911,
+   "lon": -9.346292
+  },
+  {
+   "name": "Milford Retail Park",
+   "town": "Milford",
+   "operator": "EZO",
+   "area": "donegal",
+   "chargers": 2,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 55.08224,
+   "lon": -7.685759
+  },
+  {
+   "name": "Lidl Ardee",
+   "town": "Ardee",
+   "operator": "EZO",
+   "area": "louth",
+   "chargers": 2,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 53.84416,
+   "lon": -6.539233
+  },
+  {
+   "name": "Centra Pilltown",
+   "town": "Piltown",
+   "operator": "EZO",
+   "area": "kilkenny",
+   "chargers": 2,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 52.351373,
+   "lon": -7.331471
+  },
+  {
+   "name": "Lidl Donegal Town",
+   "town": "Donegal",
+   "operator": "EZO",
+   "area": "donegal",
+   "chargers": 2,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 54.65845,
+   "lon": -8.087859
+  },
+  {
+   "name": "Mount Congreve",
+   "town": "Kilmeaden",
+   "operator": "Weev",
+   "area": "waterford",
+   "chargers": 2,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 52.24012,
+   "lon": -7.215459
+  },
+  {
+   "name": "Cavan Town Egg Market Car Park",
+   "town": "Cavan",
+   "operator": "Weev",
+   "area": "cavan",
+   "chargers": 2,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 53.988,
+   "lon": -7.36104
+  },
+  {
+   "name": "Lidl Naas - Newhall",
+   "town": "Kildare",
+   "operator": "Lidl Ireland GmbH",
+   "area": "kildare",
+   "chargers": 2,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 53.211184,
+   "lon": -6.699663
+  },
+  {
+   "name": "Lidl Dundalk - Blackrock 5",
+   "town": "Louth",
+   "operator": "Lidl Ireland GmbH",
+   "area": "louth",
+   "chargers": 2,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 53.970311,
+   "lon": -6.387504
+  },
+  {
+   "name": "ePower EV Charging Guinness Storehouse",
+   "town": "Dublin",
+   "operator": "ePower",
+   "area": "dublin",
+   "chargers": 1,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 53.341864,
+   "lon": -6.283363
+  },
+  {
+   "name": "ePower EV Charging Dun Laoghaire-Rathdown CoCo - Marine Court",
+   "town": "Dún Laoghaire",
+   "operator": "ePower",
+   "area": "dublin",
+   "chargers": 1,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 53.295696,
+   "lon": -6.137716
+  },
+  {
+   "name": "Dalys Road Ennis",
+   "town": "Ennis",
+   "operator": "EZO",
+   "area": "clare",
+   "chargers": 1,
+   "since_utc": "2026-12-23T22:31Z",
+   "lat": 52.849487,
+   "lon": -8.977901
+  }
+ ],
+ "sites_reporting": 1282,
+ "unmatched": 0,
+ "raw_status_counts": {
+  "AVAILABLE": 3619,
+  "CHARGING": 235,
+  "UNKNOWN": 137,
+  "OUTOFORDER": 111,
+  "BLOCKED": 4,
+  "INOPERATIVE": 14
+ },
+ "out_record_started_utc": "2026-12-23T22:31Z"
+}

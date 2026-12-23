@@ -46,6 +46,19 @@
       "group": "now"
     },
     {
+      "id": "ev-now",
+      "title": "EV chargers now",
+      "summary": "Every public electric car charger in Ireland, live: how many are free, in use or out of order, county by county, with a reliability record built every 15 minutes.",
+      "path": "tiles/ev-now/",
+      "status": "live",
+      "coverage": [
+        "IE"
+      ],
+      "data": "data/ev-now/live.json",
+      "refresh": "Every 15 minutes",
+      "group": "now"
+    },
+    {
       "id": "rivers",
       "title": "Rivers now",
       "summary": "Every OPW river gauge compared with its own history, with rain, forecasts, warnings, alerts and flood days since 1990.",

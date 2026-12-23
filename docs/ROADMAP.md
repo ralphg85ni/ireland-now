@@ -47,7 +47,7 @@ takes a different angle.
 | [CSO: Ireland and Northern Ireland regional comparison](https://www.cso.ie/en/releasesandpublications/fp/fp-inirec/irelandandnorthernireland-aregionaleconomiccomparison2023-2024/keyfindings/) | A yearly side-by-side of the two economies, including house price affordability | Local detail (county and council), kept current, connected to other pages |
 | [FactCheckNI](https://factcheckni.org/articles/are-nis-hospital-waiting-lists-over-twice-as-long-as-they-are-in-ireland/), ESRI | Careful one-off comparisons of things like waiting lists | Learn from their caveats before any comparison of public services |
 | [bout.](https://belfast-bus-live.belfastbuses.workers.dev) (unofficial) | Live Belfast Metro, Glider, Ulsterbus and Goldline buses on a map, with arrival times at your stop | No live bus map or stop times here. Ireland Now keeps the record instead: how reliable buses are, by area, over time |
-| ESB, Zapmap, pumps.ie and similar apps | Live charge point and fuel price lookups | Not rebuilt here |
+| ESB, Zapmap, pumps.ie and similar apps | Live charge point and fuel price lookups, route planning | No charger finder here. EV chargers now shows the whole network at once and keeps the reliability record by county and operator that nobody publishes |
 
 Before building anything new, check who already covers it.
 
@@ -72,7 +72,7 @@ Scores 1 to 3. "Not done" scores 1 where someone already does it well, 2 where i
 | Wasted wind: solar, and what it could have powered | 1 | 3 | 3 | 2 | 1 | 3 | 13 | Out: fails Question; fold into the cost of wasted wind |
 | Bathing water each summer | 2 | 3 | 2 | 1 | 2 | 2 | 12 | Out for now |
 | Bus punctuality record | 2 | 1 | 3 | 2 | 3 | 2 | 13 | Out until NI has an open live feed |
-| Public charge points | 2 | 3 | 2 | 1 | 2 | 2 | 12 | Out: ESB, Zapmap and the CSO cover it |
+| EV chargers now (live status and reliability record, TII feed) | 3 | 2 | 3 | 2 | 3 | 3 | **16** | Built (Ireland only; NI has no single feed) |
 | Coasts: wave buoys and tide gauges | 1 | 2 | 1 | 2 | 2 | 3 | 11 | Out: fold wave heights into the Storm file |
 | Fuel prices | 3 | 2 | 1 | 1 | 2 | 2 | 11 | Out: apps cover it; keep as a data gap row |
 | Cross-border trade | 1 | 3 | 1 | 1 | 1 | 3 | 10 | Out: InterTradeIreland does it well |

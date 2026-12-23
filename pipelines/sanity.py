@@ -138,12 +138,30 @@ def trains_summary(new, old):
     return p
 
 
+def ev(new, old):
+    p = []
+    i = new.get("island") or {}
+    between(p, "EV chargers reporting", i.get("total"), 500, 30000)
+    if i.get("total"):
+        parts = sum(i.get(k, 0) for k in ("free", "in_use", "out", "unknown"))
+        if parts != i["total"]:
+            p.append(f"EV status counts ({parts}) don't add up to the total ({i['total']})")
+        between(p, "EV chargers out of order (share)", i.get("out", 0) / i["total"], 0, 0.6)
+    if old and not p:
+        o = (old.get("island") or {}).get("total") or 0
+        if o and i["total"] < o * 0.5:
+            p.append(f"EV chargers reporting fell from {o} to {i['total']}")
+        not_backwards(p, "EV time", new.get("updated_utc"), old.get("updated_utc"))
+    return p
+
+
 # source: (folder under data/, [(file, rule)], step name in the workflow)
 SOURCES = {
     "carbon": ("carbon-now", [("live.json", carbon)]),
     "wind": ("wasted-wind", [("live.json", wind)]),
     "air": ("air-now", [("live.json", air)]),
     "trains": ("trains-now", [("live.json", trains), ("summary.json", trains_summary)]),
+    "ev": ("ev-now", [("live.json", ev)]),
 }
 
 

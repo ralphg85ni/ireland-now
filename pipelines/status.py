@@ -25,6 +25,7 @@ LABELS = {
     "wind": ("Wind power", "tiles/wasted-wind/", "EirGrid and SONI"),
     "carbon": ("Electricity carbon", "tiles/carbon-now/", "EirGrid and SONI"),
     "trains": ("Trains", "tiles/trains-now/", "Irish Rail"),
+    "ev": ("EV chargers", "tiles/ev-now/", "TII Data Exchange Platform"),
     "air": ("Air quality (whole file)", "tiles/air-now/", "EEA and UK-AIR"),
     "air_ireland": ("Air quality, Ireland", "tiles/air-now/", "EPA Ireland via the EEA"),
     "air_northern_ireland": ("Air quality, Northern Ireland", "tiles/air-now/", "UK-AIR"),

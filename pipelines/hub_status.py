@@ -7,8 +7,9 @@ Writes _site/data/hub/status.json:
 
 Tone rules, kept deliberately calm (most of the time nothing is notable):
   stale    the source hasn't updated within its normal window; the line says so
-  alert    something unusual for the whole tile (an exceptional river; very poor air at 3+ stations; half the trains late)
-  notable  worth a look (rivers high for the time of year; poor air somewhere; a third of trains late)
+  alert    something unusual for the whole tile (an exceptional river; very poor air at 3+ stations; half the trains late;
+           15% of EV chargers out of order)
+  notable  worth a look (rivers high for the time of year; poor air somewhere; a third of trains late; 8% of chargers out)
   none     everything else
 Warnings come straight from the live feed in the browser (assets/hub.js), not from here.
 """
@@ -128,6 +129,19 @@ def air(site, data):
     return {"line": line, "tone": tone, "at": hm(t)}
 
 
+def ev(site, data):
+    d = load(site / "data/ev-now/live.json", data / "ev-now/live.json")
+    t = local(d["updated_utc"].replace("Z", "+00:00"))
+    if hours_since(t) > 3:
+        return {"line": f"The charger feed hasn't updated since {when(t)}.", "tone": "stale", "at": hm(t)}
+    i = d["island"]
+    out = i["out"] / i["total"] * 100
+    line = f"{i['in_use']:,} of {i['total']:,} public chargers in use; {i['out']:,} out of order ({out:.0f}%)."
+    # about 3% out of order is normal; a jump means an operator's network is down
+    tone = "alert" if out >= 15 else "notable" if out >= 8 else "none"
+    return {"line": line, "tone": tone, "at": hm(t)}
+
+
 def rivers(site, data):
     d = load(site / "tiles/rivers-now/data.json", data / "rivers-now/data.json")
     gs = [g for g in d["gauges"] if not g.get("stale") and g.get("band") is not None]
@@ -145,7 +159,7 @@ def rivers(site, data):
     return {"line": line, "tone": tone, "at": hm(t)}
 
 
-TILES = {"carbon-now": carbon, "wasted-wind": wind, "trains-now": trains, "air-now": air, "rivers": rivers}
+TILES = {"carbon-now": carbon, "wasted-wind": wind, "trains-now": trains, "air-now": air, "rivers": rivers, "ev-now": ev}
 
 
 def main(site: Path):
