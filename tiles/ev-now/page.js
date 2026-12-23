@@ -58,6 +58,7 @@ Promise.all([get("live.json"), get("summary.json").catch(() => null)]).then(([d,
     ["free", "Free", r => fmt(r.free), true],
     ["in_use", "In use", r => fmt(r.in_use), true],
     ["out", "Out of order", r => fmt(r.out), true],
+    ["unknown", "Not reporting", r => fmt(r.unknown), true],
     ["out_pct", "Out of order now", r => `${r.out_pct.toFixed(1)}%`, true],
   ];
   if (showHist) cols.push(["avg", `Average, last ${histDays} days`, r => r.avg == null ? "–" : `${r.avg.toFixed(1)}%`, true]);
@@ -70,7 +71,7 @@ Promise.all([get("live.json"), get("summary.json").catch(() => null)]).then(([d,
     table.querySelectorAll("th button").forEach(b => b.addEventListener("click", () => { sortKey = b.dataset.k; draw(); }));
   };
   draw();
-  document.getElementById("county-note").textContent = "Tap a column heading to sort. " + (showHist
+  document.getElementById("county-note").textContent = "Free, in use, out of order and not reporting add up to each county's chargers. Tap a column heading to sort. " + (showHist
     ? `The average is the share out of order across every 15-minute check over the last ${histDays} days.`
     : "A column with each county's average over the last 30 days appears once a few days of checks have built up.");
 
@@ -95,8 +96,8 @@ Promise.all([get("live.json"), get("summary.json").catch(() => null)]).then(([d,
 
   // Operators
   const ops = d.operators.filter(o => o.total);
-  document.getElementById("operators").innerHTML = `<thead><tr><th>Operator</th><th class="num">Chargers</th><th class="num">In use</th><th class="num">Out of order</th><th class="num">Share out of order</th></tr></thead>
-    <tbody>${ops.map(o => `<tr><td>${esc(o.name)}</td><td class="num">${fmt(o.total)}</td><td class="num">${fmt(o.in_use)}</td><td class="num">${fmt(o.out)}</td><td class="num">${pct(o.out, o.total, 1)}%</td></tr>`).join("")}</tbody>`;
+  document.getElementById("operators").innerHTML = `<thead><tr><th>Operator</th><th class="num">Chargers</th><th class="num">Free</th><th class="num">In use</th><th class="num">Out of order</th><th class="num">Not reporting</th><th class="num">Share out of order</th></tr></thead>
+    <tbody>${ops.map(o => `<tr><td>${esc(o.name)}</td><td class="num">${fmt(o.total)}</td><td class="num">${fmt(o.free)}</td><td class="num">${fmt(o.in_use)}</td><td class="num">${fmt(o.out)}</td><td class="num">${fmt(o.unknown)}</td><td class="num">${pct(o.out, o.total, 1)}%</td></tr>`).join("")}</tbody>`;
 
   // Recent chart
   if (sum && sum.recent) { RECENT = sum.recent; drawRecent(); new ResizeObserver(drawRecent).observe(document.getElementById("recent")); }
