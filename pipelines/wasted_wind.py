@@ -142,11 +142,26 @@ def log_readings(readings: dict[str, dict[str, tuple[float, float]]], today: dat
         "months": summary}, indent=1) + "\n", encoding="utf-8")
 
 
+FILL_PER_RUN = 6
+
+
 def backfill_days(today: datetime) -> list[datetime]:
-    """Days to fetch for a month whose log doesn't exist yet: the 1st up to the day before yesterday."""
-    if (HIST / f"wind-{today:%Y-%m}.csv").exists():
-        return []
-    return [today.replace(day=d) for d in range(1, max(1, today.day - 1))]
+    """Earlier days this month (before yesterday, which every run fetches anyway) with fewer than 90 of
+    their 96 readings on either side, oldest first, at most FILL_PER_RUN, so each run stays short and
+    later runs fill the rest. Also repairs any gap left by an outage."""
+    have: dict[tuple[str, str], int] = {}
+    p = HIST / f"wind-{today:%Y-%m}.csv"
+    if p.exists():
+        for r in csv.DictReader(p.open()):
+            k = (r["time_local"][:10], r["region"])
+            have[k] = have.get(k, 0) + 1
+    out = []
+    for d in range(1, max(1, today.day - 1)):
+        day = today.replace(day=d)
+        k = day.strftime("%Y-%m-%d")
+        if min(have.get((k, s), 0) for s in SIDE.values()) < 90:
+            out.append(day)
+    return out[:FILL_PER_RUN]
 
 
 def main() -> int:
@@ -174,15 +189,19 @@ def main() -> int:
 
     # The monthly wind log. Never lets a logging problem stop the live figures.
     try:
-        extra = backfill_days(today)
+        extra, filled = backfill_days(today), 0
         for day in extra:
-            for key, region in REGIONS.items():
-                rows = fetch(region, day)
-                wind, demand = to_series(rows, "WIND_ACTUAL"), to_series(rows, "SYSTEM_DEMAND")
-                readings[SIDE[key]].update({t: (wind[t], demand[t]) for t in set(wind) & set(demand)})
+            try:
+                for key, region in REGIONS.items():
+                    rows = fetch(region, day)
+                    wind, demand = to_series(rows, "WIND_ACTUAL"), to_series(rows, "SYSTEM_DEMAND")
+                    readings[SIDE[key]].update({t: (wind[t], demand[t]) for t in set(wind) & set(demand)})
+                filled += 1
+            except Exception as exc:          # a slow day is skipped; a later run tries again
+                print(f"  wind log: {day:%d %b} not filled ({exc})", file=sys.stderr)
         log_readings(readings, today)
         if extra:
-            print(f"Wind log: filled {len(extra)} earlier days of {today:%B %Y}")
+            print(f"Wind log: filled {filled} of {len(extra)} earlier days of {today:%B %Y} this run")
     except Exception as exc:
         print(f"::warning::Wind log not updated: {exc}", file=sys.stderr)
 
