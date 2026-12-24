@@ -1,7 +1,7 @@
 # Product brief
 
-**Status: draft.** Lines marked *(proposed)* are choices still to be confirmed. The why behind past
-decisions is in DECISIONS.md; scoring of new ideas is in ROADMAP.md.
+**Status: agreed 24 December 2026.** The why behind past decisions is in DECISIONS.md; scoring of
+new ideas is in ROADMAP.md.
 
 ## What it is
 
@@ -10,15 +10,15 @@ with a record that most live feeds don't keep.
 
 ## Who it's for
 
-- **First:** someone who lives on the island and wants to know how things are where they are. *(proposed)*
+- **First:** someone who lives on the island and wants to know how things are where they are.
 - **Second:** journalists, local representatives and researchers who want the record by county or
-  council, with sources they can check. *(proposed)*
+  council, with sources they can check.
 - **Not for:** people who need a trip planner, a charger finder or an alerting service for safety
   decisions. Official sources and apps do those, and we link to them.
 
 ## Front door
 
-**Your area now**: a page for each county and council. *(proposed)* The homepage and anything shared
+**Your area now**: a page for each county and council. The homepage and anything shared
 should lead there first; topic pages are the evidence behind it.
 
 ## Principles
@@ -29,7 +29,7 @@ should lead there first; topic pages are the evidence behind it.
    checked or explained doesn't go on the page.
 4. **Plain words.** No jargon a neighbour wouldn't know.
 5. **Phone first.** Readable at phone width, light and dark. Target: a page is usable within three
-   seconds on a phone. *(proposed, not yet measured)*
+   seconds on a phone. *(not yet measured)*
 6. **Official sources only**, credited, with their licence terms followed.
 7. **Figures come from data and code, never from a model.** Anything Claude drafts is reviewed before
    it is published.
@@ -39,9 +39,9 @@ should lead there first; topic pages are the evidence behind it.
 
 - What someone else already does well (see "Good neighbours" in ROADMAP.md).
 - Data that connects to nothing already here.
-- A new page while existing ones have no readers or unchecked figures. *(proposed)*
+- A new page while existing ones have no readers or unchecked figures.
 
-## How we'll know it's working *(proposed)*
+## How we'll know it's working
 
 - People return to an area page (GoatCounter).
 - Someone outside the project quotes or links a figure.
