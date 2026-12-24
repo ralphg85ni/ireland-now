@@ -79,6 +79,11 @@ jobs:
         id: trains
         continue-on-error: true
         run: python pipelines/trains_now.py
+      - name: Train stops (lateness by station, for the area pages)
+        id: trainstops
+        continue-on-error: true
+        timeout-minutes: 4
+        run: python pipelines/train_stops.py
       - name: Carbon now
         id: carbon
         continue-on-error: true
@@ -272,6 +277,7 @@ jobs:
           SANITY_FAILED: ${{ steps.sanity.outputs.failed }}
         run: |
           [ "${{ steps.areas.outcome }}" = "failure" ] && echo "::warning::Your area now pages didn't rebuild this run"
+          [ "${{ steps.trainstops.outcome }}" = "failure" ] && echo "::warning::Train stops weren't collected this run"
           for n in $SANITY_FAILED; do OUTCOMES=$(echo "$OUTCOMES" | sed "s/\b$n=[a-z]*/$n=failure/"); done
           ok=0
           python pipelines/health.py "$OUTCOMES" || ok=1

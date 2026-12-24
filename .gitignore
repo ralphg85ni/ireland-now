@@ -7,3 +7,5 @@ data/ev-now/sites.json
 data/ev-now/map.json
 # Buses now: timetable map, restored from the live site
 data/buses-now/network.json
+# Train stops: today's working store, restored from the live site
+data/trains-now/stops-today.json

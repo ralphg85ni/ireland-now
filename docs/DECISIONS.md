@@ -181,3 +181,13 @@ Short records of product and technical choices, newest first.
 **Context:** Need near-zero cost and no servers.
 **Decision:** GitHub Actions fetch data on a schedule and commit small JSON files; GitHub Pages serves static pages.
 **Why:** Free, transparent, and git history doubles as a data archive.
+
+## 24 December 2026: trains on the area pages
+
+**Decision:** each county and council page has a Trains card: station stops today (yesterday until
+today has ten) that were 5 or more minutes late, with the worst-affected station.
+**Why:** area pages are the front door (PRODUCT.md) and had no trains. The live feed gives a train's
+position only, so `pipelines/train_stops.py` follows each train through Irish Rail's train movements
+and places each station in its area by its coordinates. One row per station per day is kept.
+**Limits:** Northern Ireland has only the Enterprise (NI Railways has no open live feed we can use).
+A journey that starts and ends between two runs is missed. No cancellations.

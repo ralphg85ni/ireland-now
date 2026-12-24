@@ -40,6 +40,7 @@ def state_files() -> dict[str, str]:
     files = [
         "wasted-wind/live.json", "wasted-wind/live-status.json", "wasted-wind/wind-monthly.json",
         "trains-now/live.json", "trains-now/summary.json", "trains-now/ni-status.json",
+        "trains-now/stations.json", "trains-now/stops-today.json",
         "air-now/live.json", "air-now/status.json", "air-now/history.json",
         "air-now/stations-IE.json", "air-now/stations-NI.json",
         "carbon-now/live.json",
@@ -49,6 +50,7 @@ def state_files() -> dict[str, str]:
     ]
     for m in months():
         files += [f"trains-now/history/snapshots-{m}.csv", f"trains-now/history/trains-{m}.csv",
+                  f"trains-now/history/stations-{m}.csv",
                   f"air-now/history/hourly-{m}.csv", f"air-now/history/stations-{m}.csv",
                   f"carbon-now/history/intensity-{m}.csv",
                   f"ev-now/history/snapshots-{m}.csv", f"ev-now/history/areas-{m}.csv",

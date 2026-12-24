@@ -15,6 +15,11 @@
           "kind": "static"
         },
         {
+          "id": "trains",
+          "title": "Trains",
+          "kind": "static"
+        },
+        {
           "id": "buses",
           "title": "Buses",
           "kind": "static"
