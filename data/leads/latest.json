@@ -1,7 +1,7 @@
 {
  "about": "Candidate leads found by code across Ireland Now's data, strongest first. A person judges them; nothing here is published or written by a model. See pipelines/leads.py.",
- "generated_utc": "2026-12-23T00:10:01+00:00",
- "count": 30,
+ "generated_utc": "2026-12-24T00:08:57+00:00",
+ "count": 29,
  "leads": [
   {
    "kind": "across",

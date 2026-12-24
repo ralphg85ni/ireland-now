@@ -1,6 +1,6 @@
 {
- "generated_local": "2026-12-23T00:09+00:00",
- "service_day": "2026-12-22",
+ "generated_local": "2026-12-24T00:07+00:00",
+ "service_day": "2026-12-23",
  "definitions": {
   "late": "5 or more minutes behind schedule",
   "very_late": "10 or more minutes behind schedule",
@@ -8,211 +8,376 @@
  },
  "today_checks": [
   {
-   "time": "04:25",
-   "running": 6,
-   "late_pct": 16.7
+   "time": "04:13",
+   "running": 2,
+   "late_pct": 100.0
   },
   {
-   "time": "05:24",
-   "running": 7,
-   "late_pct": 14.3
+   "time": "05:09",
+   "running": 3,
+   "late_pct": 66.7
   },
   {
-   "time": "06:02",
-   "running": 19,
-   "late_pct": 5.3
-  },
-  {
-   "time": "06:06",
-   "running": 20,
-   "late_pct": 5.0
-  },
-  {
-   "time": "06:16",
-   "running": 27,
-   "late_pct": 3.7
-  },
-  {
-   "time": "06:21",
-   "running": 30,
-   "late_pct": 3.3
-  },
-  {
-   "time": "06:31",
-   "running": 34,
-   "late_pct": 2.9
-  },
-  {
-   "time": "07:36",
-   "running": 63,
-   "late_pct": 12.7
-  },
-  {
-   "time": "08:29",
-   "running": 71,
-   "late_pct": 15.5
-  },
-  {
-   "time": "09:20",
-   "running": 61,
-   "late_pct": 4.9
-  },
-  {
-   "time": "10:09",
-   "running": 54,
+   "time": "06:03",
+   "running": 18,
    "late_pct": 11.1
   },
   {
-   "time": "11:00",
-   "running": 50,
-   "late_pct": 26.0
+   "time": "07:00",
+   "running": 51,
+   "late_pct": 15.7
   },
   {
-   "time": "11:43",
-   "running": 48,
-   "late_pct": 20.8
+   "time": "08:06",
+   "running": 65,
+   "late_pct": 18.5
   },
   {
-   "time": "12:28",
-   "running": 37,
-   "late_pct": 21.6
+   "time": "08:30",
+   "running": 71,
+   "late_pct": 18.3
   },
   {
-   "time": "13:36",
+   "time": "08:55",
+   "running": 59,
+   "late_pct": 18.6
+  },
+  {
+   "time": "09:51",
+   "running": 54,
+   "late_pct": 38.9
+  },
+  {
+   "time": "10:34",
+   "running": 47,
+   "late_pct": 31.9
+  },
+  {
+   "time": "11:17",
+   "running": 57,
+   "late_pct": 38.6
+  },
+  {
+   "time": "11:58",
+   "running": 53,
+   "late_pct": 41.5
+  },
+  {
+   "time": "12:54",
+   "running": 51,
+   "late_pct": 35.3
+  },
+  {
+   "time": "13:58",
+   "running": 51,
+   "late_pct": 31.4
+  },
+  {
+   "time": "14:22",
+   "running": 47,
+   "late_pct": 25.5
+  },
+  {
+   "time": "14:37",
+   "running": 47,
+   "late_pct": 25.5
+  },
+  {
+   "time": "14:52",
    "running": 50,
    "late_pct": 18.0
   },
   {
-   "time": "14:27",
-   "running": 49,
-   "late_pct": 6.1
+   "time": "15:07",
+   "running": 55,
+   "late_pct": 16.4
   },
   {
-   "time": "14:44",
+   "time": "15:22",
+   "running": 50,
+   "late_pct": 20.0
+  },
+  {
+   "time": "15:26",
+   "running": 56,
+   "late_pct": 16.1
+  },
+  {
+   "time": "15:27",
    "running": 53,
-   "late_pct": 13.2
+   "late_pct": 20.8
   },
   {
-   "time": "15:21",
+   "time": "15:37",
+   "running": 54,
+   "late_pct": 18.5
+  },
+  {
+   "time": "15:52",
+   "running": 54,
+   "late_pct": 18.5
+  },
+  {
+   "time": "16:07",
+   "running": 58,
+   "late_pct": 20.7
+  },
+  {
+   "time": "16:22",
+   "running": 57,
+   "late_pct": 29.8
+  },
+  {
+   "time": "16:27",
+   "running": 55,
+   "late_pct": 29.1
+  },
+  {
+   "time": "16:37",
    "running": 57,
    "late_pct": 26.3
   },
   {
-   "time": "16:09",
+   "time": "16:52",
    "running": 58,
-   "late_pct": 31.0
+   "late_pct": 25.9
   },
   {
-   "time": "17:06",
-   "running": 65,
-   "late_pct": 58.5
+   "time": "17:07",
+   "running": 64,
+   "late_pct": 35.9
+  },
+  {
+   "time": "17:22",
+   "running": 57,
+   "late_pct": 36.8
+  },
+  {
+   "time": "17:26",
+   "running": 60,
+   "late_pct": 30.0
   },
   {
    "time": "17:37",
+   "running": 65,
+   "late_pct": 35.4
+  },
+  {
+   "time": "17:52",
+   "running": 65,
+   "late_pct": 46.2
+  },
+  {
+   "time": "18:07",
    "running": 67,
-   "late_pct": 67.2
+   "late_pct": 43.3
   },
   {
-   "time": "17:47",
-   "running": 71,
-   "late_pct": 73.2
+   "time": "18:21",
+   "running": 66,
+   "late_pct": 39.4
   },
   {
-   "time": "18:24",
-   "running": 62,
-   "late_pct": 67.7
+   "time": "18:22",
+   "running": 66,
+   "late_pct": 39.4
   },
   {
-   "time": "18:48",
+   "time": "18:37",
+   "running": 64,
+   "late_pct": 43.8
+  },
+  {
+   "time": "18:52",
+   "running": 64,
+   "late_pct": 39.1
+  },
+  {
+   "time": "19:07",
    "running": 70,
-   "late_pct": 67.1
+   "late_pct": 54.3
+  },
+  {
+   "time": "19:22",
+   "running": 62,
+   "late_pct": 56.5
   },
   {
    "time": "19:28",
-   "running": 62,
-   "late_pct": 71.0
+   "running": 63,
+   "late_pct": 55.6
   },
   {
-   "time": "20:17",
-   "running": 50,
-   "late_pct": 72.0
+   "time": "19:37",
+   "running": 59,
+   "late_pct": 64.4
   },
   {
-   "time": "20:59",
-   "running": 50,
-   "late_pct": 46.0
+   "time": "19:52",
+   "running": 55,
+   "late_pct": 50.9
   },
   {
-   "time": "21:36",
+   "time": "20:07",
+   "running": 51,
+   "late_pct": 54.9
+  },
+  {
+   "time": "20:16",
+   "running": 51,
+   "late_pct": 56.9
+  },
+  {
+   "time": "20:22",
+   "running": 48,
+   "late_pct": 56.2
+  },
+  {
+   "time": "20:37",
+   "running": 47,
+   "late_pct": 51.1
+  },
+  {
+   "time": "20:52",
+   "running": 47,
+   "late_pct": 46.8
+  },
+  {
+   "time": "21:07",
+   "running": 45,
+   "late_pct": 40.0
+  },
+  {
+   "time": "21:16",
+   "running": 45,
+   "late_pct": 35.6
+  },
+  {
+   "time": "21:22",
+   "running": 40,
+   "late_pct": 37.5
+  },
+  {
+   "time": "21:37",
+   "running": 37,
+   "late_pct": 37.8
+  },
+  {
+   "time": "21:52",
    "running": 40,
    "late_pct": 40.0
   },
   {
-   "time": "21:38",
-   "running": 40,
-   "late_pct": 40.0
+   "time": "22:07",
+   "running": 34,
+   "late_pct": 38.2
   },
   {
    "time": "22:16",
    "running": 33,
-   "late_pct": 48.5
+   "late_pct": 33.3
   },
   {
-   "time": "22:53",
+   "time": "22:22",
+   "running": 33,
+   "late_pct": 30.3
+  },
+  {
+   "time": "22:37",
+   "running": 29,
+   "late_pct": 17.2
+  },
+  {
+   "time": "22:38",
    "running": 30,
-   "late_pct": 40.0
+   "late_pct": 26.7
   },
   {
-   "time": "23:36",
-   "running": 16,
-   "late_pct": 37.5
+   "time": "22:52",
+   "running": 32,
+   "late_pct": 18.8
   },
   {
-   "time": "00:09",
-   "running": 8,
-   "late_pct": 50.0
+   "time": "23:00",
+   "running": 29,
+   "late_pct": 13.8
+  },
+  {
+   "time": "23:02",
+   "running": 30,
+   "late_pct": 16.7
+  },
+  {
+   "time": "23:07",
+   "running": 28,
+   "late_pct": 17.9
+  },
+  {
+   "time": "23:17",
+   "running": 24,
+   "late_pct": 20.8
+  },
+  {
+   "time": "23:22",
+   "running": 20,
+   "late_pct": 15.0
+  },
+  {
+   "time": "23:37",
+   "running": 17,
+   "late_pct": 11.8
+  },
+  {
+   "time": "23:52",
+   "running": 14,
+   "late_pct": 7.1
+  },
+  {
+   "time": "00:07",
+   "running": 9,
+   "late_pct": 11.1
   }
  ],
  "worst_today": [
   {
-   "code": "P421",
-   "type": "S",
-   "departs": "20:42",
-   "origin": "Hazelhatch",
-   "destination": "Dublin Connolly",
-   "worst_late_mins": 65
+   "code": "E105",
+   "type": "D",
+   "departs": "07:51",
+   "origin": "Malahide",
+   "destination": "Greystones",
+   "worst_late_mins": 132
   },
   {
-   "code": "P419",
-   "type": "S",
-   "departs": "18:52",
-   "origin": "Hazelhatch",
-   "destination": "Grand Canal Dock",
-   "worst_late_mins": 60
-  },
-  {
-   "code": "D416",
-   "type": "S",
-   "departs": "17:09",
+   "code": "A602",
+   "type": "M",
+   "departs": "09:35",
    "origin": "Dublin Connolly",
-   "destination": "Hazelhatch",
-   "worst_late_mins": 55
+   "destination": "Rosslare Europort",
+   "worst_late_mins": 44
   },
   {
-   "code": "P220",
-   "type": "S",
-   "departs": "15:27",
-   "origin": "Newbridge",
-   "destination": "Dublin Heuston",
-   "worst_late_mins": 55
+   "code": "A714",
+   "type": "M",
+   "departs": "13:30",
+   "origin": "Dublin Heuston",
+   "destination": "Galway",
+   "worst_late_mins": 43
   },
   {
-   "code": "A118",
+   "code": "A100",
    "type": "X",
-   "departs": "14:50",
+   "departs": "05:50",
    "origin": "Dublin Connolly",
    "destination": "Belfast",
-   "worst_late_mins": 49
+   "worst_late_mins": 38
+  },
+  {
+   "code": "A721",
+   "type": "M",
+   "departs": "15:05",
+   "origin": "Galway",
+   "destination": "Dublin Heuston",
+   "worst_late_mins": 38
   }
  ],
  "daily": [
@@ -301,6 +466,39 @@
     "late": 73,
     "very_late": 31,
     "late_pct": 39.9
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "ALL": {
+    "trains": 660,
+    "late": 318,
+    "very_late": 129,
+    "late_pct": 48.2
+   },
+   "X": {
+    "trains": 30,
+    "late": 19,
+    "very_late": 11,
+    "late_pct": 63.3
+   },
+   "M": {
+    "trains": 154,
+    "late": 67,
+    "very_late": 27,
+    "late_pct": 43.5
+   },
+   "S": {
+    "trains": 287,
+    "late": 123,
+    "very_late": 32,
+    "late_pct": 42.9
+   },
+   "D": {
+    "trains": 189,
+    "late": 109,
+    "very_late": 59,
+    "late_pct": 57.7
    }
   }
  ]
