@@ -38,7 +38,7 @@ def months() -> list[str]:
 def state_files() -> dict[str, str]:
     """Local path under data/ -> path on the live site."""
     files = [
-        "wasted-wind/live.json", "wasted-wind/live-status.json",
+        "wasted-wind/live.json", "wasted-wind/live-status.json", "wasted-wind/wind-monthly.json",
         "trains-now/live.json", "trains-now/summary.json", "trains-now/ni-status.json",
         "air-now/live.json", "air-now/status.json", "air-now/history.json",
         "air-now/stations-IE.json", "air-now/stations-NI.json",
@@ -52,7 +52,8 @@ def state_files() -> dict[str, str]:
                   f"air-now/history/hourly-{m}.csv", f"air-now/history/stations-{m}.csv",
                   f"carbon-now/history/intensity-{m}.csv",
                   f"ev-now/history/snapshots-{m}.csv", f"ev-now/history/areas-{m}.csv",
-                  f"buses-now/history/snapshots-{m}.csv", f"buses-now/history/days-{m}.csv"]
+                  f"buses-now/history/snapshots-{m}.csv", f"buses-now/history/days-{m}.csv",
+                  f"wasted-wind/history/wind-{m}.csv"]
     y = datetime.now(timezone.utc).year
     files += [f"warnings-log/warnings-{y}.csv", f"warnings-log/warnings-{y - 1}.csv"]
     out = {f: f"data/{f}" for f in files}
