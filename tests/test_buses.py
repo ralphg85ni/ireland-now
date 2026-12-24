@@ -87,3 +87,12 @@ def test_bus_still_at_first_stop_with_delay_equal_to_time_since_start_has_not_le
     live, _ = b.summarise(feed, NET, {})
     a = live["all"]
     assert (a["running"], a["late"], a["not_left"]) == (2, 2, 1)
+
+
+def test_recent_position_places_the_bus(b):
+    feed = {"entity": [trip("p", "R2", "11:30:00", 60, stop="S1")]}           # next stop in Dublin
+    now = b.NOW.timestamp()
+    live, _ = b.summarise(feed, NET, {}, {"p": [52.66, -8.63, now - 60]}, lambda lat, lon: "limerick")
+    assert "limerick" in live["areas"] and "dublin" not in live["areas"]
+    live, _ = b.summarise(feed, NET, {}, {"p": [52.66, -8.63, now - 3600]}, lambda lat, lon: "limerick")
+    assert "dublin" in live["areas"]                                            # an old position is ignored

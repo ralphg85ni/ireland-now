@@ -53,6 +53,12 @@ jobs:
         run: python pipelines/state.py restore "$BASE"
       - name: Keep a copy of the last good data
         run: python pipelines/sanity.py snapshot
+      # Bus positions first: the NTA key allows one call a minute, so the delays come later in the run.
+      - name: Bus positions
+        continue-on-error: true
+        env:
+          NTA_API_KEY: ${{ secrets.NTA_API_KEY }}
+        run: python pipelines/buses_now.py --positions
 
       # Each source keeps its last good data if it's down, so one failure never blocks the rest.
       - name: Wasted wind (live grid)
@@ -71,12 +77,6 @@ jobs:
         id: ev
         continue-on-error: true
         run: python pipelines/ev_now.py
-      - name: Buses now
-        id: buses
-        continue-on-error: true
-        env:
-          NTA_API_KEY: ${{ secrets.NTA_API_KEY }}
-        run: python pipelines/buses_now.py
       - name: Warnings log
         id: warnlog
         continue-on-error: true
@@ -110,6 +110,12 @@ jobs:
 
       # Never publish implausible data: a source whose new files fail its limits gets its last good
       # copy back (pipelines/sanity.py), and the health check below reports it.
+      - name: Buses now
+        id: buses
+        continue-on-error: true
+        env:
+          NTA_API_KEY: ${{ secrets.NTA_API_KEY }}
+        run: python pipelines/buses_now.py
       - name: Sanity limits
         id: sanity
         if: ${{ !cancelled() && steps.state.outcome == 'success' }}

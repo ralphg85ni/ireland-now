@@ -25,7 +25,8 @@ grows with the clock for those. They're counted as "not_left", not as running la
   late          5 minutes or more behind   (very late: 10 or more)
   early         2 minutes or more ahead (buses shouldn't leave early)
   on time       anything between
-Where a bus is: the county or council of that next stop. Cancellations count once per trip, against
+Where a bus is: the county or council of its reported position (the vehicle feed, fetched earlier in
+the run, if under 10 minutes old); otherwise of its next predicted stop. Cancellations count once per trip, against
 every area its route serves. Buses only: rail and Luas are left out (trains have their own page).
 """
 from __future__ import annotations
@@ -51,6 +52,12 @@ OUT = ROOT / "data" / "buses-now"
 HIST = OUT / "history"
 AREAS = ROOT / "data" / "areas"
 FEED = "https://api.nationaltransport.ie/gtfsr/v2/TripUpdates?format=json"
+VEHICLES = "https://api.nationaltransport.ie/gtfsr/v2/Vehicles?format=json"
+# The key allows one call to the live API every 60 seconds, across both feeds. Positions are fetched
+# early in the run (--positions) and kept here; delays are fetched later, at least GAP_S after.
+POSITIONS = Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "nta-vehicles.json"
+GAP_S = 62
+POS_MAX_AGE_S = 600
 GTFS = "https://www.transportforireland.ie/transitData/Data/GTFS_Realtime.zip"
 UA = "irelandnow.org buses page (hello@irelandnow.org)"
 TZ = ZoneInfo("Europe/Dublin")
@@ -163,13 +170,43 @@ def network() -> dict:
 
 
 # ---------- the live feed ----------
-def fetch_feed() -> dict:
+def fetch_feed(url: str = FEED) -> dict:
     key = os.environ.get("NTA_API_KEY", "").strip()
     if not key:
         raise SystemExit("NTA_API_KEY isn't set (add it as a repository secret); buses skipped")
-    req = urllib.request.Request(FEED, headers={"User-Agent": UA, "x-api-key": key, "Cache-Control": "no-cache"})
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "x-api-key": key, "Cache-Control": "no-cache"})
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.loads(r.read())
+
+
+def fetch_positions() -> int:
+    """Early in the run: every bus's reported position, kept for the main step."""
+    import time
+    feed = fetch_feed(VEHICLES)
+    pos = {}
+    for e in feed.get("entity") or []:
+        v = g(e, "vehicle") or {}
+        trip, p = g(v, "trip") or {}, g(v, "position") or {}
+        tid, lat, lon = g(trip, "trip_id", "tripId"), p.get("latitude"), p.get("longitude")
+        if tid and lat is not None and lon is not None:
+            pos[tid] = [float(lat), float(lon), int(g(v, "timestamp", default=0) or 0)]
+    POSITIONS.write_text(json.dumps({"fetched": time.time(), "positions": pos}))
+    print(f"bus positions: {len(feed.get('entity') or [])} vehicles, {len(pos)} with a trip and a position")
+    return 0
+
+
+def load_positions() -> dict:
+    """Positions fetched earlier this run, if fresh; waits so the next call keeps the 60-second limit."""
+    import time
+    try:
+        d = json.loads(POSITIONS.read_text())
+    except Exception:
+        return {}
+    wait = GAP_S - (time.time() - d["fetched"])
+    if wait > 0:
+        print(f"waiting {wait:.0f}s to keep to the NTA's one call a minute")
+        time.sleep(wait)
+    return d["positions"] if time.time() - d["fetched"] < POS_MAX_AGE_S else {}
 
 
 def g(d: dict, *names, default=None):
@@ -215,8 +252,11 @@ def blank():
     return dict.fromkeys(KEYS, 0)
 
 
-def summarise(feed: dict, net: dict, today: dict) -> tuple[dict, dict]:
+def summarise(feed: dict, net: dict, today: dict, positions: dict | None = None, area_of=None) -> tuple[dict, dict]:
+    """positions: trip_id -> [lat, lon, unix time] from the vehicle feed; area_of(lat, lon) -> area id.
+    With a recent position (10 minutes), a bus is placed where it is; otherwise at its predicted stop."""
     routes, stops = net["routes"], net["stops"]
+    positions = positions or {}
     by_op, by_area, isl = defaultdict(blank), defaultdict(blank), blank()
     by_route = defaultdict(blank)
     unknown_route = no_delay = 0
@@ -250,7 +290,14 @@ def summarise(feed: dict, net: dict, today: dict) -> tuple[dict, dict]:
             no_delay += 1
             continue
         first = stus[0]
-        area = stops.get(g(first, "stop_id", "stopId")) or (r[3][0] if r[3] else None)
+        area = None
+        p = positions.get(g(trip, "trip_id", "tripId"))
+        if p and area_of and NOW.timestamp() - p[2] < 600:
+            area = area_of(p[0], p[1])
+            diag["placed_by_position"] += area is not None
+        if area is None:
+            area = stops.get(g(first, "stop_id", "stopId")) or (r[3][0] if r[3] else None)
+            diag["placed_by_stop"] += 1
         seq = g(first, "stop_sequence", "stopSequence")
         age = (NOW - start).total_seconds()
         at_first = seq is not None and int(seq) <= 1
@@ -390,6 +437,16 @@ def build_summary():
 
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
+    if "--positions" in sys.argv:
+        try:
+            return fetch_positions()
+        except SystemExit as e:
+            print(e)
+            return 1
+        except Exception as e:                       # positions are a nice-to-have: the main step falls back
+            print(f"::warning::bus positions not fetched ({e})")
+            return 0
+    positions = load_positions()
     try:
         feed = fetch_feed()
     except urllib.error.HTTPError as e:
@@ -401,7 +458,9 @@ def main() -> int:
         today = json.loads((OUT / "today.json").read_text())
     except Exception:
         today = {}
-    live, today = summarise(feed, net, today)
+    reg = json.loads((AREAS / "registry.json").read_text())["areas"]
+    ctx = Ctx(reg, json.loads((AREAS / "shapes.json").read_text()), ROOT, ROOT / "data")
+    live, today = summarise(feed, net, today, positions, ctx.area_of)
     if live["all"]["running"] == 0 and not today["cancelled"]:
         print("::error::No buses in the feed; keeping the last good data")
         return 1
