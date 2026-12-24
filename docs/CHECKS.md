@@ -89,7 +89,7 @@ Two checks need no Claude at all, because the official file is machine-readable 
 
 | Page | Official figure | Publisher, how often | Kind | Our side (to build) | Tolerance / test |
 |---|---|---|---|---|---|
-| Carbon now / Wasted wind (live) | Wind's share of electricity used, Ireland, per month | EirGrid monthly news release ("X% of electricity used"), early the next month; provisional SCADA | Exact | Monthly average of wind ÷ demand from our 15-minute readings. **Needs a monthly wind log started first** (we keep intensity history, not wind share) | ±2 points |
+| Carbon now / Wasted wind (live) | Wind's share of electricity used, Ireland, per month | EirGrid monthly news release ("X% of electricity used"), early the next month; provisional SCADA | Exact | `wind_share_pct` in `data/wasted-wind/wind-monthly.json` (total wind MWh ÷ total demand MWh), only when `complete` | ±2 points |
 | Wasted wind (monthly) | Dispatch-down by month, IE / NI / all-island | EirGrid and SONI workbook, monthly | Exact, *automatic* | Already read from that workbook: reconcile every published month after each update | Must equal |
 | Trains now | Punctuality by route: DART and commuter within 5 min, InterCity within 10 min | Irish Rail, every 4 weeks (13 periods a year), about a month after | Consistency | Recompute from our per-train-per-day record with the same thresholds and the same 4-week periods, by route group | Same worst and best routes; level within 10 points, otherwise explain |
 | Buses now | Low-frequency punctuality (early, late, on time), lost kilometres, by operator | NTA PSO bus performance dashboard and quarterly operator reports | Consistency | Quarterly share late and early per operator; cancelled trips per operator | Same ranking of operators and same direction quarter on quarter |
@@ -102,8 +102,9 @@ Two checks need no Claude at all, because the official file is machine-readable 
 
 ## Order of work
 
-1. **Now:** start a monthly wind log (wind MW, demand MW every 15 minutes, IE and NI), so January 2027
-   can be checked against EirGrid's release in early February. Keep a 31 December snapshot of EV
+1. **Done (24 Dec 2026):** the monthly wind log (`data/wasted-wind/history/wind-YYYY-MM.csv`, summary in
+   `wind-monthly.json`) keeps every 15-minute wind and demand reading, IE and NI, and fills gaps a few
+   days per run, so December 2026 is complete and can be checked against EirGrid's release in early January. Keep a 31 December snapshot of EV
    chargers by county for the CSO's 2026 edition.
 2. **February (checking January):** add EirGrid wind share to the monthly task, and the *automatic*
    wasted wind reconciliation.
