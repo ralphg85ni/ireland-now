@@ -1,11 +1,11 @@
 name: Checks
 
-# On every push and pull request: unit tests, page rules, script syntax, then a local build of the
+# On every push to main or a work/ branch, and every pull request: unit tests, page rules, script syntax, then a local build of the
 # whole site loaded page by page in a browser. Doesn't block publishing (the refresh runs on its own
 # schedule); a red run here means something reached main that needs fixing. See docs/RUNBOOK.md.
 on:
   push:
-    branches: [main]
+    branches: [main, "work/**"]     # code changes are tested on a work/ branch before reaching main
   pull_request:
   workflow_dispatch: {}
 

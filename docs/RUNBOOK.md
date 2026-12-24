@@ -121,12 +121,58 @@ The refresh timer has stopped and GitHub's hourly fallback is running.
   near real time (within 10 minutes), so if its side is down for long, the page must not show old ones
   (the Worker keeps its last good copy for at most 7 minutes, then drops it).
 
+## Every run stops at "Restore data from the live site"
+
+Each run first reads the last published data back from the live site (`pipelines/state.py`). It is
+deliberately strict: if the live site answers with errors, or any file comes back damaged, the run
+stops and changes nothing, rather than build on half-restored data. A live site that's simply gone
+(every page 404) is fine: the run carries on from the copy in git.
+
+Tested on 24 Dec 2026 against a fake live site:
+
+| Live site | What happens | Data |
+|---|---|---|
+| Gone (404 everywhere) | Carries on from the copy in git | Loses up to a day (back to the last daily archive) |
+| Broken (503) | Run stops; nothing published | Unchanged |
+| A file damaged | Run stops; nothing restored | Unchanged |
+
+If it keeps stopping (the outside check emails you once the site is 75 minutes old):
+
+1. Open https://irelandnow.org/data/state-stamp.json in a browser. If it loads, the problem was
+   passing: start a run by hand and see if the next one works.
+2. If the site itself is broken, a fresh publish usually fixes it, but every run stops before
+   publishing. Start a **recovery run**: Actions → Refresh and deploy → Run workflow → tick
+   **skip_restore** → Run. It builds from the copy in git and republishes. Rolling data (the
+   last day of 15-minute readings, today's bus cancellations, the EV out-of-order record since the
+   last archive) goes back to the last daily archive; history files in git are kept.
+3. Untick it afterwards: it's a one-run setting, and timer runs never use it.
+
+## Secrets and keys
+
+Values are never in this repository (GitHub push protection blocks them) and never in chat. This
+lists only what each is for and where it lives; recovery codes for the accounts belong in a
+password manager, not here.
+
+| Name | What it's for | Stored in | Expires | To replace |
+|---|---|---|---|---|
+| `GITHUB_TOKEN` (fine-grained token, Actions read and write on this repo only) | The refresh timer starting runs | Cloudflare → `irelandnow-refresh-timer` → Settings → Variables and Secrets (as a Secret) | Yearly; next by 23 Dec 2027 (reminder set for 1 Dec) | Create a new token with the same single permission, paste it over the old one, delete the old token on GitHub |
+| `NTA_API_KEY` | Buses now (NTA live feeds) | GitHub → Settings → Secrets and variables → Actions | No expiry stated | Use the secondary key from developer.nationaltransport.ie, or regenerate; update the secret |
+| `TRANSLINK_API_KEY` (when issued) | NI trains and buses | Same place as `NTA_API_KEY` | Per Translink's terms | As above |
+| `ALERT_EMAIL` binding and `ALERT_TO` | Outside-check alert emails | Cloudflare → `irelandnow-refresh-timer` → Settings | n/a | Re-add if the Worker is recreated |
+| `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` (if set) | Deploying the warnings Worker from GitHub (`deploy-worker.yml`) | GitHub Actions secrets | As created | New token from the "Edit Cloudflare Workers" template; update the secret; delete the old token |
+
+If a key leaks: revoke it at its source first (GitHub, NTA, Translink, Cloudflare), then replace it
+here. A leaked key in a commit stays in git history, so revoking is the fix, not deleting the commit.
+
 ## Checks are red (on a push or pull request)
 
 Something that reached `main` breaks a test, a page rule or a page. The site still publishes.
+Code changes go to a `work/…` branch first, and reach `main` only when Checks pass there; data
+commits from the refresh go straight to `main`.
 
 - Open the run: the failing step says which. `pages.py` lists the page and the rule (a missing
-  security policy, credit or GoatCounter tag; a broken local link; a script from another site).
+  security policy, credit or GoatCounter tag (the counter script is self-hosted in
+  `assets/vendor/goatcounter/`, so no page loads a script from another site); a broken local link; a script from another site).
   `pytest` names the test. The browser step lists pages with script errors.
 - Fix it and push. If the change is wrong rather than broken, revert it: `git revert <commit>`.
   Never force-push `main` (once the `main` ruleset is set, GitHub blocks it).

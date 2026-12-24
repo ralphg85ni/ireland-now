@@ -19,7 +19,7 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[2]
 SKIP_DIRS = {".git", "tools", "docs", "pipelines", "workers", "_site", "node_modules", "tests"}
-SCRIPT_HOSTS = {"gc.zgo.at"}
+SCRIPT_HOSTS = set()      # no third-party scripts: the visitor counter is self-hosted
 STYLE_HOSTS = {"fonts.googleapis.com"}
 
 

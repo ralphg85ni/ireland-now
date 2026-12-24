@@ -2,6 +2,9 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-24 · Hardening: self-hosted counter, recovery run, secrets list, branch first
+**Decision:** (1) GoatCounter's count.js is self-hosted (`assets/vendor/goatcounter/`, pinned to a commit of its ISC-licensed source), so no page runs a script from another site and every page's CSP is `script-src 'self'`. (2) A restore drill against a fake live site (gone, broken, damaged) confirmed the restore step never builds on bad data; the gap was that a persistently broken site stopped every run, so nothing could republish it. A manual **skip_restore** run now rebuilds from git (RUNBOOK). (3) The runbook lists each secret's name, purpose, location and expiry, never values: the names are already public in the workflows. (4) Code changes go to a `work/` branch, Checks run there, and they reach `main` only when green; the refresh's data commits still go straight to `main`.
+
 ## 2026-12-24 · "What stands out" on every page
 **Context:** Pages explained how things are measured but rarely said what matters today; a visitor had to work it out.
 **Decision:** One line under each page title (`pipelines/unusual.py` → `data/unusual.json`, shown by `assets/unusual.js`), comparing now with that page's own normal only: carbon and air against their past week, wasted wind against the same month each year since 2018, rivers against each gauge's time of year, warnings and storms against Met Éireann's archive and past seasons by the same date, last month's records. Labelled "Out of the ordinary" only when something is outside its usual range, otherwise "What stands out", with the comparison it rests on underneath. Where a page's record is too short (trains, EV, buses: under 7 days), the line says what stands out today and when "normal" will start. Code writes every line; no model.

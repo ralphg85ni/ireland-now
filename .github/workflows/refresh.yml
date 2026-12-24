@@ -19,6 +19,10 @@ on:
         description: "Rivers only: start the rolling history from data/rivers-now/history-seed.json if no live copy can be found"
         type: boolean
         default: false
+      skip_restore:
+        description: "Recovery only: build from the copy in git instead of the live site (when the live site is broken and every run stops at the restore step). Loses up to a day of rolling data. See docs/RUNBOOK.md."
+        type: boolean
+        default: false
 
 permissions: {}
 
@@ -50,7 +54,13 @@ jobs:
         id: state
         env:
           BASE: ${{ steps.pages.outputs.base_url }}
-        run: python pipelines/state.py restore "$BASE"
+          SKIP: ${{ inputs.skip_restore }}
+        run: |
+          if [ "$SKIP" = "true" ]; then
+            echo "::warning::Restore skipped by hand (recovery run): building from the copy in git"
+          else
+            python pipelines/state.py restore "$BASE"
+          fi
       - name: Keep a copy of the last good data
         run: python pipelines/sanity.py snapshot
       # Bus positions first: the NTA key allows one call a minute, so the delays come later in the run.
