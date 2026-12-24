@@ -48,8 +48,13 @@ side's readings couldn't be fetched. Each side keeps its last good stations (`da
 `stations-NI.json`), shown as having no recent reading, while the other side carries on.
 - The Air now step's log says why (`ireland failed: HTTP Error 403: Forbidden` from 23 Dec 2026 at about
   midday: the European Environment Agency's download service refusing our requests).
-- Their outage: wait. A lasting block or a changed API: check the EEA download service pages for notices,
-  and consider EPA Ireland's own data as an alternative source (licence and terms first).
+- Their outage: wait. The EEA's AQ Portal showed a "temporary service disruption" notice at the time
+  (aqportal.discomap.eea.europa.eu), with no fix date. Ireland updates by itself once it's back.
+- EPA Ireland's own API (data.epa.ie/air/api/v1, CC BY 4.0) isn't a fallback for now: on 24 Dec 2026 every
+  request, even its documentation, got an Azure WAF browser (JavaScript) challenge. Don't work around it;
+  if the EEA outage lasts, ask the EPA's open data team whether scripted access is intended.
+- While stale, the freshness check fails once when the side passes its limit and once a day after
+  (two runs each time); the site still publishes.
 
 ## Buses now isn't updating
 
