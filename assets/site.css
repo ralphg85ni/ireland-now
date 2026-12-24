@@ -118,7 +118,8 @@ details { margin-top: 16px; } summary { cursor: pointer; color: var(--accent); f
 .area-strip { margin: 0 0 16px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 22px; display: flex; gap: 12px 32px; justify-content: space-between; align-items: center; flex-wrap: wrap; }
 .area-strip h2 { margin: 0 0 2px; font-size: 22px; }
 .area-strip .note { margin: 0; }
-.area-go select { font: inherit; font-size: 16px; padding: 10px 12px; min-height: 44px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text); max-width: 100%; }
+.area-go { max-width: 100%; min-width: 0; }
+.area-go select { font: inherit; font-size: 16px; padding: 10px 12px; min-height: 44px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text); width: 100%; max-width: 100%; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* Storm mode: a banner on the homepage while orange/amber or red warnings are in force */

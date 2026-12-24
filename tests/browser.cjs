@@ -1,7 +1,7 @@
 // Browser check of the main pages.
 //   node tests/browser.cjs http://localhost:8080      (a local build: no script errors)
 //   node tests/browser.cjs https://irelandnow.org --live   (the live site: also shows real data)
-// Fails on any uncaught script error, and (live) on pages stuck loading or showing a load error,
+// Fails on any uncaught script error or sideways scrolling at phone width, and (live) on pages stuck loading or showing a load error,
 // or missing their key content.
 const { chromium } = require("playwright");
 
@@ -60,6 +60,17 @@ for (const [path, wanted, min, needsLive] of PAGES) {
         if (now < 3) errors.push(`only ${now} live tiles show a "now" line`);
       }
     }
+    // phone first: no page should scroll sideways on a narrow screen
+    await page.setViewportSize({ width: 360, height: 800 });
+    await page.waitForTimeout(300);
+    const wide = await page.evaluate(() => {
+      const w = document.documentElement.clientWidth;
+      if (document.documentElement.scrollWidth <= w + 1) return null;
+      const el = [...document.querySelectorAll("body *")].find(e => e.getBoundingClientRect().right > w + 1);
+      const name = el ? el.tagName.toLowerCase() + (el.id ? "#" + el.id : el.className ? "." + String(el.className).split(" ")[0] : "") : "?";
+      return `${document.documentElement.scrollWidth}px wide at ${w}px (first: ${name})`;
+    });
+    if (wide) errors.push(`scrolls sideways on a phone: ${wide}`);
   } catch (e) {
     errors.push(`didn't load: ${e.message.split("\n")[0]}`);
   }
