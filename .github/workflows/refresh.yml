@@ -190,6 +190,10 @@ jobs:
         id: hubstatus
         continue-on-error: true
         run: python pipelines/hub_status.py _site
+      # One "what stands out" line per page: now against that page's own normal.
+      - name: What stands out
+        continue-on-error: true
+        run: python pipelines/unusual.py _site
       # Candidate leads across all the data, for the weekly pitch list (not linked on the site).
       - name: Story finder
         id: leads

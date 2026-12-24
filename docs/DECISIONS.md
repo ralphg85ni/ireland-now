@@ -2,6 +2,10 @@
 
 Short records of product and technical choices, newest first.
 
+## 2026-12-24 · "What stands out" on every page
+**Context:** Pages explained how things are measured but rarely said what matters today; a visitor had to work it out.
+**Decision:** One line under each page title (`pipelines/unusual.py` → `data/unusual.json`, shown by `assets/unusual.js`), comparing now with that page's own normal only: carbon and air against their past week, wasted wind against the same month each year since 2018, rivers against each gauge's time of year, warnings and storms against Met Éireann's archive and past seasons by the same date, last month's records. Labelled "Out of the ordinary" only when something is outside its usual range, otherwise "What stands out", with the comparison it rests on underneath. Where a page's record is too short (trains, EV, buses: under 7 days), the line says what stands out today and when "normal" will start. Code writes every line; no model.
+
 ## 2026-12-23 · Buses now: punctuality and cancellations by county, from the NTA feed
 **Context:** Journey planners and bout. show the next bus. Nobody publishes how late buses are across the country, or keeps a public punctuality and cancellation record by county.
 **Decision:** One call to the NTA's GTFS-Realtime TripUpdates per run (the key allows one a minute; we use one every 15). A bus is running when its trip has started (scheduled start in the last 4 hours) and isn't cancelled; its lateness is the predicted delay at its next stop: late 5+ minutes, very late 10+, early 2+ minutes ahead. It's counted in the county of that stop. Cancelled trips are kept for the service day (`data/buses-now/today.json`) and count once, against every county the route serves. The timetable (120 MB zip) is read only when its feed_version changes, checked daily with range requests (a few KB), to map stops and routes to areas. Buses only: rail and Luas are left out.

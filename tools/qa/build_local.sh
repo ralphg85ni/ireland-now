@@ -10,5 +10,6 @@ tar --exclude=./.git --exclude=./.github --exclude=./tools --exclude=./docs --ex
 cp data/rivers-now/baseline.json data/rivers-now/daily.json "$OUT"/tiles/rivers-now/ 2>/dev/null || true
 python pipelines/areas.py "$OUT"
 python pipelines/hub_status.py "$OUT"
+python pipelines/unusual.py "$OUT" >/dev/null
 python pipelines/status.py "$OUT"
 echo "Built $OUT"
