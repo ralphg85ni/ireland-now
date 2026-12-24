@@ -43,6 +43,7 @@ should lead there first; topic pages are the evidence behind it.
 
 ## How we'll know it's working
 
-- People return to an area page (GoatCounter).
+- Weekly visits to area pages, and whether they are growing (GoatCounter; it uses no cookies, so it
+  can't tell whether someone has come back).
 - Someone outside the project quotes or links a figure.
 - Accuracy checks cover each main figure, and failures are published.
