@@ -57,3 +57,14 @@ def test_storms_counts_by_the_same_date_each_season(u):
 def test_warnings_without_our_log_says_nothing(u):
     m, d = u
     assert m.warnings(None) is None
+
+
+def test_warnings_log_started_but_empty_means_none_in_force(u):
+    m, d = u
+    (d / "warnings-log").mkdir()
+    (d / "warnings-log" / "started.txt").write_text("2026-12-21")
+    (d / "warnings-history").mkdir()
+    (d / "warnings-history" / "ie-warnings.csv").write_text(
+        "issued,onset,expiry,level,type,counties,storm_named\n2020-12-05T10:00,2020-12-05T10:00,2020-12-06T10:00,yellow,Wind,Cork,\n")
+    r = m.warnings(None)
+    assert r["line"].startswith("No warnings in force.") and "of December days" in r["line"]

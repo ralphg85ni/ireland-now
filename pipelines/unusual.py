@@ -159,8 +159,9 @@ def rivers(site):
 
 def warnings(site):
     t = NOW.astimezone(TZ)
-    if not (DATA / "warnings-log" / f"warnings-{t.year}.csv").exists():
+    if not (DATA / "warnings-log" / "started.txt").exists():
         return None                       # without our log we can't say what's in force
+    # the log only writes a year's file once it has seen a warning: no file means none seen
     rows = []
     for y in (t.year, t.year - 1):
         p = DATA / "warnings-log" / f"warnings-{y}.csv"
