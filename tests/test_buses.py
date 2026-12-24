@@ -74,3 +74,16 @@ def test_ni_council_note_mentions_cross_border_buses(tmp_path):
     out = card.build(Ctx())
     assert "2 Bus Éireann buses on cross-border routes are here, 1 running" in out["derry-city-and-strabane"]["headline"]
     assert "cross-border" not in out["belfast"]["headline"]
+
+
+def test_bus_still_at_first_stop_with_delay_equal_to_time_since_start_has_not_left(b):
+    def at_first(tid, start, delay):
+        e = trip(tid, "R1", start, delay)
+        e["trip_update"]["stop_time_update"][0]["stop_sequence"] = 1
+        return e
+    feed = {"entity": [at_first("n", "11:40:00", 1200),     # due 20 min ago, "20 min late": hasn't left
+                       at_first("d", "11:40:00", 600),      # left its first stop 10 min late: running late
+                       trip("m", "R1", "11:30:00", 900)]}   # mid-route, 15 min late
+    live, _ = b.summarise(feed, NET, {})
+    a = live["all"]
+    assert (a["running"], a["late"], a["not_left"]) == (2, 2, 1)

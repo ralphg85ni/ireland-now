@@ -27,7 +27,7 @@ const get = f => fetch(`../../data/buses-now/${f}`, { cache: "no-store" }).then(
 Promise.all([get("live.json"), get("summary.json").catch(() => null)]).then(([d, sum]) => {
   const A = d.all;
   document.getElementById("now").innerHTML =
-    stat("Buses running", fmt(A.running), "being tracked now") +
+    stat("Buses running", fmt(A.running), A.not_left ? `plus ${fmt(A.not_left)} due to have left that haven't yet` : "being tracked now") +
     stat("Late", share(A), A.running ? `${fmt(A.late)} buses 5+ minutes behind` : "") +
     stat("Very late", A.running >= MIN_BUSES ? `${pct(A.very_late, A.running)}%` : "–", `${fmt(A.very_late)} buses 10+ minutes behind`) +
     stat("Early", A.running >= MIN_BUSES ? `${pct(A.early, A.running)}%` : "–", `${fmt(A.early)} buses 2+ minutes ahead`) +

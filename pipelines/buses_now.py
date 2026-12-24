@@ -19,7 +19,9 @@ Writes:
   data/buses-now/summary.json                 last 48 hours of runs; last 30 days by area and operator
 
 A bus is "running" when its trip is in the feed, started (scheduled start in the last 4 hours, not
-in the future) and not cancelled. Its lateness is the delay at the next stop the feed predicts:
+in the future) and not cancelled. A bus still at its first stop whose predicted delay simply equals the
+time since it was due to leave (within 3 minutes) hasn't left, or isn't reporting: the feed's delay
+grows with the clock for those. They're counted as "not_left", not as running late. Its lateness is the delay at the next stop the feed predicts:
   late          5 minutes or more behind   (very late: 10 or more)
   early         2 minutes or more ahead (buses shouldn't leave early)
   on time       anything between
@@ -57,7 +59,7 @@ MAX_RUN_H = 4
 NOW = datetime.fromisoformat(os.environ["BUS_NOW"]) if os.environ.get("BUS_NOW") else datetime.now(timezone.utc)  # testing only
 # Operators as people know them (two agency ids each for Go-Ahead and Bus Éireann)
 OPERATOR = {"1": "Dublin Bus", "03C": "Go-Ahead Ireland", "3": "Go-Ahead Ireland", "2": "Bus Éireann", "WFRD": "Bus Éireann"}
-KEYS = ("running", "on_time", "late", "very_late", "early")
+KEYS = ("running", "on_time", "late", "very_late", "early", "not_left")
 
 
 def iso(t: datetime) -> str:
@@ -249,18 +251,24 @@ def summarise(feed: dict, net: dict, today: dict) -> tuple[dict, dict]:
             continue
         first = stus[0]
         area = stops.get(g(first, "stop_id", "stopId")) or (r[3][0] if r[3] else None)
-        delays.append(d)
         seq = g(first, "stop_sequence", "stopSequence")
         age = (NOW - start).total_seconds()
-        if seq is not None and int(seq) <= 1:
+        at_first = seq is not None and int(seq) <= 1
+        # A bus still at its first stop whose "delay" is just the time since it was due to leave hasn't
+        # left (or isn't reporting): the feed's delay grows with the clock. Not a bus running late.
+        if at_first and d >= LATE and abs(age - d) < 180:
+            for b in (isl, by_op[r[0]]) + ((by_area[area],) if area else ()):
+                b["not_left"] += 1
+            diag["not_left"] += 1
+            continue
+        delays.append(d)
+        if at_first:
             diag["running_at_first_stop"] += 1
         if d >= VERY_LATE:
             diag["very_late"] += 1
             diag[f"very_late_{r[0]}"] += 1
-            if seq is not None and int(seq) <= 1:
+            if at_first:
                 diag["very_late_at_first_stop"] += 1
-            if abs(age - d) < 180:
-                diag["very_late_delay_equals_time_since_start"] += 1
             if len(stus) == 1:
                 diag["very_late_one_stop_update"] += 1
             if rel not in ("SCHEDULED", 0, None):
