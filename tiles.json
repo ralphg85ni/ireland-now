@@ -16,7 +16,8 @@
       ],
       "data": "data/carbon-now/live.json",
       "refresh": "Every 15 minutes",
-      "group": "now"
+      "group": "now",
+      "category": "energy"
     },
     {
       "id": "trains-now",
@@ -29,7 +30,8 @@
       ],
       "data": "data/trains-now/live.json",
       "refresh": "Every 15 minutes",
-      "group": "now"
+      "group": "now",
+      "category": "transport"
     },
     {
       "id": "buses-now",
@@ -42,7 +44,8 @@
       ],
       "data": "data/buses-now/live.json",
       "refresh": "Every 15 minutes",
-      "group": "now"
+      "group": "now",
+      "category": "transport"
     },
     {
       "id": "air-now",
@@ -56,7 +59,8 @@
       ],
       "data": "data/air-now/live.json",
       "refresh": "Every hour",
-      "group": "now"
+      "group": "now",
+      "category": "weather"
     },
     {
       "id": "ev-now",
@@ -69,7 +73,8 @@
       ],
       "data": "data/ev-now/live.json",
       "refresh": "Every 15 minutes",
-      "group": "now"
+      "group": "now",
+      "category": "transport"
     },
     {
       "id": "rivers",
@@ -82,7 +87,8 @@
       ],
       "refresh": "Every 15 minutes",
       "data": "tiles/rivers-now/data.json",
-      "group": "now"
+      "group": "now",
+      "category": "weather"
     },
     {
       "id": "warnings-now",
@@ -95,7 +101,8 @@
         "NI"
       ],
       "refresh": "Live, checked every minute",
-      "group": "now"
+      "group": "now",
+      "category": "weather"
     },
     {
       "id": "wasted-wind",
@@ -109,7 +116,8 @@
       ],
       "data": "data/wasted-wind/monthly.json",
       "refresh": "Monthly",
-      "group": "story"
+      "group": "story",
+      "category": "energy"
     },
     {
       "id": "fewer-children",
@@ -123,7 +131,8 @@
       ],
       "group": "story",
       "data": "data/fewer-children/data.json",
-      "refresh": "Yearly"
+      "refresh": "Yearly",
+      "category": "people"
     },
     {
       "id": "storms",
@@ -137,7 +146,8 @@
       ],
       "data": "data/storms/history.json",
       "refresh": "Live during storms",
-      "group": "story"
+      "group": "story",
+      "category": "weather"
     },
     {
       "id": "last-month",
@@ -151,7 +161,8 @@
       ],
       "data": "data/climate/index.json",
       "refresh": "Monthly, counties fill in over the following weeks",
-      "group": "story"
+      "group": "story",
+      "category": "weather"
     },
     {
       "id": "data-gaps",
@@ -165,7 +176,8 @@
       ],
       "refresh": "Updated by hand",
       "kind": "summary",
-      "group": "story"
+      "group": "story",
+      "category": "about"
     },
     {
       "id": "this-week",
@@ -179,7 +191,8 @@
       ],
       "refresh": "Weekly, Monday morning",
       "data": "data/weekly/index.json",
-      "kind": "summary"
+      "kind": "summary",
+      "category": "about"
     }
   ],
   "groups": [
@@ -193,5 +206,12 @@
       "title": "The bigger picture",
       "intro": "What the history shows, north and south."
     }
-  ]
+  ],
+  "categories": {
+    "transport": "Transport",
+    "energy": "Energy",
+    "weather": "Weather and environment",
+    "people": "People",
+    "about": "About the data"
+  }
 }

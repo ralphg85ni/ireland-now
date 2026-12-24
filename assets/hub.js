@@ -1,24 +1,28 @@
 const LABEL = { IE: "Ireland", NI: "Northern Ireland" };
+let CATS = {};
 
 function tileCard(t) {
   const coverage = (t.coverage || [])
     .map(c => `<span class="pill ${c === "NI" ? "ni" : c === "IE" ? "ie" : ""}">${LABEL[c] || c}</span>`).join("");
   const status = t.status === "planned" ? `<span class="pill planned">Coming soon</span>` : "";
   const refresh = t.refresh ? `<span>${t.refresh}</span>` : "";
+  const cat = t.category ? `<span class="cat"><span class="sw" aria-hidden="true"></span>${CATS[t.category] || ""}</span>` : "";
   const body = `
+    ${cat}
     <h3>${t.title}</h3>
     <p>${t.summary}</p>
     <p class="now" data-now="${t.id}" hidden></p>
     <div class="meta">${coverage}${status}${refresh}</div>`;
   return t.path && t.status !== "planned"
-    ? `<a class="card" href="${t.path}">${body}</a>`
-    : `<div class="card" aria-disabled="true">${body}</div>`;
+    ? `<a class="card cat-${t.category || "none"}" href="${t.path}">${body}</a>`
+    : `<div class="card cat-${t.category || "none"}" aria-disabled="true">${body}</div>`;
 }
 
 const tilesReady = fetch("tiles.json")
   .then(r => r.json())
   .then(cfg => {
     if (cfg.site && cfg.site.tagline) document.getElementById("tagline").textContent = cfg.site.tagline;
+    CATS = cfg.categories || {};
     // Live views are named "... now"; stories built on history get a plain descriptive name.
     const tiles = cfg.tiles.filter(t => t.kind !== "summary");
     const groups = cfg.groups || [{ id: null, title: "" }];
