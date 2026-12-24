@@ -219,6 +219,7 @@ def summarise(feed: dict, net: dict, today: dict) -> tuple[dict, dict]:
     by_route = defaultdict(blank)
     unknown_route = no_delay = 0
     delays = []
+    diag = Counter()          # what the very late trips look like, for the log only
     day = NOW.astimezone(TZ).date().isoformat()
     if today.get("date") != day:
         today = {"date": day, "cancelled": {}}
@@ -249,6 +250,22 @@ def summarise(feed: dict, net: dict, today: dict) -> tuple[dict, dict]:
         first = stus[0]
         area = stops.get(g(first, "stop_id", "stopId")) or (r[3][0] if r[3] else None)
         delays.append(d)
+        seq = g(first, "stop_sequence", "stopSequence")
+        age = (NOW - start).total_seconds()
+        if seq is not None and int(seq) <= 1:
+            diag["running_at_first_stop"] += 1
+        if d >= VERY_LATE:
+            diag["very_late"] += 1
+            diag[f"very_late_{r[0]}"] += 1
+            if seq is not None and int(seq) <= 1:
+                diag["very_late_at_first_stop"] += 1
+            if abs(age - d) < 180:
+                diag["very_late_delay_equals_time_since_start"] += 1
+            if len(stus) == 1:
+                diag["very_late_one_stop_update"] += 1
+            if rel not in ("SCHEDULED", 0, None):
+                diag[f"very_late_rel_{rel}"] += 1
+            diag["very_late_age_over_2h"] += age > 7200
         k = "late" if d >= LATE else "early" if d <= EARLY else "on_time"
         for b in (isl, by_op[r[0]], by_route[rid]) + ((by_area[area],) if area else ()):
             b["running"] += 1
@@ -286,6 +303,7 @@ def summarise(feed: dict, net: dict, today: dict) -> tuple[dict, dict]:
                            "p90": round(sorted(delays)[int(len(delays) * .9)] / 60, 1)} if delays else None),
         "coverage": "Dublin Bus, Go-Ahead Ireland and Bus Éireann. Not TFI Local Link or private operators.",
     }
+    live["_diag"] = dict(diag)
     return live, today
 
 
@@ -379,6 +397,7 @@ def main() -> int:
     if live["all"]["running"] == 0 and not today["cancelled"]:
         print("::error::No buses in the feed; keeping the last good data")
         return 1
+    print("very late check:", live.pop("_diag"))
     (OUT / "today.json").write_text(json.dumps(today, separators=(",", ":")))
     (OUT / "live.json").write_text(json.dumps(live, ensure_ascii=False, indent=1))
     append_snapshot(live)
