@@ -26,6 +26,21 @@
     @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --op1: #338ced; --op2: #e76624; --op3: #00a888; } }
     :root[data-theme="dark"] { --op1: #338ced; --op2: #e76624; --op3: #00a888; }
     #now { grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
+    /* County map: one blue, light to dark (a sequential scale), stepped for each theme */
+    :root { --q1: #84b9f3; --q2: #338ced; --q3: #1b64be; --q4: #0e3d7e; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --q1: #1757ac; --q2: #257de0; --q3: #6aabf1; --q4: #b6d5f8; } }
+    :root[data-theme="dark"] { --q1: #1757ac; --q2: #257de0; --q3: #6aabf1; --q4: #b6d5f8; }
+    .bus-map { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 8px; }
+    #map { display: block; width: 100%; max-width: 560px; height: auto; margin: 0 auto; }
+    #map path { stroke: var(--surface); stroke-width: 1.2; stroke-linejoin: round; cursor: pointer; }
+    #map path.few { fill: var(--surface); stroke: var(--muted); stroke-opacity: .45; }
+    #map path.ni { fill: var(--surface); stroke: var(--muted); stroke-opacity: .45; stroke-dasharray: 3 2; }
+    #map path.sel { stroke: var(--text); stroke-width: 2; }
+    .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 999px; overflow: hidden; }
+    .seg button { font: inherit; font-size: 14px; padding: 6px 14px; border: 0; background: var(--surface); color: var(--text); cursor: pointer; }
+    .seg button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+    .scale { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 14px; color: var(--muted); margin: 12px 0 0; }
+    .scale .k { display: inline-block; width: 14px; height: 14px; border-radius: 3px; margin-right: 6px; vertical-align: -2px; }
     td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
     th button { all: unset; cursor: pointer; } th button:focus-visible { outline: 2px solid var(--accent); border-radius: 3px; }
     th button[aria-sort]::after { content: " ↓"; color: var(--muted); }
@@ -47,6 +62,17 @@
     <h2>Right now</h2>
     <div class="stats" id="now"></div>
     <p class="note" id="now-note"></p>
+
+    <h2>County by county, at a glance</h2>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="What the map shows">
+        <button type="button" data-mode="late" aria-pressed="true">Late now</button>
+        <button type="button" data-mode="cancelled" aria-pressed="false">Cancelled today</button>
+      </div>
+    </div>
+    <div class="bus-map"><svg id="map" role="img" aria-label="Map of Ireland's counties shaded by the share of buses running late now. The county table below has the same figures."></svg></div>
+    <div class="scale" id="map-key"></div>
+    <p class="note" id="map-note">Tap a county for its figures; tap again to open its page.</p>
 
     <h2>The last 48 hours</h2>
     <p class="note">Share of buses running 5 minutes or more late, every 15 minutes. Gaps are hours with too few buses to say.</p>

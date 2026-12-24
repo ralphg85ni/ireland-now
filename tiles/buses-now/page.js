@@ -84,6 +84,7 @@ Promise.all([get("live.json"), get("summary.json").catch(() => null)]).then(([d,
       `<tr><td>${routeCell(r)}</td><td class="num">${r.cancelled}</td></tr>`).join("")}</tbody>`
     : `<tbody><tr><td class="note">No trips cancelled so far today.</td></tr></tbody>`;
 
+  LIVE = d; drawMap();
   if (sum && sum.recent && sum.recent.length) { RECENT = sum.recent; drawRecent(); new ResizeObserver(drawRecent).observe(document.getElementById("recent")); }
   else document.getElementById("recent").innerHTML = `<p class="note" style="padding:8px">The chart fills in as checks build up.</p>`;
 }).catch(() => {
@@ -137,3 +138,72 @@ function drawRecent() {
   hit.addEventListener("pointermove", show); hit.addEventListener("pointerdown", show);
   hit.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") HIDE(); });
 }
+
+// ---------- County map ----------
+// Plain SVG from the site's own county and council outlines: no background tiles, light on phones.
+// Shaded by share of buses late now, or trips cancelled today; too few buses to say is left pale.
+let LIVE = null, SHAPES = null, MODE = "late", SELECTED = null;
+const MIN_MAP = 5;
+const BINS = {
+  late: { edges: [10, 20, 30], labels: ["Under 10%", "10–20%", "20–30%", "30% or more"], value: a => a.running >= MIN_MAP ? a.late / a.running * 100 : null },
+  cancelled: { edges: [1, 5, 15], labels: ["None", "1–4", "5–14", "15 or more"], value: a => a.cancelled_today },
+};
+function binOf(v, edges) { return v == null ? null : edges.filter(e => v >= e).length; }
+function drawMap() {
+  if (!LIVE) return;
+  if (!SHAPES) { fetch("../../data/areas/shapes.json").then(r => r.json()).then(s => { SHAPES = s; drawMap(); }).catch(() => {}); return; }
+  const svg = document.getElementById("map");
+  // equirectangular, longitude shrunk by cos(53.5°) so the island keeps its shape
+  const k = Math.cos(53.5 * Math.PI / 180);
+  let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
+  for (const rings of Object.values(SHAPES)) for (const ring of rings) for (const [lon, lat] of ring) {
+    x0 = Math.min(x0, lon * k); x1 = Math.max(x1, lon * k); y0 = Math.min(y0, -lat); y1 = Math.max(y1, -lat); }
+  const W = 500, H = Math.round(W * (y1 - y0) / (x1 - x0)), pad = 6;
+  const sx = (W - 2 * pad) / (x1 - x0);
+  const P = ([lon, lat]) => `${(pad + (lon * k - x0) * sx).toFixed(1)},${(pad + (-lat - y0) * sx).toFixed(1)}`;
+  svg.setAttribute("viewBox", `0 0 ${W} ${H + 2 * pad}`);
+  const B = BINS[MODE];
+  const paths = Object.entries(SHAPES).map(([id, rings]) => {
+    const a = LIVE.areas[id] || { running: 0, late: 0, cancelled_today: 0 };
+    const ni = NI_IDS.has(id) || a.jurisdiction === "NI";
+    const b = ni ? null : binOf(B.value(a), B.edges);
+    const cls = ni ? "ni" : b == null ? "few" : "";
+    const fill = cls ? "" : `style="fill:var(--q${b + 1})"`;
+    const d = rings.map(r => "M" + r.map(P).join("L") + "Z").join("");
+    return `<path data-id="${id}" class="${cls}${id === SELECTED ? " sel" : ""}" ${fill} d="${d}"></path>`;
+  });
+  svg.innerHTML = paths.join("");
+  document.getElementById("map-key").innerHTML = B.labels.map((l, i) => `<span><span class="k" style="background:var(--q${i + 1})"></span>${l}</span>`).join("") +
+    (MODE === "late" ? `<span><span class="k" style="background:var(--surface);border:1px solid var(--muted)"></span>Fewer than ${MIN_MAP} buses running</span>` : "") +
+    `<span><span class="k" style="background:var(--surface);border:1px dashed var(--muted)"></span>Northern Ireland: Translink not included yet</span>`;
+  svg.setAttribute("aria-label", MODE === "late"
+    ? "Map of Ireland's counties shaded by the share of buses running late now. The county table below has the same figures."
+    : "Map of Ireland's counties shaded by trips cancelled today on routes serving them. The county table below has the same figures.");
+  svg.querySelectorAll("path").forEach(p => {
+    p.addEventListener("pointermove", e => { if (e.pointerType === "mouse") showArea(p.dataset.id, e); });
+    p.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") HIDE(); });
+    p.addEventListener("click", e => {
+      if (e.pointerType === "mouse" || SELECTED === p.dataset.id) { location.href = `../../area/${p.dataset.id}/`; return; }
+      SELECTED = p.dataset.id; svg.querySelectorAll(".sel").forEach(x => x.classList.remove("sel")); p.classList.add("sel"); showArea(p.dataset.id, e);
+    });
+  });
+}
+const NI_IDS = new Set();
+fetch("../../data/areas/registry.json").then(r => r.json()).then(r => { (r.areas || []).forEach(a => { if (a.jurisdiction === "NI") NI_IDS.add(a.id); NAMES[a.id] = a.name; }); drawMap(); }).catch(() => {});
+const NAMES = {};
+function showArea(id, e) {
+  const a = LIVE.areas[id], name = NAMES[id] || (a && a.name) || id;
+  let html = `<strong>${esc(name)}</strong>`;
+  if (NI_IDS.has(id)) html += `<br>Translink's buses aren't included yet.` + (a && a.running ? `<br>${a.running} cross-border Bus Éireann bus${a.running === 1 ? "" : "es"}, ${a.late} late` : "");
+  else if (!a || (!a.running && !a.cancelled_today)) html += `<br>No tracked buses running now`;
+  else html += `<br>${fmt(a.running)} running, ${fmt(a.late)} late` + (a.running >= MIN_MAP ? ` (${Math.round(a.late / a.running * 100)}%)` : "") +
+    `<br>${fmt(a.cancelled_today)} trip${a.cancelled_today === 1 ? "" : "s"} cancelled today`;
+  html += `<br><span style="opacity:.7">${e.pointerType === "mouse" ? "Click" : "Tap again"} to open its page</span>`;
+  placeTip(html, e.clientX, e.clientY);
+  HIDE = () => { tip.style.opacity = 0; };
+}
+document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => {
+  MODE = b.dataset.mode;
+  document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+  drawMap();
+}));
