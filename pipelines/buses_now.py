@@ -308,6 +308,15 @@ def summarise(feed: dict, net: dict, today: dict, positions: dict | None = None,
                 b["not_left"] += 1
             diag["not_left"] += 1
             continue
+        has_pos = g(trip, "trip_id", "tripId") in positions
+        if positions and not has_pos:
+            diag["no_vehicle"] += 1
+            diag["no_vehicle_at_first_stop"] += at_first
+            diag["no_vehicle_delay_zero"] += d == 0
+            diag["no_vehicle_late"] += d >= LATE
+        elif positions:
+            diag["vehicle_late"] += d >= LATE
+            diag["vehicle_delay_zero"] += d == 0
         delays.append(d)
         if at_first:
             diag["running_at_first_stop"] += 1
