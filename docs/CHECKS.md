@@ -68,3 +68,58 @@ Each claim:
    wrong, say so plainly in the pull request: don't fix pipelines in this task.
 3. Open a pull request titled `Accuracy check: <Month YYYY>` with: the counts, every figure read from a
    chart (so Ralph can check it against the image), and anything that differs and why.
+
+---
+
+# Extending the checks to other pages (plan, December 2026)
+
+The climate check works because Met Éireann and the Met Office publish the same measure we show. Most
+other pages don't have an exact twin, so each check below is one of two kinds:
+
+- **Exact:** the official figure measures the same thing from the same underlying data. Verdicts use
+  tolerances, as now (`matches`, `close`, `differs`).
+- **Consistency:** the official figure is defined differently (another threshold, another point of
+  measurement). We recompute ours the official way where we can; otherwise we check ranking and
+  direction (is the worst route ours too, did it get better or worse), and never call a difference
+  an error without explaining the definitions.
+
+Same division of labour as now: Claude reads the publication and records each figure with its quote
+or table reference in `data/checks/claims/`, code computes our side and the verdict, Ralph merges.
+Two checks need no Claude at all, because the official file is machine-readable (marked *automatic*).
+
+| Page | Official figure | Publisher, how often | Kind | Our side (to build) | Tolerance / test |
+|---|---|---|---|---|---|
+| Carbon now / Wasted wind (live) | Wind's share of electricity used, Ireland, per month | EirGrid monthly news release ("X% of electricity used"), early the next month; provisional SCADA | Exact | Monthly average of wind ÷ demand from our 15-minute readings. **Needs a monthly wind log started first** (we keep intensity history, not wind share) | ±2 points |
+| Wasted wind (monthly) | Dispatch-down by month, IE / NI / all-island | EirGrid and SONI workbook, monthly | Exact, *automatic* | Already read from that workbook: reconcile every published month after each update | Must equal |
+| Trains now | Punctuality by route: DART and commuter within 5 min, InterCity within 10 min | Irish Rail, every 4 weeks (13 periods a year), about a month after | Consistency | Recompute from our per-train-per-day record with the same thresholds and the same 4-week periods, by route group | Same worst and best routes; level within 10 points, otherwise explain |
+| Buses now | Low-frequency punctuality (early, late, on time), lost kilometres, by operator | NTA PSO bus performance dashboard and quarterly operator reports | Consistency | Quarterly share late and early per operator; cancelled trips per operator | Same ranking of operators and same direction quarter on quarter |
+| EV chargers now | Public charging points (EVSEs) by county, fast share; end of December | CSO "Public Charging Infrastructure for EVs", yearly (2025 edition: 3,416 points, 55% fast); same TII source | Exact | Our count on 31 December by county (from `ev-now/history/areas-*.csv`) | Total ±5%, each county ±10% (operators joining the platform during the year explain gaps) |
+| Storms, Warnings history | Counties under orange and red for each named storm | Met Éireann storm reports, after each named storm | Exact | Our counts in `storms/history.json` | Must equal |
+| Warnings now (our log) | Every Met Éireann warning issued | Met Éireann archive on data.gov.ie, when it's next updated | Exact, *automatic* | Our live log for the same period | Every archived warning found in our log, or a reason (issued and withdrawn within 15 minutes) |
+| Fewer children | Pupil numbers by year | Department of Education (NI) and Department of Education (Ireland) | Exact, *automatic* | Already read from their files: reconcile after each release | Must equal |
+| Air now | No like-for-like official index (the EPA and Defra each use their own) | n/a | Completeness | Stations reporting each month against EPA's and UK-AIR's station lists | Flag stations silent for a week |
+| Rivers now | OPW is the source; no separate published figure | n/a | Completeness | Gauges reporting against OPW's list; gaps per gauge | Flag gauges silent for a day |
+
+## Order of work
+
+1. **Now:** start a monthly wind log (wind MW, demand MW every 15 minutes, IE and NI), so January 2027
+   can be checked against EirGrid's release in early February. Keep a 31 December snapshot of EV
+   chargers by county for the CSO's 2026 edition.
+2. **February (checking January):** add EirGrid wind share to the monthly task, and the *automatic*
+   wasted wind reconciliation.
+3. **March:** trains against Irish Rail's Period 01 2027 (1 to 25 January): the first full period
+   our record covers.
+4. **When published:** buses against the NTA's quarterly reports (Q1 2027 onwards); EV chargers against
+   the CSO's 2026 edition; storms against each Met Éireann storm report.
+5. **Northern Ireland:** when Translink's data is added, check it against the Department for
+   Infrastructure's Northern Ireland transport statistics (punctuality, published quarterly).
+
+## Things to keep in mind
+
+- Provisional figures move: EirGrid's monthly release is provisional, and its next month's release
+  can restate it. Record which version was read.
+- Thresholds differ by service (5 or 10 minutes for trains), and the official measurement point may
+  be the final stop, while ours is the worst reading seen. A consistency check that "differs" is
+  expected; the note must say why, and the page's "how it's measured" text should stay accurate.
+- Each new check gets the same treatment as the climate one: a claims file with quotes, a test of the
+  verifier, and a row on the `/checks/` page.
