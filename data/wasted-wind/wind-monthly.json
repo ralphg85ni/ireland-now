@@ -1,0 +1,24 @@
+{
+ "about": "Wind's share of system demand per month, from EirGrid and SONI's 15-minute readings (Smart Grid Dashboard): total wind MWh over total demand MWh. MWh = MW / 4 per reading. Ireland (IE) and Northern Ireland (NI) separately. 'complete' means at least 98% of the month's readings are held.",
+ "generated_utc": "2026-12-25T00:07:39+00:00",
+ "months": {
+  "2026-12": {
+   "IE": {
+    "wind_share_pct": 38.7,
+    "wind_gwh": 1024.5,
+    "demand_gwh": 2646.2,
+    "readings": 2304,
+    "expected": 2976,
+    "complete": false
+   },
+   "NI": {
+    "wind_share_pct": 48.5,
+    "wind_gwh": 259.7,
+    "demand_gwh": 535.9,
+    "readings": 2305,
+    "expected": 2976,
+    "complete": false
+   }
+  }
+ }
+}

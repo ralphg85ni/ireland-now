@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-23T23:38:25+00:00",
- "hour_utc": "2026-12-23T23:00Z",
+ "generated_utc": "2026-12-24T23:37:46+00:00",
+ "hour_utc": "2026-12-24T23:00Z",
  "index": {
   "name": "European Air Quality Index",
   "bands": [
@@ -67,18 +67,17 @@
    "stations": 78,
    "reporting": 7,
    "band_counts": {
-    "Good": 2,
+    "Good": 4,
     "Fair": 3,
-    "Moderate": 2,
+    "Moderate": 0,
     "Poor": 0,
     "Very poor": 0,
     "Extremely poor": 0
    },
-   "good_or_fair": 5,
-   "worst_band": "Moderate",
+   "good_or_fair": 7,
+   "worst_band": "Fair",
    "drivers_fair_or_worse": {
-    "PM2.5": 3,
-    "PM10": 2
+    "O3": 3
    }
   },
   "IE": {
@@ -100,18 +99,17 @@
    "stations": 7,
    "reporting": 7,
    "band_counts": {
-    "Good": 2,
+    "Good": 4,
     "Fair": 3,
-    "Moderate": 2,
+    "Moderate": 0,
     "Poor": 0,
     "Very poor": 0,
     "Extremely poor": 0
    },
-   "good_or_fair": 5,
-   "worst_band": "Moderate",
+   "good_or_fair": 7,
+   "worst_band": "Fair",
    "drivers_fair_or_worse": {
-    "PM2.5": 3,
-    "PM10": 2
+    "O3": 3
    }
   }
  },
@@ -123,71 +121,22 @@
  },
  "stations": [
   {
-   "id": "NI-Armagh-Roadside",
-   "name": "Armagh Roadside",
-   "region": "NI",
-   "lat": 54.35373,
-   "lon": -6.65456,
-   "time_utc": "2026-12-23T23:00Z",
-   "fresh": true,
-   "band": 2,
-   "band_label": "Moderate",
-   "driver": "PM10",
-   "values": {
-    "NO2": 14.2,
-    "PM10": 46.4
-   }
-  },
-  {
-   "id": "NI-Lough-Navar",
-   "name": "Lough Navar",
-   "region": "NI",
-   "lat": 54.43951,
-   "lon": -7.90033,
-   "time_utc": "2026-12-23T23:00Z",
-   "fresh": true,
-   "band": 2,
-   "band_label": "Moderate",
-   "driver": "PM2.5",
-   "values": {
-    "O3": 58.3,
-    "PM10": 31.6,
-    "PM2.5": 20.6
-   }
-  },
-  {
    "id": "NI-Belfast-Centre",
    "name": "Belfast Centre",
    "region": "NI",
    "lat": 54.59965,
    "lon": -5.92883,
-   "time_utc": "2026-12-23T23:00Z",
+   "time_utc": "2026-12-24T23:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
-   "driver": "PM2.5",
+   "driver": "O3",
    "values": {
-    "NO2": 2.3,
-    "O3": 68.3,
-    "PM10": 16.1,
-    "PM2.5": 10.4,
-    "SO2": 1.3
-   }
-  },
-  {
-   "id": "NI-Belfast-Stockman-s-Lane",
-   "name": "Belfast Stockman's Lane",
-   "region": "NI",
-   "lat": 54.57259,
-   "lon": -5.97494,
-   "time_utc": "2026-12-23T23:00Z",
-   "fresh": true,
-   "band": 1,
-   "band_label": "Fair",
-   "driver": "PM10",
-   "values": {
-    "NO2": 9.2,
-    "PM10": 25.1
+    "NO2": 4.2,
+    "O3": 62.1,
+    "PM10": 2.0,
+    "PM2.5": 1.4,
+    "SO2": 0.8
    }
   },
   {
@@ -196,17 +145,50 @@
    "region": "NI",
    "lat": 55.00282,
    "lon": -7.33118,
-   "time_utc": "2026-12-23T23:00Z",
+   "time_utc": "2026-12-24T23:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
-   "driver": "PM2.5",
+   "driver": "O3",
    "values": {
-    "NO2": 1.9,
-    "O3": 70.8,
-    "PM10": 34.8,
-    "PM2.5": 15.0,
-    "SO2": 1.1
+    "NO2": 1.5,
+    "O3": 77.0,
+    "PM10": 3.9,
+    "PM2.5": 0.0,
+    "SO2": 0.5
+   }
+  },
+  {
+   "id": "NI-Lough-Navar",
+   "name": "Lough Navar",
+   "region": "NI",
+   "lat": 54.43951,
+   "lon": -7.90033,
+   "time_utc": "2026-12-24T23:00Z",
+   "fresh": true,
+   "band": 1,
+   "band_label": "Fair",
+   "driver": "O3",
+   "values": {
+    "O3": 63.9,
+    "PM10": 1.2,
+    "PM2.5": 0.5
+   }
+  },
+  {
+   "id": "NI-Armagh-Roadside",
+   "name": "Armagh Roadside",
+   "region": "NI",
+   "lat": 54.35373,
+   "lon": -6.65456,
+   "time_utc": "2026-12-24T23:00Z",
+   "fresh": true,
+   "band": 0,
+   "band_label": "Good",
+   "driver": "NO2",
+   "values": {
+    "NO2": 6.3,
+    "PM10": 8.7
    }
   },
   {
@@ -215,13 +197,13 @@
    "region": "NI",
    "lat": 54.85149,
    "lon": -6.27496,
-   "time_utc": "2026-12-23T23:00Z",
+   "time_utc": "2026-12-24T23:00Z",
    "fresh": true,
    "band": 0,
    "band_label": "Good",
    "driver": "NO2",
    "values": {
-    "NO2": 1.1
+    "NO2": 4.2
    }
   },
   {
@@ -230,14 +212,30 @@
    "region": "NI",
    "lat": 54.8616,
    "lon": -6.25087,
-   "time_utc": "2026-12-23T23:00Z",
+   "time_utc": "2026-12-24T23:00Z",
    "fresh": true,
    "band": 0,
    "band_label": "Good",
    "driver": "SO2",
    "values": {
-    "NO2": 2.1,
-    "SO2": 7.2
+    "NO2": 2.9,
+    "SO2": 8.2
+   }
+  },
+  {
+   "id": "NI-Belfast-Stockman-s-Lane",
+   "name": "Belfast Stockman's Lane",
+   "region": "NI",
+   "lat": 54.57259,
+   "lon": -5.97494,
+   "time_utc": "2026-12-24T23:00Z",
+   "fresh": true,
+   "band": 0,
+   "band_label": "Good",
+   "driver": "NO2",
+   "values": {
+    "NO2": 4.2,
+    "PM10": 3.9
    }
   },
   {
