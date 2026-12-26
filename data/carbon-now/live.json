@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-25T00:08:10+00:00",
+ "generated_utc": "2026-12-26T00:08:15+00:00",
  "unit": "grams of CO2 per kWh of electricity generated",
  "source": {
   "name": "EirGrid and SONI Smart Grid Dashboard",
@@ -7,33 +7,33 @@
  },
  "regions": {
   "IE": {
-   "latest_time_local": "2026-12-24T23:30",
-   "gco2_kwh": 114,
-   "greener_than_pct_of_week": 63,
+   "latest_time_local": "2026-12-25T23:45",
+   "gco2_kwh": 128,
+   "greener_than_pct_of_week": 52,
    "week_min": 90,
    "week_max": 246,
-   "week_avg": 145,
+   "week_avg": 147,
    "today": [],
    "typical_by_hour": [
     {
      "hour": 0,
-     "avg": 118
+     "avg": 120
     },
     {
      "hour": 1,
-     "avg": 122
+     "avg": 124
     },
     {
      "hour": 2,
-     "avg": 125
+     "avg": 129
     },
     {
      "hour": 3,
-     "avg": 130
+     "avg": 131
     },
     {
      "hour": 4,
-     "avg": 130
+     "avg": 134
     },
     {
      "hour": 5,
@@ -41,75 +41,75 @@
     },
     {
      "hour": 6,
-     "avg": 154
+     "avg": 156
     },
     {
      "hour": 7,
-     "avg": 154
-    },
-    {
-     "hour": 8,
-     "avg": 150
-    },
-    {
-     "hour": 9,
-     "avg": 148
-    },
-    {
-     "hour": 10,
-     "avg": 151
-    },
-    {
-     "hour": 11,
-     "avg": 159
-    },
-    {
-     "hour": 12,
-     "avg": 160
-    },
-    {
-     "hour": 13,
-     "avg": 163
-    },
-    {
-     "hour": 14,
-     "avg": 171
-    },
-    {
-     "hour": 15,
-     "avg": 170
-    },
-    {
-     "hour": 16,
-     "avg": 165
-    },
-    {
-     "hour": 17,
-     "avg": 155
-    },
-    {
-     "hour": 18,
      "avg": 152
     },
     {
+     "hour": 8,
+     "avg": 149
+    },
+    {
+     "hour": 9,
+     "avg": 149
+    },
+    {
+     "hour": 10,
+     "avg": 148
+    },
+    {
+     "hour": 11,
+     "avg": 155
+    },
+    {
+     "hour": 12,
+     "avg": 158
+    },
+    {
+     "hour": 13,
+     "avg": 164
+    },
+    {
+     "hour": 14,
+     "avg": 170
+    },
+    {
+     "hour": 15,
+     "avg": 171
+    },
+    {
+     "hour": 16,
+     "avg": 167
+    },
+    {
+     "hour": 17,
+     "avg": 160
+    },
+    {
+     "hour": 18,
+     "avg": 158
+    },
+    {
      "hour": 19,
-     "avg": 150
+     "avg": 159
     },
     {
      "hour": 20,
-     "avg": 141
+     "avg": 149
     },
     {
      "hour": 21,
-     "avg": 127
+     "avg": 136
     },
     {
      "hour": 22,
-     "avg": 126
+     "avg": 132
     },
     {
      "hour": 23,
-     "avg": 125
+     "avg": 129
     }
    ],
    "greenest_hours": [
@@ -119,165 +119,165 @@
    ]
   },
   "NI": {
-   "latest_time_local": "2026-12-24T23:45",
-   "gco2_kwh": 239,
+   "latest_time_local": "2026-12-25T23:30",
+   "gco2_kwh": 247,
    "greener_than_pct_of_week": 14,
-   "week_min": 124,
-   "week_max": 281,
-   "week_avg": 191,
+   "week_min": 127,
+   "week_max": 394,
+   "week_avg": 202,
    "today": [],
    "typical_by_hour": [
     {
      "hour": 0,
-     "avg": 233
+     "avg": 239
     },
     {
      "hour": 1,
-     "avg": 235
+     "avg": 240
     },
     {
      "hour": 2,
-     "avg": 235
+     "avg": 240
     },
     {
      "hour": 3,
-     "avg": 246
+     "avg": 259
     },
     {
      "hour": 4,
-     "avg": 250
+     "avg": 272
     },
     {
      "hour": 5,
-     "avg": 249
+     "avg": 270
     },
     {
      "hour": 6,
-     "avg": 228
+     "avg": 252
     },
     {
      "hour": 7,
-     "avg": 207
+     "avg": 230
     },
     {
      "hour": 8,
-     "avg": 184
+     "avg": 205
     },
     {
      "hour": 9,
-     "avg": 165
+     "avg": 183
     },
     {
      "hour": 10,
-     "avg": 158
+     "avg": 172
     },
     {
      "hour": 11,
-     "avg": 163
-    },
-    {
-     "hour": 12,
-     "avg": 164
-    },
-    {
-     "hour": 13,
-     "avg": 165
-    },
-    {
-     "hour": 14,
-     "avg": 164
-    },
-    {
-     "hour": 15,
-     "avg": 160
-    },
-    {
-     "hour": 16,
-     "avg": 153
-    },
-    {
-     "hour": 17,
-     "avg": 146
-    },
-    {
-     "hour": 18,
-     "avg": 154
-    },
-    {
-     "hour": 19,
      "avg": 171
     },
     {
+     "hour": 12,
+     "avg": 168
+    },
+    {
+     "hour": 13,
+     "avg": 168
+    },
+    {
+     "hour": 14,
+     "avg": 167
+    },
+    {
+     "hour": 15,
+     "avg": 165
+    },
+    {
+     "hour": 16,
+     "avg": 161
+    },
+    {
+     "hour": 17,
+     "avg": 157
+    },
+    {
+     "hour": 18,
+     "avg": 166
+    },
+    {
+     "hour": 19,
+     "avg": 182
+    },
+    {
      "hour": 20,
-     "avg": 173
+     "avg": 184
     },
     {
      "hour": 21,
-     "avg": 176
+     "avg": 184
     },
     {
      "hour": 22,
-     "avg": 189
+     "avg": 194
     },
     {
      "hour": 23,
-     "avg": 214
+     "avg": 216
     }
    ],
    "greenest_hours": [
     17,
     16,
-    18
+    15
    ]
   },
   "ALL": {
-   "latest_time_local": "2026-12-24T23:30",
-   "gco2_kwh": 131,
-   "greener_than_pct_of_week": 60,
+   "latest_time_local": "2026-12-25T23:30",
+   "gco2_kwh": 152,
+   "greener_than_pct_of_week": 46,
    "week_min": 97,
    "week_max": 235,
-   "week_avg": 152,
+   "week_avg": 155,
    "today": [],
    "typical_by_hour": [
     {
      "hour": 0,
-     "avg": 133
+     "avg": 136
     },
     {
      "hour": 1,
-     "avg": 137
-    },
-    {
-     "hour": 2,
      "avg": 140
     },
     {
+     "hour": 2,
+     "avg": 144
+    },
+    {
      "hour": 3,
-     "avg": 145
+     "avg": 148
     },
     {
      "hour": 4,
-     "avg": 147
+     "avg": 152
     },
     {
      "hour": 5,
-     "avg": 153
+     "avg": 157
     },
     {
      "hour": 6,
-     "avg": 165
+     "avg": 169
     },
     {
      "hour": 7,
-     "avg": 162
+     "avg": 164
     },
     {
      "hour": 8,
-     "avg": 156
+     "avg": 158
     },
     {
      "hour": 9,
-     "avg": 150
+     "avg": 154
     },
     {
      "hour": 10,
@@ -285,15 +285,15 @@
     },
     {
      "hour": 11,
-     "avg": 160
+     "avg": 158
     },
     {
      "hour": 12,
-     "avg": 161
+     "avg": 159
     },
     {
      "hour": 13,
-     "avg": 163
+     "avg": 165
     },
     {
      "hour": 14,
@@ -301,172 +301,168 @@
     },
     {
      "hour": 15,
-     "avg": 169
+     "avg": 170
     },
     {
      "hour": 16,
-     "avg": 163
+     "avg": 166
     },
     {
      "hour": 17,
-     "avg": 153
+     "avg": 160
     },
     {
      "hour": 18,
-     "avg": 153
+     "avg": 160
     },
     {
      "hour": 19,
-     "avg": 154
+     "avg": 163
     },
     {
      "hour": 20,
-     "avg": 147
+     "avg": 155
     },
     {
      "hour": 21,
-     "avg": 135
+     "avg": 144
     },
     {
      "hour": 22,
-     "avg": 136
+     "avg": 142
     },
     {
      "hour": 23,
-     "avg": 137
+     "avg": 141
     }
    ],
    "greenest_hours": [
     0,
-    21,
-    22
+    1,
+    23
    ]
   }
  },
  "forecast": [
   {
-   "hour_local": "2026-12-25T00:00",
-   "wind_share_pct": 69.3
-  },
-  {
-   "hour_local": "2026-12-25T01:00",
-   "wind_share_pct": 71.7
-  },
-  {
-   "hour_local": "2026-12-25T02:00",
-   "wind_share_pct": 72.8
-  },
-  {
-   "hour_local": "2026-12-25T03:00",
-   "wind_share_pct": 76.8
-  },
-  {
-   "hour_local": "2026-12-25T04:00",
-   "wind_share_pct": 81.6
-  },
-  {
-   "hour_local": "2026-12-25T05:00",
-   "wind_share_pct": 87.2
-  },
-  {
-   "hour_local": "2026-12-25T06:00",
-   "wind_share_pct": 90.1
-  },
-  {
-   "hour_local": "2026-12-25T07:00",
-   "wind_share_pct": 88.4
-  },
-  {
-   "hour_local": "2026-12-25T08:00",
-   "wind_share_pct": 82.6
-  },
-  {
-   "hour_local": "2026-12-25T09:00",
-   "wind_share_pct": 72.9
-  },
-  {
-   "hour_local": "2026-12-25T10:00",
-   "wind_share_pct": 64.6
-  },
-  {
-   "hour_local": "2026-12-25T11:00",
-   "wind_share_pct": 57.9
-  },
-  {
-   "hour_local": "2026-12-25T12:00",
-   "wind_share_pct": 51.3
-  },
-  {
-   "hour_local": "2026-12-25T13:00",
-   "wind_share_pct": 44.3
-  },
-  {
-   "hour_local": "2026-12-25T14:00",
-   "wind_share_pct": 38.9
-  },
-  {
-   "hour_local": "2026-12-25T15:00",
-   "wind_share_pct": 35.9
-  },
-  {
-   "hour_local": "2026-12-25T16:00",
-   "wind_share_pct": 35.5
-  },
-  {
-   "hour_local": "2026-12-25T17:00",
-   "wind_share_pct": 37.3
-  },
-  {
-   "hour_local": "2026-12-25T18:00",
-   "wind_share_pct": 41.2
-  },
-  {
-   "hour_local": "2026-12-25T19:00",
-   "wind_share_pct": 44.9
-  },
-  {
-   "hour_local": "2026-12-25T20:00",
-   "wind_share_pct": 47.7
-  },
-  {
-   "hour_local": "2026-12-25T21:00",
-   "wind_share_pct": 49.2
-  },
-  {
-   "hour_local": "2026-12-25T22:00",
-   "wind_share_pct": 49.8
-  },
-  {
-   "hour_local": "2026-12-25T23:00",
-   "wind_share_pct": 50.4
-  },
-  {
    "hour_local": "2026-12-26T00:00",
-   "wind_share_pct": 51.1
+   "wind_share_pct": 69.0
   },
   {
    "hour_local": "2026-12-26T01:00",
-   "wind_share_pct": 54.1
+   "wind_share_pct": 76.5
   },
   {
    "hour_local": "2026-12-26T02:00",
-   "wind_share_pct": 55.7
+   "wind_share_pct": 80.5
   },
   {
    "hour_local": "2026-12-26T03:00",
-   "wind_share_pct": 57.9
+   "wind_share_pct": 81.8
   },
   {
    "hour_local": "2026-12-26T04:00",
-   "wind_share_pct": 62.6
+   "wind_share_pct": 88.1
   },
   {
    "hour_local": "2026-12-26T05:00",
-   "wind_share_pct": 65.9
+   "wind_share_pct": 98.8
   },
   {
    "hour_local": "2026-12-26T06:00",
+   "wind_share_pct": 107.9
+  },
+  {
+   "hour_local": "2026-12-26T07:00",
+   "wind_share_pct": 105.0
+  },
+  {
+   "hour_local": "2026-12-26T08:00",
+   "wind_share_pct": 95.1
+  },
+  {
+   "hour_local": "2026-12-26T09:00",
+   "wind_share_pct": 84.6
+  },
+  {
+   "hour_local": "2026-12-26T10:00",
+   "wind_share_pct": 76.9
+  },
+  {
+   "hour_local": "2026-12-26T11:00",
+   "wind_share_pct": 75.3
+  },
+  {
+   "hour_local": "2026-12-26T12:00",
+   "wind_share_pct": 75.3
+  },
+  {
+   "hour_local": "2026-12-26T13:00",
+   "wind_share_pct": 74.8
+  },
+  {
+   "hour_local": "2026-12-26T14:00",
+   "wind_share_pct": 73.8
+  },
+  {
+   "hour_local": "2026-12-26T15:00",
+   "wind_share_pct": 72.8
+  },
+  {
+   "hour_local": "2026-12-26T16:00",
+   "wind_share_pct": 69.8
+  },
+  {
+   "hour_local": "2026-12-26T17:00",
+   "wind_share_pct": 64.0
+  },
+  {
+   "hour_local": "2026-12-26T18:00",
+   "wind_share_pct": 62.6
+  },
+  {
+   "hour_local": "2026-12-26T19:00",
+   "wind_share_pct": 63.3
+  },
+  {
+   "hour_local": "2026-12-26T20:00",
+   "wind_share_pct": 64.9
+  },
+  {
+   "hour_local": "2026-12-26T21:00",
+   "wind_share_pct": 66.9
+  },
+  {
+   "hour_local": "2026-12-26T22:00",
+   "wind_share_pct": 68.6
+  },
+  {
+   "hour_local": "2026-12-26T23:00",
    "wind_share_pct": 67.9
+  },
+  {
+   "hour_local": "2026-12-27T00:00",
+   "wind_share_pct": 65.7
+  },
+  {
+   "hour_local": "2026-12-27T01:00",
+   "wind_share_pct": 61.6
+  },
+  {
+   "hour_local": "2026-12-27T02:00",
+   "wind_share_pct": 56.7
+  },
+  {
+   "hour_local": "2026-12-27T03:00",
+   "wind_share_pct": 54.7
+  },
+  {
+   "hour_local": "2026-12-27T04:00",
+   "wind_share_pct": 58.2
+  },
+  {
+   "hour_local": "2026-12-27T05:00",
+   "wind_share_pct": 62.0
   }
  ],
  "forecast_status": {

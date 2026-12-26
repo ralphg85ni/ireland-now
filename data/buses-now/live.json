@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-25T00:08Z",
- "feed_time_utc": "2026-12-25T00:08Z",
+ "updated_utc": "2026-12-25T23:52Z",
+ "feed_time_utc": "2026-12-25T23:53Z",
  "service_day": "2026-12-25",
  "thresholds_s": {
   "late": 300,
@@ -14,7 +14,7 @@
   "very_late": 0,
   "early": 0,
   "not_left": 0,
-  "cancelled_today": 92
+  "cancelled_today": 203
  },
  "operators": {
   "Bus Éireann": {
@@ -33,7 +33,7 @@
    "very_late": 0,
    "early": 0,
    "not_left": 0,
-   "cancelled_today": 92
+   "cancelled_today": 203
   },
   "Go-Ahead Ireland": {
    "running": 0,
@@ -53,7 +53,7 @@
    "very_late": 0,
    "early": 0,
    "not_left": 0,
-   "cancelled_today": 92,
+   "cancelled_today": 203,
    "name": "Dublin",
    "jurisdiction": "IE"
   },
@@ -64,7 +64,7 @@
    "very_late": 0,
    "early": 0,
    "not_left": 0,
-   "cancelled_today": 11,
+   "cancelled_today": 21,
    "name": "Kildare",
    "jurisdiction": "IE"
   },
@@ -75,7 +75,7 @@
    "very_late": 0,
    "early": 0,
    "not_left": 0,
-   "cancelled_today": 5,
+   "cancelled_today": 11,
    "name": "Wicklow",
    "jurisdiction": "IE"
   }
@@ -83,69 +83,69 @@
  "routes_most_late": [],
  "routes_most_cancelled": [
   {
-   "route": "39A",
-   "name": "Ongar - UCD Belfield",
-   "operator": "Dublin Bus",
-   "cancelled": 10
-  },
-  {
-   "route": "15",
-   "name": "Ballycullen Road - Clongriffin",
-   "operator": "Dublin Bus",
-   "cancelled": 10
-  },
-  {
    "route": "41",
    "name": "Swords Manor - Lower Abbey Street",
    "operator": "Dublin Bus",
-   "cancelled": 10
+   "cancelled": 21
   },
   {
    "route": "N4",
    "name": "Blanchardstown - Point Village",
    "operator": "Dublin Bus",
-   "cancelled": 9
+   "cancelled": 21
+  },
+  {
+   "route": "15",
+   "name": "Ballycullen Road - Clongriffin",
+   "operator": "Dublin Bus",
+   "cancelled": 20
+  },
+  {
+   "route": "39A",
+   "name": "Ongar - UCD Belfield",
+   "operator": "Dublin Bus",
+   "cancelled": 19
   },
   {
    "route": "80",
    "name": "Liffey Valley SC - Palmerston Park",
    "operator": "Dublin Bus",
-   "cancelled": 6
+   "cancelled": 10
   },
   {
    "route": "C6",
    "name": "Maynooth - Celbridge - Ringsend Night Service",
    "operator": "Dublin Bus",
-   "cancelled": 6
+   "cancelled": 10
   },
   {
    "route": "E2",
    "name": "Dun Laoghaire - Harristown",
    "operator": "Dublin Bus",
-   "cancelled": 4
+   "cancelled": 10
   },
   {
    "route": "C2",
    "name": "Adamstown Stn - Sandymount",
    "operator": "Dublin Bus",
-   "cancelled": 4
+   "cancelled": 10
   },
   {
    "route": "F2",
    "name": "Charlestown SC - Rossmore",
    "operator": "Dublin Bus",
-   "cancelled": 4
+   "cancelled": 10
   },
   {
    "route": "G1",
    "name": "Red Cow LUAS - Spencer Dock",
    "operator": "Dublin Bus",
-   "cancelled": 4
+   "cancelled": 10
   }
  ],
  "skipped": {
   "not_a_bus_route": 0,
-  "no_prediction": 3
+  "no_prediction": 0
  },
  "delay_minutes": null,
  "coverage": "Dublin Bus, Go-Ahead Ireland and Bus Éireann. Not TFI Local Link or private operators."
