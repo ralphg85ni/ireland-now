@@ -19,7 +19,7 @@ const PAGES = [
   ["/tiles/trains-now/", "main, .wrap"],
   ["/tiles/air-now/", "main, .wrap"],
   ["/tiles/ev-now/", "#counties tbody tr", 20, "live"],
-  ["/tiles/buses-now/", "#counties tbody tr", 10, "live"],
+  ["/tiles/buses-now/", "#counties thead tr", 1, "live"],   // rows depend on how many buses are out
   ["/tiles/rivers-now/", "main, .wrap"],
   ["/tiles/warnings-now/", "main, .wrap"],
   ["/tiles/storms/", "#table tbody tr", 15],

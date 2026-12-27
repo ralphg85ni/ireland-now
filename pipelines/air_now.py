@@ -302,15 +302,23 @@ def main() -> int:
             except Exception:
                 unavailable[region] = {"since_utc": None, "error": str(exc)[:120]}
     (OUT / "status.json").write_text(json.dumps(status, indent=1) + "\n")
-    if not any(s.get("fresh") for s in stations):
-        print("No recent readings from either source; keeping previous live.json", file=sys.stderr)
-        return 1
+    # With neither side current, the page must still say so: write the file with every station marked
+    # not recent, dated from the last good run so the freshness check keeps counting from then.
+    outage = not any(s.get("fresh") for s in stations)
+    previous = {}
+    if outage:
+        try:
+            previous = json.loads((OUT / "live.json").read_text())
+        except Exception:
+            print("No recent readings from either source and nothing published before", file=sys.stderr)
+            return 1
+        stations = [{**s, "fresh": False, "band": None, "band_label": None, "driver": None} for s in stations]
 
     stations.sort(key=lambda s: (s["band"] is None, -(s["band"] or 0), s["name"]))
     regions = {r: summarise([s for s in stations if s["region"] == r]) for r in ("IE", "NI")}
     live = {
-        "generated_utc": status["checked_utc"],
-        "hour_utc": now.strftime("%Y-%m-%dT%H:00Z"),
+        "generated_utc": previous.get("generated_utc", status["checked_utc"]),
+        "hour_utc": previous.get("hour_utc", now.strftime("%Y-%m-%dT%H:00Z")),
         "index": {"name": "European Air Quality Index", "bands": BANDS, "thresholds_ugm3": EAQI,
                   "url": "https://airindex.eea.europa.eu/AQI"},
         "sources": {
@@ -324,6 +332,9 @@ def main() -> int:
         "stations": stations,
     }
     (OUT / "live.json").write_text(json.dumps(live, indent=1) + "\n")
+    if outage:
+        print("No recent readings from either source; page marked as not current", file=sys.stderr)
+        return 1            # no history row: there is nothing to record
 
     stamp = now.strftime("%Y-%m-%dT%H:00Z")
     append_csv(HIST / f"hourly-{now:%Y-%m}.csv",

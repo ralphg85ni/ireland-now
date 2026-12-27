@@ -38,8 +38,8 @@ fetch("../../data/air-now/live.json", { cache: "no-store" }).then(r => r.json())
     (r === "IE" ? " (the European Environment Agency's service isn't responding to us)" : "") +
     "; its stations show as having no recent reading.");
   document.getElementById("now-note").textContent = (newest
-    ? `Latest readings up to ${timeOf(newest)}, Irish time. Worst rating on the island right now: ${S.island.worst_band}.`
-    : "No stations have reported in the last few hours.") + (down.length ? " " + down.join(" ") : "");
+    ? `Latest readings up to ${new Date(newest).toLocaleDateString("en-IE", { weekday: "short", timeZone: "Europe/Dublin" })} ${timeOf(newest)}, Irish time. Worst rating on the island right now: ${S.island.worst_band}.`
+    : "There are no current readings from either side of the border.") + (down.length ? " " + down.join(" ") : "");
 
   document.getElementById("scale").innerHTML = bands.map((b, i) => `<span>${sw(i)}${b}</span>`).join("");
 
@@ -66,7 +66,9 @@ fetch("../../data/air-now/live.json", { cache: "no-store" }).then(r => r.json())
   // Drivers
   const drv = Object.entries(S.island.drivers_fair_or_worse);
   const flagged = drv.reduce((a, [, c]) => a + c, 0);
-  document.getElementById("drivers").textContent = flagged
+  document.getElementById("drivers").textContent = !S.island.reporting
+    ? "No current readings to report."
+    : flagged
     ? `Of the ${flagged} stations rated Fair or worse, ${drv.map(([p, c]) => `${c} ${c === 1 ? "is" : "are"} driven by ${NAME[p]}`).join(", ")}. ` +
       "Nitrogen dioxide mostly comes from traffic; fine particles in winter often come from home heating with solid fuel."
     : "Every reporting station is rated Good right now.";
