@@ -1,6 +1,6 @@
 {
- "generated_local": "2026-12-26T00:07+00:00",
- "service_day": "2026-12-25",
+ "generated_local": "2026-12-27T00:03+00:00",
+ "service_day": "2026-12-26",
  "definitions": {
   "late": "5 or more minutes behind schedule",
   "very_late": "10 or more minutes behind schedule",
