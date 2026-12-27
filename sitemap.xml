@@ -10,5 +10,6 @@
   <url><loc>https://irelandnow.org/tiles/fewer-children/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://irelandnow.org/tiles/this-week/</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://irelandnow.org/about/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://irelandnow.org/privacy/</loc><changefreq>yearly</changefreq></url>
   <url><loc>https://irelandnow.org/tiles/data-gaps/</loc><changefreq>monthly</changefreq></url>
 </urlset>

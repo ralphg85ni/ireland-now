@@ -33,6 +33,7 @@ const PAGES = [
   ["/area/cork/", ".card, .cards > *", 3],
   ["/area/belfast/", ".card, .cards > *", 2],
   ["/about/", "main, .wrap"],
+  ["/privacy/", "main, .wrap"],
 ];
 
 (async () => {

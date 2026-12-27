@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://tile.openstreetmap.org https://irelandrivers.goatcounter.com; connect-src 'self' https://api.irelandnow.org https://irelandrivers.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://tile.openstreetmap.org https://irelandrivers.goatcounter.com; connect-src 'self' https://api.irelandnow.org https://irelandrivers.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Ireland Now</title>
   <meta name="description" content="Live public data for the whole island of Ireland, north and south, side by side and easy to read.">
@@ -18,8 +18,6 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Ireland Now: the whole island, right now. Live public data for Ireland and Northern Ireland.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -42,7 +40,7 @@
     <section class="area-strip" aria-labelledby="area-title">
       <div>
         <h2 id="area-title">Your area now</h2>
-        <p class="note">Every county and council on the island, one page each: buses, EV chargers, warnings, rivers, air, electricity and schools.</p>
+        <p class="note">Every county and council on the island, one page each: trains, buses, EV chargers, warnings, rivers, air, electricity and schools.</p>
       </div>
       <form class="area-go" id="area-go" action="area/">
         <label for="area-pick" class="visually-hidden">Choose your area</label>
@@ -74,7 +72,7 @@
       Built from open data published by public bodies north and south. Each page names its sources and licence.
       Not affiliated with any of them.
     </footer>
-    <p class="maker">Made by <a href="https://www.linkedin.com/in/ralphgraham85">Ralph Graham</a> · <a href="about/">About Ireland Now</a> · <a href="mailto:hello@irelandnow.org">hello@irelandnow.org</a></p>
+    <p class="maker">Made by <a href="https://www.linkedin.com/in/ralphgraham85">Ralph Graham</a> · <a href="about/">About Ireland Now</a> · <a href="privacy/">Privacy and use</a> · <a href="mailto:hello@irelandnow.org">hello@irelandnow.org</a></p>
   </div>
 
   <script src="assets/hub.js"></script>
