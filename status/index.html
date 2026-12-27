@@ -33,11 +33,18 @@
     </tr></thead><tbody></tbody></table></div>
 
     <h2>Monthly and weekly</h2>
-    <ul class="periodic" id="periodic"></ul>
+    <div class="tablewrap"><table id="datasets"><thead><tr>
+      <th scope="col">Data</th><th scope="col">Status</th><th scope="col">Latest</th>
+    </tr></thead><tbody></tbody></table></div>
+
+    <h2>All sources</h2>
+    <p class="note">Everything the site pulls in, who publishes it and on what terms. Ireland Now isn't affiliated with any of them.</p>
+    <div id="references"></div>
 
     <h2>About this page</h2>
     <p class="note">"Up to date" means the newest reading is within the limit for that source: 3 hours for trains and rivers, 6 hours for EirGrid's wind and carbon figures (which normally run an hour or two behind), 8 hours for air quality (readings reach the European Environment Agency a few hours late). When a source is down, its page keeps showing its last good data and says how old it is.</p>
     <p class="note">Each run also checks new data against sanity limits, so a broken feed is never published: the last good copy is kept instead. What to do when something here goes wrong is in the <a href="https://github.com/ralphg85ni/ireland-now/blob/main/docs/RUNBOOK.md">runbook</a>.</p>
+    <p class="note">Electricity figures: Supported by EirGrid Group Data.</p>
     <p class="maker">Made by <a href="https://www.linkedin.com/in/ralphgraham85">Ralph Graham</a> · <a href="../about/">About Ireland Now</a> · <a href="../privacy/">Privacy and use</a> · <a href="mailto:hello@irelandnow.org">hello@irelandnow.org</a></p>
   </div>
   <script src="status.js"></script>

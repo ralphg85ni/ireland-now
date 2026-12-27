@@ -255,8 +255,8 @@ jobs:
           git add data/
           git diff --cached --quiet && exit 0
           git commit -qm "$msg"
-          git pull --rebase -q origin main
-          git push -q
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q && exit 0; sleep 15; done
+          exit 1
 
       - name: Prepare site
         if: steps.rivers.outputs.ok == 'true'

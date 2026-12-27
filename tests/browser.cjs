@@ -29,6 +29,8 @@ const PAGES = [
   ["/tiles/data-gaps/", "main, .wrap"],
   ["/checks/", "#rows tbody tr", 10],
   ["/status/", "#sources tbody tr", 6],
+  ["/status/", "#datasets tbody tr", 7],
+  ["/status/", "#references li", 20],
   ["/area/", "main, .wrap"],
   ["/area/cork/", ".card, .cards > *", 3],
   ["/area/belfast/", ".card, .cards > *", 2],
