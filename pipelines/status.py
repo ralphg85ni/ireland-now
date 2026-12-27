@@ -15,7 +15,9 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+import datasets
 import health
+import sources
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -92,20 +94,14 @@ def main(site: Path):
     rows.sort(key=lambda r: ["Wind", "Elec", "Rive", "Air ", "Trai"].index(r["name"][:4]) if r["name"][:4] in ["Wind", "Elec", "Rive", "Air ", "Trai"] else 9)
 
     run_id, repo = os.environ.get("GITHUB_RUN_ID"), os.environ.get("GITHUB_REPOSITORY")
-    weekly = latest(DATA / "weekly" / "index.json", "issues")
-    climate = latest(DATA / "climate" / "index.json", "months")
-    checks = latest(DATA / "checks" / "index.json", "months")
     doc = {
         "generated_utc": iso(now),
         "run": {"event": os.environ.get("GITHUB_EVENT_NAME", "local"),
                 "url": f"https://github.com/{repo}/actions/runs/{run_id}" if run_id and repo else None},
         "published": os.environ.get("RIVERS_OK") == "true",
         "sources": rows,
-        "periodic": {
-            "weekly_summary": weekly[0]["week"] if weekly else None,
-            "last_month": climate[0]["label"] if climate else None,
-            "accuracy_check": ({"month": checks[0]["label"], **checks[0]["counts"]} if checks else None),
-        },
+        "datasets": datasets.rows(DATA, now.date()),
+        "references": sources.as_list(),
         "summary": {"ok": sum(r["state"] == "ok" for r in rows), "total": len(rows)},
     }
     dest = site / "data" / "status.json"

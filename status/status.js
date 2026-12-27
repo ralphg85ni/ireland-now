@@ -13,6 +13,13 @@ function row(r) {
     <td><span class="st ${esc(r.state)}">${LABEL[r.state] || esc(r.state)}</span></td><td>${newest}</td><td>${esc(r.provider)}</td></tr>`;
 }
 
+const date = d => new Date(d).toLocaleDateString("en-IE", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+function dataset(r) {
+  return `<tr><td><a href="../${esc(r.page)}">${esc(r.name)}</a><br><small>${esc(r.schedule)}</small></td>
+    <td><span class="st ${r.overdue ? "stale" : "ok"}">${r.overdue ? "Overdue" : "On time"}</span></td>
+    <td>${esc(r.latest || r.note || "–")}${r.checked ? `<br><small>last fetched ${date(r.checked)}</small>` : ""}</td></tr>`;
+}
+
 async function warningsRow() {
   const r = { name: "Weather warnings (live)", page: "tiles/warnings-now/", provider: "Met Éireann and the Met Office", limit_h: 10 / 60 };
   try {
@@ -39,12 +46,8 @@ async function init() {
       : bad.length ? `${rows.length - bad.length} of ${rows.length} sources up to date.` : `All ${rows.length} sources up to date.`}</p>
     <p>Last updated ${when(s.generated_utc)} (${ago(age)})${s.run && s.run.url ? ` by <a href="${esc(s.run.url)}">this run</a>` : ""}.${bad.length ? ` Out of date: ${bad.map(r => esc(r.name)).join(", ")}.` : ""}</p>`;
   $("sources").querySelector("tbody").innerHTML = rows.map(row).join("");
-  const p = s.periodic || {};
-  const ck = p.accuracy_check;
-  $("periodic").innerHTML = [
-    p.weekly_summary && `<li><a href="../tiles/this-week/">This week on the island</a>: latest issue ${esc(p.weekly_summary)}</li>`,
-    p.last_month && `<li><a href="../tiles/last-month/">Last month vs normal</a>: latest month ${esc(p.last_month)}</li>`,
-    ck && `<li><a href="../checks/">Accuracy checks</a>: ${esc(ck.month)}, ${ck.match} matched${ck.differs ? `, ${ck.differs} differed` : ""}</li>`,
-  ].filter(Boolean).join("");
+  $("datasets").querySelector("tbody").innerHTML = (s.datasets || []).map(dataset).join("");
+  $("references").innerHTML = (s.references || []).map(g => `<h3>${esc(g.group)}</h3><ul class="refs">${g.sources.map(x =>
+    `<li><strong>${esc(x.data)}</strong>: <a href="${esc(x.url)}" rel="noopener">${esc(x.provider)}</a>. ${esc(x.licence.replace(/\.$/, ""))}. <small>Used on: ${esc(x.pages)}.</small></li>`).join("")}</ul>`).join("");
 }
 init();

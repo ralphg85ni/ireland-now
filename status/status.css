@@ -11,5 +11,7 @@ td small { color: var(--muted); }
 .st::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: #2e8b57; }
 .st.stale::before, .st.failed::before { background: #d1352b; }
 .st.unknown::before { background: var(--muted); }
-.periodic { padding-left: 18px; }
-.periodic li { margin: 4px 0; }
+.refs { padding-left: 18px; font-size: 14px; }
+.refs li { margin: 6px 0; overflow-wrap: anywhere; }
+.refs small { color: var(--muted); }
+#references h3 { font-size: 15px; margin: 16px 0 4px; }

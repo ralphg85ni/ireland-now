@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: data-commits
+  group: monthly-${{ github.workflow }}
   cancel-in-progress: false
 
 jobs:
@@ -38,5 +38,5 @@ jobs:
           git add data/fewer-children/
           git diff --cached --quiet && exit 0
           git commit -m "data: refresh school intake and births"
-          git pull --rebase origin main
-          git push
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 15; done
+          exit 1

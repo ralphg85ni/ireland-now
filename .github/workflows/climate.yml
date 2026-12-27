@@ -16,7 +16,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: data-commits
+  group: monthly-${{ github.workflow }}
   cancel-in-progress: false
 
 jobs:
@@ -36,5 +36,5 @@ jobs:
           git add data/climate/
           git diff --cached --quiet -- data/climate/months && exit 0
           git commit -m "data: last month vs normal"
-          git pull --rebase origin main
-          git push
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 15; done
+          exit 1
