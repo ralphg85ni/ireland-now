@@ -91,6 +91,8 @@ def check(p: Path):
         problems.append("no viewport meta")
     if not pg.title.strip():
         problems.append("empty <title>")
+    if 'rel="icon"' not in text:
+        problems.append("no site icon")
     if not pg.goat:
         problems.append("no GoatCounter tag")
     if 'class="maker"' not in text and str(rel) != "about/index.html":     # the About page is the credit
