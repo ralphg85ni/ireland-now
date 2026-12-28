@@ -19,7 +19,9 @@ Writes:
   data/buses-now/summary.json                 last 48 hours of runs; last 30 days by area and operator
 
 A bus is "running" when its trip is in the feed, started (scheduled start in the last 4 hours, not
-in the future) and not cancelled. A bus still at its first stop whose predicted delay simply equals the
+in the future), not cancelled, and its vehicle reported a position in the last 10 minutes. The last
+test matters: the feed keeps listing trips after they finish, which until 28 December 2026 put the
+count several hundred too high (see COUNT_FIX). A bus still at its first stop whose predicted delay simply equals the
 time since it was due to leave (within 3 minutes) hasn't left, or isn't reporting: the feed's delay
 grows with the clock for those. They're counted as "not_left", not as running late. Its lateness is the delay at the next stop the feed predicts:
   late          5 minutes or more behind   (very late: 10 or more)
@@ -66,6 +68,9 @@ MAX_RUN_H = 4
 NOW = datetime.fromisoformat(os.environ["BUS_NOW"]) if os.environ.get("BUS_NOW") else datetime.now(timezone.utc)  # testing only
 # Operators as people know them (two agency ids each for Go-Ahead and Bus Éireann)
 OPERATOR = {"1": "Dublin Bus", "03C": "Go-Ahead Ireland", "3": "Go-Ahead Ireland", "2": "Bus Éireann", "WFRD": "Bus Éireann"}
+# Counts and late shares saved before this counted finished trips too. The 48-hour chart and the
+# 30-day view leave them out; cancellations were counted differently and are kept.
+COUNT_FIX = "2026-12-28T23:08Z"
 KEYS = ("running", "on_time", "late", "very_late", "early", "not_left")
 
 
@@ -259,7 +264,7 @@ def summarise(feed: dict, net: dict, today: dict, positions: dict | None = None,
     positions = positions or {}
     by_op, by_area, isl = defaultdict(blank), defaultdict(blank), blank()
     by_route = defaultdict(blank)
-    unknown_route = no_delay = 0
+    unknown_route = no_delay = no_position = 0
     delays = []
     diag = Counter()          # what the very late trips look like, for the log only
     day = NOW.astimezone(TZ).date().isoformat()
@@ -292,7 +297,12 @@ def summarise(feed: dict, net: dict, today: dict, positions: dict | None = None,
         first = stus[0]
         area = None
         p = positions.get(g(trip, "trip_id", "tripId"))
-        if p and area_of and NOW.timestamp() - p[2] < 600:
+        if p and NOW.timestamp() - p[2] >= POS_MAX_AGE_S:
+            p = None
+        if positions and not p:
+            no_position += 1                              # finished, or not reporting
+            continue
+        if p and area_of:
             area = area_of(p[0], p[1])
             diag["placed_by_position"] += area is not None
         if area is None:
@@ -308,13 +318,7 @@ def summarise(feed: dict, net: dict, today: dict, positions: dict | None = None,
                 b["not_left"] += 1
             diag["not_left"] += 1
             continue
-        has_pos = g(trip, "trip_id", "tripId") in positions
-        if positions and not has_pos:
-            diag["no_vehicle"] += 1
-            diag["no_vehicle_at_first_stop"] += at_first
-            diag["no_vehicle_delay_zero"] += d == 0
-            diag["no_vehicle_late"] += d >= LATE
-        elif positions:
+        if positions:
             diag["vehicle_late"] += d >= LATE
             diag["vehicle_delay_zero"] += d == 0
         delays.append(d)
@@ -362,10 +366,11 @@ def summarise(feed: dict, net: dict, today: dict, positions: dict | None = None,
         "routes_most_late": [{"route": routes[rid][1], "name": routes[rid][2], "operator": routes[rid][0]} | b for rid, b in worst_routes],
         "routes_most_cancelled": [{"route": routes[rid][1], "name": routes[rid][2], "operator": routes[rid][0], "cancelled": n}
                                   for rid, n in canc_route.most_common(10)],
-        "skipped": {"not_a_bus_route": unknown_route, "no_prediction": no_delay},
+        "skipped": {"not_a_bus_route": unknown_route, "no_prediction": no_delay, "no_recent_position": no_position},
         "delay_minutes": ({"median": round(sorted(delays)[len(delays) // 2] / 60, 1),
                            "p90": round(sorted(delays)[int(len(delays) * .9)] / 60, 1)} if delays else None),
-        "coverage": "Dublin Bus, Go-Ahead Ireland and Bus Éireann. Not TFI Local Link or private operators.",
+        "coverage": "Dublin Bus, Go-Ahead Ireland and Bus Éireann. Not TFI Local Link or private operators. "
+                    "Only buses that reported a position in the last 10 minutes are counted.",
     }
     live["_diag"] = dict(diag)
     return live, today
@@ -402,6 +407,8 @@ def update_days(live):
         r = rows.get((day, name))
         if r and NOW - parse_t(r["last_utc"]) < timedelta(minutes=10):
             continue
+        if r and r["last_utc"] < COUNT_FIX:            # today's row so far was over-counted
+            r.update(dict.fromkeys(("runs", "running_sum", "late_sum", "very_late_sum", "early_sum"), 0))
         r = r or dict.fromkeys(cols[2:-1], 0) | {"date": day, "group": name}
         if b["running"]:
             r["runs"] = int(r["runs"]) + 1
@@ -423,23 +430,23 @@ def read_csvs(pattern):
 def build_summary():
     cut = NOW - timedelta(hours=48)
     recent = [[r["time_utc"], r["group"], int(r["running"]), int(r["late"]), int(r["cancelled_today"])]
-              for r in read_csvs("snapshots-*.csv") if parse_t(r["time_utc"]) >= cut]
+              for r in read_csvs("snapshots-*.csv") if parse_t(r["time_utc"]) >= cut and r["time_utc"] >= COUNT_FIX]
     first = (NOW.astimezone(TZ).date() - timedelta(days=29)).isoformat()
     by = defaultdict(list)
     for r in read_csvs("days-*.csv"):
         if r["date"] < first:
             continue
-        run = int(r["running_sum"])
+        run = int(r["running_sum"]) if r["last_utc"] >= COUNT_FIX else 0
         by[r["group"]].append({"date": r["date"], "late_pct": round(int(r["late_sum"]) / run * 100, 1) if run else None,
-                               "cancelled": int(r["cancelled"]), "checks": int(r["runs"])})
+                               "cancelled": int(r["cancelled"]), "checks": int(r["runs"]) if run else 0})
     groups = {}
     for name, ds in by.items():
         ds.sort(key=lambda x: x["date"])
         rows = [d for d in ds if d["late_pct"] is not None]
         checks = sum(d["checks"] for d in rows)
-        groups[name] = {"days": len(ds), "first_day": ds[0]["date"],
+        groups[name] = {"days": len(rows), "first_day": ds[0]["date"],
                         "late_pct": round(sum(d["late_pct"] * d["checks"] for d in rows) / checks, 1) if checks else None,
-                        "cancelled": sum(d["cancelled"] for d in ds), "daily": ds}
+                        "cancelled": sum(d["cancelled"] for d in rows), "daily": ds}
     return {"generated_utc": iso(NOW), "recent_fields": ["time_utc", "group", "running", "late", "cancelled_today"],
             "recent": recent, "last_30_days": groups}
 
@@ -475,6 +482,9 @@ def main() -> int:
         return 1
     print("very late check:", live.pop("_diag"))
     (OUT / "today.json").write_text(json.dumps(today, separators=(",", ":")))
+    if not positions:                                # without them finished trips would be counted
+        print("::error::No bus positions this run; keeping the last good counts")
+        return 1
     (OUT / "live.json").write_text(json.dumps(live, ensure_ascii=False, indent=1))
     append_snapshot(live)
     update_days(live)

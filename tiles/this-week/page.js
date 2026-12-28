@@ -23,7 +23,8 @@ async function show(index, week) {
   try {
     const n = await fetch(`../../data/weekly/${meta.week}-narrative.json`, { cache: "no-store" }).then(r => r.ok ? r.json() : null);
     if (n && n.paragraphs?.length) {
-      $("narrative-text").innerHTML = n.paragraphs.map(p => `<p>${esc(p)}</p>`).join("");
+      $("narrative-text").innerHTML = n.paragraphs.map(p => `<p>${esc(p)}</p>`).join("") +
+        (n.correction ? `<p class="note"><strong>Correction:</strong> ${esc(n.correction)}</p>` : "");
       $("narrative").hidden = false;
     }
   } catch (e) { /* optional */ }
