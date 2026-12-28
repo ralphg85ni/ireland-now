@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-27T00:03:54+00:00",
- "time_local": "2026-12-27T00:03+00:00",
+ "generated_utc": "2026-12-28T00:07:37+00:00",
+ "time_local": "2026-12-28T00:07+00:00",
  "source": {
   "name": "Irish Rail real-time API",
   "url": "http://api.irishrail.ie/realtime/"
@@ -10,14 +10,144 @@
   "very_late_mins": 10
  },
  "overall": {
-  "running": 0,
-  "on_time": 0,
-  "late": 0,
+  "running": 8,
+  "on_time": 7,
+  "late": 1,
   "very_late": 0,
-  "avg_late_mins": null,
-  "max_late_mins": null
+  "avg_late_mins": 2.5,
+  "max_late_mins": 5
  },
- "by_type": {},
- "trains": [],
+ "by_type": {
+  "DART": {
+   "running": 4,
+   "on_time": 3,
+   "late": 1,
+   "very_late": 0,
+   "avg_late_mins": 2.2,
+   "max_late_mins": 5
+  },
+  "InterCity": {
+   "running": 1,
+   "on_time": 1,
+   "late": 0,
+   "very_late": 0,
+   "avg_late_mins": 4.0,
+   "max_late_mins": 4
+  },
+  "Commuter": {
+   "running": 3,
+   "on_time": 3,
+   "late": 0,
+   "very_late": 0,
+   "avg_late_mins": 2.3,
+   "max_late_mins": 4
+  }
+ },
+ "trains": [
+  {
+   "code": "E923",
+   "type": "D",
+   "status": "R",
+   "origin": "Greystones",
+   "destination": "Howth",
+   "departs": "22:54",
+   "late_mins": 5,
+   "where": "Departed Harmonstown next stop Raheny",
+   "lat": 53.3786,
+   "lon": -6.19131,
+   "direction": "Northbound"
+  },
+  {
+   "code": "D927",
+   "type": "S",
+   "status": "R",
+   "origin": "Dublin Connolly",
+   "destination": "Maynooth",
+   "departs": "23:27",
+   "late_mins": 4,
+   "where": "Arrived Leixlip (Louisa Bridge) next stop Maynooth",
+   "lat": 53.3704,
+   "lon": -6.50598,
+   "direction": "Northbound"
+  },
+  {
+   "code": "A230",
+   "type": "M",
+   "status": "R",
+   "origin": "Dublin Heuston",
+   "destination": "Cork",
+   "departs": "21:00",
+   "late_mins": 4,
+   "where": "Departed Killarney Junction next stop Cork",
+   "lat": 0.0,
+   "lon": 0.0,
+   "direction": "To Cork"
+  },
+  {
+   "code": "E725",
+   "type": "D",
+   "status": "R",
+   "origin": "Bray",
+   "destination": "Dublin Connolly",
+   "departs": "23:31",
+   "late_mins": 3,
+   "where": "Departed Sydney Parade next stop Sandymount",
+   "lat": 53.3206,
+   "lon": -6.21112,
+   "direction": "Northbound"
+  },
+  {
+   "code": "D385",
+   "type": "S",
+   "status": "R",
+   "origin": "Clonsilla",
+   "destination": "M3 Parkway",
+   "departs": "23:57",
+   "late_mins": 2,
+   "where": "Arrived Dunboyne next stop M3 Parkway",
+   "lat": 53.4175,
+   "lon": -6.46483,
+   "direction": "Northbound"
+  },
+  {
+   "code": "E722",
+   "type": "D",
+   "status": "R",
+   "origin": "Howth",
+   "destination": "Dublin Connolly",
+   "departs": "23:55",
+   "late_mins": 1,
+   "where": "Arrived Kilbarrack next stop Raheny",
+   "lat": 53.387,
+   "lon": -6.16163,
+   "direction": "Southbound"
+  },
+  {
+   "code": "D828",
+   "type": "S",
+   "status": "R",
+   "origin": "Grand Canal Dock",
+   "destination": "Dundalk",
+   "departs": "23:40",
+   "late_mins": 1,
+   "where": "Departed Portmarnock next stop Malahide",
+   "lat": 53.4169,
+   "lon": -6.1512,
+   "direction": "To Dundalk"
+  },
+  {
+   "code": "E242",
+   "type": "D",
+   "status": "R",
+   "origin": "Howth",
+   "destination": "Bray",
+   "departs": "23:15",
+   "late_mins": 0,
+   "where": "Arrived Dun Laoghaire next stop Sandycove",
+   "lat": 53.2951,
+   "lon": -6.13498,
+   "direction": "Southbound"
+  }
+ ],
  "excluded": []
 }

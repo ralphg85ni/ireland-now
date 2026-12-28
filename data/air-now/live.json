@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-26T23:37:35+00:00",
- "hour_utc": "2026-12-26T23:00Z",
+ "generated_utc": "2026-12-27T23:38:02+00:00",
+ "hour_utc": "2026-12-27T23:00Z",
  "index": {
   "name": "European Air Quality Index",
   "bands": [
@@ -64,22 +64,20 @@
  },
  "summary": {
   "island": {
-   "stations": 77,
-   "reporting": 6,
+   "stations": 78,
+   "reporting": 7,
    "band_counts": {
-    "Good": 2,
-    "Fair": 4,
+    "Good": 4,
+    "Fair": 3,
     "Moderate": 0,
     "Poor": 0,
     "Very poor": 0,
     "Extremely poor": 0
    },
-   "good_or_fair": 6,
+   "good_or_fair": 7,
    "worst_band": "Fair",
    "drivers_fair_or_worse": {
-    "O3": 2,
-    "NO2": 1,
-    "PM2.5": 1
+    "O3": 3
    }
   },
   "IE": {
@@ -98,22 +96,20 @@
    "drivers_fair_or_worse": {}
   },
   "NI": {
-   "stations": 6,
-   "reporting": 6,
+   "stations": 7,
+   "reporting": 7,
    "band_counts": {
-    "Good": 2,
-    "Fair": 4,
+    "Good": 4,
+    "Fair": 3,
     "Moderate": 0,
     "Poor": 0,
     "Very poor": 0,
     "Extremely poor": 0
    },
-   "good_or_fair": 6,
+   "good_or_fair": 7,
    "worst_band": "Fair",
    "drivers_fair_or_worse": {
-    "O3": 2,
-    "NO2": 1,
-    "PM2.5": 1
+    "O3": 3
    }
   }
  },
@@ -130,33 +126,17 @@
    "region": "NI",
    "lat": 54.59965,
    "lon": -5.92883,
-   "time_utc": "2026-12-26T23:00Z",
+   "time_utc": "2026-12-27T23:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "O3",
    "values": {
-    "NO2": 8.2,
-    "O3": 62.5,
-    "PM10": 8.1,
-    "PM2.5": 5.4,
-    "SO2": 1.9
-   }
-  },
-  {
-   "id": "NI-Belfast-Stockman-s-Lane",
-   "name": "Belfast Stockman's Lane",
-   "region": "NI",
-   "lat": 54.57259,
-   "lon": -5.97494,
-   "time_utc": "2026-12-26T23:00Z",
-   "fresh": true,
-   "band": 1,
-   "band_label": "Fair",
-   "driver": "NO2",
-   "values": {
-    "NO2": 14.5,
-    "PM10": 14.5
+    "NO2": 1.3,
+    "O3": 86.2,
+    "PM10": 7.0,
+    "PM2.5": 4.1,
+    "SO2": 1.1
    }
   },
   {
@@ -165,17 +145,17 @@
    "region": "NI",
    "lat": 55.00282,
    "lon": -7.33118,
-   "time_utc": "2026-12-26T23:00Z",
+   "time_utc": "2026-12-27T23:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
    "driver": "O3",
    "values": {
-    "NO2": 5.2,
-    "O3": 70.6,
-    "PM10": 14.5,
-    "PM2.5": 8.0,
-    "SO2": 3.7
+    "NO2": 0.8,
+    "O3": 85.2,
+    "PM10": 17.4,
+    "PM2.5": 7.0,
+    "SO2": 0.0
    }
   },
   {
@@ -184,15 +164,31 @@
    "region": "NI",
    "lat": 54.43951,
    "lon": -7.90033,
-   "time_utc": "2026-12-26T23:00Z",
+   "time_utc": "2026-12-27T23:00Z",
    "fresh": true,
    "band": 1,
    "band_label": "Fair",
-   "driver": "PM2.5",
+   "driver": "O3",
    "values": {
-    "O3": 60.3,
-    "PM10": 11.6,
-    "PM2.5": 8.4
+    "O3": 74.6,
+    "PM10": 13.5,
+    "PM2.5": 7.9
+   }
+  },
+  {
+   "id": "NI-Armagh-Roadside",
+   "name": "Armagh Roadside",
+   "region": "NI",
+   "lat": 54.35373,
+   "lon": -6.65456,
+   "time_utc": "2026-12-27T23:00Z",
+   "fresh": true,
+   "band": 0,
+   "band_label": "Good",
+   "driver": "PM10",
+   "values": {
+    "NO2": 2.9,
+    "PM10": 9.7
    }
   },
   {
@@ -201,13 +197,13 @@
    "region": "NI",
    "lat": 54.85149,
    "lon": -6.27496,
-   "time_utc": "2026-12-26T23:00Z",
+   "time_utc": "2026-12-27T23:00Z",
    "fresh": true,
    "band": 0,
    "band_label": "Good",
    "driver": "NO2",
    "values": {
-    "NO2": 6.5
+    "NO2": 1.7
    }
   },
   {
@@ -216,14 +212,30 @@
    "region": "NI",
    "lat": 54.8616,
    "lon": -6.25087,
-   "time_utc": "2026-12-26T23:00Z",
+   "time_utc": "2026-12-27T23:00Z",
    "fresh": true,
    "band": 0,
    "band_label": "Good",
-   "driver": "NO2",
+   "driver": "SO2",
    "values": {
-    "NO2": 5.2,
-    "SO2": 8.5
+    "NO2": 1.5,
+    "SO2": 7.2
+   }
+  },
+  {
+   "id": "NI-Belfast-Stockman-s-Lane",
+   "name": "Belfast Stockman's Lane",
+   "region": "NI",
+   "lat": 54.57259,
+   "lon": -5.97494,
+   "time_utc": "2026-12-27T23:00Z",
+   "fresh": true,
+   "band": 0,
+   "band_label": "Good",
+   "driver": "PM10",
+   "values": {
+    "NO2": 5.5,
+    "PM10": 11.6
    }
   },
   {
