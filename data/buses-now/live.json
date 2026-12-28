@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-28T00:08Z",
- "feed_time_utc": "2026-12-28T00:08Z",
+ "updated_utc": "2026-12-28T06:07Z",
+ "feed_time_utc": "2026-12-28T06:08Z",
  "service_day": "2026-12-28",
  "thresholds_s": {
   "late": 300,
@@ -8,47 +8,47 @@
   "early": -120
  },
  "all": {
-  "running": 526,
-  "on_time": 416,
-  "late": 92,
-  "very_late": 37,
-  "early": 18,
-  "not_left": 0,
-  "cancelled_today": 0
+  "running": 271,
+  "on_time": 248,
+  "late": 18,
+  "very_late": 4,
+  "early": 5,
+  "not_left": 4,
+  "cancelled_today": 17
  },
  "operators": {
   "Bus Éireann": {
-   "running": 150,
-   "on_time": 115,
-   "late": 26,
-   "very_late": 12,
-   "early": 9,
-   "not_left": 0,
-   "cancelled_today": 0
+   "running": 87,
+   "on_time": 79,
+   "late": 8,
+   "very_late": 2,
+   "early": 0,
+   "not_left": 3,
+   "cancelled_today": 1
   },
   "Dublin Bus": {
-   "running": 304,
-   "on_time": 242,
-   "late": 54,
-   "very_late": 20,
-   "early": 8,
-   "not_left": 0,
-   "cancelled_today": 0
-  },
-  "Go-Ahead Ireland": {
-   "running": 72,
-   "on_time": 59,
-   "late": 12,
-   "very_late": 5,
+   "running": 115,
+   "on_time": 107,
+   "late": 7,
+   "very_late": 1,
    "early": 1,
    "not_left": 0,
-   "cancelled_today": 0
+   "cancelled_today": 2
+  },
+  "Go-Ahead Ireland": {
+   "running": 69,
+   "on_time": 62,
+   "late": 3,
+   "very_late": 1,
+   "early": 4,
+   "not_left": 1,
+   "cancelled_today": 14
   }
  },
  "areas": {
   "carlow": {
-   "running": 6,
-   "on_time": 6,
+   "running": 3,
+   "on_time": 3,
    "late": 0,
    "very_late": 0,
    "early": 0,
@@ -58,8 +58,8 @@
    "jurisdiction": "IE"
   },
   "cavan": {
-   "running": 2,
-   "on_time": 2,
+   "running": 1,
+   "on_time": 1,
    "late": 0,
    "very_late": 0,
    "early": 0,
@@ -69,96 +69,140 @@
    "jurisdiction": "IE"
   },
   "clare": {
-   "running": 8,
-   "on_time": 2,
-   "late": 6,
-   "very_late": 3,
+   "running": 7,
+   "on_time": 7,
+   "late": 0,
+   "very_late": 0,
    "early": 0,
    "not_left": 0,
-   "cancelled_today": 0,
+   "cancelled_today": 1,
    "name": "Clare",
    "jurisdiction": "IE"
   },
   "cork": {
-   "running": 39,
-   "on_time": 28,
-   "late": 5,
-   "very_late": 4,
-   "early": 6,
+   "running": 11,
+   "on_time": 10,
+   "late": 1,
+   "very_late": 1,
+   "early": 0,
    "not_left": 0,
    "cancelled_today": 0,
    "name": "Cork",
    "jurisdiction": "IE"
   },
   "dublin": {
-   "running": 356,
-   "on_time": 280,
-   "late": 66,
-   "very_late": 25,
-   "early": 10,
-   "not_left": 0,
-   "cancelled_today": 0,
+   "running": 171,
+   "on_time": 154,
+   "late": 12,
+   "very_late": 1,
+   "early": 5,
+   "not_left": 4,
+   "cancelled_today": 13,
    "name": "Dublin",
    "jurisdiction": "IE"
   },
   "galway": {
-   "running": 14,
-   "on_time": 12,
-   "late": 1,
+   "running": 7,
+   "on_time": 7,
+   "late": 0,
    "very_late": 0,
-   "early": 1,
+   "early": 0,
    "not_left": 0,
    "cancelled_today": 0,
    "name": "Galway",
+   "jurisdiction": "IE"
+  },
+  "kerry": {
+   "running": 3,
+   "on_time": 3,
+   "late": 0,
+   "very_late": 0,
+   "early": 0,
+   "not_left": 0,
+   "cancelled_today": 0,
+   "name": "Kerry",
    "jurisdiction": "IE"
   },
   "kildare": {
    "running": 14,
    "on_time": 13,
    "late": 1,
+   "very_late": 1,
+   "early": 0,
+   "not_left": 0,
+   "cancelled_today": 3,
+   "name": "Kildare",
+   "jurisdiction": "IE"
+  },
+  "leitrim": {
+   "running": 1,
+   "on_time": 1,
+   "late": 0,
    "very_late": 0,
    "early": 0,
    "not_left": 0,
    "cancelled_today": 0,
-   "name": "Kildare",
+   "name": "Leitrim",
    "jurisdiction": "IE"
   },
   "limerick": {
-   "running": 21,
-   "on_time": 15,
-   "late": 6,
-   "very_late": 2,
+   "running": 2,
+   "on_time": 2,
+   "late": 0,
+   "very_late": 0,
    "early": 0,
    "not_left": 0,
-   "cancelled_today": 0,
+   "cancelled_today": 1,
    "name": "Limerick",
    "jurisdiction": "IE"
   },
   "louth": {
-   "running": 8,
-   "on_time": 7,
-   "late": 1,
-   "very_late": 0,
+   "running": 7,
+   "on_time": 5,
+   "late": 2,
+   "very_late": 1,
    "early": 0,
    "not_left": 0,
    "cancelled_today": 0,
    "name": "Louth",
    "jurisdiction": "IE"
   },
+  "mayo": {
+   "running": 3,
+   "on_time": 3,
+   "late": 0,
+   "very_late": 0,
+   "early": 0,
+   "not_left": 0,
+   "cancelled_today": 0,
+   "name": "Mayo",
+   "jurisdiction": "IE"
+  },
   "meath": {
-   "running": 18,
-   "on_time": 15,
-   "late": 3,
-   "very_late": 1,
+   "running": 22,
+   "on_time": 20,
+   "late": 2,
+   "very_late": 0,
    "early": 0,
    "not_left": 0,
    "cancelled_today": 0,
    "name": "Meath",
    "jurisdiction": "IE"
   },
+  "offaly": {
+   "running": 1,
+   "on_time": 1,
+   "late": 0,
+   "very_late": 0,
+   "early": 0,
+   "not_left": 0,
+   "cancelled_today": 0,
+   "name": "Offaly",
+   "jurisdiction": "IE"
+  },
   "sligo": {
-   "running": 5,
-   "on_time": 5,
+   "running": 3,
+   "on_time": 3,
    "late": 0,
    "very_late": 0,
    "early": 0,
@@ -167,32 +211,10 @@
    "name": "Sligo",
    "jurisdiction": "IE"
   },
-  "tipperary": {
-   "running": 1,
-   "on_time": 0,
-   "late": 1,
-   "very_late": 1,
-   "early": 0,
-   "not_left": 0,
-   "cancelled_today": 0,
-   "name": "Tipperary",
-   "jurisdiction": "IE"
-  },
-  "waterford": {
-   "running": 10,
-   "on_time": 10,
-   "late": 0,
-   "very_late": 0,
-   "early": 0,
-   "not_left": 0,
-   "cancelled_today": 0,
-   "name": "Waterford",
-   "jurisdiction": "IE"
-  },
   "westmeath": {
-   "running": 2,
-   "on_time": 1,
-   "late": 1,
+   "running": 3,
+   "on_time": 3,
+   "late": 0,
    "very_late": 0,
    "early": 0,
    "not_left": 0,
@@ -202,69 +224,80 @@
   },
   "wexford": {
    "running": 1,
-   "on_time": 0,
+   "on_time": 1,
    "late": 0,
    "very_late": 0,
-   "early": 1,
+   "early": 0,
    "not_left": 0,
    "cancelled_today": 0,
    "name": "Wexford",
    "jurisdiction": "IE"
   },
   "wicklow": {
-   "running": 21,
-   "on_time": 20,
-   "late": 1,
-   "very_late": 1,
+   "running": 11,
+   "on_time": 11,
+   "late": 0,
+   "very_late": 0,
    "early": 0,
    "not_left": 0,
-   "cancelled_today": 0,
+   "cancelled_today": 3,
    "name": "Wicklow",
    "jurisdiction": "IE"
   }
  },
  "routes_most_late": [
   {
-   "route": "330",
-   "name": "Ennis - Shannon Airport",
-   "operator": "Bus Éireann",
-   "running": 4,
-   "on_time": 1,
-   "late": 3,
-   "very_late": 2,
-   "early": 0,
-   "not_left": 0
-  },
-  {
-   "route": "216",
-   "name": "Mount Oval - City - Glasheen - CUH",
-   "operator": "Bus Éireann",
-   "running": 3,
-   "on_time": 1,
-   "late": 2,
-   "very_late": 2,
-   "early": 0,
-   "not_left": 0
-  },
-  {
-   "route": "C3",
-   "name": "Maynooth - Ringsend",
+   "route": "C1",
+   "name": "Adamstown Stn - Sandymount",
    "operator": "Dublin Bus",
-   "running": 3,
-   "on_time": 1,
+   "running": 4,
+   "on_time": 2,
+   "late": 2,
+   "very_late": 0,
+   "early": 0,
+   "not_left": 0
+  },
+  {
+   "route": "101",
+   "name": "Dublin - Airport - Drogheda",
+   "operator": "Bus Éireann",
+   "running": 6,
+   "on_time": 4,
    "late": 2,
    "very_late": 1,
    "early": 0,
    "not_left": 0
   },
   {
-   "route": "F3",
-   "name": "Charlestown SC - Limekiln Avenue",
-   "operator": "Dublin Bus",
-   "running": 5,
+   "route": "226",
+   "name": "Train Stn - Airport - Kinsale",
+   "operator": "Bus Éireann",
+   "running": 3,
    "on_time": 2,
-   "late": 3,
+   "late": 1,
+   "very_late": 1,
+   "early": 0,
+   "not_left": 0
+  },
+  {
+   "route": "C4",
+   "name": "Maynooth - Ringsend",
+   "operator": "Dublin Bus",
+   "running": 4,
+   "on_time": 3,
+   "late": 1,
    "very_late": 0,
+   "early": 0,
+   "not_left": 0
+  },
+  {
+   "route": "126",
+   "name": "Dublin - Rathangan",
+   "operator": "Go-Ahead Ireland",
+   "running": 4,
+   "on_time": 3,
+   "late": 1,
+   "very_late": 1,
    "early": 0,
    "not_left": 0
   },
@@ -272,43 +305,10 @@
    "route": "16",
    "name": "Ballinteer - Dublin Airport",
    "operator": "Dublin Bus",
-   "running": 12,
-   "on_time": 5,
-   "late": 6,
-   "very_late": 3,
-   "early": 1,
-   "not_left": 0
-  },
-  {
-   "route": "S8",
-   "name": "Kingswood Avenue - Dun Laoghaire Stn",
-   "operator": "Go-Ahead Ireland",
-   "running": 6,
-   "on_time": 3,
-   "late": 3,
-   "very_late": 0,
-   "early": 0,
-   "not_left": 0
-  },
-  {
-   "route": "304",
-   "name": "UL - City Centre - Raheen",
-   "operator": "Bus Éireann",
    "running": 4,
-   "on_time": 2,
-   "late": 2,
-   "very_late": 1,
-   "early": 0,
-   "not_left": 0
-  },
-  {
-   "route": "E1",
-   "name": "Ballywaltrim - Northwood",
-   "operator": "Dublin Bus",
-   "running": 11,
-   "on_time": 6,
-   "late": 5,
-   "very_late": 2,
+   "on_time": 3,
+   "late": 1,
+   "very_late": 0,
    "early": 0,
    "not_left": 0
   },
@@ -316,33 +316,116 @@
    "route": "NX",
    "name": "Dublin Wilton Terrace - Navan",
    "operator": "Bus Éireann",
-   "running": 5,
-   "on_time": 3,
-   "late": 2,
-   "very_late": 1,
-   "early": 0,
-   "not_left": 0
-  },
-  {
-   "route": "45A",
-   "name": "Kilmacanogue - Dun Laoghaire",
-   "operator": "Go-Ahead Ireland",
-   "running": 5,
-   "on_time": 3,
+   "running": 9,
+   "on_time": 7,
    "late": 2,
    "very_late": 0,
    "early": 0,
    "not_left": 0
+  },
+  {
+   "route": "41",
+   "name": "Swords Manor - Lower Abbey Street",
+   "operator": "Dublin Bus",
+   "running": 5,
+   "on_time": 4,
+   "late": 1,
+   "very_late": 0,
+   "early": 0,
+   "not_left": 0
+  },
+  {
+   "route": "24",
+   "name": "Merrion Square - Dublin Airport",
+   "operator": "Dublin Bus",
+   "running": 6,
+   "on_time": 5,
+   "late": 1,
+   "very_late": 0,
+   "early": 0,
+   "not_left": 0
+  },
+  {
+   "route": "15",
+   "name": "Ballycullen Road - Clongriffin",
+   "operator": "Dublin Bus",
+   "running": 6,
+   "on_time": 5,
+   "late": 1,
+   "very_late": 1,
+   "early": 0,
+   "not_left": 0
   }
  ],
- "routes_most_cancelled": [],
+ "routes_most_cancelled": [
+  {
+   "route": "S4",
+   "name": "Liffey Valley - UCD",
+   "operator": "Go-Ahead Ireland",
+   "cancelled": 4
+  },
+  {
+   "route": "L1",
+   "name": "Newcastle Hospital - Bray Station",
+   "operator": "Go-Ahead Ireland",
+   "cancelled": 3
+  },
+  {
+   "route": "W6",
+   "name": "Community College - The Square",
+   "operator": "Go-Ahead Ireland",
+   "cancelled": 2
+  },
+  {
+   "route": "73",
+   "name": "Kilnamanagh Road - Griffith Avenue East",
+   "operator": "Go-Ahead Ireland",
+   "cancelled": 2
+  },
+  {
+   "route": "41",
+   "name": "Swords Manor - Lower Abbey Street",
+   "operator": "Dublin Bus",
+   "cancelled": 1
+  },
+  {
+   "route": "343",
+   "name": "Limerick - Shannon Airport",
+   "operator": "Bus Éireann",
+   "cancelled": 1
+  },
+  {
+   "route": "N6",
+   "name": "Finglas Village - Naomh Barróg GAA",
+   "operator": "Go-Ahead Ireland",
+   "cancelled": 1
+  },
+  {
+   "route": "125",
+   "name": "UCD - Newbridge",
+   "operator": "Go-Ahead Ireland",
+   "cancelled": 1
+  },
+  {
+   "route": "19",
+   "name": "Parnell Square West - Dublin Airport",
+   "operator": "Dublin Bus",
+   "cancelled": 1
+  },
+  {
+   "route": "S6",
+   "name": "The Square - Blackrock Station",
+   "operator": "Go-Ahead Ireland",
+   "cancelled": 1
+  }
+ ],
  "skipped": {
-  "not_a_bus_route": 29,
-  "no_prediction": 8
+  "not_a_bus_route": 47,
+  "no_prediction": 0
  },
  "delay_minutes": {
-  "median": 1.1,
-  "p90": 7.6
+  "median": 0.7,
+  "p90": 3.6
  },
  "coverage": "Dublin Bus, Go-Ahead Ireland and Bus Éireann. Not TFI Local Link or private operators."
 }

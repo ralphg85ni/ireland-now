@@ -1,0 +1,88 @@
+{
+ "week": "2026-W52",
+ "start": "2026-12-21",
+ "end": "2026-12-27",
+ "title": "21 December to 27 December 2026",
+ "generated_utc": "2026-12-28T06:08:39+00:00",
+ "sections": [
+  {
+   "id": "warnings",
+   "title": "Warnings",
+   "tile": "tiles/warnings-now/",
+   "headline": "No weather warnings all week",
+   "lines": [
+    "Neither Met Éireann nor the Met Office issued a weather warning for the island."
+   ],
+   "stats": {
+    "warnings": 0
+   }
+  },
+  {
+   "id": "carbon",
+   "title": "Electricity",
+   "tile": "tiles/carbon-now/",
+   "headline": "144 g/kWh on average; cleanest on Wednesday",
+   "lines": [
+    "Electricity on the island averaged 144 g CO₂ per kWh, 12% lower than the week before.",
+    "Ireland averaged 133 and Northern Ireland 210; Northern Ireland's was the cleaner of the two 9% of the time.",
+    "The cleanest day was Wednesday 23 December. The cleanest moment was Thursday 24 December at 17:30 (97 g/kWh); the dirtiest Tuesday 22 December at 10:45 (234)."
+   ],
+   "stats": {
+    "avg_all": 144,
+    "avg_ie": 133,
+    "avg_ni": 210,
+    "prev_avg_all": 163
+   }
+  },
+  {
+   "id": "trains",
+   "title": "Trains",
+   "tile": "tiles/trains-now/",
+   "headline": "61% of trains on time",
+   "lines": [
+    "61% of the 2,748 Irish Rail trains tracked ran within 5 minutes of time.",
+    "417 were 10 minutes or more late at some point. The worst day was Wednesday 23 December, with 52% on time.",
+    "The most delayed: the 07:51 Malahide to Greystones on Wednesday 23 December, 132 minutes late.",
+    "Northern Ireland's open rail feed is still down, so NI Railways isn't included."
+   ],
+   "stats": {
+    "on_time_pct": 60.9,
+    "trains": 2748,
+    "very_late": 417,
+    "prev_on_time_pct": null
+   }
+  },
+  {
+   "id": "air",
+   "title": "Air",
+   "tile": "tiles/air-now/",
+   "headline": "75% of readings good or fair",
+   "lines": [
+    "75% of hourly station readings were good or fair on the European Air Quality Index (Ireland 68%, Northern Ireland 89%).",
+    "The worst hour was Wednesday at 08:00, when 60 of 73 stations read moderate or worse. Readings of poor or worse: 54."
+   ],
+   "stats": {
+    "good_or_fair_pct": 74.9,
+    "poor_readings": 54
+   }
+  },
+  {
+   "id": "rivers",
+   "title": "Rivers",
+   "tile": "tiles/rivers-now/",
+   "headline": "106 gauges high at the peak",
+   "lines": [
+    "Rivers were highest on Saturday 26 December, when 106 of 328 OPW gauges ran high or above for the time of year (28 very high).",
+    "The week before peaked at 59 gauges high or above.",
+    "River data covers Ireland's OPW network; Northern Ireland has no open live river feed."
+   ],
+   "stats": {
+    "peak_day": "2026-12-26",
+    "peak_high": 106,
+    "peak_vhigh": 28,
+    "gauges": 328
+   }
+  }
+ ],
+ "not_included": []
+}

@@ -2475,7 +2475,7 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-27,A226,M,19:00,Dublin Heuston,Cork,30,15
 2026-12-27,A227,M,18:25,Cork,Dublin Heuston,11,28
 2026-12-27,A229,M,19:25,Cork,Dublin Heuston,5,32
-2026-12-27,A230,M,21:00,Dublin Heuston,Cork,5,16
+2026-12-27,A230,M,21:00,Dublin Heuston,Cork,5,17
 2026-12-27,A300,M,08:55,Cork,Tralee,4,9
 2026-12-27,A301,M,07:10,Tralee,Cork,0,4
 2026-12-27,A302,M,08:25,Dublin Heuston,Tralee,3,23
@@ -2600,7 +2600,7 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-27,D822,S,20:10,Dublin Connolly,Drogheda,2,5
 2026-12-27,D825,S,21:25,Dublin Connolly,Dundalk,4,6
 2026-12-27,D827,S,22:40,Dublin Connolly,Drogheda,11,5
-2026-12-27,D828,S,23:40,Grand Canal Dock,Dundalk,1,2
+2026-12-27,D828,S,23:40,Grand Canal Dock,Dundalk,1,6
 2026-12-27,D900,S,08:47,Dublin Connolly,Maynooth,7,4
 2026-12-27,D902,S,09:47,Dublin Connolly,Maynooth,5,4
 2026-12-27,D904,S,10:47,Dublin Connolly,Maynooth,4,4
@@ -2665,7 +2665,7 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-27,E236,D,21:04,Malahide,Bray,2,7
 2026-12-27,E238,D,21:44,Malahide,Bray,2,6
 2026-12-27,E240,D,22:24,Malahide,Bray,1,6
-2026-12-27,E242,D,23:15,Howth,Bray,1,4
+2026-12-27,E242,D,23:15,Howth,Bray,1,5
 2026-12-27,E721,D,23:35,Malahide,Dublin Connolly,0,2
 2026-12-27,E722,D,23:55,Howth,Dublin Connolly,1,1
 2026-12-27,E725,D,23:31,Bray,Dublin Connolly,3,3
@@ -2757,3 +2757,10 @@ date,code,type,departs,origin,destination,worst_late_mins,times_seen
 2026-12-27,P766,S,21:09,Maynooth,Dublin Connolly,3,4
 2026-12-27,P768,S,22:09,Maynooth,Dublin Connolly,5,4
 2026-12-27,P770,S,23:10,Maynooth,Dublin Connolly,1,4
+2026-12-28,A100,X,05:50,Dublin Connolly,Belfast,0,2
+2026-12-28,A223,M,16:25,Cork,Dublin Heuston,-3,2
+2026-12-28,A225,M,17:25,Cork,Dublin Heuston,28,7
+2026-12-28,A227,M,18:25,Cork,Dublin Heuston,4,11
+2026-12-28,A229,M,19:25,Cork,Dublin Heuston,6,11
+2026-12-28,D900,S,05:58,Dublin Connolly,Maynooth,3,1
+2026-12-28,P200,S,05:30,Portlaoise,Dublin Heuston,1,4

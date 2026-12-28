@@ -1,20 +1,20 @@
 {
- "updated_utc": "2026-12-28T00:08Z",
- "newest_change_utc": "2026-12-28T00:08Z",
- "sites_built_utc": "2026-12-27T20:08Z",
+ "updated_utc": "2026-12-28T06:07Z",
+ "newest_change_utc": "2026-12-28T06:07Z",
+ "sites_built_utc": "2026-12-28T00:23Z",
  "island": {
-  "free": 3621,
-  "in_use": 227,
-  "out": 124,
+  "free": 3640,
+  "in_use": 194,
+  "out": 138,
   "unknown": 153,
   "total": 4125,
   "long_out": 0
  },
  "fast": {
-  "free": 1214,
-  "in_use": 63,
-  "out": 58,
-  "unknown": 29,
+  "free": 1223,
+  "in_use": 41,
+  "out": 69,
+  "unknown": 31,
   "total": 1364,
   "long_out": 0
  },
@@ -32,19 +32,19 @@
    "jurisdiction": "IE"
   },
   "cavan": {
-   "free": 67,
-   "in_use": 2,
-   "out": 1,
-   "unknown": 4,
+   "free": 60,
+   "in_use": 4,
+   "out": 4,
+   "unknown": 6,
    "total": 74,
    "long_out": 0,
    "name": "Cavan",
    "jurisdiction": "IE"
   },
   "clare": {
-   "free": 102,
+   "free": 101,
    "in_use": 6,
-   "out": 13,
+   "out": 14,
    "unknown": 5,
    "total": 126,
    "long_out": 0,
@@ -52,8 +52,8 @@
    "jurisdiction": "IE"
   },
   "cork": {
-   "free": 368,
-   "in_use": 27,
+   "free": 374,
+   "in_use": 21,
    "out": 8,
    "unknown": 15,
    "total": 418,
@@ -62,8 +62,8 @@
    "jurisdiction": "IE"
   },
   "donegal": {
-   "free": 106,
-   "in_use": 6,
+   "free": 109,
+   "in_use": 3,
    "out": 4,
    "unknown": 11,
    "total": 127,
@@ -72,9 +72,9 @@
    "jurisdiction": "IE"
   },
   "dublin": {
-   "free": 793,
-   "in_use": 66,
-   "out": 25,
+   "free": 806,
+   "in_use": 55,
+   "out": 23,
    "unknown": 34,
    "total": 918,
    "long_out": 0,
@@ -83,8 +83,8 @@
   },
   "galway": {
    "free": 187,
-   "in_use": 19,
-   "out": 4,
+   "in_use": 18,
+   "out": 5,
    "unknown": 4,
    "total": 214,
    "long_out": 0,
@@ -93,9 +93,9 @@
   },
   "kerry": {
    "free": 128,
-   "in_use": 6,
-   "out": 1,
-   "unknown": 4,
+   "in_use": 5,
+   "out": 3,
+   "unknown": 3,
    "total": 139,
    "long_out": 0,
    "name": "Kerry",
@@ -103,8 +103,8 @@
   },
   "kildare": {
    "free": 187,
-   "in_use": 7,
-   "out": 14,
+   "in_use": 6,
+   "out": 15,
    "unknown": 8,
    "total": 216,
    "long_out": 0,
@@ -112,8 +112,8 @@
    "jurisdiction": "IE"
   },
   "kilkenny": {
-   "free": 100,
-   "in_use": 4,
+   "free": 102,
+   "in_use": 2,
    "out": 3,
    "unknown": 5,
    "total": 112,
@@ -122,8 +122,8 @@
    "jurisdiction": "IE"
   },
   "laois": {
-   "free": 70,
-   "in_use": 8,
+   "free": 76,
+   "in_use": 2,
    "out": 4,
    "unknown": 4,
    "total": 86,
@@ -143,8 +143,8 @@
   },
   "limerick": {
    "free": 156,
-   "in_use": 13,
-   "out": 16,
+   "in_use": 12,
+   "out": 17,
    "unknown": 4,
    "total": 189,
    "long_out": 0,
@@ -152,9 +152,9 @@
    "jurisdiction": "IE"
   },
   "longford": {
-   "free": 55,
+   "free": 52,
    "in_use": 1,
-   "out": 0,
+   "out": 3,
    "unknown": 2,
    "total": 58,
    "long_out": 0,
@@ -162,8 +162,8 @@
    "jurisdiction": "IE"
   },
   "louth": {
-   "free": 110,
-   "in_use": 7,
+   "free": 108,
+   "in_use": 9,
    "out": 5,
    "unknown": 6,
    "total": 128,
@@ -173,8 +173,8 @@
   },
   "mayo": {
    "free": 155,
-   "in_use": 7,
-   "out": 6,
+   "in_use": 8,
+   "out": 5,
    "unknown": 4,
    "total": 172,
    "long_out": 0,
@@ -183,8 +183,8 @@
   },
   "meath": {
    "free": 156,
-   "in_use": 6,
-   "out": 0,
+   "in_use": 4,
+   "out": 2,
    "unknown": 2,
    "total": 164,
    "long_out": 0,
@@ -192,8 +192,8 @@
    "jurisdiction": "IE"
   },
   "monaghan": {
-   "free": 37,
-   "in_use": 6,
+   "free": 35,
+   "in_use": 8,
    "out": 0,
    "unknown": 2,
    "total": 45,
@@ -202,8 +202,8 @@
    "jurisdiction": "IE"
   },
   "offaly": {
-   "free": 64,
-   "in_use": 4,
+   "free": 65,
+   "in_use": 3,
    "out": 1,
    "unknown": 3,
    "total": 72,
@@ -212,8 +212,8 @@
    "jurisdiction": "IE"
   },
   "roscommon": {
-   "free": 65,
-   "in_use": 1,
+   "free": 66,
+   "in_use": 0,
    "out": 0,
    "unknown": 3,
    "total": 69,
@@ -222,8 +222,8 @@
    "jurisdiction": "IE"
   },
   "sligo": {
-   "free": 57,
-   "in_use": 2,
+   "free": 58,
+   "in_use": 1,
    "out": 0,
    "unknown": 6,
    "total": 65,
@@ -232,10 +232,10 @@
    "jurisdiction": "IE"
   },
   "tipperary": {
-   "free": 137,
-   "in_use": 5,
+   "free": 141,
+   "in_use": 3,
    "out": 8,
-   "unknown": 5,
+   "unknown": 3,
    "total": 155,
    "long_out": 0,
    "name": "Tipperary",
@@ -243,8 +243,8 @@
   },
   "waterford": {
    "free": 93,
-   "in_use": 4,
-   "out": 5,
+   "in_use": 1,
+   "out": 8,
    "unknown": 2,
    "total": 104,
    "long_out": 0,
@@ -252,18 +252,18 @@
    "jurisdiction": "IE"
   },
   "westmeath": {
-   "free": 107,
-   "in_use": 6,
+   "free": 109,
+   "in_use": 3,
    "out": 3,
-   "unknown": 2,
+   "unknown": 3,
    "total": 118,
    "long_out": 0,
    "name": "Westmeath",
    "jurisdiction": "IE"
   },
   "wexford": {
-   "free": 119,
-   "in_use": 8,
+   "free": 116,
+   "in_use": 11,
    "out": 0,
    "unknown": 6,
    "total": 133,
@@ -272,8 +272,8 @@
    "jurisdiction": "IE"
   },
   "wicklow": {
-   "free": 122,
-   "in_use": 5,
+   "free": 120,
+   "in_use": 7,
    "out": 2,
    "unknown": 12,
    "total": 141,
@@ -285,62 +285,62 @@
  "operators": [
   {
    "name": "ESB ecars",
-   "free": 974,
-   "in_use": 79,
+   "free": 989,
+   "in_use": 66,
    "out": 45,
-   "unknown": 42,
+   "unknown": 40,
    "total": 1140,
    "long_out": 0
   },
   {
    "name": "EZO",
-   "free": 896,
-   "in_use": 49,
+   "free": 902,
+   "in_use": 44,
    "out": 33,
-   "unknown": 42,
+   "unknown": 41,
    "total": 1020,
    "long_out": 0
   },
   {
    "name": "ePower",
-   "free": 843,
-   "in_use": 47,
+   "free": 846,
+   "in_use": 45,
    "out": 16,
-   "unknown": 45,
+   "unknown": 44,
    "total": 951,
    "long_out": 0
   },
   {
    "name": "Circle K Energy Ltd (RoI)",
-   "free": 182,
+   "free": 180,
    "in_use": 3,
-   "out": 6,
+   "out": 8,
    "unknown": 0,
    "total": 191,
    "long_out": 0
   },
   {
    "name": "Applegreen Electric",
-   "free": 165,
-   "in_use": 4,
-   "out": 7,
+   "free": 168,
+   "in_use": 2,
+   "out": 6,
    "unknown": 0,
    "total": 176,
    "long_out": 0
   },
   {
    "name": "Weev",
-   "free": 137,
-   "in_use": 14,
-   "out": 7,
-   "unknown": 7,
+   "free": 130,
+   "in_use": 18,
+   "out": 8,
+   "unknown": 9,
    "total": 165,
    "long_out": 0
   },
   {
    "name": "Q-Park",
-   "free": 134,
-   "in_use": 6,
+   "free": 133,
+   "in_use": 7,
    "out": 0,
    "unknown": 5,
    "total": 145,
@@ -348,17 +348,17 @@
   },
   {
    "name": "Lidl Ireland GmbH",
-   "free": 111,
-   "in_use": 5,
-   "out": 9,
+   "free": 100,
+   "in_use": 4,
+   "out": 21,
    "unknown": 8,
    "total": 133,
    "long_out": 0
   },
   {
    "name": "Tesla Motors Ireland Limited",
-   "free": 101,
-   "in_use": 11,
+   "free": 109,
+   "in_use": 3,
    "out": 0,
    "unknown": 0,
    "total": 112,
@@ -366,17 +366,17 @@
   },
   {
    "name": "IONITY",
-   "free": 40,
-   "in_use": 8,
+   "free": 44,
+   "in_use": 2,
    "out": 0,
-   "unknown": 0,
+   "unknown": 2,
    "total": 48,
    "long_out": 0
   },
   {
    "name": "InstaVolt Europe Ltd",
-   "free": 24,
-   "in_use": 1,
+   "free": 25,
+   "in_use": 0,
    "out": 0,
    "unknown": 4,
    "total": 29,
@@ -601,17 +601,57 @@
    "since_utc": "2026-12-27T19:53Z",
    "lat": 52.668181,
    "lon": -8.551542
+  },
+  {
+   "name": "Lidl Ballymahon",
+   "town": "Longford",
+   "operator": "Lidl Ireland GmbH",
+   "area": "longford",
+   "chargers": 3,
+   "since_utc": "2026-12-28T04:22Z",
+   "lat": 53.56664,
+   "lon": -7.768577
+  },
+  {
+   "name": "Ballyconnell",
+   "town": "Ballyconnell",
+   "operator": "EZO",
+   "area": "cavan",
+   "chargers": 2,
+   "since_utc": "2026-12-28T05:37Z",
+   "lat": 54.115638,
+   "lon": -7.582402
+  },
+  {
+   "name": "Lidl Listowel",
+   "town": "Kerry",
+   "operator": "Lidl Ireland GmbH",
+   "area": "kerry",
+   "chargers": 3,
+   "since_utc": "2026-12-28T06:07Z",
+   "lat": 52.450461,
+   "lon": -9.482561
+  },
+  {
+   "name": "ESB ecars Public Car Park, N67-Milltown Malbay Road, Lahinch, Clare",
+   "town": "Lahinch",
+   "operator": "ESB ecars",
+   "area": "clare",
+   "chargers": 2,
+   "since_utc": "2026-12-28T06:07Z",
+   "lat": 52.928911,
+   "lon": -9.346292
   }
  ],
  "sites_reporting": 1283,
  "unmatched": 0,
  "raw_status_counts": {
-  "AVAILABLE": 3621,
-  "CHARGING": 224,
+  "AVAILABLE": 3640,
+  "CHARGING": 193,
   "UNKNOWN": 153,
-  "OUTOFORDER": 118,
-  "BLOCKED": 3,
-  "INOPERATIVE": 6
+  "OUTOFORDER": 121,
+  "BLOCKED": 1,
+  "INOPERATIVE": 17
  },
  "out_record_started_utc": "2026-12-23T22:31Z"
 }
