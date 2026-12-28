@@ -7,5 +7,6 @@
   "Most hourly air readings were good or fair: 75% across the island, 68% in Ireland and 89% in Northern Ireland. The worst hour was Wednesday at 08:00, when 60 of 73 stations read moderate or worse. Across the week, 54 readings were poor or worse."
  ],
  "written_by": "Claude (scheduled task)",
- "written_utc": "2026-12-28T07:42:13+00:00"
+ "written_utc": "2026-12-28T07:42:13+00:00",
+ "correction": "Buses aren't covered in this week's write-up. Bus numbers shown elsewhere on the site before 28 December were too high, because trips that had already finished were counted; late shares were affected too."
 }

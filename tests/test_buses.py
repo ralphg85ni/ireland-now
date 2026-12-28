@@ -95,4 +95,24 @@ def test_recent_position_places_the_bus(b):
     live, _ = b.summarise(feed, NET, {}, {"p": [52.66, -8.63, now - 60]}, lambda lat, lon: "limerick")
     assert "limerick" in live["areas"] and "dublin" not in live["areas"]
     live, _ = b.summarise(feed, NET, {}, {"p": [52.66, -8.63, now - 3600]}, lambda lat, lon: "limerick")
-    assert "dublin" in live["areas"]                                            # an old position is ignored
+    assert live["all"]["running"] == 0 and live["skipped"]["no_recent_position"] == 1
+
+
+def test_finished_trip_left_in_the_feed_is_not_counted(b):
+    feed = {"entity": [trip("on", "R1", "11:30:00", 0), trip("done", "R1", "09:00:00", 900)]}
+    live, _ = b.summarise(feed, NET, {}, {"on": [53.3, -6.2, b.NOW.timestamp() - 30]}, lambda lat, lon: "dublin")
+    assert (live["all"]["running"], live["all"]["late"]) == (1, 0)
+
+
+def test_over_counted_history_is_left_out_but_cancellations_stay(b, tmp_path, monkeypatch):
+    monkeypatch.setattr(b, "HIST", tmp_path)
+    monkeypatch.setattr(b, "COUNT_FIX", b.iso(b.NOW))
+    old = b.iso(b.NOW - b.timedelta(hours=1))
+    (tmp_path / "snapshots-2026-12.csv").write_text(
+        f"time_utc,group,running,on_time,late,very_late,early,cancelled_today\n{old},all,900,800,100,0,0,4\n")
+    (tmp_path / "days-2026-12.csv").write_text(
+        "date,group,runs,running_sum,late_sum,very_late_sum,early_sum,cancelled,last_utc\n"
+        f"{b.NOW.date().isoformat()},all,5,4500,500,0,0,4,{old}\n")
+    s = b.build_summary()
+    day = s["last_30_days"]["all"]["daily"][0]
+    assert s["recent"] == [] and day["late_pct"] is None and day["cancelled"] == 4
