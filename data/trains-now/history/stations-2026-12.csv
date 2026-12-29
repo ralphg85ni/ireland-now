@@ -153,11 +153,105 @@ date,area,station,stops,late,very_late
 2026-12-27,dublin,Tara Street,4,0,0
 2026-12-27,tipperary,Thurles,1,0,0
 2026-12-27,dublin,Woodbrook,3,0,0
-2026-12-28,dublin,Dublin Connolly,2,0,0
-2026-12-28,dublin,Drumcondra,1,0,0
-2026-12-28,kildare,Kildare,1,0,0
-2026-12-28,kildare,Monasterevin,1,0,0
-2026-12-28,kildare,Newbridge,1,0,0
-2026-12-28,laois,Portlaoise,1,0,0
-2026-12-28,laois,Portarlington,1,0,0
-2026-12-28,kildare,Sallins,1,0,0
+2026-12-28,dublin,Adamstown,17,3,1
+2026-12-28,dublin,Ashtown,63,9,1
+2026-12-28,galway,Athenry,10,1,0
+2026-12-28,kildare,Athy,12,5,0
+2026-12-28,westmeath,Athlone,31,0,0
+2026-12-28,galway,Attymon,4,0,0
+2026-12-28,dublin,Broombridge,75,3,0
+2026-12-28,dublin,Balbriggan,42,2,1
+2026-12-28,laois,Ballybrophy,11,1,1
+2026-12-28,sligo,Ballymote,12,1,0
+2026-12-28,roscommon,Boyle,12,4,1
+2026-12-28,wicklow,Bray,139,6,0
+2026-12-28,dublin,Blackrock,132,6,0
+2026-12-28,galway,Ballinasloe,19,2,1
+2026-12-28,dublin,Booterstown,131,9,0
+2026-12-28,dublin,Bayside,66,2,0
+2026-12-28,dublin,Park West and Cherry Orchard,17,3,1
+2026-12-28,roscommon,Carrick on Shannon,12,5,1
+2026-12-28,offaly,Clara,18,1,0
+2026-12-28,dublin,Clondalkin,17,4,1
+2026-12-28,dublin,Clonsilla,97,14,2
+2026-12-28,dublin,Coolmine,63,9,1
+2026-12-28,dublin,Dublin Connolly,288,15,6
+2026-12-28,dublin,Castleknock,63,9,0
+2026-12-28,cork,Cork,19,2,0
+2026-12-28,carlow,Carlow,5,1,0
+2026-12-28,dublin,Clontarf Road,132,6,0
+2026-12-28,cork,Charleville,8,2,2
+2026-12-28,dublin,Donabate,42,2,1
+2026-12-28,meath,Dunboyne,34,4,2
+2026-12-28,dublin,Drumcondra,73,4,1
+2026-12-28,louth,Dundalk,30,1,1
+2026-12-28,louth,Drogheda,71,4,1
+2026-12-28,dublin,Dun Laoghaire,138,6,0
+2026-12-28,dublin,Dalkey,130,10,0
+2026-12-28,leitrim,Dromod,12,5,0
+2026-12-28,meath,Enfield,12,3,0
+2026-12-28,clare,Ennis,3,0,0
+2026-12-28,longford,Edgeworthstown,12,4,0
+2026-12-28,galway,Galway,14,0,0
+2026-12-28,dublin,Grand Canal Dock,133,9,0
+2026-12-28,dublin,Glenageary,130,11,0
+2026-12-28,dublin,Clongriffin,108,7,1
+2026-12-28,wicklow,Greystones,41,3,0
+2026-12-28,meath,Gormanston,42,4,1
+2026-12-28,dublin,Hansfield,34,3,0
+2026-12-28,dublin,Howth,66,2,0
+2026-12-28,dublin,Dublin Heuston,47,2,1
+2026-12-28,dublin,Harmonstown,132,9,1
+2026-12-28,dublin,Howth Junction,174,11,1
+2026-12-28,kildare,Hazelhatch,17,4,1
+2026-12-28,dublin,Kilbarrack,131,8,0
+2026-12-28,kildare,Kildare,35,6,1
+2026-12-28,dublin,Killiney,130,9,0
+2026-12-28,dublin,Kishoge,17,3,1
+2026-12-28,kilkenny,Kilkenny,4,0,0
+2026-12-28,dublin,Killester,132,9,1
+2026-12-28,dublin,Lansdowne Road,131,8,0
+2026-12-28,longford,Longford,12,5,0
+2026-12-28,limerick,Limerick,12,1,1
+2026-12-28,tipperary,Limerick Junction,48,9,4
+2026-12-28,meath,Laytown,42,4,1
+2026-12-28,kildare,Leixlip (Confey),63,8,1
+2026-12-28,kildare,Leixlip (Louisa Bridge),64,11,2
+2026-12-28,meath,M3 Parkway,33,3,0
+2026-12-28,dublin,Malahide,109,4,1
+2026-12-28,westmeath,Mullingar,12,3,1
+2026-12-28,cork,Mallow,42,9,2
+2026-12-28,carlow,Muine Bheag,5,1,0
+2026-12-28,kildare,Monasterevin,18,3,0
+2026-12-28,kildare,Maynooth,74,11,2
+2026-12-28,kildare,Newbridge,28,5,1
+2026-12-28,galway,Oranmore,8,0,0
+2026-12-28,dublin,Pelletstown,63,7,2
+2026-12-28,dublin,Dublin Pearse,140,8,1
+2026-12-28,dublin,Navan Road Parkway,63,6,0
+2026-12-28,dublin,Portmarnock,108,6,1
+2026-12-28,laois,Portlaoise,38,10,5
+2026-12-28,laois,Portarlington,44,5,2
+2026-12-28,dublin,Raheny,132,8,1
+2026-12-28,wexford,Rosslare Europort,2,0,0
+2026-12-28,dublin,Rush and Lusk,42,2,1
+2026-12-28,kildare,Sallins,21,4,1
+2026-12-28,dublin,Sandycove,131,10,0
+2026-12-28,dublin,Seapoint,131,5,0
+2026-12-28,dublin,Salthill and Monkstown,131,5,0
+2026-12-28,dublin,Sydney Parade,130,7,0
+2026-12-28,dublin,Shankill,130,9,1
+2026-12-28,dublin,Skerries,42,2,1
+2026-12-28,sligo,Sligo,12,1,0
+2026-12-28,dublin,Sandymount,130,7,0
+2026-12-28,dublin,Sutton,66,3,0
+2026-12-28,dublin,Tara Street,140,7,1
+2026-12-28,tipperary,Thurles,27,6,2
+2026-12-28,kilkenny,Thomastown,3,0,0
+2026-12-28,offaly,Tullamore,26,0,0
+2026-12-28,tipperary,Templemore,10,1,1
+2026-12-28,kerry,Tralee,9,1,0
+2026-12-28,dublin,Woodbrook,130,8,1
+2026-12-28,waterford,Waterford,8,1,0
+2026-12-28,galway,Woodlawn,8,1,0
+2026-12-28,mayo,Westport,5,0,0

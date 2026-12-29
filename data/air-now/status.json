@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-28T05:37:41+00:00",
+ "checked_utc": "2026-12-28T23:07:49+00:00",
  "sources": {
   "ireland": {
    "ok": false,
@@ -7,9 +7,9 @@
   },
   "northern_ireland": {
    "ok": true,
-   "stations": 7,
+   "stations": 6,
    "timeseries": 1026,
-   "stations_in_ni": 7
+   "stations_in_ni": 6
   }
  },
  "timezone_note": "EEA does not document the timezone of its Start/End fields; they are treated as UTC. Compare latest_end_raw with checked_utc to confirm."

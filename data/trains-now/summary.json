@@ -1,5 +1,5 @@
 {
- "generated_local": "2026-12-28T06:07+00:00",
+ "generated_local": "2026-12-29T00:07+00:00",
  "service_day": "2026-12-28",
  "definitions": {
   "late": "5 or more minutes behind schedule",
@@ -61,9 +61,481 @@
    "time": "06:07",
    "running": 5,
    "late_pct": 20.0
+  },
+  {
+   "time": "06:22",
+   "running": 8,
+   "late_pct": 12.5
+  },
+  {
+   "time": "06:33",
+   "running": 8,
+   "late_pct": 12.5
+  },
+  {
+   "time": "06:37",
+   "running": 7,
+   "late_pct": 42.9
+  },
+  {
+   "time": "06:52",
+   "running": 12,
+   "late_pct": 8.3
+  },
+  {
+   "time": "07:07",
+   "running": 17,
+   "late_pct": 5.9
+  },
+  {
+   "time": "07:22",
+   "running": 24,
+   "late_pct": 8.3
+  },
+  {
+   "time": "07:37",
+   "running": 26,
+   "late_pct": 15.4
+  },
+  {
+   "time": "07:52",
+   "running": 29,
+   "late_pct": 0.0
+  },
+  {
+   "time": "08:02",
+   "running": 31,
+   "late_pct": 3.2
+  },
+  {
+   "time": "08:07",
+   "running": 32,
+   "late_pct": 0.0
+  },
+  {
+   "time": "08:22",
+   "running": 37,
+   "late_pct": 0.0
+  },
+  {
+   "time": "08:37",
+   "running": 34,
+   "late_pct": 2.9
+  },
+  {
+   "time": "08:52",
+   "running": 36,
+   "late_pct": 0.0
+  },
+  {
+   "time": "09:07",
+   "running": 35,
+   "late_pct": 5.7
+  },
+  {
+   "time": "09:22",
+   "running": 38,
+   "late_pct": 5.3
+  },
+  {
+   "time": "09:37",
+   "running": 36,
+   "late_pct": 8.3
+  },
+  {
+   "time": "09:39",
+   "running": 36,
+   "late_pct": 8.3
+  },
+  {
+   "time": "09:52",
+   "running": 35,
+   "late_pct": 2.9
+  },
+  {
+   "time": "10:07",
+   "running": 34,
+   "late_pct": 17.6
+  },
+  {
+   "time": "10:22",
+   "running": 37,
+   "late_pct": 16.2
+  },
+  {
+   "time": "10:28",
+   "running": 35,
+   "late_pct": 20.0
+  },
+  {
+   "time": "10:37",
+   "running": 32,
+   "late_pct": 18.8
+  },
+  {
+   "time": "10:52",
+   "running": 37,
+   "late_pct": 18.9
+  },
+  {
+   "time": "11:07",
+   "running": 40,
+   "late_pct": 20.0
+  },
+  {
+   "time": "11:22",
+   "running": 37,
+   "late_pct": 10.8
+  },
+  {
+   "time": "11:25",
+   "running": 33,
+   "late_pct": 12.1
+  },
+  {
+   "time": "11:37",
+   "running": 36,
+   "late_pct": 8.3
+  },
+  {
+   "time": "11:52",
+   "running": 41,
+   "late_pct": 7.3
+  },
+  {
+   "time": "12:07",
+   "running": 38,
+   "late_pct": 13.2
+  },
+  {
+   "time": "12:22",
+   "running": 39,
+   "late_pct": 12.8
+  },
+  {
+   "time": "12:27",
+   "running": 38,
+   "late_pct": 13.2
+  },
+  {
+   "time": "12:37",
+   "running": 37,
+   "late_pct": 13.5
+  },
+  {
+   "time": "12:52",
+   "running": 35,
+   "late_pct": 5.7
+  },
+  {
+   "time": "13:07",
+   "running": 38,
+   "late_pct": 10.5
+  },
+  {
+   "time": "13:22",
+   "running": 38,
+   "late_pct": 5.3
+  },
+  {
+   "time": "13:37",
+   "running": 34,
+   "late_pct": 5.9
+  },
+  {
+   "time": "13:45",
+   "running": 37,
+   "late_pct": 5.4
+  },
+  {
+   "time": "13:52",
+   "running": 39,
+   "late_pct": 15.4
+  },
+  {
+   "time": "14:07",
+   "running": 40,
+   "late_pct": 20.0
+  },
+  {
+   "time": "14:22",
+   "running": 38,
+   "late_pct": 10.5
+  },
+  {
+   "time": "14:37",
+   "running": 36,
+   "late_pct": 16.7
+  },
+  {
+   "time": "14:52",
+   "running": 41,
+   "late_pct": 19.5
+  },
+  {
+   "time": "15:07",
+   "running": 42,
+   "late_pct": 11.9
+  },
+  {
+   "time": "15:22",
+   "running": 47,
+   "late_pct": 12.8
+  },
+  {
+   "time": "15:24",
+   "running": 47,
+   "late_pct": 14.9
+  },
+  {
+   "time": "15:37",
+   "running": 45,
+   "late_pct": 8.9
+  },
+  {
+   "time": "15:53",
+   "running": 50,
+   "late_pct": 14.0
+  },
+  {
+   "time": "16:07",
+   "running": 47,
+   "late_pct": 8.5
+  },
+  {
+   "time": "16:22",
+   "running": 44,
+   "late_pct": 6.8
+  },
+  {
+   "time": "16:28",
+   "running": 44,
+   "late_pct": 11.4
+  },
+  {
+   "time": "16:37",
+   "running": 40,
+   "late_pct": 12.5
+  },
+  {
+   "time": "16:52",
+   "running": 39,
+   "late_pct": 15.4
+  },
+  {
+   "time": "17:07",
+   "running": 40,
+   "late_pct": 17.5
+  },
+  {
+   "time": "17:22",
+   "running": 42,
+   "late_pct": 19.0
+  },
+  {
+   "time": "17:26",
+   "running": 43,
+   "late_pct": 14.0
+  },
+  {
+   "time": "17:37",
+   "running": 42,
+   "late_pct": 14.3
+  },
+  {
+   "time": "17:52",
+   "running": 44,
+   "late_pct": 11.4
+  },
+  {
+   "time": "18:07",
+   "running": 43,
+   "late_pct": 20.9
+  },
+  {
+   "time": "18:20",
+   "running": 35,
+   "late_pct": 20.0
+  },
+  {
+   "time": "18:22",
+   "running": 41,
+   "late_pct": 19.5
+  },
+  {
+   "time": "18:37",
+   "running": 41,
+   "late_pct": 14.6
+  },
+  {
+   "time": "18:52",
+   "running": 42,
+   "late_pct": 11.9
+  },
+  {
+   "time": "19:07",
+   "running": 41,
+   "late_pct": 9.8
+  },
+  {
+   "time": "19:22",
+   "running": 38,
+   "late_pct": 7.9
+  },
+  {
+   "time": "19:28",
+   "running": 39,
+   "late_pct": 7.7
+  },
+  {
+   "time": "19:37",
+   "running": 41,
+   "late_pct": 12.2
+  },
+  {
+   "time": "19:52",
+   "running": 38,
+   "late_pct": 13.2
+  },
+  {
+   "time": "20:07",
+   "running": 34,
+   "late_pct": 20.6
+  },
+  {
+   "time": "20:16",
+   "running": 34,
+   "late_pct": 20.6
+  },
+  {
+   "time": "20:22",
+   "running": 39,
+   "late_pct": 17.9
+  },
+  {
+   "time": "20:37",
+   "running": 34,
+   "late_pct": 17.6
+  },
+  {
+   "time": "20:52",
+   "running": 35,
+   "late_pct": 25.7
+  },
+  {
+   "time": "21:07",
+   "running": 33,
+   "late_pct": 21.2
+  },
+  {
+   "time": "21:16",
+   "running": 27,
+   "late_pct": 29.6
+  },
+  {
+   "time": "21:22",
+   "running": 29,
+   "late_pct": 31.0
+  },
+  {
+   "time": "21:37",
+   "running": 29,
+   "late_pct": 24.1
+  },
+  {
+   "time": "21:52",
+   "running": 29,
+   "late_pct": 24.1
+  },
+  {
+   "time": "22:07",
+   "running": 26,
+   "late_pct": 34.6
+  },
+  {
+   "time": "22:18",
+   "running": 27,
+   "late_pct": 29.6
+  },
+  {
+   "time": "22:22",
+   "running": 28,
+   "late_pct": 25.0
+  },
+  {
+   "time": "22:38",
+   "running": 24,
+   "late_pct": 25.0
+  },
+  {
+   "time": "22:42",
+   "running": 25,
+   "late_pct": 28.0
+  },
+  {
+   "time": "22:52",
+   "running": 25,
+   "late_pct": 24.0
+  },
+  {
+   "time": "23:07",
+   "running": 23,
+   "late_pct": 30.4
+  },
+  {
+   "time": "23:23",
+   "running": 17,
+   "late_pct": 17.6
+  },
+  {
+   "time": "23:37",
+   "running": 16,
+   "late_pct": 18.8
+  },
+  {
+   "time": "23:52",
+   "running": 12,
+   "late_pct": 33.3
+  },
+  {
+   "time": "00:07",
+   "running": 8,
+   "late_pct": 62.5
   }
  ],
  "worst_today": [
+  {
+   "code": "A104",
+   "type": "X",
+   "departs": "07:50",
+   "origin": "Dublin Connolly",
+   "destination": "Belfast",
+   "worst_late_mins": 70
+  },
+  {
+   "code": "A106",
+   "type": "X",
+   "departs": "08:50",
+   "origin": "Dublin Connolly",
+   "destination": "Belfast",
+   "worst_late_mins": 33
+  },
+  {
+   "code": "A226",
+   "type": "M",
+   "departs": "19:00",
+   "origin": "Dublin Heuston",
+   "destination": "Cork",
+   "worst_late_mins": 30
+  },
+  {
+   "code": "P708",
+   "type": "S",
+   "departs": "09:48",
+   "origin": "Drogheda",
+   "destination": "Dublin Connolly",
+   "worst_late_mins": 30
+  },
   {
    "code": "A225",
    "type": "M",
@@ -71,38 +543,6 @@
    "origin": "Cork",
    "destination": "Dublin Heuston",
    "worst_late_mins": 28
-  },
-  {
-   "code": "A229",
-   "type": "M",
-   "departs": "19:25",
-   "origin": "Cork",
-   "destination": "Dublin Heuston",
-   "worst_late_mins": 6
-  },
-  {
-   "code": "A227",
-   "type": "M",
-   "departs": "18:25",
-   "origin": "Cork",
-   "destination": "Dublin Heuston",
-   "worst_late_mins": 4
-  },
-  {
-   "code": "D900",
-   "type": "S",
-   "departs": "05:58",
-   "origin": "Dublin Connolly",
-   "destination": "Maynooth",
-   "worst_late_mins": 3
-  },
-  {
-   "code": "P200",
-   "type": "S",
-   "departs": "05:30",
-   "origin": "Portlaoise",
-   "destination": "Dublin Heuston",
-   "worst_late_mins": 1
   }
  ],
  "daily": [
@@ -295,28 +735,34 @@
   {
    "date": "2026-12-28",
    "ALL": {
-    "trains": 7,
-    "late": 2,
-    "very_late": 1,
-    "late_pct": 28.6
+    "trains": 440,
+    "late": 109,
+    "very_late": 29,
+    "late_pct": 24.8
    },
    "X": {
-    "trains": 1,
-    "late": 0,
-    "very_late": 0,
-    "late_pct": 0.0
+    "trains": 29,
+    "late": 6,
+    "very_late": 2,
+    "late_pct": 20.7
    },
    "M": {
-    "trains": 4,
-    "late": 2,
-    "very_late": 1,
-    "late_pct": 50.0
+    "trains": 122,
+    "late": 47,
+    "very_late": 14,
+    "late_pct": 38.5
    },
    "S": {
-    "trains": 2,
-    "late": 0,
-    "very_late": 0,
-    "late_pct": 0.0
+    "trains": 152,
+    "late": 35,
+    "very_late": 11,
+    "late_pct": 23.0
+   },
+   "D": {
+    "trains": 137,
+    "late": 21,
+    "very_late": 2,
+    "late_pct": 15.3
    }
   }
  ]

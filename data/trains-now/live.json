@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-28T06:07:39+00:00",
- "time_local": "2026-12-28T06:07+00:00",
+ "generated_utc": "2026-12-29T00:07:37+00:00",
+ "time_local": "2026-12-29T00:07+00:00",
  "source": {
   "name": "Irish Rail real-time API",
   "url": "http://api.irishrail.ie/realtime/"
@@ -10,178 +10,136 @@
   "very_late_mins": 10
  },
  "overall": {
-  "running": 5,
-  "on_time": 4,
-  "late": 1,
-  "very_late": 0,
-  "avg_late_mins": 2.6,
-  "max_late_mins": 6
+  "running": 8,
+  "on_time": 3,
+  "late": 5,
+  "very_late": 1,
+  "avg_late_mins": 5.4,
+  "max_late_mins": 11
  },
  "by_type": {
-  "InterCity": {
-   "running": 2,
+  "DART": {
+   "running": 4,
    "on_time": 1,
-   "late": 1,
-   "very_late": 0,
-   "avg_late_mins": 5.0,
-   "max_late_mins": 6
+   "late": 3,
+   "very_late": 1,
+   "avg_late_mins": 6.2,
+   "max_late_mins": 11
   },
   "Commuter": {
-   "running": 2,
+   "running": 4,
    "on_time": 2,
-   "late": 0,
+   "late": 2,
    "very_late": 0,
-   "avg_late_mins": 1.5,
-   "max_late_mins": 3
-  },
-  "Enterprise": {
-   "running": 1,
-   "on_time": 1,
-   "late": 0,
-   "very_late": 0,
-   "avg_late_mins": 0.0,
-   "max_late_mins": -5
+   "avg_late_mins": 4.5,
+   "max_late_mins": 8
   }
  },
  "trains": [
   {
-   "code": "A229",
-   "type": "M",
+   "code": "E933",
+   "type": "D",
    "status": "R",
-   "origin": "Cork",
-   "destination": "Dublin Heuston",
-   "departs": "19:25",
-   "late_mins": 6,
-   "where": "Departed Clondalkin next stop Dublin Heuston",
-   "lat": 53.3334,
-   "lon": -6.40628,
-   "direction": "To Dublin Heuston"
+   "origin": "Bray",
+   "destination": "Howth",
+   "departs": "22:57",
+   "late_mins": 11,
+   "where": "Arrived Raheny next stop Kilbarrack",
+   "lat": 53.3815,
+   "lon": -6.17699,
+   "direction": "Northbound"
   },
   {
-   "code": "A227",
-   "type": "M",
+   "code": "D833",
+   "type": "S",
    "status": "R",
-   "origin": "Cork",
-   "destination": "Dublin Heuston",
-   "departs": "18:25",
-   "late_mins": 4,
-   "where": "Departed Clondalkin next stop Dublin Heuston",
-   "lat": 53.3334,
-   "lon": -6.40628,
-   "direction": "To Dublin Heuston"
+   "origin": "Grand Canal Dock",
+   "destination": "Dundalk",
+   "departs": "23:45",
+   "late_mins": 8,
+   "where": "Departed Killester next stop Howth Junction",
+   "lat": 53.373,
+   "lon": -6.20442,
+   "direction": "To Dundalk"
   },
   {
-   "code": "D900",
+   "code": "E118",
+   "type": "D",
+   "status": "R",
+   "origin": "Malahide",
+   "destination": "Greystones",
+   "departs": "23:03",
+   "late_mins": 7,
+   "where": "Arrived Sandycove next stop Glenageary",
+   "lat": 53.2878,
+   "lon": -6.12712,
+   "direction": "Southbound"
+  },
+  {
+   "code": "E714",
+   "type": "D",
+   "status": "R",
+   "origin": "Greystones",
+   "destination": "Dublin Connolly",
+   "departs": "23:20",
+   "late_mins": 7,
+   "where": "Departed Booterstown next stop Sydney Parade",
+   "lat": 53.3099,
+   "lon": -6.19498,
+   "direction": "Northbound"
+  },
+  {
+   "code": "D935",
    "type": "S",
    "status": "R",
    "origin": "Dublin Connolly",
    "destination": "Maynooth",
-   "departs": "05:58",
-   "late_mins": 3,
-   "where": "Departed Drumcondra next stop Broombridge",
-   "lat": 53.3632,
-   "lon": -6.25908,
+   "departs": "23:27",
+   "late_mins": 6,
+   "where": "Departed Leixlip (Louisa Bridge) next stop Maynooth",
+   "lat": 53.3704,
+   "lon": -6.50598,
    "direction": "Northbound"
   },
   {
-   "code": "P200",
+   "code": "D347",
    "type": "S",
    "status": "R",
-   "origin": "Portlaoise",
-   "destination": "Dublin Heuston",
-   "departs": "05:30",
-   "late_mins": 0,
-   "where": "Arrived Sallins next stop Hazelhatch",
-   "lat": 53.2469,
-   "lon": -6.66386,
-   "direction": "To Dublin Heuston"
+   "origin": "Clonsilla",
+   "destination": "M3 Parkway",
+   "departs": "23:57",
+   "late_mins": 3,
+   "where": "Arrived Dunboyne next stop M3 Parkway",
+   "lat": 53.4175,
+   "lon": -6.46483,
+   "direction": "Northbound"
   },
   {
-   "code": "A100",
-   "type": "X",
+   "code": "D831",
+   "type": "S",
    "status": "R",
    "origin": "Dublin Connolly",
-   "destination": "Belfast",
-   "departs": "05:50",
-   "late_mins": -5,
-   "where": "Departed Rush and Lusk next stop Drogheda",
-   "lat": 53.5201,
-   "lon": -6.1439,
+   "destination": "Dundalk",
+   "departs": "22:55",
+   "late_mins": 1,
+   "where": "Departed Drogheda next stop Dundalk",
+   "lat": 53.712,
+   "lon": -6.33538,
    "direction": "Northbound"
+  },
+  {
+   "code": "E713",
+   "type": "D",
+   "status": "R",
+   "origin": "Howth",
+   "destination": "Dublin Connolly",
+   "departs": "23:59",
+   "late_mins": 0,
+   "where": "Arrived Howth Junction next stop Kilbarrack",
+   "lat": 53.3909,
+   "lon": -6.15672,
+   "direction": "Southbound"
   }
  ],
- "excluded": [
-  {
-   "code": "E921",
-   "departs": "16:57",
-   "origin": "Bray",
-   "destination": "Howth",
-   "reported_late_mins": 300,
-   "reason": "scheduled to depart later today"
-  },
-  {
-   "code": "E922",
-   "departs": "17:27",
-   "origin": "Bray",
-   "destination": "Howth",
-   "reported_late_mins": 313,
-   "reason": "scheduled to depart later today"
-  },
-  {
-   "code": "A211",
-   "departs": "10:25",
-   "origin": "Cork",
-   "destination": "Dublin Heuston",
-   "reported_late_mins": -7,
-   "reason": "scheduled to depart later today"
-  },
-  {
-   "code": "A215",
-   "departs": "12:25",
-   "origin": "Cork",
-   "destination": "Dublin Heuston",
-   "reported_late_mins": -1,
-   "reason": "scheduled to depart later today"
-  },
-  {
-   "code": "A217",
-   "departs": "13:25",
-   "origin": "Cork",
-   "destination": "Dublin Heuston",
-   "reported_late_mins": -7,
-   "reason": "scheduled to depart later today"
-  },
-  {
-   "code": "A219",
-   "departs": "14:25",
-   "origin": "Cork",
-   "destination": "Dublin Heuston",
-   "reported_late_mins": -12,
-   "reason": "scheduled to depart later today"
-  },
-  {
-   "code": "A221",
-   "departs": "15:25",
-   "origin": "Cork",
-   "destination": "Dublin Heuston",
-   "reported_late_mins": -6,
-   "reason": "scheduled to depart later today"
-  },
-  {
-   "code": "A223",
-   "departs": "16:25",
-   "origin": "Cork",
-   "destination": "Dublin Heuston",
-   "reported_late_mins": -3,
-   "reason": "scheduled to depart later today"
-  },
-  {
-   "code": "A225",
-   "departs": "17:25",
-   "origin": "Cork",
-   "destination": "Dublin Heuston",
-   "reported_late_mins": 28,
-   "reason": "scheduled to depart later today"
-  }
- ]
+ "excluded": []
 }
