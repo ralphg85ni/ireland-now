@@ -41,6 +41,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          persist-credentials: false   # the token is given only to the commit step
           fetch-depth: 0     # full history, to see when the last daily archive was committed
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
@@ -120,7 +121,7 @@ jobs:
         if: steps.airdue.outputs.due == 'true'
         continue-on-error: true
         run: |
-          pip install -q "pyarrow==27.0.0"
+          pip install -q --require-hashes -r pipelines/requirements-air.txt
           python pipelines/air_now.py
 
       # Never publish implausible data: a source whose new files fail its limits gets its last good
@@ -150,7 +151,7 @@ jobs:
       - name: Assemble the site
         run: |
           mkdir _site
-          rsync -a --exclude .git --exclude .github --exclude .claude --exclude tools --exclude docs --exclude pipelines --exclude workers \
+          rsync -a --include /.well-known --exclude '.*' --exclude .git --exclude .github --exclude .claude --exclude tools --exclude docs --exclude pipelines --exclude workers \
                 --exclude data/raw --exclude data/rivers-now --exclude README.md ./ _site/
           cp data/rivers-now/baseline.json data/rivers-now/daily.json _site/tiles/rivers-now/
 
@@ -238,6 +239,7 @@ jobs:
       - name: Commit data
         if: ${{ !cancelled() && steps.state.outcome == 'success' }}
         env:
+          PUSH_URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}
           PUBLISHED: ${{ steps.rivers.outputs.ok }}
           NEW_WEEK: ${{ steps.weekly.outputs.new }}
         run: |
@@ -255,7 +257,7 @@ jobs:
           git add data/
           git diff --cached --quiet && exit 0
           git commit -qm "$msg"
-          for i in 1 2 3; do git pull --rebase -q origin main && git push -q && exit 0; sleep 15; done
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q "$PUSH_URL" HEAD:main && exit 0; sleep 15; done
           exit 1
 
       - name: Prepare site
@@ -266,6 +268,7 @@ jobs:
         if: steps.rivers.outputs.ok == 'true'
         with:
           path: _site
+          include-hidden-files: true   # for /.well-known/security.txt
 
       # A source failing once is only a warning (the site keeps its last good data); the run
       # fails only when a source's newest reading is too old, or the rivers refresh failed.

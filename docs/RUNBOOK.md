@@ -230,3 +230,9 @@ and the page's credits. Sources and licences are listed on each page and in the 
 | Scheduled Claude tasks | claude.ai → Scheduled tasks: weekly narrative (Mon 07:41), accuracy check (4th, 08:54), token reminder (1 Dec 2027) |
 | Visitor counts | GoatCounter: irelandrivers.goatcounter.com |
 | Email | hello@irelandnow.org (Cloudflare Email Routing) |
+
+## Security housekeeping
+
+- `.well-known/security.txt` expires on 20 December 2027: move the date on a year. Checks fail 30 days before.
+- Python packages are installed with hashes (`pipelines/requirements-*.txt`): a new version needs a new hash.
+- Workflows keep no token on disk; only the commit step is given it.

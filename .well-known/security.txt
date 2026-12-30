@@ -1,0 +1,4 @@
+Contact: mailto:hello@irelandnow.org
+Expires: 2027-12-20T00:00:00Z
+Preferred-Languages: en
+Canonical: https://irelandnow.org/.well-known/security.txt
