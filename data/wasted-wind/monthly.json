@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-27T15:13:47+00:00",
+ "generated_utc": "2026-12-30T17:54:53+00:00",
  "description": "Monthly renewable dispatch-down (constraints + curtailments) as a percentage of available energy. AI = all-island, IE = Ireland, NI = Northern Ireland.",
  "unit": "percent",
  "latest_month": "2026-08",
