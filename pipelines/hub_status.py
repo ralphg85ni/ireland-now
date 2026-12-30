@@ -149,6 +149,8 @@ def buses(site, data):
         return {"line": f"The NTA's bus feed hasn't updated since {when(t)}.", "tone": "stale", "at": hm(t)}
     a = d["all"]
     canc = f"{a['cancelled_today']:,} trip{'s' if a['cancelled_today'] != 1 else ''} cancelled today."
+    if d.get("missing"):
+        return {"line": f"{' and '.join(d['missing'])} live data is largely missing. {canc}", "tone": "stale", "at": hm(t)}
     if a["running"] < 30:
         return {"line": f"Few buses running now. {canc}", "tone": "none", "at": hm(t)}
     late = a["late"] / a["running"] * 100

@@ -71,6 +71,15 @@ OPERATOR = {"1": "Dublin Bus", "03C": "Go-Ahead Ireland", "3": "Go-Ahead Ireland
 # Counts and late shares saved before this counted finished trips too. The 48-hour chart and the
 # 30-day view leave them out; cancellations were counted differently and are kept.
 COUNT_FIX = "2026-12-28T23:08Z"
+# An operator's buses count as missing from the live feed when there are fewer than MISSING_SHARE as
+# many as the other operators' combined, while those have at least MISSING_MIN_OTHERS running (so
+# not at night, when one operator legitimately runs very little). Once flagged it stays flagged until
+# it's back above CLEAR_SHARE, so the flag doesn't drop off overnight during an outage.
+# A very thin holiday service can trigger it too, which the wording on the site allows for.
+MISSING_SHARE, CLEAR_SHARE, MISSING_MIN_OTHERS = 0.05, 0.10, 200
+AREA_SHARE = 0.25           # a county is affected when the operator runs this much of its routes
+# Averages leave out this outage's first hours, saved before missing data was detected.
+UNFLAGGED_GAP = ("2026-12-30T00:00Z", "2026-12-30T11:00Z")
 KEYS = ("running", "on_time", "late", "very_late", "early", "not_left")
 
 
@@ -419,6 +428,57 @@ def summarise(feed: dict, net: dict, today: dict, positions: dict | None = None,
     return live, today
 
 
+# ---------- missing data ----------
+def missing_operators(operators: dict, before: list) -> list:
+    out = []
+    for op, b in operators.items():
+        others = sum(v["running"] for k, v in operators.items() if k != op)
+        if op in before:
+            if b["running"] < CLEAR_SHARE * others or not others:
+                out.append(op)
+        elif others >= MISSING_MIN_OTHERS and b["running"] < MISSING_SHARE * others:
+            out.append(op)
+    return out
+
+
+def affected_areas(routes: dict, missing: list) -> list:
+    total, gone = Counter(), Counter()
+    for op, _, _, areas in routes.values():
+        for a in areas:
+            total[a] += 1
+            gone[a] += op in missing
+    return sorted(a for a in total if gone[a] >= AREA_SHARE * total[a])
+
+
+def mark_missing(live: dict, routes: dict, before: list) -> None:
+    missing = missing_operators(live["operators"], before)
+    areas = affected_areas(routes, missing) if missing else []
+    live["missing"], live["areas_missing"] = missing, areas
+    for op in missing:
+        live["operators"][op]["data_missing"] = True
+    reg = {a["id"]: a for a in json.loads((AREAS / "registry.json").read_text())["areas"]}
+    for a in areas:
+        if a in reg:
+            live["areas"].setdefault(a, blank() | {"cancelled_today": 0, "name": reg[a]["name"],
+                                                   "jurisdiction": reg[a]["jurisdiction"]})
+            live["areas"][a]["data_missing"] = True
+
+
+def complete(name: str, live: dict) -> bool:
+    """Whether a history group's numbers are whole: not the island, an operator or a county with a gap."""
+    missing = live.get("missing") or []
+    if not missing:
+        return True
+    if name.startswith("area:"):
+        return name[5:] not in live["areas_missing"]
+    return name != "all" and name.removeprefix("op:") not in missing
+
+
+def in_gap(t: str, group: str) -> bool:
+    return UNFLAGGED_GAP[0] <= t < UNFLAGGED_GAP[1] and group not in ("Dublin Bus", "Go-Ahead Ireland",
+                                                                     "op:Dublin Bus", "op:Go-Ahead Ireland", "area:dublin")
+
+
 # ---------- history ----------
 def write_csv(p: Path, cols, rows):
     with p.open("w", newline="") as fh:
@@ -435,6 +495,8 @@ def append_snapshot(live):
     if rows and NOW - parse_t(rows[-1]["time_utc"]) < timedelta(minutes=10):
         return
     for name, b in [("all", live["all"])] + list(live["operators"].items()):
+        if not complete(name, live):
+            continue                                      # a gap in the chart, not a false figure
         rows.append({"time_utc": iso(NOW), "group": name} | {k: b.get(k, 0) for k in cols[2:]})
     write_csv(p, cols, rows)
 
@@ -453,7 +515,9 @@ def update_days(live):
         if r and r["last_utc"] < COUNT_FIX:            # today's row so far was over-counted
             r.update(dict.fromkeys(("runs", "running_sum", "late_sum", "very_late_sum", "early_sum"), 0))
         r = r or dict.fromkeys(cols[2:-1], 0) | {"date": day, "group": name}
-        if b["running"]:
+        if in_gap(r.get("last_utc") or "", name) and str(r["date"]) == UNFLAGGED_GAP[0][:10]:
+            r.update(dict.fromkeys(("runs", "running_sum", "late_sum", "very_late_sum", "early_sum"), 0))
+        if b["running"] and complete(name, live):
             r["runs"] = int(r["runs"]) + 1
             for k in ("running", "late", "very_late", "early"):
                 r[f"{k}_sum"] = int(r[f"{k}_sum"]) + b[k]
@@ -473,13 +537,14 @@ def read_csvs(pattern):
 def build_summary():
     cut = NOW - timedelta(hours=48)
     recent = [[r["time_utc"], r["group"], int(r["running"]), int(r["late"]), int(r["cancelled_today"])]
-              for r in read_csvs("snapshots-*.csv") if parse_t(r["time_utc"]) >= cut and r["time_utc"] >= COUNT_FIX]
+              for r in read_csvs("snapshots-*.csv") if parse_t(r["time_utc"]) >= cut and r["time_utc"] >= COUNT_FIX
+              and not in_gap(r["time_utc"], r["group"])]
     first = (NOW.astimezone(TZ).date() - timedelta(days=29)).isoformat()
     by = defaultdict(list)
     for r in read_csvs("days-*.csv"):
         if r["date"] < first:
             continue
-        run = int(r["running_sum"]) if r["last_utc"] >= COUNT_FIX else 0
+        run = int(r["running_sum"]) if r["last_utc"] >= COUNT_FIX and not in_gap(r["last_utc"], r["group"]) else 0
         by[r["group"]].append({"date": r["date"], "late_pct": round(int(r["late_sum"]) / run * 100, 1) if run else None,
                                "cancelled": int(r["cancelled"]), "checks": int(r["runs"]) if run else 0})
     groups = {}
@@ -529,6 +594,13 @@ def main() -> int:
     if not positions:                                # without them finished trips would be counted
         print("::error::No bus positions this run; keeping the last good counts")
         return 1
+    try:
+        before = json.loads((OUT / "live.json").read_text()).get("missing") or []
+    except Exception:
+        before = []
+    mark_missing(live, net["routes"], before)
+    if live["missing"]:
+        print(f"::warning::Little or no live data from {', '.join(live['missing'])}")
     (OUT / "live.json").write_text(json.dumps(live, ensure_ascii=False, indent=1))
     append_snapshot(live)
     update_days(live)

@@ -15,8 +15,10 @@ def build(ctx):
     except Exception:
         hist = {}
     out = {}
+    missing = " and ".join(d.get("missing") or [])
     for area in ctx.registry:
         aid = area["id"]
+        gap = f"{missing} live data is largely missing right now" if aid in (d.get("areas_missing") or []) else ""
         if area["jurisdiction"] == "NI":
             a = d["areas"].get(aid) or {}
             extra = ""
@@ -30,6 +32,11 @@ def build(ctx):
                                   "cross_border_late": a.get("late", 0)}}
             continue
         a = d["areas"].get(aid)
+        if gap and not (a and a["running"]):
+            out[aid] = {"note": True, "severity": "none", "link": "tiles/buses-now/",
+                        "headline": f"{gap}, so we can't say how buses in {area['name']} are running.",
+                        "facts": {"data_missing": True}}
+            continue
         if not a or (not a["running"] and not a["cancelled_today"]):
             out[aid] = {"note": True, "severity": "none", "link": "tiles/buses-now/",
                         "headline": f"No tracked buses running in {area['name']} right now.", "facts": {"running": 0}}
@@ -49,6 +56,8 @@ def build(ctx):
         c = a["cancelled_today"]
         detail.append(f"{c} trip{'s' if c != 1 else ''} cancelled today on routes serving {area['name']}." if c
                       else f"No trips cancelled today on routes serving {area['name']}.")
+        if gap:
+            detail.insert(0, f"{gap}, so this doesn't include all buses.")
         h = hist.get(f"area:{aid}")
         if h and h["days"] >= 3 and h["late_pct"] is not None:
             detail.append(f"Over the last {h['days']} days, {h['late_pct']:.0f}% of buses checked were late, "
