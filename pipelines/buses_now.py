@@ -174,6 +174,44 @@ def network() -> dict:
     return net
 
 
+# ---------- what the source itself holds, for the log ----------
+def operator_of(trip: dict, routes: dict) -> str:
+    rid = g(trip, "route_id", "routeId")
+    if not rid:
+        return "no route id"
+    return routes[rid][0] if rid in routes else "not a listed bus route"
+
+
+def vehicle_counts(feed: dict, routes: dict) -> dict:
+    """Vehicles per operator exactly as sent: all, and those naming a trip."""
+    out = defaultdict(lambda: [0, 0])
+    for e in feed.get("entity") or []:
+        trip = g(g(e, "vehicle") or {}, "trip") or {}
+        c = out[operator_of(trip, routes)]
+        c[0] += 1
+        c[1] += bool(g(trip, "trip_id", "tripId"))
+    return {k: {"vehicles": a, "with_trip": b} for k, (a, b) in sorted(out.items())}
+
+
+def trip_counts(feed: dict, routes: dict, positions: dict) -> dict:
+    """Trip predictions per operator before any filtering: all, started in the last 4 hours and not
+    cancelled (what was counted before the position rule), and of those, with a position."""
+    out = defaultdict(lambda: [0, 0, 0])
+    for e in feed.get("entity") or []:
+        tu = g(e, "trip_update", "tripUpdate")
+        if not tu:
+            continue
+        trip = g(tu, "trip") or {}
+        c = out[operator_of(trip, routes)]
+        c[0] += 1
+        start = service_start(trip)
+        rel = g(trip, "schedule_relationship", "scheduleRelationship", default="SCHEDULED")
+        if start and timedelta(0) <= NOW - start <= timedelta(hours=MAX_RUN_H) and rel not in ("CANCELED", "CANCELLED", 3):
+            c[1] += 1
+            c[2] += g(trip, "trip_id", "tripId") in positions
+    return {k: {"trips": a, "started": b, "with_position": c} for k, (a, b, c) in sorted(out.items())}
+
+
 # ---------- the live feed ----------
 def fetch_feed(url: str = FEED) -> dict:
     key = os.environ.get("NTA_API_KEY", "").strip()
@@ -195,6 +233,11 @@ def fetch_positions() -> int:
         tid, lat, lon = g(trip, "trip_id", "tripId"), p.get("latitude"), p.get("longitude")
         if tid and lat is not None and lon is not None:
             pos[tid] = [float(lat), float(lon), int(g(v, "timestamp", default=0) or 0)]
+    try:
+        routes = json.loads((OUT / "network.json").read_text())["routes"]
+        print("source check, vehicles:", vehicle_counts(feed, routes))
+    except Exception as e:
+        print(f"source check skipped ({type(e).__name__})")
     POSITIONS.write_text(json.dumps({"fetched": time.time(), "positions": pos}))
     print(f"bus positions: {len(feed.get('entity') or [])} vehicles, {len(pos)} with a trip and a position")
     return 0
@@ -476,6 +519,7 @@ def main() -> int:
         today = {}
     reg = json.loads((AREAS / "registry.json").read_text())["areas"]
     ctx = Ctx(reg, json.loads((AREAS / "shapes.json").read_text()), ROOT, ROOT / "data")
+    print("source check, trips:", trip_counts(feed, net["routes"], positions))
     live, today = summarise(feed, net, today, positions, ctx.area_of)
     if live["all"]["running"] == 0 and not today["cancelled"]:
         print("::error::No buses in the feed; keeping the last good data")
