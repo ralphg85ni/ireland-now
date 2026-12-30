@@ -24,8 +24,14 @@ function placeTip(html, clientX, clientY) {
 
 const get = f => fetch(`../../data/buses-now/${f}`, { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
 
+// Operators hardly showing in the feed: say so rather than imply their buses aren't running.
+const missingNote = ops => `${ops.join(" and ")} live data is largely missing`;
+
 Promise.all([get("live.json"), get("summary.json").catch(() => null)]).then(([d, sum]) => {
-  const A = d.all;
+  const A = d.all, MISSING = d.missing || [];
+  const gap = document.getElementById("missing");
+  gap.hidden = !MISSING.length;
+  if (MISSING.length) gap.innerHTML = `<strong>${esc(missingNote(MISSING))}.</strong> Almost none of its buses are in the National Transport Authority's live feed, so the totals, map and county figures leave them out. This usually means a fault in the data, though it can also happen on days with very little service, such as holidays.`;
   document.getElementById("now").innerHTML =
     stat("Buses running", fmt(A.running), A.not_left ? `plus ${fmt(A.not_left)} due to have left that haven't yet` : "being tracked now") +
     stat("Late", share(A), A.running ? `${fmt(A.late)} buses 5+ minutes behind` : "") +
@@ -41,6 +47,7 @@ Promise.all([get("live.json"), get("summary.json").catch(() => null)]).then(([d,
   const showHist = days >= 3;
   document.getElementById("operators").innerHTML = `<thead><tr><th>Operator</th><th class="num">Running</th><th class="num">On time</th><th class="num">Late</th><th class="num">Early</th><th class="num">Late now</th><th class="num">Cancelled today</th>${showHist ? `<th class="num">Late, last ${days} days</th>` : ""}</tr></thead>
     <tbody>${OPS.map(([op]) => { const b = d.operators[op] || { running: 0, on_time: 0, late: 0, early: 0, cancelled_today: 0 }; const h = hist[`op:${op}`];
+      if (b.data_missing) return `<tr><td>${esc(op)}</td><td colspan="${showHist ? 7 : 6}">Live data missing. Cancellations reported today: ${fmt(b.cancelled_today)}.</td></tr>`;
       return `<tr><td>${esc(op)}</td><td class="num">${fmt(b.running)}</td><td class="num">${fmt(b.on_time)}</td><td class="num">${fmt(b.late)}</td><td class="num">${fmt(b.early)}</td><td class="num">${share(b)}</td><td class="num">${fmt(b.cancelled_today)}</td>${showHist ? `<td class="num">${h && h.late_pct != null ? h.late_pct.toFixed(0) + "%" : "–"}</td>` : ""}</tr>`; }).join("")}</tbody>`;
 
   // Counties
@@ -48,11 +55,12 @@ Promise.all([get("live.json"), get("summary.json").catch(() => null)]).then(([d,
     late_pct: a.running >= 5 ? a.late / a.running * 100 : null, avg: showHist && hist[`area:${id}`] ? hist[`area:${id}`].late_pct : null }));
   const cols = [
     ["name", "County or council", r => `<a href="../../area/${r.id}/">${esc(r.name)}</a>` +
+      (r.data_missing ? `<div class="note">${esc(missingNote(MISSING))}</div>` : "") +
       (r.jurisdiction === "NI" ? `<div class="note">Northern Ireland: cross-border Bus Éireann routes only</div>` : ""), false],
-    ["running", "Running", r => fmt(r.running), true],
-    ["on_time", "On time", r => fmt(r.on_time), true],
-    ["late", "Late", r => fmt(r.late), true],
-    ["early", "Early", r => fmt(r.early), true],
+    ["running", "Running", r => r.data_missing && !r.running ? "–" : fmt(r.running), true],
+    ["on_time", "On time", r => r.data_missing && !r.running ? "–" : fmt(r.on_time), true],
+    ["late", "Late", r => r.data_missing && !r.running ? "–" : fmt(r.late), true],
+    ["early", "Early", r => r.data_missing && !r.running ? "–" : fmt(r.early), true],
     ["late_pct", "Late now", r => r.late_pct == null ? "–" : `${r.late_pct.toFixed(0)}%`, true],
     ["cancelled_today", "Cancelled today", r => fmt(r.cancelled_today), true],
   ];
@@ -195,6 +203,7 @@ function showArea(id, e) {
   const a = LIVE.areas[id], name = NAMES[id] || (a && a.name) || id;
   let html = `<strong>${esc(name)}</strong>`;
   if (NI_IDS.has(id)) html += `<br>Translink's buses aren't included yet.` + (a && a.running ? `<br>${a.running} cross-border Bus Éireann bus${a.running === 1 ? "" : "es"}, ${a.late} late` : "");
+  else if (a && a.data_missing && !a.running) html += `<br>${esc(missingNote(LIVE.missing))}`;
   else if (!a || (!a.running && !a.cancelled_today)) html += `<br>No tracked buses running now`;
   else html += `<br>${fmt(a.running)} running, ${fmt(a.late)} late` + (a.running >= MIN_MAP ? ` (${Math.round(a.late / a.running * 100)}%)` : "") +
     `<br>${fmt(a.cancelled_today)} trip${a.cancelled_today === 1 ? "" : "s"} cancelled today`;

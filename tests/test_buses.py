@@ -116,3 +116,25 @@ def test_over_counted_history_is_left_out_but_cancellations_stay(b, tmp_path, mo
     s = b.build_summary()
     day = s["last_30_days"]["all"]["daily"][0]
     assert s["recent"] == [] and day["late_pct"] is None and day["cancelled"] == 4
+
+
+def ops(dublin, goahead, eireann):
+    return {"Dublin Bus": {"running": dublin}, "Go-Ahead Ireland": {"running": goahead}, "Bus Éireann": {"running": eireann}}
+
+
+def test_missing_operator_rule(b):
+    assert b.missing_operators(ops(365, 151, 9), []) == ["Bus Éireann"]        # 30 December
+    assert b.missing_operators(ops(340, 143, 316), []) == []                   # a normal morning
+    assert b.missing_operators(ops(70, 2, 25), []) == []                       # night: too few to judge
+    assert b.missing_operators(ops(60, 12, 1), ["Bus Éireann"]) == ["Bus Éireann"]   # stays overnight
+    assert b.missing_operators(ops(340, 140, 200), ["Bus Éireann"]) == []      # back
+
+
+def test_gaps_are_left_out_of_island_and_county_history(b):
+    routes = {"a": ["Bus Éireann", "1", "", ["cork"]], "b": ["Dublin Bus", "2", "", ["dublin"]],
+              "c": ["Dublin Bus", "3", "", ["dublin"]], "d": ["Dublin Bus", "4", "", ["dublin"]],
+              "e": ["Dublin Bus", "5", "", ["dublin"]], "f": ["Bus Éireann", "6", "", ["dublin"]]}
+    assert b.affected_areas(routes, ["Bus Éireann"]) == ["cork"]
+    live = {"missing": ["Bus Éireann"], "areas_missing": ["cork"]}
+    assert [g for g in ["all", "op:Dublin Bus", "op:Bus Éireann", "area:cork", "area:dublin"]
+            if b.complete(g, live)] == ["op:Dublin Bus", "area:dublin"]

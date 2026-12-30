@@ -276,6 +276,8 @@ def buses(site):
     except Exception:
         hist = {}
     h = hist.get("all")
+    if d.get("missing"):
+        return out(f"{' and '.join(d['missing'])} live data is largely missing, so there's no island-wide comparison right now.", "none", "")
     if a["running"] < 30:
         return out(f"Few buses running at this hour. {a['cancelled_today']} trips cancelled so far today.", "none", "")
     late = a["late"] / a["running"] * 100
