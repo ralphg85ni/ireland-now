@@ -40,6 +40,9 @@ def test_time_going_backwards_is_caught():
 def test_small_negative_air_readings_are_normal():
     a = live("air-now")
     fresh = [s for s in a["stations"] if s.get("fresh")]
+    if not fresh:                                    # both air feeds can be out at once
+        fresh = a["stations"][:1]
+        fresh[0].update(fresh=True, band=0, values={})
     fresh[0]["values"]["SO2"] = -0.9
     assert sanity.air(a, None) == []
 
