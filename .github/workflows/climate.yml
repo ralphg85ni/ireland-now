@@ -24,17 +24,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false   # the token is given only to the commit step
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
       - name: Compare the last three months with 1991–2020, north and south
         run: python pipelines/climate_month.py
       - name: Commit if changed
+        env:
+          PUSH_URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}
         run: |
           git config user.name "ireland-now-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/climate/
           git diff --cached --quiet -- data/climate/months && exit 0
           git commit -m "data: last month vs normal"
-          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 15; done
+          for i in 1 2 3; do git pull --rebase origin main && git push "$PUSH_URL" HEAD:main && exit 0; sleep 15; done
           exit 1

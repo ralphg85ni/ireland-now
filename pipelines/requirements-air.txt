@@ -1,0 +1,4 @@
+# Installed with --require-hashes: pip refuses any file that doesn't match. To upgrade, change the
+# version and replace the hash (pip download it, then sha256sum the wheel).
+--only-binary :all:
+pyarrow==27.0.0 --hash=sha256:b7c4215d1230d7af4f53c88010bd94a30d91c5b6fc75b4e2dbc49dd366e9fd69
