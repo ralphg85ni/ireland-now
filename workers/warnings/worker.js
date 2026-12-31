@@ -89,11 +89,27 @@ async function warnings(ctx) {
   const answer = {
     generated_utc: now.toISOString(),
     sources: { "met-eireann": me.status, "met-office": mo.status },
-    warnings: [...me.warnings, ...mo.warnings],
+    warnings: mergeRepeats([...me.warnings, ...mo.warnings]),
     links: { "met-eireann": ME_PAGE, "met-office": MO_PAGE },
   };
   store(ctx, "answer", answer, FRESH_SECONDS);
   return answer;
+}
+
+// A feed can list the same warning more than once. Entries that read the same (service, level,
+// headline, wording and valid times) become one, covering all their counties; the text isn't changed.
+export function mergeRepeats(list) {
+  const seen = new Map();
+  for (const w of list) {
+    const key = JSON.stringify([w.source, w.level, w.headline, w.description_html, w.description_text,
+                                w.onset, w.expiry, w.valid_text]);
+    const first = seen.get(key);
+    if (!first) { seen.set(key, w); continue; }
+    const newer = Date.parse(w.updated || w.issued) > Date.parse(first.updated || first.issued) ? w : first;
+    seen.set(key, { ...newer, counties: [...new Set([...first.counties, ...w.counties])],
+                    ...("marine" in first ? { marine: first.marine || w.marine } : {}) });
+  }
+  return [...seen.values()];
 }
 
 // One source: live if possible, else its last good copy if young enough, else unavailable.
