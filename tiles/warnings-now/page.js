@@ -2,6 +2,8 @@
 // Met Éireann and the Met Office every minute) and refreshes every two minutes.
 const API = "https://api.irelandnow.org/warnings";
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+// Links come from the feeds: only ever link to an ordinary https page.
+const safe = (url, fallback) => /^https:\/\//i.test(url || "") ? url : fallback;
 const $ = id => document.getElementById(id);
 const RANK = { yellow: 1, orange: 2, amber: 2, red: 3 };
 const WORD = { yellow: "Yellow", orange: "Orange", amber: "Amber", red: "Red" };
@@ -54,7 +56,7 @@ function card(w) {
     <h3><span class="badge ${esc(w.level)}">${esc(word)}</span>${esc(w.headline)}</h3>
     <div class="meta">Issued ${when(w.issued)}</div>
     <p>${esc(w.description_text)}</p>
-    <p><a href="${esc(w.link)}">Full warning on the Met Office website →</a></p>
+    <p><a href="${esc(safe(w.link, "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings"))}">Full warning on the Met Office website →</a></p>
   </article>`;
 }
 
@@ -71,7 +73,7 @@ function draw(d) {
   const me = d.warnings.filter(w => w.source === "met-eireann"), mo = d.warnings.filter(w => w.source === "met-office");
   const byRank = (a, b) => (RANK[b.level] || 0) - (RANK[a.level] || 0);
   const empty = (key, who) => d.sources[key]?.ok === false
-    ? `<p class="none">Couldn't reach ${who} just now. <a href="${esc(d.links[key])}">Check their website</a>.</p>`
+    ? `<p class="none">Couldn't reach ${who} just now. <a href="${esc(safe(d.links[key], "../../"))}">Check their website</a>.</p>`
     : `<p class="none">No ${who} warnings in force.</p>`;
   $("me").innerHTML = me.length ? me.sort(byRank).map(card).join("") : empty("met-eireann", "Met Éireann");
   $("mo").innerHTML = mo.length ? mo.sort(byRank).map(card).join("") : empty("met-office", "Met Office");
