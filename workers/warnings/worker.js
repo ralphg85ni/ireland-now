@@ -160,6 +160,8 @@ const tag = (xml, name) => { const m = xml.match(new RegExp(`<${name}[^>]*>([\\s
 
 export function parseMetOffice(xml, now) {
   if (!/<rss|<channel/i.test(xml)) throw new Error("Met Office: unexpected format");
+  // A cut-off download must not read as "no warnings": the feed has to reach its closing tag.
+  if (!/<\/(rss|channel)>/i.test(xml)) throw new Error("Met Office: incomplete feed");
   const items = [...xml.matchAll(/<item\b[^>]*>([\s\S]*?)<\/item>/gi)].map(m => m[1]);
   return items.map(it => {
     const title = tag(it, "title");
