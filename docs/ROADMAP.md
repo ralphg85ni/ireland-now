@@ -70,7 +70,7 @@ Scores 1 to 3. "Not done" scores 1 where someone already does it well, 2 where i
 | The cost of wasted wind (price vs dispatch-down) | 2 | 3 | 3 | 3 | 2 | 1 | **14** | Next, if the licence allows |
 | Hospital waiting lists side by side | 3 | 3 | 2 | 1 | 2 | 2 | **13** | Later: hard to compare fairly |
 | Wasted wind: solar, and what it could have powered | 1 | 3 | 3 | 2 | 1 | 3 | 13 | Out: fails Question; fold into the cost of wasted wind |
-| Bathing water each summer | 2 | 3 | 2 | 1 | 2 | 2 | 12 | Out for now |
+| Swimming now (bathing waters north and south: ratings, samples, warnings) | 3 | 3 | 2 | 2 | 2 | 2 | **14** | Next: build Mar-Apr, live for 22 May 2027 |
 | Bus punctuality record | 2 | 1 | 3 | 2 | 3 | 2 | 13 | Out until NI has an open live feed |
 | EV chargers now (live status and reliability record, TII feed) | 3 | 2 | 3 | 2 | 3 | 3 | **16** | Built (Ireland only; NI has no single feed) |
 | Coasts: wave buoys and tide gauges | 1 | 2 | 1 | 2 | 2 | 3 | 11 | Out: fold wave heights into the Storm file |
@@ -133,6 +133,14 @@ lookup, the shared events record, page analytics, data downloads, and per-area a
 - **The cost of wasted wind (14).** Wholesale price for the single market set against dispatch-down,
   north and south. Only if SEMO and SEMOpx's data licence allows republishing; otherwise out.
 
+- **Swimming now (14).** Agreed 31 Dec 2026; replaces the earlier "bathing water each summer" idea.
+  One all-island map of official bathing waters with annual ratings, summer samples and, for Ireland,
+  current warnings (EPA open data, CC BY 4.0). NI: locations from OpenDataNI (OGL), ratings and sample
+  tables from DAERA's website (OGL). No NI warnings feed found: link to DAERA and say plainly that no
+  warning does not mean safe. A record, not a safety alerting service. Beaches.ie covers Ireland well,
+  so the difference is the whole island. Confirmed blue-green algae sightings join it if DAERA confirms
+  its algae map data may be reused. Build March and April, live before the season opens on 22 May.
+
 ## Later
 
 - **Hospital waiting lists (13).** Strong question, but NI and Ireland count waits differently, as
@@ -144,7 +152,7 @@ lookup, the shared events record, page analytics, data downloads, and per-area a
 
 ## Out, for now
 
-Bathing water, charge points, fuel prices, coasts on their own, cross-border trade, and solar
+Charge points, fuel prices, coasts on their own, cross-border trade, and solar
 dispatch-down on its own: each either fails the Question or Not done test, or is better folded into
 something above. Fuel prices may still earn a data gaps row if the UK's open fuel price data turns out to cover NI forecourts (to check); Ireland has no open equivalent.
 
