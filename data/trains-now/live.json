@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-30T00:07:41+00:00",
- "time_local": "2026-12-30T00:07+00:00",
+ "generated_utc": "2026-12-31T00:07:33+00:00",
+ "time_local": "2026-12-31T00:07+00:00",
  "source": {
   "name": "Irish Rail real-time API",
   "url": "http://api.irishrail.ie/realtime/"
@@ -11,11 +11,11 @@
  },
  "overall": {
   "running": 9,
-  "on_time": 8,
-  "late": 1,
+  "on_time": 7,
+  "late": 2,
   "very_late": 0,
-  "avg_late_mins": 1.6,
-  "max_late_mins": 5
+  "avg_late_mins": 1.8,
+  "max_late_mins": 6
  },
  "by_type": {
   "DART": {
@@ -23,19 +23,32 @@
    "on_time": 4,
    "late": 0,
    "very_late": 0,
-   "avg_late_mins": 1.2,
+   "avg_late_mins": 0.5,
    "max_late_mins": 2
   },
   "Commuter": {
    "running": 5,
-   "on_time": 4,
-   "late": 1,
+   "on_time": 3,
+   "late": 2,
    "very_late": 0,
-   "avg_late_mins": 1.8,
-   "max_late_mins": 5
+   "avg_late_mins": 2.8,
+   "max_late_mins": 6
   }
  },
  "trains": [
+  {
+   "code": "D831",
+   "type": "S",
+   "status": "R",
+   "origin": "Dublin Connolly",
+   "destination": "Dundalk",
+   "departs": "22:55",
+   "late_mins": 6,
+   "where": "Departed Drogheda next stop Dundalk",
+   "lat": 53.712,
+   "lon": -6.33538,
+   "direction": "Northbound"
+  },
   {
    "code": "D935",
    "type": "S",
@@ -50,55 +63,16 @@
    "direction": "Northbound"
   },
   {
-   "code": "E118",
-   "type": "D",
-   "status": "R",
-   "origin": "Malahide",
-   "destination": "Greystones",
-   "departs": "23:03",
-   "late_mins": 2,
-   "where": "Departed Dalkey next stop Killiney",
-   "lat": 53.2756,
-   "lon": -6.10333,
-   "direction": "Southbound"
-  },
-  {
-   "code": "E713",
-   "type": "D",
-   "status": "R",
-   "origin": "Howth",
-   "destination": "Dublin Connolly",
-   "departs": "23:59",
-   "late_mins": 2,
-   "where": "Departed Bayside next stop Howth Junction",
-   "lat": 53.3917,
-   "lon": -6.13678,
-   "direction": "Southbound"
-  },
-  {
    "code": "D347",
    "type": "S",
    "status": "R",
    "origin": "Clonsilla",
    "destination": "M3 Parkway",
    "departs": "23:57",
-   "late_mins": 2,
-   "where": "Arrived Dunboyne next stop M3 Parkway",
+   "late_mins": 3,
+   "where": "Departed Dunboyne next stop M3 Parkway",
    "lat": 53.4175,
    "lon": -6.46483,
-   "direction": "Northbound"
-  },
-  {
-   "code": "D831",
-   "type": "S",
-   "status": "R",
-   "origin": "Dublin Connolly",
-   "destination": "Dundalk",
-   "departs": "22:55",
-   "late_mins": 2,
-   "where": "Departed Drogheda next stop Dundalk",
-   "lat": 53.712,
-   "lon": -6.33538,
    "direction": "Northbound"
   },
   {
@@ -108,11 +82,24 @@
    "origin": "Bray",
    "destination": "Howth",
    "departs": "22:57",
-   "late_mins": 1,
+   "late_mins": 2,
    "where": "Departed Sutton next stop Howth",
    "lat": 53.392,
    "lon": -6.11448,
    "direction": "Northbound"
+  },
+  {
+   "code": "E118",
+   "type": "D",
+   "status": "R",
+   "origin": "Malahide",
+   "destination": "Greystones",
+   "departs": "23:03",
+   "late_mins": 0,
+   "where": "Arrived Killiney next stop Shankill",
+   "lat": 53.2557,
+   "lon": -6.11317,
+   "direction": "Southbound"
   },
   {
    "code": "E714",
@@ -122,10 +109,23 @@
    "destination": "Dublin Connolly",
    "departs": "23:20",
    "late_mins": 0,
-   "where": "Departed Lansdowne Road next stop Grand Canal Dock",
+   "where": "Arrived Lansdowne Road next stop Grand Canal Dock",
    "lat": 53.3347,
    "lon": -6.22979,
    "direction": "Northbound"
+  },
+  {
+   "code": "E713",
+   "type": "D",
+   "status": "R",
+   "origin": "Howth",
+   "destination": "Dublin Connolly",
+   "departs": "23:59",
+   "late_mins": 0,
+   "where": "Arrived Howth Junction next stop Kilbarrack",
+   "lat": 53.3909,
+   "lon": -6.15672,
+   "direction": "Southbound"
   },
   {
    "code": "D426",
@@ -135,7 +135,7 @@
    "destination": "Hazelhatch",
    "departs": "23:30",
    "late_mins": 0,
-   "where": "Departed Clondalkin next stop Kishoge",
+   "where": "Arrived Clondalkin next stop Kishoge",
    "lat": 53.3334,
    "lon": -6.40628,
    "direction": "Southbound"

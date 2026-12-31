@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-29T22:53:05+00:00",
- "hour_utc": "2026-12-29T22:00Z",
+ "generated_utc": "2026-12-30T22:37:40+00:00",
+ "hour_utc": "2026-12-30T22:00Z",
  "index": {
   "name": "European Air Quality Index",
   "bands": [
@@ -115,7 +115,7 @@
    "error": "HTTP Error 403: Forbidden"
   },
   "NI": {
-   "since_utc": "2026-12-29T22:53:05+00:00",
+   "since_utc": "2026-12-30T22:37:40+00:00",
    "error": "HTTP Error 504: Gateway Timeout"
   }
  },
@@ -126,13 +126,14 @@
    "region": "NI",
    "lat": 54.35373,
    "lon": -6.65456,
-   "time_utc": "2026-12-29T22:00Z",
+   "time_utc": "2026-12-30T22:00Z",
    "fresh": false,
    "band": null,
    "band_label": null,
    "driver": null,
    "values": {
-    "PM10": 13.5
+    "NO2": 8.4,
+    "PM10": 8.7
    }
   },
   {
@@ -141,13 +142,13 @@
    "region": "NI",
    "lat": 54.85149,
    "lon": -6.27496,
-   "time_utc": "2026-12-29T22:00Z",
+   "time_utc": "2026-12-30T22:00Z",
    "fresh": false,
    "band": null,
    "band_label": null,
    "driver": null,
    "values": {
-    "NO2": 10.5
+    "NO2": 4.0
    }
   },
   {
@@ -156,14 +157,14 @@
    "region": "NI",
    "lat": 54.8616,
    "lon": -6.25087,
-   "time_utc": "2026-12-29T22:00Z",
+   "time_utc": "2026-12-30T22:00Z",
    "fresh": false,
    "band": null,
    "band_label": null,
    "driver": null,
    "values": {
-    "NO2": 6.9,
-    "SO2": 23.6
+    "NO2": 5.7,
+    "SO2": 13.3
    }
   },
   {
@@ -172,17 +173,17 @@
    "region": "NI",
    "lat": 54.59965,
    "lon": -5.92883,
-   "time_utc": "2026-12-29T22:00Z",
+   "time_utc": "2026-12-30T22:00Z",
    "fresh": false,
    "band": null,
    "band_label": null,
    "driver": null,
    "values": {
-    "NO2": 17.0,
-    "O3": 48.9,
-    "PM10": 9.7,
-    "PM2.5": 6.3,
-    "SO2": 2.3
+    "NO2": 8.4,
+    "O3": 71.6,
+    "PM10": 5.5,
+    "PM2.5": 3.8,
+    "SO2": 2.9
    }
   },
   {
@@ -191,14 +192,14 @@
    "region": "NI",
    "lat": 54.57259,
    "lon": -5.97494,
-   "time_utc": "2026-12-29T22:00Z",
+   "time_utc": "2026-12-30T22:00Z",
    "fresh": false,
    "band": null,
    "band_label": null,
    "driver": null,
    "values": {
-    "NO2": 9.4,
-    "PM10": 11.6
+    "NO2": 11.1,
+    "PM10": 4.8
    }
   },
   {
@@ -421,17 +422,17 @@
    "region": "NI",
    "lat": 55.00282,
    "lon": -7.33118,
-   "time_utc": "2026-12-29T22:00Z",
+   "time_utc": "2026-12-30T22:00Z",
    "fresh": false,
    "band": null,
    "band_label": null,
    "driver": null,
    "values": {
-    "NO2": 5.0,
-    "O3": 60.9,
-    "PM10": 10.6,
-    "PM2.5": 7.0,
-    "SO2": 3.4
+    "NO2": 1.5,
+    "O3": 92.2,
+    "PM10": 5.8,
+    "PM2.5": 2.0,
+    "SO2": 2.9
    }
   },
   {
@@ -1079,15 +1080,15 @@
    "region": "NI",
    "lat": 54.43951,
    "lon": -7.90033,
-   "time_utc": "2026-12-29T22:00Z",
+   "time_utc": "2026-12-30T22:00Z",
    "fresh": false,
    "band": null,
    "band_label": null,
    "driver": null,
    "values": {
-    "O3": 55.3,
-    "PM10": 7.6,
-    "PM2.5": 5.4
+    "O3": 69.5,
+    "PM10": 9.2,
+    "PM2.5": 5.1
    }
   },
   {
