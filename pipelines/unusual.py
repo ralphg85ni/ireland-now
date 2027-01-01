@@ -298,8 +298,15 @@ def buses(site):
     return out(line + f". What's normal will show once the record holds {MIN_DAYS} days ({days} so far).", "building", "")
 
 
+def bikes(site):
+    d = load(DATA / "bikes-now/summary.json")
+    days = max((c["days"] for c in d["cities"].values()), default=0)
+    return out(f"This record is new. What's normal for these stations will show once it holds {MIN_DAYS} days "
+               f"({days} so far).", "building", "") if days < MIN_DAYS else None
+
+
 PAGES = {"carbon-now": carbon, "wasted-wind": wasted_wind, "trains-now": trains, "air-now": air, "rivers": rivers,
-         "warnings-now": warnings, "storms": storms, "last-month": last_month, "ev-now": ev, "buses-now": buses}
+         "warnings-now": warnings, "storms": storms, "last-month": last_month, "ev-now": ev, "buses-now": buses, "bikes-now": bikes}
 
 
 def main(site: Path) -> int:

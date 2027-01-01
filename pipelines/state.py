@@ -47,7 +47,7 @@ def state_files() -> dict[str, str]:
         "storms/as-it-happened.json",
         "ev-now/live.json", "ev-now/summary.json", "ev-now/sites.json", "ev-now/out-since.json", "ev-now/map.json",
         "buses-now/live.json", "buses-now/summary.json", "buses-now/network.json", "buses-now/today.json",
-        "bikes-now/live.json",
+        "bikes-now/live.json", "bikes-now/summary.json",
     ]
     for m in months():
         files += [f"trains-now/history/snapshots-{m}.csv", f"trains-now/history/trains-{m}.csv",

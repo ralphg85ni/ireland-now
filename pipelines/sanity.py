@@ -169,6 +169,20 @@ def buses(new, old):
     return p
 
 
+def bikes(new, old):
+    p = []
+    for name, c in (new.get("cities") or {}).items():
+        if c.get("closed"):
+            continue
+        between(p, f"bike stations in {name}", c.get("stations"), 10, 1000)
+        between(p, f"bikes in {name}", c.get("bikes"), 0, 10000)
+    if not new.get("cities"):
+        p.append("no bike cities in the file")
+    if old and not p:
+        not_backwards(p, "bike time", new.get("updated_utc"), old.get("updated_utc"))
+    return p
+
+
 # source: (folder under data/, [(file, rule)], step name in the workflow)
 SOURCES = {
     "carbon": ("carbon-now", [("live.json", carbon)]),
@@ -177,6 +191,7 @@ SOURCES = {
     "trains": ("trains-now", [("live.json", trains), ("summary.json", trains_summary)]),
     "ev": ("ev-now", [("live.json", ev)]),
     "buses": ("buses-now", [("live.json", buses)]),
+    "bikes": ("bikes-now", [("live.json", bikes)]),
 }
 
 
