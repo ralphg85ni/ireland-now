@@ -93,6 +93,12 @@ jobs:
         id: ev
         continue-on-error: true
         run: python pipelines/ev_now.py
+      # Collection only for now: builds the history a bikes page would need.
+      - name: Bikes log
+        id: bikes
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python pipelines/bikes_now.py
       - name: Warnings log
         id: warnlog
         continue-on-error: true
@@ -281,6 +287,7 @@ jobs:
         run: |
           [ "${{ steps.areas.outcome }}" = "failure" ] && echo "::warning::Your area now pages didn't rebuild this run"
           [ "${{ steps.trainstops.outcome }}" = "failure" ] && echo "::warning::Train stops weren't collected this run"
+          [ "${{ steps.bikes.outcome }}" = "failure" ] && echo "::warning::Bikes weren't logged this run"
           for n in $SANITY_FAILED; do OUTCOMES=$(echo "$OUTCOMES" | sed "s/\b$n=[a-z]*/$n=failure/"); done
           ok=0
           python pipelines/health.py "$OUTCOMES" || ok=1
