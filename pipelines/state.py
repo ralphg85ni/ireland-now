@@ -47,6 +47,7 @@ def state_files() -> dict[str, str]:
         "storms/as-it-happened.json",
         "ev-now/live.json", "ev-now/summary.json", "ev-now/sites.json", "ev-now/out-since.json", "ev-now/map.json",
         "buses-now/live.json", "buses-now/summary.json", "buses-now/network.json", "buses-now/today.json",
+        "bikes-now/live.json",
     ]
     for m in months():
         files += [f"trains-now/history/snapshots-{m}.csv", f"trains-now/history/trains-{m}.csv",
@@ -55,7 +56,9 @@ def state_files() -> dict[str, str]:
                   f"carbon-now/history/intensity-{m}.csv",
                   f"ev-now/history/snapshots-{m}.csv", f"ev-now/history/areas-{m}.csv",
                   f"buses-now/history/snapshots-{m}.csv", f"buses-now/history/days-{m}.csv",
-                  f"wasted-wind/history/wind-{m}.csv"]
+                  f"wasted-wind/history/wind-{m}.csv",
+                  f"bikes-now/history/snapshots-{m}.csv", f"bikes-now/history/days-{m}.csv",
+                  f"bikes-now/history/hours-{m}.csv"]
     y = datetime.now(timezone.utc).year
     files += [f"warnings-log/warnings-{y}.csv", f"warnings-log/warnings-{y - 1}.csv"]
     out = {f: f"data/{f}" for f in files}
