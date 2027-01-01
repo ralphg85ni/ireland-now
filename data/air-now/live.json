@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-30T22:37:40+00:00",
- "hour_utc": "2026-12-30T22:00Z",
+ "generated_utc": "2026-12-31T23:37:57+00:00",
+ "hour_utc": "2026-12-31T23:00Z",
  "index": {
   "name": "European Air Quality Index",
   "bands": [
@@ -65,18 +65,22 @@
  "summary": {
   "island": {
    "stations": 78,
-   "reporting": 0,
+   "reporting": 7,
    "band_counts": {
-    "Good": 0,
-    "Fair": 0,
+    "Good": 1,
+    "Fair": 6,
     "Moderate": 0,
     "Poor": 0,
     "Very poor": 0,
     "Extremely poor": 0
    },
-   "good_or_fair": 0,
-   "worst_band": null,
-   "drivers_fair_or_worse": {}
+   "good_or_fair": 7,
+   "worst_band": "Fair",
+   "drivers_fair_or_worse": {
+    "NO2": 4,
+    "SO2": 1,
+    "O3": 1
+   }
   },
   "IE": {
    "stations": 71,
@@ -95,28 +99,28 @@
   },
   "NI": {
    "stations": 7,
-   "reporting": 0,
+   "reporting": 7,
    "band_counts": {
-    "Good": 0,
-    "Fair": 0,
+    "Good": 1,
+    "Fair": 6,
     "Moderate": 0,
     "Poor": 0,
     "Very poor": 0,
     "Extremely poor": 0
    },
-   "good_or_fair": 0,
-   "worst_band": null,
-   "drivers_fair_or_worse": {}
+   "good_or_fair": 7,
+   "worst_band": "Fair",
+   "drivers_fair_or_worse": {
+    "NO2": 4,
+    "SO2": 1,
+    "O3": 1
+   }
   }
  },
  "unavailable": {
   "IE": {
    "since_utc": "2026-12-22T23:36:54+00:00",
    "error": "HTTP Error 403: Forbidden"
-  },
-  "NI": {
-   "since_utc": "2026-12-30T22:37:40+00:00",
-   "error": "HTTP Error 504: Gateway Timeout"
   }
  },
  "stations": [
@@ -126,14 +130,14 @@
    "region": "NI",
    "lat": 54.35373,
    "lon": -6.65456,
-   "time_utc": "2026-12-30T22:00Z",
-   "fresh": false,
-   "band": null,
-   "band_label": null,
-   "driver": null,
+   "time_utc": "2026-12-31T23:00Z",
+   "fresh": true,
+   "band": 1,
+   "band_label": "Fair",
+   "driver": "NO2",
    "values": {
-    "NO2": 8.4,
-    "PM10": 8.7
+    "NO2": 23.5,
+    "PM10": 9.7
    }
   },
   {
@@ -142,13 +146,13 @@
    "region": "NI",
    "lat": 54.85149,
    "lon": -6.27496,
-   "time_utc": "2026-12-30T22:00Z",
-   "fresh": false,
-   "band": null,
-   "band_label": null,
-   "driver": null,
+   "time_utc": "2026-12-31T23:00Z",
+   "fresh": true,
+   "band": 1,
+   "band_label": "Fair",
+   "driver": "NO2",
    "values": {
-    "NO2": 4.0
+    "NO2": 12.2
    }
   },
   {
@@ -157,14 +161,14 @@
    "region": "NI",
    "lat": 54.8616,
    "lon": -6.25087,
-   "time_utc": "2026-12-30T22:00Z",
-   "fresh": false,
-   "band": null,
-   "band_label": null,
-   "driver": null,
+   "time_utc": "2026-12-31T23:00Z",
+   "fresh": true,
+   "band": 1,
+   "band_label": "Fair",
+   "driver": "SO2",
    "values": {
-    "NO2": 5.7,
-    "SO2": 13.3
+    "NO2": 10.1,
+    "SO2": 24.2
    }
   },
   {
@@ -173,17 +177,17 @@
    "region": "NI",
    "lat": 54.59965,
    "lon": -5.92883,
-   "time_utc": "2026-12-30T22:00Z",
-   "fresh": false,
-   "band": null,
-   "band_label": null,
-   "driver": null,
+   "time_utc": "2026-12-31T23:00Z",
+   "fresh": true,
+   "band": 1,
+   "band_label": "Fair",
+   "driver": "NO2",
    "values": {
-    "NO2": 8.4,
-    "O3": 71.6,
-    "PM10": 5.5,
-    "PM2.5": 3.8,
-    "SO2": 2.9
+    "NO2": 22.0,
+    "O3": 45.7,
+    "PM10": 13.2,
+    "PM2.5": 9.1,
+    "SO2": 1.9
    }
   },
   {
@@ -192,14 +196,50 @@
    "region": "NI",
    "lat": 54.57259,
    "lon": -5.97494,
-   "time_utc": "2026-12-30T22:00Z",
-   "fresh": false,
-   "band": null,
-   "band_label": null,
-   "driver": null,
+   "time_utc": "2026-12-31T23:00Z",
+   "fresh": true,
+   "band": 1,
+   "band_label": "Fair",
+   "driver": "NO2",
    "values": {
-    "NO2": 11.1,
-    "PM10": 4.8
+    "NO2": 21.2,
+    "PM10": 11.6
+   }
+  },
+  {
+   "id": "NI-Derry-Rosemount",
+   "name": "Derry Rosemount",
+   "region": "NI",
+   "lat": 55.00282,
+   "lon": -7.33118,
+   "time_utc": "2026-12-31T23:00Z",
+   "fresh": true,
+   "band": 1,
+   "band_label": "Fair",
+   "driver": "O3",
+   "values": {
+    "NO2": 8.2,
+    "O3": 63.3,
+    "PM10": 11.6,
+    "PM2.5": 9.0,
+    "SO2": 10.6
+   }
+  },
+  {
+   "id": "NI-Lough-Navar",
+   "name": "Lough Navar",
+   "region": "NI",
+   "lat": 54.43951,
+   "lon": -7.90033,
+   "time_utc": "2026-12-31T23:00Z",
+   "fresh": true,
+   "band": 0,
+   "band_label": "Good",
+   "driver": "O3",
+   "values": {
+    "O3": 39.9,
+    "PM10": 4.0,
+    "PM2.5": 3.1
    }
   },
   {
@@ -414,25 +454,6 @@
     "NO2": 7.2,
     "O3": 62.4,
     "PM2.5": 5.0
-   }
-  },
-  {
-   "id": "NI-Derry-Rosemount",
-   "name": "Derry Rosemount",
-   "region": "NI",
-   "lat": 55.00282,
-   "lon": -7.33118,
-   "time_utc": "2026-12-30T22:00Z",
-   "fresh": false,
-   "band": null,
-   "band_label": null,
-   "driver": null,
-   "values": {
-    "NO2": 1.5,
-    "O3": 92.2,
-    "PM10": 5.8,
-    "PM2.5": 2.0,
-    "SO2": 2.9
    }
   },
   {
@@ -1072,23 +1093,6 @@
    "values": {
     "PM10": 5.9,
     "PM2.5": 5.2
-   }
-  },
-  {
-   "id": "NI-Lough-Navar",
-   "name": "Lough Navar",
-   "region": "NI",
-   "lat": 54.43951,
-   "lon": -7.90033,
-   "time_utc": "2026-12-30T22:00Z",
-   "fresh": false,
-   "band": null,
-   "band_label": null,
-   "driver": null,
-   "values": {
-    "O3": 69.5,
-    "PM10": 9.2,
-    "PM2.5": 5.1
    }
   },
   {

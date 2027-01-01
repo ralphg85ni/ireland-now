@@ -1,0 +1,9 @@
+date,code,type,departs,origin,destination,worst_late_mins,times_seen
+2026-12-31,D347,S,23:57,Clonsilla,M3 Parkway,6,1
+2026-12-31,D426,S,23:30,Grand Canal Dock,Hazelhatch,0,1
+2026-12-31,D831,S,22:55,Dublin Connolly,Dundalk,0,1
+2026-12-31,D935,S,23:27,Dublin Connolly,Maynooth,7,1
+2026-12-31,E118,D,23:03,Malahide,Greystones,0,1
+2026-12-31,E713,D,23:59,Howth,Dublin Connolly,1,1
+2026-12-31,E714,D,23:20,Greystones,Dublin Connolly,-2,1
+2026-12-31,E933,D,22:57,Bray,Howth,0,1

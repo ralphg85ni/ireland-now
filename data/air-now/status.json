@@ -1,13 +1,15 @@
 {
- "checked_utc": "2026-12-31T00:07:46+00:00",
+ "checked_utc": "2026-12-31T23:37:57+00:00",
  "sources": {
   "ireland": {
    "ok": false,
    "error": "HTTP Error 403: Forbidden"
   },
   "northern_ireland": {
-   "ok": false,
-   "error": "HTTP Error 504: Gateway Timeout"
+   "ok": true,
+   "stations": 7,
+   "timeseries": 1026,
+   "stations_in_ni": 7
   }
  },
  "timezone_note": "EEA does not document the timezone of its Start/End fields; they are treated as UTC. Compare latest_end_raw with checked_utc to confirm."
