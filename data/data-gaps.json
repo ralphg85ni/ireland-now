@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2027-01-01",
   "note": "Status as found while building Ireland Now. Check each source before relying on it, and send corrections via GitHub issues.",
   "rows": [
     {
@@ -88,6 +88,61 @@
       "northern_ireland": {
         "status": "partial",
         "detail": "Translink's API on request; access applied for"
+      }
+    },
+    {
+      "topic": "Live bike share stations",
+      "ireland": {
+        "status": "partial",
+        "detail": "Dublin has an open feed; none found for the Cork, Galway, Limerick or Waterford schemes"
+      },
+      "northern_ireland": {
+        "status": "open",
+        "detail": "Belfast Bikes: open live station feed"
+      }
+    },
+    {
+      "topic": "Live weather warnings",
+      "ireland": {
+        "status": "open",
+        "detail": "Met Éireann warnings feed"
+      },
+      "northern_ireland": {
+        "status": "open",
+        "detail": "Met Office public warnings feed"
+      }
+    },
+    {
+      "topic": "Wind constraint and curtailment, monthly",
+      "ireland": {
+        "status": "open",
+        "detail": "EirGrid's dispatch-down report"
+      },
+      "northern_ireland": {
+        "status": "open",
+        "detail": "SONI figures in the same report"
+      }
+    },
+    {
+      "topic": "Weather station records against normal",
+      "ireland": {
+        "status": "open",
+        "detail": "Met Éireann daily station files and county rain gauges"
+      },
+      "northern_ireland": {
+        "status": "partial",
+        "detail": "Met Office files for two long-record stations and an NI-wide series; no county figures in what we use"
+      }
+    },
+    {
+      "topic": "School enrolments and births",
+      "ireland": {
+        "status": "open",
+        "detail": "Department of Education and CSO"
+      },
+      "northern_ireland": {
+        "status": "open",
+        "detail": "Department of Education (NI) and NISRA"
       }
     }
   ]
