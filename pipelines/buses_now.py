@@ -183,6 +183,100 @@ def network() -> dict:
     return net
 
 
+# ---------- the timetable's own count, to check ours against ----------
+PAST_END_S = 900    # a counted trip this long past its timetabled finish (lateness allowed) looks finished
+
+
+def seconds(t: str) -> int:
+    h, m, s = (int(x) for x in t.split(":"))
+    return h * 3600 + m * 60 + s                                  # can pass 24:00
+
+
+def services_on(rd, z, day) -> set:
+    """Service ids that run on one date: the weekly pattern, then that date's exceptions."""
+    ymd, out = day.strftime("%Y%m%d"), set()
+    if "calendar.txt" in z.namelist():
+        for c in rd("calendar.txt"):
+            if c["start_date"] <= ymd <= c["end_date"] and c[day.strftime("%A").lower()] == "1":
+                out.add(c["service_id"])
+    if "calendar_dates.txt" in z.namelist():
+        for c in rd("calendar_dates.txt"):
+            if c["date"] == ymd:
+                out.add(c["service_id"]) if c["exception_type"] == "1" else out.discard(c["service_id"])
+    return out
+
+
+def build_schedule(path: str) -> dict:
+    """First and last time of every bus trip running yesterday, today or tomorrow."""
+    z = zipfile.ZipFile(path)
+    rd = lambda f: csv.DictReader(io.TextIOWrapper(z.open(f), "utf-8-sig"))  # noqa: E731
+    today = NOW.astimezone(TZ).date()
+    on = {d.strftime("%Y%m%d"): services_on(rd, z, d) for d in (today + timedelta(days=n) for n in (-1, 0, 1))}
+    wanted = set().union(*on.values())
+    agency = {r["route_id"]: OPERATOR[r["agency_id"]] for r in rd("routes.txt")
+              if r.get("route_type") == "3" and r["agency_id"] in OPERATOR}
+    trips = {t["trip_id"]: [None, None, agency[t["route_id"]], t["service_id"]]
+             for t in rd("trips.txt") if t["route_id"] in agency and t["service_id"] in wanted}
+    for st in rd("stop_times.txt"):
+        r = trips.get(st["trip_id"])
+        if r is None:
+            continue
+        for v in (st.get("arrival_time"), st.get("departure_time")):
+            if v:
+                s = seconds(v)
+                r[0] = s if r[0] is None else min(r[0], s)
+                r[1] = s if r[1] is None else max(r[1], s)
+    return {"built_for": today.strftime("%Y%m%d"), "days": {d: sorted(s) for d, s in on.items()},
+            "trips": {k: v for k, v in trips.items() if v[0] is not None}}
+
+
+def schedule() -> dict:
+    """Rebuilt once a day. Kept with the published data, not in git."""
+    p = OUT / "schedule.json"
+    try:
+        s = json.loads(p.read_text())
+    except Exception:
+        s = None
+    if s and s["built_for"] == NOW.astimezone(TZ).strftime("%Y%m%d"):
+        return s
+    tmp = Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "nta-gtfs.zip"
+    if not tmp.exists():
+        with urllib.request.urlopen(urllib.request.Request(GTFS, headers={"User-Agent": UA}), timeout=300) as r, \
+                tmp.open("wb") as fh:
+            while chunk := r.read(1 << 20):
+                fh.write(chunk)
+    s = build_schedule(str(tmp))
+    p.write_text(json.dumps(s, separators=(",", ":")))
+    return s
+
+
+def moment(ymd: str, secs: int) -> datetime:
+    return datetime.strptime(ymd, "%Y%m%d").replace(tzinfo=TZ) + timedelta(seconds=secs)
+
+
+def timetable_check(sched: dict, counted: list) -> dict:
+    """counted: (trip_id, start_date, delay seconds) of each bus counted as running.
+    Compares with how many the timetable has on the road now, and finds counted trips already finished."""
+    due = Counter()
+    for day, services in sched["days"].items():
+        on = set(services)
+        for start, end, op, service in sched["trips"].values():
+            if service in on and moment(day, start) <= NOW < moment(day, end):
+                due[op] += 1
+    found = past15 = past60 = 0
+    for tid, day, delay in counted:
+        t = sched["trips"].get(tid)
+        if not t or not day:
+            continue
+        found += 1
+        over = (NOW - moment(day, t[1])).total_seconds() - max(delay, 0)
+        past15 += over > PAST_END_S
+        past60 += over > 3600
+    return {"timetabled_now": dict(sorted(due.items())), "timetabled_total": sum(due.values()),
+            "counted": len(counted), "found_in_timetable": found, "finished_15min_ago": past15,
+            "finished_60min_ago": past60}
+
+
 # ---------- what the source itself holds, for the log ----------
 def operator_of(trip: dict, routes: dict) -> str:
     rid = g(trip, "route_id", "routeId")
@@ -317,7 +411,7 @@ def summarise(feed: dict, net: dict, today: dict, positions: dict | None = None,
     by_op, by_area, isl = defaultdict(blank), defaultdict(blank), blank()
     by_route = defaultdict(blank)
     unknown_route = no_delay = no_position = 0
-    delays = []
+    delays, counted = [], []
     diag = Counter()          # what the very late trips look like, for the log only
     day = NOW.astimezone(TZ).date().isoformat()
     if today.get("date") != day:
@@ -374,6 +468,7 @@ def summarise(feed: dict, net: dict, today: dict, positions: dict | None = None,
             diag["vehicle_late"] += d >= LATE
             diag["vehicle_delay_zero"] += d == 0
         delays.append(d)
+        counted.append((g(trip, "trip_id", "tripId"), g(trip, "start_date", "startDate"), d))
         if at_first:
             diag["running_at_first_stop"] += 1
         if d >= VERY_LATE:
@@ -425,6 +520,7 @@ def summarise(feed: dict, net: dict, today: dict, positions: dict | None = None,
                     "Only buses that reported a position in the last 10 minutes are counted.",
     }
     live["_diag"] = dict(diag)
+    live["_counted"] = counted
     return live, today
 
 
@@ -590,6 +686,11 @@ def main() -> int:
         print("::error::No buses in the feed; keeping the last good data")
         return 1
     print("very late check:", live.pop("_diag"))
+    counted = live.pop("_counted")
+    try:
+        print("timetable check:", timetable_check(schedule(), counted))
+    except Exception as e:                                   # a check only: never stops the counts
+        print(f"::warning::Timetable check skipped ({type(e).__name__}: {e})")
     (OUT / "today.json").write_text(json.dumps(today, separators=(",", ":")))
     if not positions:                                # without them finished trips would be counted
         print("::error::No bus positions this run; keeping the last good counts")
