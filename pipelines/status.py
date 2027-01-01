@@ -29,6 +29,7 @@ LABELS = {
     "trains": ("Trains", "tiles/trains-now/", "Irish Rail"),
     "ev": ("EV chargers", "tiles/ev-now/", "TII Data Exchange Platform"),
     "buses": ("Buses", "tiles/buses-now/", "National Transport Authority"),
+    "bikes": ("Bike share", "tiles/bikes-now/", "dublinbikes and Belfast Bikes"),
     "air": ("Air quality (whole file)", "tiles/air-now/", "EEA and UK-AIR"),
     "air_ireland": ("Air quality, Ireland", "tiles/air-now/", "EPA Ireland via the EEA"),
     "air_northern_ireland": ("Air quality, Northern Ireland", "tiles/air-now/", "UK-AIR"),

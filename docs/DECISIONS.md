@@ -191,3 +191,10 @@ position only, so `pipelines/train_stops.py` follows each train through Irish Ra
 and places each station in its area by its coordinates. One row per station per day is kept.
 **Limits:** Northern Ireland has only the Enterprise (NI Railways has no open live feed we can use).
 A journey that starts and ends between two runs is missed. No cancellations.
+
+## 1 January 2027: Bikes now, launched with a short record
+
+**Decision:** a live page for Dublin and Belfast bike share stations, saying plainly that its record is new.
+Rankings and the hour-of-day chart stay hidden until there are 7 days of readings.
+**Why:** apps show where a bike is now; the record of which stations run empty or full is the part they don't.
+**Not used:** the TFI Bikes app's private service (Cork, Galway, Limerick, Waterford): it needs a key we were not given.

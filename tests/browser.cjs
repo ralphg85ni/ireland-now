@@ -13,13 +13,14 @@ const STUCK = /couldn't be loaded|Loading…|Checking for warnings…/;
 // and "live" where the selector needs live data that a build from the repo may not have yet
 // (a new source has no data in git until its first daily archive)
 const PAGES = [
-  ["/", "#tiles .card", 11],         // the weekly summary and data gaps have their own sections
+  ["/", "#tiles .card", 12],         // the weekly summary and data gaps have their own sections
   ["/tiles/carbon-now/", "main, .wrap"],
   ["/tiles/wasted-wind/", "main, .wrap"],
   ["/tiles/trains-now/", "main, .wrap"],
   ["/tiles/air-now/", "main, .wrap"],
   ["/tiles/ev-now/", "#counties tbody tr", 20, "live"],
   ["/tiles/buses-now/", "#counties thead tr", 1, "live"],   // rows depend on how many buses are out
+  ["/tiles/bikes-now/", "#stations tbody tr", 5, "live"],
   ["/tiles/rivers-now/", "main, .wrap"],
   ["/tiles/warnings-now/", "main, .wrap"],
   ["/tiles/storms/", "#table tbody tr", 15],

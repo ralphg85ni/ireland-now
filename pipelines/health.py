@@ -70,9 +70,17 @@ def buses():
     return datetime.fromisoformat(json.loads(p.read_text())["updated_utc"].replace("Z", "+00:00"))
 
 
+def bikes():
+    p = DATA / "bikes-now" / "live.json"
+    if not p.exists():
+        raise NotStarted("no bike data yet")
+    cities = json.loads(p.read_text())["cities"].values()    # the city heard from longest ago counts
+    return min(datetime.fromisoformat(c["updated_utc"].replace("Z", "+00:00")) for c in cities)
+
+
 # name: (newest reading, hours allowed). EirGrid figures normally run an hour or two behind;
 # air readings reach the EEA a few hours late.
-SOURCES = {"wind": (wind, 6), "carbon": (carbon, 6), "air": (air, 8), "trains": (trains, 3), "ev": (ev, 3), "buses": (buses, 3),
+SOURCES = {"wind": (wind, 6), "carbon": (carbon, 6), "air": (air, 8), "trains": (trains, 3), "ev": (ev, 3), "buses": (buses, 3), "bikes": (bikes, 3),
            "air_ireland": (air_side("IE"), 8), "air_northern_ireland": (air_side("NI"), 8)}
 
 

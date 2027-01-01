@@ -1,4 +1,4 @@
-"""Bike share log: how full each docking station is in Dublin and Belfast. Collection only, no page yet.
+"""Bikes now: how full each docking station is in Dublin and Belfast, and the record of it.
 
   python pipelines/bikes_now.py
 
@@ -7,13 +7,15 @@ Both schemes publish GBFS, the shared bike feed standard, with no key.
   Belfast  Beryl, GBFS 2.2, CDLA Permissive 2.0
 
 Writes:
-  data/bikes-now/live.json                     the latest reading for each city
+  data/bikes-now/live.json                     the latest reading for each city, station by station
+  data/bikes-now/summary.json                  last 48 hours, and what the record shows over 30 days
   data/bikes-now/history/snapshots-YYYY-MM.csv one row per city per run
   data/bikes-now/history/days-YYYY-MM.csv      one row per station per day (running sums)
   data/bikes-now/history/hours-YYYY-MM.csv     one row per station per hour, weekdays and weekends apart
 
 A station counts only while it is installed and renting. Empty means no bike to take, full means
-no space to leave one. A feed older than MAX_AGE is not logged. Standard library only.
+no space to leave one. A feed older than MAX_AGE is not logged. A fresh feed with no station
+renting means the scheme is shut: noted as closed, not logged. Standard library only.
 """
 from __future__ import annotations
 
@@ -64,20 +66,21 @@ def read_city(info, status, types, now) -> list[dict]:
     age = now - when(status["last_updated"])
     if age > MAX_AGE:
         raise ValueError(f"feed is {int(age.total_seconds() // 60)} minutes old")
-    names = {s["station_id"]: name_of(s.get("name")) for s in info["data"]["stations"]}
+    meta = {s["station_id"]: s for s in info["data"]["stations"]}
     electric = {v["vehicle_type_id"] for v in types["data"]["vehicle_types"]
                 if v.get("propulsion_type") != "human" and v.get("form_factor") == "bicycle"}
     out = []
     for s in status["data"]["stations"]:
         if not (s.get("is_installed") and s.get("is_renting")):
             continue
-        out.append({"station": s["station_id"], "name": names.get(s["station_id"], ""),
+        m = meta.get(s["station_id"], {})
+        out.append({"station": s["station_id"], "name": name_of(m.get("name")), "lat": m.get("lat"), "lon": m.get("lon"),
                     "bikes": int(s.get("num_vehicles_available", s.get("num_bikes_available", 0))),
                     "ebikes": sum(int(v["count"]) for v in s.get("vehicle_types_available") or []
                                   if v["vehicle_type_id"] in electric),
                     "spaces": int(s.get("num_docks_available", 0))})
-    if not out:
-        raise ValueError("no stations renting")
+    if not status["data"]["stations"]:
+        raise ValueError("feed lists no stations")
     return out
 
 
@@ -140,6 +143,47 @@ def record(cities: dict[str, list[dict]], now: datetime):
               for c, ss in cities.items() for s in ss], now)
 
 
+def history(pattern: str) -> list[dict]:
+    rows = []
+    for p in sorted(HIST.glob(pattern))[-2:]:
+        rows += read_rows(p)
+    return rows
+
+
+def build_summary(now: datetime) -> dict:
+    cut = now - timedelta(hours=48)
+    recent = [[r["time_utc"], r["city"], int(r["stations"]), int(r["bikes"]), int(r["empty"]), int(r["full"])]
+              for r in history("snapshots-*.csv") if when(r["time_utc"]) >= cut]
+    first = (now.astimezone(TZ).date() - timedelta(days=29)).isoformat()
+    days = [r for r in history("days-*.csv") if r["date"] >= first]
+    cities = {}
+    for city in CITIES:
+        mine = [r for r in days if r["city"] == city]
+        stations = {}
+        for r in mine:
+            s = stations.setdefault(r["station"], {"name": r["name"]} | dict.fromkeys(SUMS, 0))
+            for c in SUMS:
+                s[c] += int(r[c])
+        share = lambda s, c: round(s[c] / s["runs"] * 100, 1)
+        ranked = [{"name": s["name"], "empty_pct": share(s, "empty_runs"), "full_pct": share(s, "full_runs")}
+                  for s in stations.values() if s["runs"]]
+        cities[city] = {"days": len({r["date"] for r in mine}),
+                        "most_empty": sorted(ranked, key=lambda s: -s["empty_pct"])[:8],
+                        "most_full": sorted(ranked, key=lambda s: -s["full_pct"])[:8]}
+    # share of station checks that found a station empty or full, by hour of the day
+    hours = {}
+    for p in sorted(HIST.glob("hours-*.csv"))[-2:]:
+        for r in read_rows(p):
+            h = hours.setdefault((r["city"], r["daytype"], int(r["hour"])), [0, 0, 0])
+            h[0] += int(r["runs"])
+            h[1] += int(r["empty_runs"])
+            h[2] += int(r["full_runs"])
+    return {"generated_utc": iso(now), "recent_fields": ["time_utc", "city", "stations", "bikes", "empty", "full"],
+            "recent": recent, "cities": cities,
+            "hours": [[c, d, h, round(e / n * 100, 1), round(f / n * 100, 1)]
+                      for (c, d, h), (n, e, f) in sorted(hours.items()) if n]}
+
+
 def main() -> int:
     now = datetime.now(timezone.utc)
     got = {}
@@ -151,12 +195,21 @@ def main() -> int:
             print(f"::warning::{city} bikes not logged this run: {e}")
     if not got:
         return 1
-    record(got, now)
-    live = {c: totals(s) | {"updated_utc": iso(now)} for c, s in got.items()}
-    (OUT / "live.json").write_text(json.dumps({"updated_utc": iso(now), "cities": live}, indent=1))
-    for c, t in live.items():
+    record({c: s for c, s in got.items() if s}, now)
+    try:
+        cities = json.loads((OUT / "live.json").read_text())["cities"]     # a city that failed keeps its last reading
+    except Exception:
+        cities = {}
+    for c, s in got.items():
+        cities[c] = totals(s) | {"updated_utc": iso(now), "closed": not s, "station_list": s}
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "live.json").write_text(json.dumps({"updated_utc": iso(now), "cities": cities}, ensure_ascii=False,
+                                              separators=(",", ":")))
+    (OUT / "summary.json").write_text(json.dumps(build_summary(now), ensure_ascii=False, separators=(",", ":")))
+    for c, s in got.items():
+        t = totals(s)
         print(f"{c}: {t['bikes']} bikes ({t['ebikes']} electric) at {t['stations']} stations, "
-              f"{t['empty']} empty, {t['full']} full")
+              f"{t['empty']} empty, {t['full']} full" if s else f"{c}: closed (no station renting)")
     return 0
 
 

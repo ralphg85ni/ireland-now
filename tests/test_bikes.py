@@ -29,13 +29,25 @@ def feeds(v3=False, age=0, renting=True):
 @pytest.mark.parametrize("v3", [False, True])
 def test_both_feed_versions(v3):
     assert bikes_now.read_city(*feeds(v3), NOW) == [
-        {"station": "1", "name": "Main Street", "bikes": 3, "ebikes": 2, "spaces": 0}]
+        {"station": "1", "name": "Main Street", "lat": None, "lon": None, "bikes": 3, "ebikes": 2, "spaces": 0}]
 
 
-@pytest.mark.parametrize("kw", [{"age": 45}, {"renting": False}])
-def test_stale_or_closed_is_not_logged(kw):
+def test_stale_feed_is_not_logged():
     with pytest.raises(ValueError):
-        bikes_now.read_city(*feeds(**kw), NOW)
+        bikes_now.read_city(*feeds(age=45), NOW)
+
+
+def test_shut_scheme_is_closed_not_an_error():
+    assert bikes_now.read_city(*feeds(renting=False), NOW) == []
+
+
+def test_summary_from_the_record(tmp_path, monkeypatch):
+    monkeypatch.setattr(bikes_now, "HIST", tmp_path)
+    bikes_now.record({"belfast": bikes_now.read_city(*feeds(), NOW)}, NOW)
+    s = bikes_now.build_summary(NOW)
+    assert s["cities"]["belfast"]["days"] == 1 and s["cities"]["dublin"]["days"] == 0
+    assert s["cities"]["belfast"]["most_full"] == [{"name": "Main Street", "empty_pct": 0.0, "full_pct": 100.0}]
+    assert s["hours"] == [["belfast", "weekend", 12, 0.0, 100.0]]
 
 
 def test_sums_build_and_a_quick_rerun_adds_nothing(tmp_path, monkeypatch):

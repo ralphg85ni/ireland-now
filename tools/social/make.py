@@ -88,6 +88,10 @@ cards={
    '<svg width="380" height="330" style="position:absolute;right:90px;top:150px">'
    +"".join(f'<circle cx="{20+(i%10)*38}" cy="{20+(i//10)*38}" r="14" fill="{"#dc3c3d" if i in (23,66,41) else "#257de0" if i in (7,14,29,35,48,52,61,70,77) else "#c9ccc6"}"/>' for i in range(80))+'</svg>',
    '<span class="pill ie">Ireland</span>&nbsp;&nbsp;<span style="color:#257de0">●</span> in use&nbsp;&nbsp;<span style="color:#dc3c3d">●</span> out of order'),
+ "bikes-now":( '<h1>Bikes now</h1><div class="sub" style="max-width:540px">Bikes to hire and spaces to leave them, station by station, in Dublin and Belfast.</div>'
+   '<svg width="380" height="330" style="position:absolute;right:90px;top:150px">'
+   +"".join(f'<circle cx="{20+(i%10)*38}" cy="{20+(i//10)*38}" r="14" fill="{"#dc3c3d" if i in (12,45,73) else "#257de0" if i in (28,60) else "#c9ccc6"}"/>' for i in range(80))+'</svg>',
+   '<span class="pill ie">Ireland</span>&nbsp;&nbsp;<span class="pill ni">Northern Ireland</span>'),
  "buses-now":( '<h1>Buses now</h1><div class="sub" style="max-width:540px">How late Ireland\'s buses are right now, county by county, with trips cancelled today.</div>'
    '<svg width="400" height="300" style="position:absolute;right:80px;top:160px">'
    +'<line x1="0" y1="280" x2="400" y2="280" stroke="#d9d6cc" stroke-width="2"/>'
