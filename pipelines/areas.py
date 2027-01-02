@@ -119,6 +119,8 @@ def main(site: Path) -> int:
                     c = built.get(m["id"], {}).get(a["id"])
                     if c is None:
                         c = {"missing": "This card couldn't be built just now."}
+                    if c.get("skip"):          # nothing of this kind in the area
+                        continue
                     card.update(c)
                     if RANK.get(c.get("severity", "none"), 0):
                         flags.append({"module": m["title"], "severity": c["severity"], "headline": c.get("headline", "")})
