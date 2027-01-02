@@ -1,6 +1,7 @@
 """Area card modules for Your area now.
 
-Each module has build(ctx) -> dict mapping area id to a card, or to {"missing": "<reason>"}.
+Each module has build(ctx) -> dict mapping area id to a card, or to {"missing": "<reason>"},
+or {"skip": True} for no card at all.
 A card:
   {
     "headline": "One sentence that answers the question for this area.",   (required)

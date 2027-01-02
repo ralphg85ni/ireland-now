@@ -1,5 +1,9 @@
 """Rivers: OPW gauges in the area against their own history (Ireland only)."""
 import json
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
+
+import health
 
 BANDS = ["low", "normal", "above normal", "high", "very high", "exceptional", "record"]
 
@@ -8,7 +12,13 @@ def build(ctx):
     path = ctx.site / "tiles" / "rivers-now" / "data.json"
     if not path.exists():
         path = ctx.data / "rivers-now" / "data.json"
-    gauges = json.loads(path.read_text())["gauges"] if path.exists() else []
+    data = json.loads(path.read_text()) if path.exists() else {}
+    gauges = data.get("gauges", [])
+    stopped = None              # when OPW's readings stopped, if they have (same rule as the status page)
+    if gauges and data.get("updated"):
+        t = health.river_time(data)
+        if (datetime.now(timezone.utc) - t).total_seconds() > health.RIVER_HOURS * 3600:
+            stopped = t.astimezone(ZoneInfo("Europe/Dublin")).strftime("%a %H:%M")
     by_area = {}
     for g in gauges:
         if g.get("stale") or g.get("band") is None:
@@ -22,6 +32,9 @@ def build(ctx):
         if area["jurisdiction"] == "NI":
             out[aid] = {"missing": "Northern Ireland's river levels aren't published as open live data (DfI Rivers).",
                         "link": "tiles/data-gaps/"}
+            continue
+        if stopped:
+            out[aid] = {"missing": f"No current river readings from OPW since {stopped}.", "link": "tiles/rivers-now/"}
             continue
         gs = by_area.get(aid, [])
         if not gs:

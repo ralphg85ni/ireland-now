@@ -54,10 +54,10 @@ SOURCES = [
         src("EV charge points and availability", "Transport Infrastructure Ireland, Data Exchange Platform",
             "https://dxp.tii.ie/", CCBY, "EV chargers, area pages", ["dxp.tii.ie"]),
         src("Bike share stations, Dublin", "dublinbikes (JCDecaux)", "https://data.gov.ie/dataset/dublinbikes-api",
-            f"Open Licence (Licence Ouverte); {CCBY} on data.gov.ie", "Bikes",
+            f"Open Licence (Licence Ouverte); {CCBY} on data.gov.ie", "Bikes, area pages",
             ["api.cyclocity.fr", "developer.jcdecaux.com"]),
         src("Bike share stations, Belfast", "Beryl (Belfast Bikes)", "https://beryl.cc/",
-            "CDLA Permissive 2.0", "Bikes", ["beryl-gbfs-production.web.app", "beryl.cc"]),
+            "CDLA Permissive 2.0", "Bikes, area pages", ["beryl-gbfs-production.web.app", "beryl.cc"]),
     ]),
     ("Air", [
         src("Air quality, Ireland, and the index bands", "EPA Ireland via the European Environment Agency",

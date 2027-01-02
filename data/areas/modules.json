@@ -38,6 +38,11 @@
           "id": "ev",
           "title": "EV chargers",
           "kind": "static"
+        },
+        {
+          "id": "bikes",
+          "title": "Bike share",
+          "kind": "static"
         }
       ]
     },
