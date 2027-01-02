@@ -58,7 +58,8 @@ def state_files() -> dict[str, str]:
                   f"buses-now/history/snapshots-{m}.csv", f"buses-now/history/days-{m}.csv",
                   f"wasted-wind/history/wind-{m}.csv",
                   f"bikes-now/history/snapshots-{m}.csv", f"bikes-now/history/days-{m}.csv",
-                  f"bikes-now/history/hours-{m}.csv"]
+                  f"bikes-now/history/hours-{m}.csv",
+                  f"availability/slots-{m}.csv"]
     y = datetime.now(timezone.utc).year
     files += [f"warnings-log/warnings-{y}.csv", f"warnings-log/warnings-{y - 1}.csv"]
     out = {f: f"data/{f}" for f in files}

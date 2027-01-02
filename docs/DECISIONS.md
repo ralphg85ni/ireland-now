@@ -198,3 +198,5 @@ A journey that starts and ends between two runs is missed. No cancellations.
 Rankings and the hour-of-day chart stay hidden until there are 7 days of readings.
 **Why:** apps show where a bike is now; the record of which stations run empty or full is the part they don't.
 **Not used:** the TFI Bikes app's private service (Cork, Galway, Limerick, Waterford): it needs a key we were not given.
+
+- 2 January 2027: availability per source on /status/: share of 15-minute checks with data inside the status page's age limit, outages counted from the last reading, our own missed runs left out, buses per operator, from 1 January (1 to 2 January filled from the run logs). See pipelines/availability.py.

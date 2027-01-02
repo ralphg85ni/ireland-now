@@ -10,7 +10,14 @@ function row(r) {
   const limit = r.limit_h < 1 ? `${Math.round(r.limit_h * 60)} min` : `${r.limit_h} h`;
   const newest = r.newest_utc ? `${when(r.newest_utc)}<br><small>${ago(r.age_h)}, limit ${limit}</small>` : "–";
   return `<tr><td><a href="../${esc(r.page)}">${esc(r.name)}</a>${r.note ? `<br><small>${esc(r.note)}</small>` : ""}</td>
-    <td><span class="st ${esc(r.state)}">${LABEL[r.state] || esc(r.state)}</span></td><td>${newest}</td><td>${esc(r.provider)}</td></tr>`;
+    <td><span class="st ${esc(r.state)}">${LABEL[r.state] || esc(r.state)}</span></td><td>${newest}</td><td>${availability(r)}</td><td>${esc(r.provider)}</td></tr>`;
+}
+
+function availability(r) {
+  const a = r.availability;
+  if (!a) return "–";
+  const parts = Object.entries(a.parts || {}).map(([k, v]) => `${esc(k)} ${v}%`).join("<br>");
+  return `${a.pct}%<br><small>since ${date(a.since)}${parts ? `<br>${parts}` : ""}</small>`;
 }
 
 const date = d => new Date(d).toLocaleDateString("en-IE", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
