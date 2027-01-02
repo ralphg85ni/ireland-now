@@ -15,6 +15,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+import availability
 import datasets
 import health
 import sources
@@ -65,6 +66,40 @@ def latest(path: Path, key: str):
         return None
 
 
+def record_availability(rows: list, site: Path, now: datetime) -> None:
+    """Note this run's slot in the log and add each source's figure to its row."""
+    folder = DATA / "availability"
+    slots = availability.load(folder, now)
+    missing = latest(DATA / "buses-now" / "live.json", "missing") or []
+    operators = list(latest(DATA / "buses-now" / "live.json", "operators") or {})
+    parts = {}
+    for r in rows:
+        if r.get("age_h") is None:
+            continue
+        current = r["age_h"] <= r["limit_h"]
+        newest = datetime.fromisoformat(r["newest_utc"].replace("Z", "+00:00"))
+        names = {r["id"]: None}
+        if r["id"] == "buses" and operators:
+            names = {f"buses: {op}": op for op in operators}
+        for name, op in names.items():
+            availability.mark(slots, now, name, current and op not in missing, newest)
+        parts[r["id"]] = names
+    for path in availability.save(folder, slots, now):
+        out = site / "data" / "availability" / path.name      # the site is assembled before this step
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_bytes(path.read_bytes())
+    for r in rows:
+        names = parts.get(r["id"])
+        if not names:
+            continue
+        got = availability.figure(slots, now, list(names))
+        if got:
+            r["availability"] = got
+            split = {op: availability.figure(slots, now, [n]) for n, op in names.items() if op}
+            if split:
+                r["availability"]["parts"] = {op: f["pct"] for op, f in split.items() if f}
+
+
 def main(site: Path):
     now = datetime.now(timezone.utc)
     outcomes = dict(x.split("=", 1) for x in os.environ.get("OUTCOMES", "").split() if "=" in x)
@@ -97,6 +132,11 @@ def main(site: Path):
         rows.append(row)
     rows.append(rivers(site, os.environ.get("RIVERS_OK") == "true"))
     rows.sort(key=lambda r: ["Wind", "Elec", "Rive", "Air ", "Trai"].index(r["name"][:4]) if r["name"][:4] in ["Wind", "Elec", "Rive", "Air ", "Trai"] else 9)
+
+    try:
+        record_availability(rows, site, now)
+    except Exception as e:                  # the status page matters more than this column
+        print(f"::warning::Availability wasn't recorded: {e}")
 
     run_id, repo = os.environ.get("GITHUB_RUN_ID"), os.environ.get("GITHUB_REPOSITORY")
     doc = {
