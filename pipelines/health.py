@@ -78,9 +78,29 @@ def bikes():
     return min(datetime.fromisoformat(c["updated_utc"].replace("Z", "+00:00")) for c in cities)
 
 
+RIVER_HOURS = 3
+RIVERS_FILE = DATA.parent / "_site" / "tiles" / "rivers-now" / "data.json"
+
+
+def river_time(d: dict) -> datetime:
+    """How current OPW's readings are: the middle gauge's latest reading (times are UTC). The middle one,
+    so that a few gauges still reporting can't hide the rest stopping. The hub line, the "what stands
+    out" line, the status page and the rivers page all go by this."""
+    times = sorted(g["t"] for g in d.get("gauges", []) if g.get("t"))
+    t = datetime.fromisoformat(times[len(times) // 2] if times else d["updated"])
+    return t if t.tzinfo else t.replace(tzinfo=timezone.utc)
+
+
+def rivers():
+    if not RIVERS_FILE.exists():
+        raise NotStarted("no river data in this build")
+    return river_time(json.loads(RIVERS_FILE.read_text()))
+
+
 # name: (newest reading, hours allowed). EirGrid figures normally run an hour or two behind;
 # air readings reach the EEA a few hours late.
 SOURCES = {"wind": (wind, 6), "carbon": (carbon, 6), "air": (air, 8), "trains": (trains, 3), "ev": (ev, 3), "buses": (buses, 3), "bikes": (bikes, 3),
+           "rivers": (rivers, RIVER_HOURS),
            "air_ireland": (air_side("IE"), 8), "air_northern_ireland": (air_side("NI"), 8)}
 
 

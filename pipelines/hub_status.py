@@ -22,6 +22,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import health  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 LOCAL = ZoneInfo("Europe/Dublin")
 NOW = datetime.fromisoformat(os.environ["HUB_NOW"]) if os.environ.get("HUB_NOW") else datetime.now(timezone.utc)  # HUB_NOW: testing only
@@ -175,9 +178,10 @@ def bikes(site, data):
 def rivers(site, data):
     d = load(site / "tiles/rivers-now/data.json", data / "rivers-now/data.json")
     gs = [g for g in d["gauges"] if not g.get("stale") and g.get("band") is not None]
+    t = health.river_time(d)
+    if not gs or hours_since(t) > health.RIVER_HOURS:
+        return {"line": f"No current river readings from OPW since {when(t)}.", "tone": "stale", "at": hm(t)}
     t = local(d["updated"])
-    if not gs or hours_since(t) > 3:
-        return {"line": f"OPW readings haven't updated since {when(t)}.", "tone": "stale", "at": hm(t)}
     high = sum(1 for g in gs if g["band"] >= 3)
     vhigh = sum(1 for g in gs if g["band"] >= 4)
     top = max(g["band"] for g in gs)
