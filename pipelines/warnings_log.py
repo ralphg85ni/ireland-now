@@ -61,11 +61,20 @@ def write(path: Path, rows: list[dict]) -> None:
     tmp.replace(path)
 
 
+def note_check(sources: dict) -> None:
+    """Whether each forecaster answered, for the availability figure on /status/ (pipelines/status.py)."""
+    OUT.mkdir(parents=True, exist_ok=True)
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    got = {k: bool((sources.get(k) or {}).get("ok")) for k in ("met-eireann", "met-office")}
+    (OUT / "check.json").write_text(json.dumps({"checked_utc": now, "sources": got}) + "\n", encoding="utf-8")
+
+
 def main() -> int:
     try:
         d = fetch()
     except Exception as e:
         print(f"Warnings API unreachable: {e}", file=sys.stderr)
+        note_check({})
         return 1
     now_dt = datetime.now(timezone.utc)
     now = now_dt.isoformat(timespec="minutes")
@@ -97,6 +106,7 @@ def main() -> int:
     for y in years:
         if rows[y] or files[y].exists():
             write(files[y], rows[y])
+    note_check(d.get("sources", {}))
     status = {k: ("ok" if v.get("ok") else "unavailable") for k, v in d.get("sources", {}).items()}
     print(f"Warnings log: {new} new, {seen} still in force; sources {status}")
     return 0
