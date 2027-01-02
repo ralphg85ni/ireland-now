@@ -33,3 +33,10 @@ def test_one_miss_is_never_rounded_up_to_100():
     for i in range(2000):
         a.mark(slots, LATER - i * a.SLOT, "x", i != 5)
     assert a.figure(slots, LATER, ["x"])["pct"] == 99.9
+
+
+def test_seed_fills_gaps_but_never_overrides_the_log(tmp_path):
+    (tmp_path / "seed-x.csv").write_text("slot_utc,x\n2027-01-01T00:00Z,0\n2027-01-01T00:15Z,0\n")
+    slots = {"2027-01-01T00:00Z": {"x": "1"}}
+    a.seed(tmp_path, slots)
+    assert slots == {"2027-01-01T00:00Z": {"x": "1"}, "2027-01-01T00:15Z": {"x": "0"}}

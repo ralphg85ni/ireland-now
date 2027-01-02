@@ -44,7 +44,7 @@ async function init() {
   let s;
   try { s = await (await fetch("../data/status.json", { cache: "no-store" })).json(); }
   catch (e) { $("summary").innerHTML = "<p>The status file couldn't be loaded. Try refreshing.</p>"; return; }
-  const rows = [...s.sources, await warningsRow()];
+  const rows = [...s.sources, { ...await warningsRow(), availability: s.warnings_availability }];
   const age = (Date.now() - Date.parse(s.generated_utc)) / 36e5;
   const bad = rows.filter(r => r.state !== "ok");
   const sitestale = age > 1;

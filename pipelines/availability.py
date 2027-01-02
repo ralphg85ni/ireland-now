@@ -49,6 +49,17 @@ def load(folder: Path, now: datetime) -> dict[str, dict[str, str]]:
     return slots
 
 
+def seed(folder: Path, slots: dict) -> None:
+    """Earlier checks filled in once from the run logs (seed-*.csv). Never overrides the log itself."""
+    for p in folder.glob("seed-*.csv"):
+        with p.open(encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                row = slots.setdefault(r.pop("slot_utc"), {})
+                for k, v in r.items():
+                    if v in ("0", "1"):
+                        row.setdefault(k, v)
+
+
 def mark(slots: dict, now: datetime, source: str, current: bool, newest: datetime | None = None) -> None:
     this = floor(now)
     slots.setdefault(key(this), {})[source] = "1" if current else "0"

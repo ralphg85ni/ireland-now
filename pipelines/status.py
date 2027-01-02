@@ -66,10 +66,22 @@ def latest(path: Path, key: str):
         return None
 
 
-def record_availability(rows: list, site: Path, now: datetime) -> None:
+WARNINGS = {"warnings: Met Éireann": "met-eireann", "warnings: Met Office": "met-office"}
+
+
+def record_availability(rows: list, site: Path, now: datetime) -> dict | None:
     """Note this run's slot in the log and add each source's figure to its row."""
     folder = DATA / "availability"
     slots = availability.load(folder, now)
+    availability.seed(folder, slots)
+    # Weather warnings have no row here (the page checks them as it loads), only a figure.
+    try:
+        check = json.loads((DATA / "warnings-log" / "check.json").read_text())
+        if now - datetime.fromisoformat(check["checked_utc"]) < availability.SLOT:    # this run's, not an old one
+            for name, source in WARNINGS.items():
+                availability.mark(slots, now, name, check["sources"][source])
+    except (OSError, ValueError, KeyError):
+        pass
     missing = latest(DATA / "buses-now" / "live.json", "missing") or []
     operators = list(latest(DATA / "buses-now" / "live.json", "operators") or {})
     parts = {}
@@ -98,6 +110,11 @@ def record_availability(rows: list, site: Path, now: datetime) -> None:
             split = {op: availability.figure(slots, now, [n]) for n, op in names.items() if op}
             if split:
                 r["availability"]["parts"] = {op: f["pct"] for op, f in split.items() if f}
+    got = availability.figure(slots, now, list(WARNINGS))
+    if got:
+        split = {n.split(": ")[1]: availability.figure(slots, now, [n]) for n in WARNINGS}
+        got["parts"] = {k: f["pct"] for k, f in split.items() if f}
+    return got
 
 
 def main(site: Path):
@@ -133,8 +150,9 @@ def main(site: Path):
     rows.append(rivers(site, os.environ.get("RIVERS_OK") == "true"))
     rows.sort(key=lambda r: ["Wind", "Elec", "Rive", "Air ", "Trai"].index(r["name"][:4]) if r["name"][:4] in ["Wind", "Elec", "Rive", "Air ", "Trai"] else 9)
 
+    warnings = None
     try:
-        record_availability(rows, site, now)
+        warnings = record_availability(rows, site, now)
     except Exception as e:                  # the status page matters more than this column
         print(f"::warning::Availability wasn't recorded: {e}")
 
@@ -145,6 +163,7 @@ def main(site: Path):
                 "url": f"https://github.com/{repo}/actions/runs/{run_id}" if run_id and repo else None},
         "published": os.environ.get("RIVERS_OK") == "true",
         "sources": rows,
+        "warnings_availability": warnings,
         "datasets": datasets.rows(DATA, now.date()),
         "references": sources.as_list(),
         "summary": {"ok": sum(r["state"] == "ok" for r in rows), "total": len(rows)},
