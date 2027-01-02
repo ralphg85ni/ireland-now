@@ -27,6 +27,9 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import health  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 TZ = ZoneInfo("Europe/Dublin")
@@ -149,6 +152,11 @@ def rivers(site):
     vhigh = [g for g in gs if g["band"] >= 4]
     month = MONTHS[NOW.astimezone(TZ).month - 1]
     basis = "each gauge's own readings for this time of year"
+    t = health.river_time(d)
+    if not gs or (NOW - t).total_seconds() > health.RIVER_HOURS * 3600:     # never an all-clear without readings
+        t = t.astimezone(TZ)
+        since = t.strftime("%H:%M" if t.date() == NOW.astimezone(TZ).date() else "%a %H:%M")
+        return out(f"No current river readings since {since}, so we can't say what's unusual.")
     if vhigh:
         names = ", ".join(g.get("name") or g.get("station") or "" for g in sorted(vhigh, key=lambda g: -g["band"])[:3]).strip(", ")
         return out(f"{len(vhigh)} river gauge{'s are' if len(vhigh) != 1 else ' is'} very high or above for {month}" + (f", including {names}." if names else "."), "notable", basis)

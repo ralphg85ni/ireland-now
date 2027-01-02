@@ -34,7 +34,7 @@ LABELS = {
     "air_ireland": ("Air quality, Ireland", "tiles/air-now/", "EPA Ireland via the EEA"),
     "air_northern_ireland": ("Air quality, Northern Ireland", "tiles/air-now/", "UK-AIR"),
 }
-HIDE = {"air"}          # the per-side rows say more than the whole-file one
+HIDE = {"air", "rivers"}   # air: the per-side rows say more; rivers: its own row below
 
 
 def iso(t):
@@ -44,11 +44,15 @@ def iso(t):
 def rivers(site: Path, ok: bool):
     try:
         d = json.loads((site / "tiles" / "rivers-now" / "data.json").read_text())
-        t = datetime.fromisoformat(d["updated"])
+        t = health.river_time(d)
         age = (datetime.now(timezone.utc) - t).total_seconds() / 3600
-        state = "ok" if ok and age <= 3 else "stale" if age > 3 else "failed"
-        return {"id": "rivers", "name": "River levels", "page": "tiles/rivers-now/", "provider": "OPW",
-                "newest_utc": iso(t), "age_h": round(age, 1), "limit_h": 3, "state": state}
+        limit = health.RIVER_HOURS
+        state = "stale" if age > limit else "ok" if ok else "failed"
+        row = {"id": "rivers", "name": "River levels", "page": "tiles/rivers-now/", "provider": "OPW",
+               "newest_utc": iso(t), "age_h": round(age, 1), "limit_h": limit, "state": state}
+        if state == "stale":
+            row["note"] = "no current readings from OPW; still checked every 15 minutes"
+        return row
     except Exception as e:
         return {"id": "rivers", "name": "River levels", "page": "tiles/rivers-now/", "provider": "OPW",
                 "state": "failed", "note": f"no readable data ({type(e).__name__})"}

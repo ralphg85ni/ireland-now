@@ -8,6 +8,10 @@ const fmtT=s=>{const d=new Date(s.length<=16?s+':00Z':s);return d.toLocaleString
 const fq=v=>(v>=100?Math.round(v):v>=10?v.toFixed(1):v.toFixed(2))+' m³/s';
 const m=v=>v==null?'–':(v>=0?'+':'−')+Math.abs(v).toFixed(2)+' m';
 let D,S,G={},sel=null,mode='riv';
+// Same rule as pipelines/health.py: if the middle gauge's latest reading is over 3 hours old, nothing is "current".
+const midTime=()=>{const t=D.gauges.map(g=>g.t).filter(Boolean).sort();const s=t[Math.floor(t.length/2)]||D.updated;return new Date(s.length<=16?s+':00Z':s)};
+const outage=()=>Date.now()-midTime()>3*36e5;
+const current=()=>outage()?[]:D.gauges.filter(g=>!g.stale);
 const RAIN=[[0,'var(--r0)','Under 2 mm'],[2,'var(--r1)','2 to 5 mm'],[5,'var(--r2)','5 to 10 mm'],[10,'var(--r3)','10 to 20 mm'],[20,'var(--r4)','20 mm or more']];
 const rc=mm=>RAIN.filter(r=>mm>=r[0]).pop();
 const km=(a,b,c,d)=>{const R=6371,r=Math.PI/180,x=(d-b)*r*Math.cos((a+c)/2*r),y=(c-a)*r;return R*Math.hypot(x,y)};
@@ -28,9 +32,9 @@ function title(live){
 }
 
 function render(){
- const live=D.gauges.filter(g=>!g.stale);
+ const live=current();
  $('title').textContent=title(live);
- const up=new Date(D.updated);
+ const up=new Date(D.updated),out=outage();
  $('kick').textContent=`Republic of Ireland · ${live.length} live river gauges · ${up.toLocaleString('en-IE',{weekday:'long',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Dublin'})}`;
  const hi=live.filter(g=>g.band>=3).length;
  const r=live.filter(g=>g.r24!=null).sort((a,b)=>b.r24-a.r24)[0];
@@ -42,11 +46,18 @@ function render(){
  ].map(([b,s],i)=>`<div><b${i?' class="nm"':''}>${b}</b><span>${s}</span></div>`).join('');
  const cnt=BANDS.map((_,i)=>live.filter(g=>g.band==i).length);
  legend(cnt,live);
+ if(out){
+  const since=fmtT(midTime().toISOString());
+  $('title').textContent='No current river readings';
+  $('kick').textContent=`Republic of Ireland · last readings ${since}`;
+  $('lede').textContent=`OPW's gauges have sent no new readings since about ${since}, so we can't say how the rivers are now. This page checks again every 15 minutes.`;
+  $('figs').innerHTML='';
+ }
  drawMap();
  warns();
  $('ql').innerHTML=D.gauges.map(g=>`<option value="${esc(g.name)} · ${esc(g.river)}">`).join('');
  const li=g=>`<li><button data-no="${esc(g.no)}"><span class="n"><i style="display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--b${g.band});margin-right:6px"></i>${esc(g.name)}</span><span class="r">${esc(g.river)} · ${esc(g.catch)}</span><span class="v">`;
- $('rise').innerHTML=live.filter(g=>g.r24!=null&&g.r24>0).sort((a,b)=>b.r24-a.r24).slice(0,10).map(g=>li(g)+`${g.r24}%<small>${m(g.d24)} in 24h</small></span></button></li>`).join('')||'<li class="empty" style="padding:10px 0">No gauges rising in the last 24 hours.</li>';
+ $('rise').innerHTML=live.filter(g=>g.r24!=null&&g.r24>0).sort((a,b)=>b.r24-a.r24).slice(0,10).map(g=>li(g)+`${g.r24}%<small>${m(g.d24)} in 24h</small></span></button></li>`).join('')||`<li class="empty" style="padding:10px 0">${out?'No current readings.':'No gauges rising in the last 24 hours.'}</li>`;
  $('top').innerHTML=live.slice().sort((a,b)=>b.rank-a.rank||(b.v-b.p[6])-(a.v-a.p[6])).slice(0,10).map(g=>li(g)+`${g.band==6?'Record':'Top '+Math.max(1,100-Math.floor(g.rank))+'%'}<small>since ${esc(g.from)}</small></span></button></li>`).join('');
  $('flow').innerHTML=live.filter(g=>g.q&&g.q.x!=null).sort((a,b)=>b.q.x-a.q.x).slice(0,10).map(g=>li(g)+`${g.q.x}×<small>${esc(fq(g.q.v))}</small></span></button></li>`).join('')||'<li class="empty" style="padding:10px 0">No flow readings right now.</li>';
  // basins
@@ -166,10 +177,11 @@ function floodHist(F,L){
  const H={};for(const [k,v] of Object.entries(F.days))if(v[0]>=40)H[k]=[v[3]/v[0],v[1]/v[0]];
  const last=Object.keys(F.days).sort().pop();
  for(const [k,r] of Object.entries(L||{}))if(k>last&&r.n>=40)H[k]=[r.exc/r.n,r.high/r.n];
- const live=D.gauges.filter(g=>!g.stale),n=live.length||1;
+ const live=current(),n=live.length||1;
  const today=new Date().toISOString().slice(0,10);
+ const out=outage();
  const t1=Math.max(live.filter(g=>g.band>=5).length/n,(H[today]||[0])[0]),t10=Math.max(live.filter(g=>g.band>=3).length/n,(H[today]||[0,0])[1]);
- H[today]=[t1,t10];
+ if(!out)H[today]=[t1,t10];
  const keys=Object.keys(H).sort();
  // events: runs of days with 10%+ of gauges at a 1-in-100-day level, gaps of up to 4 days
  const ev=[];let cur=null;
@@ -182,7 +194,8 @@ function floodHist(F,L){
  const pct=a=>Math.round(a*100);
  let head,sub='';
  const rank=(i)=>{const below=keys.filter(k=>before(k)&&H[k][i]<H[today][i]).length,tot=keys.filter(before).length;return Math.floor(below/tot*100)};
- if(t1>=0.03){const s=keys.filter(k=>before(k)&&H[k][0]>=t1).pop();
+ if(out){head="No current readings, so today can't be compared";sub='The chart below shows earlier days.'}
+ else if(t1>=0.03){const s=keys.filter(k=>before(k)&&H[k][0]>=t1).pop();
   head=s?`The most gauges at a 1-in-100-day level since ${dfmt(s)}`:`The most gauges at a 1-in-100-day level since records here began`;
   sub=`${pct(t1)}% of gauges are at a level they reach only 1 day in 100. On a typical day it's 1%.`}
  else if(t10>=0.15){const s=keys.filter(k=>before(k)&&H[k][1]>=t10).pop();
@@ -190,7 +203,7 @@ function floodHist(F,L){
   sub=`${pct(t10)}% of gauges are in their top 10% of daily peaks, more than on ${rank(1)}% of days since 1990.`}
  else{head=`A ${t10<0.08?'quiet':'fairly typical'} day on Ireland's rivers`;sub=`${pct(t10)}% of gauges are in their top 10% of daily peaks. On an average day it's 10%.`}
  $('fhnow').textContent=head;$('fhsub').textContent=sub;
- if(t1>=0.03||t10>=0.15)$('lede').textContent=head+'. '+sub;
+ if(!out&&(t1>=0.03||t10>=0.15))$('lede').textContent=head+'. '+sub;
  // chart: weekly maximum
  const wk=[];for(let i=0;i<keys.length;i+=7){const s=keys.slice(i,i+7);let m=0,mk=s[0];s.forEach(k=>{if(H[k][0]>m){m=H[k][0];mk=k}});wk.push([mk,m])}
  const svg=$('fhc'),draw=()=>{const w=svg.clientWidth||700,h=340,L=34,R=8,T=14,B=24;
@@ -228,7 +241,7 @@ mapEl.addEventListener('pointermove',e=>{const fc=e.target.closest('.fc');if(fc)
 mapEl.addEventListener('pointerleave',()=>$('tip').hidden=true);
 mapEl.addEventListener('click',e=>{const c=e.target.closest('.g');if(c)pick(c.dataset.no,true)});
 document.addEventListener('click',e=>{const b=e.target.closest('.list button');if(b)pick(b.dataset.no,true)});
-for(const [id,md] of [['mRiv','riv'],['mRain','rain'],['mFc','fc']])$(id).addEventListener('click',()=>{try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:'map-'+md,title:'Map view: '+md,event:true})}catch(e){}mode=md;$('mRiv').setAttribute('aria-pressed',md=='riv');$('mRain').setAttribute('aria-pressed',md=='rain');$('mFc').setAttribute('aria-pressed',md=='fc');const live=D.gauges.filter(g=>!g.stale);legend(BANDS.map((_,i)=>live.filter(g=>g.band==i).length),live);drawMap()});
+for(const [id,md] of [['mRiv','riv'],['mRain','rain'],['mFc','fc']])$(id).addEventListener('click',()=>{try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:'map-'+md,title:'Map view: '+md,event:true})}catch(e){}mode=md;$('mRiv').setAttribute('aria-pressed',md=='riv');$('mRain').setAttribute('aria-pressed',md=='rain');$('mFc').setAttribute('aria-pressed',md=='fc');const live=current();legend(BANDS.map((_,i)=>live.filter(g=>g.band==i).length),live);drawMap()});
 $('sf').addEventListener('submit',e=>{e.preventDefault();find(true)});
 $('q').addEventListener('change',()=>find(true));
 function find(scroll){const q=$('q').value.toLowerCase().split(' · ')[0].trim();if(!q)return;
@@ -239,7 +252,7 @@ const j=u=>fetch(u+'?'+Date.now()).then(r=>{if(!r.ok)throw new Error(u);return r
 Promise.all([j('data.json'),j('island.json')]).then(([d,i])=>{
  D=d;I=i;D.gauges.forEach(g=>G[g.no]=g);render();
  const h=location.hash.match(/^#g-(\d+)$/);
- const first=h&&G[h[1]]?h[1]:D.gauges.filter(g=>!g.stale).sort((a,b)=>b.rank-a.rank)[0].no;
+ const first=h&&G[h[1]]?h[1]:(current().sort((a,b)=>b.rank-a.rank)[0]||D.gauges[0]).no;
  pick(first,false);
  j('spark.json').then(s=>{S=s;drawChart()}).catch(()=>{});
  j('daily.json').then(L=>{days(L);j('floodhistory.json').then(F=>floodHist(F,L)).catch(()=>{})}).catch(()=>days({}));
