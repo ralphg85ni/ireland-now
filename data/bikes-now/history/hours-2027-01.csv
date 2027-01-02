@@ -1,0 +1,2737 @@
+daytype,hour,city,station,name,runs,bikes_sum,empty_runs,full_runs,last_utc
+weekday,09,belfast,8270,Victoria Square,3,3,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8271,Linenhall/Donegall Square South,3,0,3,0,2027-01-01T09:52Z
+weekday,09,belfast,8272,Arthur Street/Chichester Street,3,6,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8273,City Hall,3,0,3,0,2027-01-01T09:52Z
+weekday,09,belfast,8274,Waterworks,3,21,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8276,Gasworks (Lagan Towpath),3,9,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8277,Grove Wellbeing Centre,3,6,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8278,Gasworks (Cromac Street),3,3,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8279,Donegall Quay,3,4,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8280,Alfred Street,3,3,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8281,Royal Victoria Hospital,3,27,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8282,Elms Village,3,3,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8283,Lanyon Station Mays Meadow,3,3,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8284,Queens University/Botanic Gardens,3,39,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8285,Antrim Road/Duncairn Centre,3,3,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8286,Cotton Court,3,6,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8288,Millfield/Divis Street,3,9,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8289,Carrick Hill/St Patricks Church,3,12,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8290,Glencairn,3,14,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8291,Corporation Square,3,12,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8292,Ulster University,3,3,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8293,Olympia,3,19,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8294,Blackstaff Square,3,3,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8295,Falls Road,3,15,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8296,Titanic Belfast Met,3,24,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8297,Ormeau Park,3,45,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8298,Bradbury Place,3,3,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8299,Odyssey/Sydenham Road,3,27,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8300,Botanic Avenue,3,29,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8301,Ormeau Road/Rosetta Roundabout,3,30,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8302,Castle Place/Royal Avenue,3,0,3,0,2027-01-01T09:52Z
+weekday,09,belfast,8303,Drumglass,3,18,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8304,Belfast City Hospital,3,15,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8305,Great Victoria Street/Hope Street,3,11,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8306,Stranmillis,3,12,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8308,Titanic Walkway,3,15,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8309,Mater Hospital/Crumlin Road,3,18,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8310,AllState,3,18,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8312,Bankmore,3,3,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8313,Grosvenor Road/Servia Street,3,15,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8314,Royal Avenue/Castlecourt,3,0,3,0,2027-01-01T09:52Z
+weekday,09,belfast,8315,Titanic Train Halt/Sydenham Road,3,24,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8316,York Street Station,3,42,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8317,Shankill Leisure Centre,3,3,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8318,Carlisle Circus,3,3,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8319,College Square East,3,6,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8321,Kennedy Centre,3,22,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8322,Sandown Road,3,12,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8323,Skainos,3,0,3,0,2027-01-01T09:52Z
+weekday,09,belfast,8324,Lisnasharragh Leisure Centre,3,33,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8325,CS Lewis,3,48,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8326,Castlereagh Road,3,42,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8327,Falls Road/Colaiste Feirste,3,20,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8328,Connswater,3,6,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8329,Waterfront,3,6,0,0,2027-01-01T09:52Z
+weekday,09,belfast,8376,Queens Students Union,3,4,0,0,2027-01-01T09:52Z
+weekday,09,belfast,9535,Loftlines,3,6,0,0,2027-01-01T09:52Z
+weekday,09,belfast,9556,Grand Central Stn - Saltwater Square,3,12,0,0,2027-01-01T09:52Z
+weekday,09,dublin,1,CLARENDON ROW,3,50,0,0,2027-01-01T09:52Z
+weekday,09,dublin,10,DAME STREET,3,47,0,2,2027-01-01T09:52Z
+weekday,09,dublin,100,HEUSTON BRIDGE (SOUTH),3,72,0,0,2027-01-01T09:52Z
+weekday,09,dublin,101,KING STREET NORTH,3,27,0,0,2027-01-01T09:52Z
+weekday,09,dublin,102,WESTERN WAY,3,27,0,0,2027-01-01T09:52Z
+weekday,09,dublin,103,GRANGEGORMAN LOWER (SOUTH),3,18,0,0,2027-01-01T09:52Z
+weekday,09,dublin,104,GRANGEGORMAN LOWER (CENTRAL),3,9,0,0,2027-01-01T09:52Z
+weekday,09,dublin,105,GRANGEGORMAN LOWER (NORTH),3,48,0,0,2027-01-01T09:52Z
+weekday,09,dublin,106,RATHDOWN ROAD,3,48,0,0,2027-01-01T09:52Z
+weekday,09,dublin,107,CHARLEVILLE ROAD,3,3,0,0,2027-01-01T09:52Z
+weekday,09,dublin,108,AVONDALE ROAD,3,3,0,0,2027-01-01T09:52Z
+weekday,09,dublin,109,BUCKINGHAM STREET LOWER,3,15,0,0,2027-01-01T09:52Z
+weekday,09,dublin,11,EARLSFORT TERRACE,3,39,0,0,2027-01-01T09:52Z
+weekday,09,dublin,110,PHIBSBOROUGH ROAD,3,27,0,0,2027-01-01T09:52Z
+weekday,09,dublin,111,MOUNTJOY SQUARE EAST,3,6,0,0,2027-01-01T09:52Z
+weekday,09,dublin,112,NORTH CIRCULAR ROAD (O'CONNELL'S),3,18,0,0,2027-01-01T09:52Z
+weekday,09,dublin,113,MERRION SQUARE SOUTH,3,18,0,0,2027-01-01T09:52Z
+weekday,09,dublin,114,WILTON TERRACE (PARK),3,45,0,0,2027-01-01T09:52Z
+weekday,09,dublin,115,KILLARNEY STREET,3,72,0,0,2027-01-01T09:52Z
+weekday,09,dublin,116,BROADSTONE,3,18,0,0,2027-01-01T09:52Z
+weekday,09,dublin,117,HANOVER QUAY EAST,3,6,0,0,2027-01-01T09:52Z
+weekday,09,dublin,12,ECCLES STREET,3,6,0,0,2027-01-01T09:52Z
+weekday,09,dublin,13,FITZWILLIAM SQUARE WEST,3,78,0,0,2027-01-01T09:52Z
+weekday,09,dublin,14,FOWNES STREET UPPER,3,66,0,0,2027-01-01T09:52Z
+weekday,09,dublin,15,HARDWICKE STREET,3,6,0,0,2027-01-01T09:52Z
+weekday,09,dublin,16,GEORGES QUAY,3,30,0,0,2027-01-01T09:52Z
+weekday,09,dublin,17,GOLDEN LANE,3,24,0,0,2027-01-01T09:52Z
+weekday,09,dublin,18,GRANTHAM STREET,3,12,0,0,2027-01-01T09:52Z
+weekday,09,dublin,19,HERBERT PLACE,3,54,0,0,2027-01-01T09:52Z
+weekday,09,dublin,2,BLESSINGTON STREET,3,3,0,0,2027-01-01T09:52Z
+weekday,09,dublin,20,JAMES STREET EAST,3,12,0,0,2027-01-01T09:52Z
+weekday,09,dublin,21,LEINSTER STREET SOUTH,3,6,0,0,2027-01-01T09:52Z
+weekday,09,dublin,22,TOWNSEND STREET,3,18,0,0,2027-01-01T09:52Z
+weekday,09,dublin,23,CUSTOM HOUSE,3,36,0,0,2027-01-01T09:52Z
+weekday,09,dublin,24,CATHAL BRUGHA STREET,3,57,0,0,2027-01-01T09:52Z
+weekday,09,dublin,25,MERRION SQUARE EAST,3,33,0,0,2027-01-01T09:52Z
+weekday,09,dublin,26,MERRION SQUARE WEST,3,60,0,3,2027-01-01T09:52Z
+weekday,09,dublin,27,MOLESWORTH STREET,3,18,0,0,2027-01-01T09:52Z
+weekday,09,dublin,28,MOUNTJOY SQUARE WEST,3,3,0,0,2027-01-01T09:52Z
+weekday,09,dublin,29,ORMOND QUAY UPPER,3,87,0,3,2027-01-01T09:52Z
+weekday,09,dublin,3,BOLTON STREET,3,3,0,0,2027-01-01T09:52Z
+weekday,09,dublin,31,PARNELL STREET,3,46,0,0,2027-01-01T09:52Z
+weekday,09,dublin,32,PEARSE STREET,3,78,0,0,2027-01-01T09:52Z
+weekday,09,dublin,33,PRINCES STREET / O'CONNELL STREET,3,17,0,0,2027-01-01T09:52Z
+weekday,09,dublin,34,LENNOX STREET,3,26,0,0,2027-01-01T09:52Z
+weekday,09,dublin,35,SMITHFIELD,3,66,0,0,2027-01-01T09:52Z
+weekday,09,dublin,36,ST. STEPHEN'S GREEN EAST,3,81,0,0,2027-01-01T09:52Z
+weekday,09,dublin,37,ST. STEPHEN'S GREEN SOUTH,3,51,0,0,2027-01-01T09:52Z
+weekday,09,dublin,38,TALBOT STREET,3,51,0,0,2027-01-01T09:52Z
+weekday,09,dublin,39,WILTON TERRACE,3,37,0,0,2027-01-01T09:52Z
+weekday,09,dublin,4,GREEK STREET,3,30,0,0,2027-01-01T09:52Z
+weekday,09,dublin,40,JERVIS STREET,3,33,0,0,2027-01-01T09:52Z
+weekday,09,dublin,41,HARCOURT TERRACE,3,9,0,0,2027-01-01T09:52Z
+weekday,09,dublin,42,SMITHFIELD NORTH,3,66,0,0,2027-01-01T09:52Z
+weekday,09,dublin,43,PORTOBELLO ROAD,3,6,0,0,2027-01-01T09:52Z
+weekday,09,dublin,44,UPPER SHERRARD STREET,3,0,3,0,2027-01-01T09:52Z
+weekday,09,dublin,45,DEVERELL PLACE,3,27,0,0,2027-01-01T09:52Z
+weekday,09,dublin,47,HERBERT STREET,3,3,0,0,2027-01-01T09:52Z
+weekday,09,dublin,48,EXCISE WALK,3,0,3,0,2027-01-01T09:52Z
+weekday,09,dublin,49,GUILD STREET,3,24,0,0,2027-01-01T09:52Z
+weekday,09,dublin,5,CHARLEMONT PLACE,3,65,0,0,2027-01-01T09:52Z
+weekday,09,dublin,50,GEORGES LANE,3,65,0,0,2027-01-01T09:52Z
+weekday,09,dublin,51,YORK STREET WEST,3,72,0,0,2027-01-01T09:52Z
+weekday,09,dublin,52,YORK STREET EAST,3,30,0,0,2027-01-01T09:52Z
+weekday,09,dublin,53,NEWMAN HOUSE,3,51,0,0,2027-01-01T09:52Z
+weekday,09,dublin,54,CLONMEL STREET,3,15,0,0,2027-01-01T09:52Z
+weekday,09,dublin,55,HATCH STREET,3,3,0,0,2027-01-01T09:52Z
+weekday,09,dublin,56,MOUNT STREET LOWER,3,36,0,0,2027-01-01T09:52Z
+weekday,09,dublin,57,GRATTAN STREET,3,9,0,0,2027-01-01T09:52Z
+weekday,09,dublin,58,SIR PATRICK DUN'S,3,75,0,0,2027-01-01T09:52Z
+weekday,09,dublin,59,DENMARK STREET GREAT,3,10,0,0,2027-01-01T09:52Z
+weekday,09,dublin,6,CHRISTCHURCH PLACE,3,27,0,0,2027-01-01T09:52Z
+weekday,09,dublin,60,NORTH CIRCULAR ROAD,3,3,0,0,2027-01-01T09:52Z
+weekday,09,dublin,61,HARDWICKE PLACE,3,2,1,0,2027-01-01T09:52Z
+weekday,09,dublin,62,LIME STREET,3,6,0,0,2027-01-01T09:52Z
+weekday,09,dublin,63,FENIAN STREET,3,59,0,0,2027-01-01T09:52Z
+weekday,09,dublin,64,SANDWITH STREET,3,45,0,0,2027-01-01T09:52Z
+weekday,09,dublin,65,CONVENTION CENTRE,3,18,0,0,2027-01-01T09:52Z
+weekday,09,dublin,66,NEW CENTRAL BANK,3,27,0,0,2027-01-01T09:52Z
+weekday,09,dublin,67,THE POINT,3,120,0,3,2027-01-01T09:52Z
+weekday,09,dublin,68,HANOVER QUAY,3,56,0,0,2027-01-01T09:52Z
+weekday,09,dublin,69,GRAND CANAL DOCK,3,117,0,0,2027-01-01T09:52Z
+weekday,09,dublin,7,HIGH STREET,3,3,0,0,2027-01-01T09:52Z
+weekday,09,dublin,70,BARROW STREET,3,54,0,0,2027-01-01T09:52Z
+weekday,09,dublin,71,KEVIN STREET,3,75,0,0,2027-01-01T09:52Z
+weekday,09,dublin,72,JOHN STREET WEST,3,66,0,0,2027-01-01T09:52Z
+weekday,09,dublin,73,FRANCIS STREET,3,30,0,0,2027-01-01T09:52Z
+weekday,09,dublin,74,OLIVER BOND STREET,3,60,0,0,2027-01-01T09:52Z
+weekday,09,dublin,75,JAMES STREET,3,63,0,0,2027-01-01T09:52Z
+weekday,09,dublin,76,MARKET STREET SOUTH,3,59,0,0,2027-01-01T09:52Z
+weekday,09,dublin,77,WOLFE TONE STREET,3,18,0,0,2027-01-01T09:52Z
+weekday,09,dublin,78,MATER HOSPITAL,3,9,0,0,2027-01-01T09:52Z
+weekday,09,dublin,79,ECCLES STREET EAST,3,0,3,0,2027-01-01T09:52Z
+weekday,09,dublin,8,CUSTOM HOUSE QUAY,3,30,0,0,2027-01-01T09:52Z
+weekday,09,dublin,80,ST JAMES HOSPITAL (LUAS),3,72,0,0,2027-01-01T09:52Z
+weekday,09,dublin,82,MOUNT BROWN,3,9,0,0,2027-01-01T09:52Z
+weekday,09,dublin,83,EMMET ROAD,3,117,0,0,2027-01-01T09:52Z
+weekday,09,dublin,84,BROOKFIELD ROAD,3,63,0,0,2027-01-01T09:52Z
+weekday,09,dublin,85,ROTHE ABBEY,3,45,0,0,2027-01-01T09:52Z
+weekday,09,dublin,86,PARKGATE STREET,3,51,0,0,2027-01-01T09:52Z
+weekday,09,dublin,87,COLLINS BARRACKS MUSEUM,3,70,0,0,2027-01-01T09:52Z
+weekday,09,dublin,88,BLACKHALL PLACE,3,15,0,0,2027-01-01T09:52Z
+weekday,09,dublin,89,FITZWILLIAM SQUARE EAST,3,3,0,0,2027-01-01T09:52Z
+weekday,09,dublin,9,EXCHEQUER STREET,3,66,0,0,2027-01-01T09:52Z
+weekday,09,dublin,90,BENSON STREET,3,21,0,0,2027-01-01T09:52Z
+weekday,09,dublin,91,SOUTH DOCK ROAD,3,6,0,0,2027-01-01T09:52Z
+weekday,09,dublin,93,HEUSTON STATION (CENTRAL),3,51,0,0,2027-01-01T09:52Z
+weekday,09,dublin,94,HEUSTON STATION (CAR PARK),3,3,0,0,2027-01-01T09:52Z
+weekday,09,dublin,95,ROYAL HOSPITAL,3,78,0,0,2027-01-01T09:52Z
+weekday,09,dublin,96,KILMAINHAM LANE,3,36,0,0,2027-01-01T09:52Z
+weekday,09,dublin,97,KILMAINHAM GAOL,3,63,0,0,2027-01-01T09:52Z
+weekday,09,dublin,98,FREDERICK STREET SOUTH,3,21,0,0,2027-01-01T09:52Z
+weekday,09,dublin,99,CITY QUAY,3,0,3,0,2027-01-01T09:52Z
+weekday,10,belfast,8270,Victoria Square,4,4,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8271,Linenhall/Donegall Square South,4,0,4,0,2027-01-01T10:52Z
+weekday,10,belfast,8272,Arthur Street/Chichester Street,4,8,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8273,City Hall,4,0,4,0,2027-01-01T10:52Z
+weekday,10,belfast,8274,Waterworks,4,28,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8276,Gasworks (Lagan Towpath),4,12,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8277,Grove Wellbeing Centre,4,8,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8278,Gasworks (Cromac Street),4,4,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8279,Donegall Quay,4,8,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8280,Alfred Street,4,4,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8281,Royal Victoria Hospital,4,36,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8282,Elms Village,4,4,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8283,Lanyon Station Mays Meadow,4,4,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8284,Queens University/Botanic Gardens,4,52,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8285,Antrim Road/Duncairn Centre,4,4,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8286,Cotton Court,4,8,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8288,Millfield/Divis Street,4,12,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8289,Carrick Hill/St Patricks Church,4,16,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8290,Glencairn,4,18,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8291,Corporation Square,4,16,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8292,Ulster University,4,4,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8293,Olympia,4,28,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8294,Blackstaff Square,4,4,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8295,Falls Road,4,20,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8296,Titanic Belfast Met,4,24,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8297,Ormeau Park,4,60,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8298,Bradbury Place,4,4,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8299,Odyssey/Sydenham Road,4,36,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8300,Botanic Avenue,4,36,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8301,Ormeau Road/Rosetta Roundabout,4,38,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8302,Castle Place/Royal Avenue,4,0,4,0,2027-01-01T10:52Z
+weekday,10,belfast,8303,Drumglass,4,24,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8304,Belfast City Hospital,4,20,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8305,Great Victoria Street/Hope Street,4,12,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8306,Stranmillis,4,16,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8308,Titanic Walkway,4,24,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8309,Mater Hospital/Crumlin Road,4,24,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8310,AllState,4,24,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8312,Bankmore,4,4,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8313,Grosvenor Road/Servia Street,4,20,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8314,Royal Avenue/Castlecourt,4,0,4,0,2027-01-01T10:52Z
+weekday,10,belfast,8315,Titanic Train Halt/Sydenham Road,4,32,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8316,York Street Station,4,56,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8317,Shankill Leisure Centre,4,4,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8318,Carlisle Circus,4,4,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8319,College Square East,4,8,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8321,Kennedy Centre,4,32,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8322,Sandown Road,4,16,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8323,Skainos,4,0,4,0,2027-01-01T10:52Z
+weekday,10,belfast,8324,Lisnasharragh Leisure Centre,4,44,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8325,CS Lewis,4,64,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8326,Castlereagh Road,4,56,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8327,Falls Road/Colaiste Feirste,4,24,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8328,Connswater,4,8,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8329,Waterfront,4,8,0,0,2027-01-01T10:52Z
+weekday,10,belfast,8376,Queens Students Union,4,4,0,0,2027-01-01T10:52Z
+weekday,10,belfast,9535,Loftlines,4,8,0,0,2027-01-01T10:52Z
+weekday,10,belfast,9556,Grand Central Stn - Saltwater Square,4,16,0,0,2027-01-01T10:52Z
+weekday,10,dublin,1,CLARENDON ROW,4,73,0,0,2027-01-01T10:52Z
+weekday,10,dublin,10,DAME STREET,4,64,0,4,2027-01-01T10:52Z
+weekday,10,dublin,100,HEUSTON BRIDGE (SOUTH),4,99,0,3,2027-01-01T10:52Z
+weekday,10,dublin,101,KING STREET NORTH,4,36,0,0,2027-01-01T10:52Z
+weekday,10,dublin,102,WESTERN WAY,4,36,0,0,2027-01-01T10:52Z
+weekday,10,dublin,103,GRANGEGORMAN LOWER (SOUTH),4,24,0,0,2027-01-01T10:52Z
+weekday,10,dublin,104,GRANGEGORMAN LOWER (CENTRAL),4,12,0,0,2027-01-01T10:52Z
+weekday,10,dublin,105,GRANGEGORMAN LOWER (NORTH),4,64,0,0,2027-01-01T10:52Z
+weekday,10,dublin,106,RATHDOWN ROAD,4,61,0,0,2027-01-01T10:52Z
+weekday,10,dublin,107,CHARLEVILLE ROAD,4,4,0,0,2027-01-01T10:52Z
+weekday,10,dublin,108,AVONDALE ROAD,4,4,0,0,2027-01-01T10:52Z
+weekday,10,dublin,109,BUCKINGHAM STREET LOWER,4,20,0,0,2027-01-01T10:52Z
+weekday,10,dublin,11,EARLSFORT TERRACE,4,52,0,0,2027-01-01T10:52Z
+weekday,10,dublin,110,PHIBSBOROUGH ROAD,4,36,0,0,2027-01-01T10:52Z
+weekday,10,dublin,111,MOUNTJOY SQUARE EAST,4,6,1,0,2027-01-01T10:52Z
+weekday,10,dublin,112,NORTH CIRCULAR ROAD (O'CONNELL'S),4,22,0,0,2027-01-01T10:52Z
+weekday,10,dublin,113,MERRION SQUARE SOUTH,4,27,0,0,2027-01-01T10:52Z
+weekday,10,dublin,114,WILTON TERRACE (PARK),4,60,0,0,2027-01-01T10:52Z
+weekday,10,dublin,115,KILLARNEY STREET,4,104,0,0,2027-01-01T10:52Z
+weekday,10,dublin,116,BROADSTONE,4,21,0,0,2027-01-01T10:52Z
+weekday,10,dublin,117,HANOVER QUAY EAST,4,8,0,0,2027-01-01T10:52Z
+weekday,10,dublin,12,ECCLES STREET,4,8,0,0,2027-01-01T10:52Z
+weekday,10,dublin,13,FITZWILLIAM SQUARE WEST,4,104,0,0,2027-01-01T10:52Z
+weekday,10,dublin,14,FOWNES STREET UPPER,4,99,0,0,2027-01-01T10:52Z
+weekday,10,dublin,15,HARDWICKE STREET,4,8,0,0,2027-01-01T10:52Z
+weekday,10,dublin,16,GEORGES QUAY,4,40,0,0,2027-01-01T10:52Z
+weekday,10,dublin,17,GOLDEN LANE,4,32,0,0,2027-01-01T10:52Z
+weekday,10,dublin,18,GRANTHAM STREET,4,16,0,0,2027-01-01T10:52Z
+weekday,10,dublin,19,HERBERT PLACE,4,70,0,0,2027-01-01T10:52Z
+weekday,10,dublin,2,BLESSINGTON STREET,4,4,0,0,2027-01-01T10:52Z
+weekday,10,dublin,20,JAMES STREET EAST,4,17,0,0,2027-01-01T10:52Z
+weekday,10,dublin,21,LEINSTER STREET SOUTH,4,11,0,0,2027-01-01T10:52Z
+weekday,10,dublin,22,TOWNSEND STREET,4,24,0,0,2027-01-01T10:52Z
+weekday,10,dublin,23,CUSTOM HOUSE,4,47,0,0,2027-01-01T10:52Z
+weekday,10,dublin,24,CATHAL BRUGHA STREET,4,68,0,0,2027-01-01T10:52Z
+weekday,10,dublin,25,MERRION SQUARE EAST,4,44,0,0,2027-01-01T10:52Z
+weekday,10,dublin,26,MERRION SQUARE WEST,4,80,0,4,2027-01-01T10:52Z
+weekday,10,dublin,27,MOLESWORTH STREET,4,24,0,0,2027-01-01T10:52Z
+weekday,10,dublin,28,MOUNTJOY SQUARE WEST,4,0,4,0,2027-01-01T10:52Z
+weekday,10,dublin,29,ORMOND QUAY UPPER,4,112,0,2,2027-01-01T10:52Z
+weekday,10,dublin,3,BOLTON STREET,4,4,0,0,2027-01-01T10:52Z
+weekday,10,dublin,31,PARNELL STREET,4,60,0,0,2027-01-01T10:52Z
+weekday,10,dublin,32,PEARSE STREET,4,104,0,0,2027-01-01T10:52Z
+weekday,10,dublin,33,PRINCES STREET / O'CONNELL STREET,4,4,0,0,2027-01-01T10:52Z
+weekday,10,dublin,34,LENNOX STREET,4,23,0,0,2027-01-01T10:52Z
+weekday,10,dublin,35,SMITHFIELD,4,87,0,0,2027-01-01T10:52Z
+weekday,10,dublin,36,ST. STEPHEN'S GREEN EAST,4,108,0,0,2027-01-01T10:52Z
+weekday,10,dublin,37,ST. STEPHEN'S GREEN SOUTH,4,68,0,0,2027-01-01T10:52Z
+weekday,10,dublin,38,TALBOT STREET,4,70,0,0,2027-01-01T10:52Z
+weekday,10,dublin,39,WILTON TERRACE,4,56,0,0,2027-01-01T10:52Z
+weekday,10,dublin,4,GREEK STREET,4,40,0,0,2027-01-01T10:52Z
+weekday,10,dublin,40,JERVIS STREET,4,44,0,0,2027-01-01T10:52Z
+weekday,10,dublin,41,HARCOURT TERRACE,4,12,0,0,2027-01-01T10:52Z
+weekday,10,dublin,42,SMITHFIELD NORTH,4,81,0,0,2027-01-01T10:52Z
+weekday,10,dublin,43,PORTOBELLO ROAD,4,5,0,0,2027-01-01T10:52Z
+weekday,10,dublin,44,UPPER SHERRARD STREET,4,0,4,0,2027-01-01T10:52Z
+weekday,10,dublin,45,DEVERELL PLACE,4,36,0,0,2027-01-01T10:52Z
+weekday,10,dublin,47,HERBERT STREET,4,4,0,0,2027-01-01T10:52Z
+weekday,10,dublin,48,EXCISE WALK,4,1,3,0,2027-01-01T10:52Z
+weekday,10,dublin,49,GUILD STREET,4,29,0,0,2027-01-01T10:52Z
+weekday,10,dublin,5,CHARLEMONT PLACE,4,87,0,0,2027-01-01T10:52Z
+weekday,10,dublin,50,GEORGES LANE,4,84,0,0,2027-01-01T10:52Z
+weekday,10,dublin,51,YORK STREET WEST,4,96,0,0,2027-01-01T10:52Z
+weekday,10,dublin,52,YORK STREET EAST,4,40,0,0,2027-01-01T10:52Z
+weekday,10,dublin,53,NEWMAN HOUSE,4,68,0,0,2027-01-01T10:52Z
+weekday,10,dublin,54,CLONMEL STREET,4,20,0,0,2027-01-01T10:52Z
+weekday,10,dublin,55,HATCH STREET,4,7,0,0,2027-01-01T10:52Z
+weekday,10,dublin,56,MOUNT STREET LOWER,4,49,0,0,2027-01-01T10:52Z
+weekday,10,dublin,57,GRATTAN STREET,4,12,0,0,2027-01-01T10:52Z
+weekday,10,dublin,58,SIR PATRICK DUN'S,4,100,0,0,2027-01-01T10:52Z
+weekday,10,dublin,59,DENMARK STREET GREAT,4,12,0,0,2027-01-01T10:52Z
+weekday,10,dublin,6,CHRISTCHURCH PLACE,4,40,0,0,2027-01-01T10:52Z
+weekday,10,dublin,60,NORTH CIRCULAR ROAD,4,61,0,0,2027-01-01T10:52Z
+weekday,10,dublin,61,HARDWICKE PLACE,4,4,0,0,2027-01-01T10:52Z
+weekday,10,dublin,62,LIME STREET,4,8,0,0,2027-01-01T10:52Z
+weekday,10,dublin,63,FENIAN STREET,4,80,0,0,2027-01-01T10:52Z
+weekday,10,dublin,64,SANDWITH STREET,4,60,0,0,2027-01-01T10:52Z
+weekday,10,dublin,65,CONVENTION CENTRE,4,23,0,0,2027-01-01T10:52Z
+weekday,10,dublin,66,NEW CENTRAL BANK,4,32,0,0,2027-01-01T10:52Z
+weekday,10,dublin,67,THE POINT,4,160,0,4,2027-01-01T10:52Z
+weekday,10,dublin,68,HANOVER QUAY,4,75,0,0,2027-01-01T10:52Z
+weekday,10,dublin,69,GRAND CANAL DOCK,4,159,0,3,2027-01-01T10:52Z
+weekday,10,dublin,7,HIGH STREET,4,1,3,0,2027-01-01T10:52Z
+weekday,10,dublin,70,BARROW STREET,4,76,0,0,2027-01-01T10:52Z
+weekday,10,dublin,71,KEVIN STREET,4,102,0,0,2027-01-01T10:52Z
+weekday,10,dublin,72,JOHN STREET WEST,4,84,0,0,2027-01-01T10:52Z
+weekday,10,dublin,73,FRANCIS STREET,4,36,0,0,2027-01-01T10:52Z
+weekday,10,dublin,74,OLIVER BOND STREET,4,80,0,0,2027-01-01T10:52Z
+weekday,10,dublin,75,JAMES STREET,4,84,0,0,2027-01-01T10:52Z
+weekday,10,dublin,76,MARKET STREET SOUTH,4,75,0,0,2027-01-01T10:52Z
+weekday,10,dublin,77,WOLFE TONE STREET,4,23,0,0,2027-01-01T10:52Z
+weekday,10,dublin,78,MATER HOSPITAL,4,12,0,0,2027-01-01T10:52Z
+weekday,10,dublin,79,ECCLES STREET EAST,4,2,2,0,2027-01-01T10:52Z
+weekday,10,dublin,8,CUSTOM HOUSE QUAY,4,40,0,0,2027-01-01T10:52Z
+weekday,10,dublin,80,ST JAMES HOSPITAL (LUAS),4,96,0,0,2027-01-01T10:52Z
+weekday,10,dublin,82,MOUNT BROWN,4,12,0,0,2027-01-01T10:52Z
+weekday,10,dublin,83,EMMET ROAD,4,156,0,0,2027-01-01T10:52Z
+weekday,10,dublin,84,BROOKFIELD ROAD,4,82,0,0,2027-01-01T10:52Z
+weekday,10,dublin,85,ROTHE ABBEY,4,60,0,0,2027-01-01T10:52Z
+weekday,10,dublin,86,PARKGATE STREET,4,67,0,0,2027-01-01T10:52Z
+weekday,10,dublin,87,COLLINS BARRACKS MUSEUM,4,92,0,0,2027-01-01T10:52Z
+weekday,10,dublin,88,BLACKHALL PLACE,4,24,0,0,2027-01-01T10:52Z
+weekday,10,dublin,89,FITZWILLIAM SQUARE EAST,4,4,0,0,2027-01-01T10:52Z
+weekday,10,dublin,9,EXCHEQUER STREET,4,75,0,0,2027-01-01T10:52Z
+weekday,10,dublin,90,BENSON STREET,4,32,0,0,2027-01-01T10:52Z
+weekday,10,dublin,91,SOUTH DOCK ROAD,4,8,0,0,2027-01-01T10:52Z
+weekday,10,dublin,93,HEUSTON STATION (CENTRAL),4,68,0,0,2027-01-01T10:52Z
+weekday,10,dublin,94,HEUSTON STATION (CAR PARK),4,4,0,0,2027-01-01T10:52Z
+weekday,10,dublin,95,ROYAL HOSPITAL,4,104,0,0,2027-01-01T10:52Z
+weekday,10,dublin,96,KILMAINHAM LANE,4,48,0,0,2027-01-01T10:52Z
+weekday,10,dublin,97,KILMAINHAM GAOL,4,84,0,0,2027-01-01T10:52Z
+weekday,10,dublin,98,FREDERICK STREET SOUTH,4,28,0,0,2027-01-01T10:52Z
+weekday,10,dublin,99,CITY QUAY,4,0,4,0,2027-01-01T10:52Z
+weekday,11,belfast,8270,Victoria Square,4,4,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8271,Linenhall/Donegall Square South,4,0,4,0,2027-01-01T11:50Z
+weekday,11,belfast,8272,Arthur Street/Chichester Street,4,8,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8273,City Hall,4,0,4,0,2027-01-01T11:50Z
+weekday,11,belfast,8274,Waterworks,4,28,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8276,Gasworks (Lagan Towpath),4,12,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8277,Grove Wellbeing Centre,4,8,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8278,Gasworks (Cromac Street),4,7,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8279,Donegall Quay,4,8,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8280,Alfred Street,4,4,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8281,Royal Victoria Hospital,4,36,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8282,Elms Village,4,7,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8283,Lanyon Station Mays Meadow,4,4,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8284,Queens University/Botanic Gardens,4,52,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8285,Antrim Road/Duncairn Centre,4,4,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8286,Cotton Court,4,7,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8288,Millfield/Divis Street,4,12,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8289,Carrick Hill/St Patricks Church,4,16,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8290,Glencairn,4,20,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8291,Corporation Square,4,16,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8292,Ulster University,4,4,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8293,Olympia,4,26,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8294,Blackstaff Square,4,4,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8295,Falls Road,4,20,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8296,Titanic Belfast Met,4,32,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8297,Ormeau Park,4,59,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8298,Bradbury Place,4,4,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8299,Odyssey/Sydenham Road,4,36,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8300,Botanic Avenue,4,32,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8301,Ormeau Road/Rosetta Roundabout,4,36,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8302,Castle Place/Royal Avenue,4,0,4,0,2027-01-01T11:50Z
+weekday,11,belfast,8303,Drumglass,4,24,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8304,Belfast City Hospital,4,20,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8305,Great Victoria Street/Hope Street,4,8,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8306,Stranmillis,4,16,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8308,Titanic Walkway,4,24,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8309,Mater Hospital/Crumlin Road,4,24,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8310,AllState,4,24,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8312,Bankmore,4,4,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8313,Grosvenor Road/Servia Street,4,20,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8314,Royal Avenue/Castlecourt,4,0,4,0,2027-01-01T11:50Z
+weekday,11,belfast,8315,Titanic Train Halt/Sydenham Road,4,32,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8316,York Street Station,4,55,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8317,Shankill Leisure Centre,4,4,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8318,Carlisle Circus,4,4,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8319,College Square East,4,4,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8321,Kennedy Centre,4,34,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8322,Sandown Road,4,16,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8323,Skainos,4,0,4,0,2027-01-01T11:50Z
+weekday,11,belfast,8324,Lisnasharragh Leisure Centre,4,44,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8325,CS Lewis,4,64,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8326,Castlereagh Road,4,56,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8327,Falls Road/Colaiste Feirste,4,27,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8328,Connswater,4,8,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8329,Waterfront,4,8,0,0,2027-01-01T11:50Z
+weekday,11,belfast,8376,Queens Students Union,4,4,0,0,2027-01-01T11:50Z
+weekday,11,belfast,9535,Loftlines,4,8,0,0,2027-01-01T11:50Z
+weekday,11,belfast,9556,Grand Central Stn - Saltwater Square,4,17,0,0,2027-01-01T11:50Z
+weekday,11,dublin,1,CLARENDON ROW,4,76,0,0,2027-01-01T11:50Z
+weekday,11,dublin,10,DAME STREET,4,64,0,4,2027-01-01T11:50Z
+weekday,11,dublin,100,HEUSTON BRIDGE (SOUTH),4,100,0,4,2027-01-01T11:50Z
+weekday,11,dublin,101,KING STREET NORTH,4,39,0,0,2027-01-01T11:50Z
+weekday,11,dublin,102,WESTERN WAY,4,36,0,0,2027-01-01T11:50Z
+weekday,11,dublin,103,GRANGEGORMAN LOWER (SOUTH),4,24,0,0,2027-01-01T11:50Z
+weekday,11,dublin,104,GRANGEGORMAN LOWER (CENTRAL),4,12,0,0,2027-01-01T11:50Z
+weekday,11,dublin,105,GRANGEGORMAN LOWER (NORTH),4,64,0,0,2027-01-01T11:50Z
+weekday,11,dublin,106,RATHDOWN ROAD,4,58,0,0,2027-01-01T11:50Z
+weekday,11,dublin,107,CHARLEVILLE ROAD,4,0,4,0,2027-01-01T11:50Z
+weekday,11,dublin,108,AVONDALE ROAD,4,4,0,0,2027-01-01T11:50Z
+weekday,11,dublin,109,BUCKINGHAM STREET LOWER,4,20,0,0,2027-01-01T11:50Z
+weekday,11,dublin,11,EARLSFORT TERRACE,4,52,0,0,2027-01-01T11:50Z
+weekday,11,dublin,110,PHIBSBOROUGH ROAD,4,36,0,0,2027-01-01T11:50Z
+weekday,11,dublin,111,MOUNTJOY SQUARE EAST,4,0,4,0,2027-01-01T11:50Z
+weekday,11,dublin,112,NORTH CIRCULAR ROAD (O'CONNELL'S),4,15,0,0,2027-01-01T11:50Z
+weekday,11,dublin,113,MERRION SQUARE SOUTH,4,31,0,0,2027-01-01T11:50Z
+weekday,11,dublin,114,WILTON TERRACE (PARK),4,60,0,0,2027-01-01T11:50Z
+weekday,11,dublin,115,KILLARNEY STREET,4,112,0,0,2027-01-01T11:50Z
+weekday,11,dublin,116,BROADSTONE,4,21,0,0,2027-01-01T11:50Z
+weekday,11,dublin,117,HANOVER QUAY EAST,4,8,0,0,2027-01-01T11:50Z
+weekday,11,dublin,12,ECCLES STREET,4,8,0,0,2027-01-01T11:50Z
+weekday,11,dublin,13,FITZWILLIAM SQUARE WEST,4,104,0,0,2027-01-01T11:50Z
+weekday,11,dublin,14,FOWNES STREET UPPER,4,117,0,1,2027-01-01T11:50Z
+weekday,11,dublin,15,HARDWICKE STREET,4,8,0,0,2027-01-01T11:50Z
+weekday,11,dublin,16,GEORGES QUAY,4,40,0,0,2027-01-01T11:50Z
+weekday,11,dublin,17,GOLDEN LANE,4,32,0,0,2027-01-01T11:50Z
+weekday,11,dublin,18,GRANTHAM STREET,4,19,0,0,2027-01-01T11:50Z
+weekday,11,dublin,19,HERBERT PLACE,4,77,0,0,2027-01-01T11:50Z
+weekday,11,dublin,2,BLESSINGTON STREET,4,4,0,0,2027-01-01T11:50Z
+weekday,11,dublin,20,JAMES STREET EAST,4,18,0,0,2027-01-01T11:50Z
+weekday,11,dublin,21,LEINSTER STREET SOUTH,4,12,0,0,2027-01-01T11:50Z
+weekday,11,dublin,22,TOWNSEND STREET,4,28,0,0,2027-01-01T11:50Z
+weekday,11,dublin,23,CUSTOM HOUSE,4,44,0,0,2027-01-01T11:50Z
+weekday,11,dublin,24,CATHAL BRUGHA STREET,4,61,0,0,2027-01-01T11:50Z
+weekday,11,dublin,25,MERRION SQUARE EAST,4,44,0,0,2027-01-01T11:50Z
+weekday,11,dublin,26,MERRION SQUARE WEST,4,80,0,4,2027-01-01T11:50Z
+weekday,11,dublin,27,MOLESWORTH STREET,4,28,0,0,2027-01-01T11:50Z
+weekday,11,dublin,28,MOUNTJOY SQUARE WEST,4,4,0,0,2027-01-01T11:50Z
+weekday,11,dublin,29,ORMOND QUAY UPPER,4,113,0,1,2027-01-01T11:50Z
+weekday,11,dublin,3,BOLTON STREET,4,4,0,0,2027-01-01T11:50Z
+weekday,11,dublin,31,PARNELL STREET,4,53,0,0,2027-01-01T11:50Z
+weekday,11,dublin,32,PEARSE STREET,4,104,0,0,2027-01-01T11:50Z
+weekday,11,dublin,33,PRINCES STREET / O'CONNELL STREET,4,4,0,0,2027-01-01T11:50Z
+weekday,11,dublin,34,LENNOX STREET,4,23,0,0,2027-01-01T11:50Z
+weekday,11,dublin,35,SMITHFIELD,4,85,0,0,2027-01-01T11:50Z
+weekday,11,dublin,36,ST. STEPHEN'S GREEN EAST,4,116,0,0,2027-01-01T11:50Z
+weekday,11,dublin,37,ST. STEPHEN'S GREEN SOUTH,4,68,0,0,2027-01-01T11:50Z
+weekday,11,dublin,38,TALBOT STREET,4,71,0,0,2027-01-01T11:50Z
+weekday,11,dublin,39,WILTON TERRACE,4,50,0,0,2027-01-01T11:50Z
+weekday,11,dublin,4,GREEK STREET,4,40,0,0,2027-01-01T11:50Z
+weekday,11,dublin,40,JERVIS STREET,4,45,0,0,2027-01-01T11:50Z
+weekday,11,dublin,41,HARCOURT TERRACE,4,2,3,0,2027-01-01T11:50Z
+weekday,11,dublin,42,SMITHFIELD NORTH,4,80,0,0,2027-01-01T11:50Z
+weekday,11,dublin,43,PORTOBELLO ROAD,4,2,2,0,2027-01-01T11:50Z
+weekday,11,dublin,44,UPPER SHERRARD STREET,4,0,4,0,2027-01-01T11:50Z
+weekday,11,dublin,45,DEVERELL PLACE,4,37,0,0,2027-01-01T11:50Z
+weekday,11,dublin,47,HERBERT STREET,4,4,0,0,2027-01-01T11:50Z
+weekday,11,dublin,48,EXCISE WALK,4,4,0,0,2027-01-01T11:50Z
+weekday,11,dublin,49,GUILD STREET,4,28,0,0,2027-01-01T11:50Z
+weekday,11,dublin,5,CHARLEMONT PLACE,4,82,0,0,2027-01-01T11:50Z
+weekday,11,dublin,50,GEORGES LANE,4,84,0,0,2027-01-01T11:50Z
+weekday,11,dublin,51,YORK STREET WEST,4,99,0,0,2027-01-01T11:50Z
+weekday,11,dublin,52,YORK STREET EAST,4,40,0,0,2027-01-01T11:50Z
+weekday,11,dublin,53,NEWMAN HOUSE,4,68,0,0,2027-01-01T11:50Z
+weekday,11,dublin,54,CLONMEL STREET,4,20,0,0,2027-01-01T11:50Z
+weekday,11,dublin,55,HATCH STREET,4,8,0,0,2027-01-01T11:50Z
+weekday,11,dublin,56,MOUNT STREET LOWER,4,52,0,0,2027-01-01T11:50Z
+weekday,11,dublin,57,GRATTAN STREET,4,12,0,0,2027-01-01T11:50Z
+weekday,11,dublin,58,SIR PATRICK DUN'S,4,112,0,0,2027-01-01T11:50Z
+weekday,11,dublin,59,DENMARK STREET GREAT,4,11,0,0,2027-01-01T11:50Z
+weekday,11,dublin,6,CHRISTCHURCH PLACE,4,40,0,0,2027-01-01T11:50Z
+weekday,11,dublin,60,NORTH CIRCULAR ROAD,4,61,0,0,2027-01-01T11:50Z
+weekday,11,dublin,61,HARDWICKE PLACE,4,0,4,0,2027-01-01T11:50Z
+weekday,11,dublin,62,LIME STREET,4,9,0,0,2027-01-01T11:50Z
+weekday,11,dublin,63,FENIAN STREET,4,80,0,0,2027-01-01T11:50Z
+weekday,11,dublin,64,SANDWITH STREET,4,60,0,0,2027-01-01T11:50Z
+weekday,11,dublin,65,CONVENTION CENTRE,4,17,0,0,2027-01-01T11:50Z
+weekday,11,dublin,66,NEW CENTRAL BANK,4,30,0,0,2027-01-01T11:50Z
+weekday,11,dublin,67,THE POINT,4,160,0,4,2027-01-01T11:50Z
+weekday,11,dublin,68,HANOVER QUAY,4,72,0,0,2027-01-01T11:50Z
+weekday,11,dublin,69,GRAND CANAL DOCK,4,155,0,1,2027-01-01T11:50Z
+weekday,11,dublin,7,HIGH STREET,4,0,4,0,2027-01-01T11:50Z
+weekday,11,dublin,70,BARROW STREET,4,84,0,4,2027-01-01T11:50Z
+weekday,11,dublin,71,KEVIN STREET,4,97,0,0,2027-01-01T11:50Z
+weekday,11,dublin,72,JOHN STREET WEST,4,81,0,0,2027-01-01T11:50Z
+weekday,11,dublin,73,FRANCIS STREET,4,30,0,0,2027-01-01T11:50Z
+weekday,11,dublin,74,OLIVER BOND STREET,4,79,0,0,2027-01-01T11:50Z
+weekday,11,dublin,75,JAMES STREET,4,84,0,0,2027-01-01T11:50Z
+weekday,11,dublin,76,MARKET STREET SOUTH,4,66,0,0,2027-01-01T11:50Z
+weekday,11,dublin,77,WOLFE TONE STREET,4,16,0,0,2027-01-01T11:50Z
+weekday,11,dublin,78,MATER HOSPITAL,4,12,0,0,2027-01-01T11:50Z
+weekday,11,dublin,79,ECCLES STREET EAST,4,4,0,0,2027-01-01T11:50Z
+weekday,11,dublin,8,CUSTOM HOUSE QUAY,4,40,0,0,2027-01-01T11:50Z
+weekday,11,dublin,80,ST JAMES HOSPITAL (LUAS),4,96,0,0,2027-01-01T11:50Z
+weekday,11,dublin,82,MOUNT BROWN,4,12,0,0,2027-01-01T11:50Z
+weekday,11,dublin,83,EMMET ROAD,4,156,0,0,2027-01-01T11:50Z
+weekday,11,dublin,84,BROOKFIELD ROAD,4,80,0,0,2027-01-01T11:50Z
+weekday,11,dublin,85,ROTHE ABBEY,4,60,0,0,2027-01-01T11:50Z
+weekday,11,dublin,86,PARKGATE STREET,4,64,0,0,2027-01-01T11:50Z
+weekday,11,dublin,87,COLLINS BARRACKS MUSEUM,4,91,0,0,2027-01-01T11:50Z
+weekday,11,dublin,88,BLACKHALL PLACE,4,20,0,0,2027-01-01T11:50Z
+weekday,11,dublin,89,FITZWILLIAM SQUARE EAST,4,4,0,0,2027-01-01T11:50Z
+weekday,11,dublin,9,EXCHEQUER STREET,4,29,0,0,2027-01-01T11:50Z
+weekday,11,dublin,90,BENSON STREET,4,32,0,0,2027-01-01T11:50Z
+weekday,11,dublin,91,SOUTH DOCK ROAD,4,11,0,0,2027-01-01T11:50Z
+weekday,11,dublin,93,HEUSTON STATION (CENTRAL),4,68,0,0,2027-01-01T11:50Z
+weekday,11,dublin,94,HEUSTON STATION (CAR PARK),4,4,0,0,2027-01-01T11:50Z
+weekday,11,dublin,95,ROYAL HOSPITAL,4,113,0,0,2027-01-01T11:50Z
+weekday,11,dublin,96,KILMAINHAM LANE,4,48,0,0,2027-01-01T11:50Z
+weekday,11,dublin,97,KILMAINHAM GAOL,4,73,0,0,2027-01-01T11:50Z
+weekday,11,dublin,98,FREDERICK STREET SOUTH,4,28,0,0,2027-01-01T11:50Z
+weekday,11,dublin,99,CITY QUAY,4,0,4,0,2027-01-01T11:50Z
+weekday,12,belfast,8270,Victoria Square,4,4,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8271,Linenhall/Donegall Square South,4,0,4,0,2027-01-01T12:53Z
+weekday,12,belfast,8272,Arthur Street/Chichester Street,4,8,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8273,City Hall,4,5,2,0,2027-01-01T12:53Z
+weekday,12,belfast,8274,Waterworks,4,26,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8276,Gasworks (Lagan Towpath),4,12,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8277,Grove Wellbeing Centre,4,7,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8278,Gasworks (Cromac Street),4,8,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8279,Donegall Quay,4,8,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8280,Alfred Street,4,4,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8281,Royal Victoria Hospital,4,38,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8282,Elms Village,4,8,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8283,Lanyon Station Mays Meadow,4,4,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8284,Queens University/Botanic Gardens,4,52,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8285,Antrim Road/Duncairn Centre,4,4,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8286,Cotton Court,4,4,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8288,Millfield/Divis Street,4,12,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8289,Carrick Hill/St Patricks Church,4,16,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8290,Glencairn,4,20,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8291,Corporation Square,4,16,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8292,Ulster University,4,7,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8293,Olympia,4,16,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8294,Blackstaff Square,4,4,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8295,Falls Road,4,20,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8296,Titanic Belfast Met,4,35,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8297,Ormeau Park,4,49,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8298,Bradbury Place,4,4,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8299,Odyssey/Sydenham Road,4,33,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8300,Botanic Avenue,4,26,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8301,Ormeau Road/Rosetta Roundabout,4,37,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8302,Castle Place/Royal Avenue,4,0,4,0,2027-01-01T12:53Z
+weekday,12,belfast,8303,Drumglass,4,24,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8304,Belfast City Hospital,4,20,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8305,Great Victoria Street/Hope Street,4,8,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8306,Stranmillis,4,15,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8308,Titanic Walkway,4,24,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8309,Mater Hospital/Crumlin Road,4,23,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8310,AllState,4,24,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8312,Bankmore,4,4,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8313,Grosvenor Road/Servia Street,4,20,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8314,Royal Avenue/Castlecourt,4,1,3,0,2027-01-01T12:53Z
+weekday,12,belfast,8315,Titanic Train Halt/Sydenham Road,4,32,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8316,York Street Station,4,55,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8317,Shankill Leisure Centre,4,5,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8318,Carlisle Circus,4,4,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8319,College Square East,4,4,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8321,Kennedy Centre,4,34,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8322,Sandown Road,4,16,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8323,Skainos,4,0,4,0,2027-01-01T12:53Z
+weekday,12,belfast,8324,Lisnasharragh Leisure Centre,4,45,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8325,CS Lewis,4,64,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8326,Castlereagh Road,4,60,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8327,Falls Road/Colaiste Feirste,4,28,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8328,Connswater,4,8,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8329,Waterfront,4,14,0,0,2027-01-01T12:53Z
+weekday,12,belfast,8376,Queens Students Union,4,4,0,0,2027-01-01T12:53Z
+weekday,12,belfast,9535,Loftlines,4,8,0,0,2027-01-01T12:53Z
+weekday,12,belfast,9556,Grand Central Stn - Saltwater Square,4,20,0,0,2027-01-01T12:53Z
+weekday,12,dublin,1,CLARENDON ROW,4,76,0,0,2027-01-01T12:53Z
+weekday,12,dublin,10,DAME STREET,4,60,0,0,2027-01-01T12:53Z
+weekday,12,dublin,100,HEUSTON BRIDGE (SOUTH),4,88,0,1,2027-01-01T12:53Z
+weekday,12,dublin,101,KING STREET NORTH,4,36,0,0,2027-01-01T12:53Z
+weekday,12,dublin,102,WESTERN WAY,4,36,0,0,2027-01-01T12:53Z
+weekday,12,dublin,103,GRANGEGORMAN LOWER (SOUTH),4,26,0,0,2027-01-01T12:53Z
+weekday,12,dublin,104,GRANGEGORMAN LOWER (CENTRAL),4,12,0,0,2027-01-01T12:53Z
+weekday,12,dublin,105,GRANGEGORMAN LOWER (NORTH),4,64,0,0,2027-01-01T12:53Z
+weekday,12,dublin,106,RATHDOWN ROAD,4,52,0,0,2027-01-01T12:53Z
+weekday,12,dublin,107,CHARLEVILLE ROAD,4,0,4,0,2027-01-01T12:53Z
+weekday,12,dublin,108,AVONDALE ROAD,4,3,1,0,2027-01-01T12:53Z
+weekday,12,dublin,109,BUCKINGHAM STREET LOWER,4,16,0,0,2027-01-01T12:53Z
+weekday,12,dublin,11,EARLSFORT TERRACE,4,57,0,0,2027-01-01T12:53Z
+weekday,12,dublin,110,PHIBSBOROUGH ROAD,4,36,0,0,2027-01-01T12:53Z
+weekday,12,dublin,111,MOUNTJOY SQUARE EAST,4,2,2,0,2027-01-01T12:53Z
+weekday,12,dublin,112,NORTH CIRCULAR ROAD (O'CONNELL'S),4,8,0,0,2027-01-01T12:53Z
+weekday,12,dublin,113,MERRION SQUARE SOUTH,4,27,0,0,2027-01-01T12:53Z
+weekday,12,dublin,114,WILTON TERRACE (PARK),4,64,0,0,2027-01-01T12:53Z
+weekday,12,dublin,115,KILLARNEY STREET,4,110,0,0,2027-01-01T12:53Z
+weekday,12,dublin,116,BROADSTONE,4,22,0,0,2027-01-01T12:53Z
+weekday,12,dublin,117,HANOVER QUAY EAST,4,8,0,0,2027-01-01T12:53Z
+weekday,12,dublin,12,ECCLES STREET,4,12,0,0,2027-01-01T12:53Z
+weekday,12,dublin,13,FITZWILLIAM SQUARE WEST,4,104,0,0,2027-01-01T12:53Z
+weekday,12,dublin,14,FOWNES STREET UPPER,4,120,0,4,2027-01-01T12:53Z
+weekday,12,dublin,15,HARDWICKE STREET,4,8,0,0,2027-01-01T12:53Z
+weekday,12,dublin,16,GEORGES QUAY,4,37,0,0,2027-01-01T12:53Z
+weekday,12,dublin,17,GOLDEN LANE,4,32,0,0,2027-01-01T12:53Z
+weekday,12,dublin,18,GRANTHAM STREET,4,24,0,0,2027-01-01T12:53Z
+weekday,12,dublin,19,HERBERT PLACE,4,80,0,0,2027-01-01T12:53Z
+weekday,12,dublin,2,BLESSINGTON STREET,4,1,3,0,2027-01-01T12:53Z
+weekday,12,dublin,20,JAMES STREET EAST,4,16,0,0,2027-01-01T12:53Z
+weekday,12,dublin,21,LEINSTER STREET SOUTH,4,12,0,0,2027-01-01T12:53Z
+weekday,12,dublin,22,TOWNSEND STREET,4,24,0,0,2027-01-01T12:53Z
+weekday,12,dublin,23,CUSTOM HOUSE,4,50,0,0,2027-01-01T12:53Z
+weekday,12,dublin,24,CATHAL BRUGHA STREET,4,60,0,0,2027-01-01T12:53Z
+weekday,12,dublin,25,MERRION SQUARE EAST,4,45,0,0,2027-01-01T12:53Z
+weekday,12,dublin,26,MERRION SQUARE WEST,4,80,0,4,2027-01-01T12:53Z
+weekday,12,dublin,27,MOLESWORTH STREET,4,32,0,0,2027-01-01T12:53Z
+weekday,12,dublin,28,MOUNTJOY SQUARE WEST,4,0,4,0,2027-01-01T12:53Z
+weekday,12,dublin,29,ORMOND QUAY UPPER,4,110,0,3,2027-01-01T12:53Z
+weekday,12,dublin,3,BOLTON STREET,4,1,3,0,2027-01-01T12:53Z
+weekday,12,dublin,31,PARNELL STREET,4,52,0,0,2027-01-01T12:53Z
+weekday,12,dublin,32,PEARSE STREET,4,104,0,0,2027-01-01T12:53Z
+weekday,12,dublin,33,PRINCES STREET / O'CONNELL STREET,4,6,0,0,2027-01-01T12:53Z
+weekday,12,dublin,34,LENNOX STREET,4,21,0,0,2027-01-01T12:53Z
+weekday,12,dublin,35,SMITHFIELD,4,97,0,0,2027-01-01T12:53Z
+weekday,12,dublin,36,ST. STEPHEN'S GREEN EAST,4,124,0,0,2027-01-01T12:53Z
+weekday,12,dublin,37,ST. STEPHEN'S GREEN SOUTH,4,68,0,0,2027-01-01T12:53Z
+weekday,12,dublin,38,TALBOT STREET,4,66,0,0,2027-01-01T12:53Z
+weekday,12,dublin,39,WILTON TERRACE,4,46,0,0,2027-01-01T12:53Z
+weekday,12,dublin,4,GREEK STREET,4,40,0,0,2027-01-01T12:53Z
+weekday,12,dublin,40,JERVIS STREET,4,51,0,0,2027-01-01T12:53Z
+weekday,12,dublin,41,HARCOURT TERRACE,4,0,4,0,2027-01-01T12:53Z
+weekday,12,dublin,42,SMITHFIELD NORTH,4,71,0,0,2027-01-01T12:53Z
+weekday,12,dublin,43,PORTOBELLO ROAD,4,0,4,0,2027-01-01T12:53Z
+weekday,12,dublin,44,UPPER SHERRARD STREET,4,0,4,0,2027-01-01T12:53Z
+weekday,12,dublin,45,DEVERELL PLACE,4,40,0,0,2027-01-01T12:53Z
+weekday,12,dublin,47,HERBERT STREET,4,4,0,0,2027-01-01T12:53Z
+weekday,12,dublin,48,EXCISE WALK,4,4,0,0,2027-01-01T12:53Z
+weekday,12,dublin,49,GUILD STREET,4,30,0,0,2027-01-01T12:53Z
+weekday,12,dublin,5,CHARLEMONT PLACE,4,80,0,0,2027-01-01T12:53Z
+weekday,12,dublin,50,GEORGES LANE,4,82,0,0,2027-01-01T12:53Z
+weekday,12,dublin,51,YORK STREET WEST,4,100,0,0,2027-01-01T12:53Z
+weekday,12,dublin,52,YORK STREET EAST,4,40,0,0,2027-01-01T12:53Z
+weekday,12,dublin,53,NEWMAN HOUSE,4,68,0,0,2027-01-01T12:53Z
+weekday,12,dublin,54,CLONMEL STREET,4,20,0,0,2027-01-01T12:53Z
+weekday,12,dublin,55,HATCH STREET,4,8,0,0,2027-01-01T12:53Z
+weekday,12,dublin,56,MOUNT STREET LOWER,4,52,0,0,2027-01-01T12:53Z
+weekday,12,dublin,57,GRATTAN STREET,4,12,0,0,2027-01-01T12:53Z
+weekday,12,dublin,58,SIR PATRICK DUN'S,4,132,0,0,2027-01-01T12:53Z
+weekday,12,dublin,59,DENMARK STREET GREAT,4,8,0,0,2027-01-01T12:53Z
+weekday,12,dublin,6,CHRISTCHURCH PLACE,4,44,0,0,2027-01-01T12:53Z
+weekday,12,dublin,60,NORTH CIRCULAR ROAD,4,44,0,0,2027-01-01T12:53Z
+weekday,12,dublin,61,HARDWICKE PLACE,4,0,4,0,2027-01-01T12:53Z
+weekday,12,dublin,62,LIME STREET,4,16,0,0,2027-01-01T12:53Z
+weekday,12,dublin,63,FENIAN STREET,4,80,0,0,2027-01-01T12:53Z
+weekday,12,dublin,64,SANDWITH STREET,4,60,0,0,2027-01-01T12:53Z
+weekday,12,dublin,65,CONVENTION CENTRE,4,18,0,0,2027-01-01T12:53Z
+weekday,12,dublin,66,NEW CENTRAL BANK,4,18,0,0,2027-01-01T12:53Z
+weekday,12,dublin,67,THE POINT,4,153,0,0,2027-01-01T12:53Z
+weekday,12,dublin,68,HANOVER QUAY,4,65,0,0,2027-01-01T12:53Z
+weekday,12,dublin,69,GRAND CANAL DOCK,4,154,0,0,2027-01-01T12:53Z
+weekday,12,dublin,7,HIGH STREET,4,0,4,0,2027-01-01T12:53Z
+weekday,12,dublin,70,BARROW STREET,4,84,0,4,2027-01-01T12:53Z
+weekday,12,dublin,71,KEVIN STREET,4,96,0,0,2027-01-01T12:53Z
+weekday,12,dublin,72,JOHN STREET WEST,4,80,0,0,2027-01-01T12:53Z
+weekday,12,dublin,73,FRANCIS STREET,4,28,0,0,2027-01-01T12:53Z
+weekday,12,dublin,74,OLIVER BOND STREET,4,78,0,0,2027-01-01T12:53Z
+weekday,12,dublin,75,JAMES STREET,4,83,0,0,2027-01-01T12:53Z
+weekday,12,dublin,76,MARKET STREET SOUTH,4,71,0,0,2027-01-01T12:53Z
+weekday,12,dublin,77,WOLFE TONE STREET,4,17,0,0,2027-01-01T12:53Z
+weekday,12,dublin,78,MATER HOSPITAL,4,13,0,0,2027-01-01T12:53Z
+weekday,12,dublin,79,ECCLES STREET EAST,4,4,0,0,2027-01-01T12:53Z
+weekday,12,dublin,8,CUSTOM HOUSE QUAY,4,46,0,0,2027-01-01T12:53Z
+weekday,12,dublin,80,ST JAMES HOSPITAL (LUAS),4,99,0,0,2027-01-01T12:53Z
+weekday,12,dublin,82,MOUNT BROWN,4,12,0,0,2027-01-01T12:53Z
+weekday,12,dublin,83,EMMET ROAD,4,153,0,0,2027-01-01T12:53Z
+weekday,12,dublin,84,BROOKFIELD ROAD,4,76,0,0,2027-01-01T12:53Z
+weekday,12,dublin,85,ROTHE ABBEY,4,60,0,0,2027-01-01T12:53Z
+weekday,12,dublin,86,PARKGATE STREET,4,54,0,0,2027-01-01T12:53Z
+weekday,12,dublin,87,COLLINS BARRACKS MUSEUM,4,82,0,0,2027-01-01T12:53Z
+weekday,12,dublin,88,BLACKHALL PLACE,4,16,0,0,2027-01-01T12:53Z
+weekday,12,dublin,89,FITZWILLIAM SQUARE EAST,4,4,0,0,2027-01-01T12:53Z
+weekday,12,dublin,9,EXCHEQUER STREET,4,33,0,0,2027-01-01T12:53Z
+weekday,12,dublin,90,BENSON STREET,4,32,0,0,2027-01-01T12:53Z
+weekday,12,dublin,91,SOUTH DOCK ROAD,4,18,0,0,2027-01-01T12:53Z
+weekday,12,dublin,93,HEUSTON STATION (CENTRAL),4,68,0,0,2027-01-01T12:53Z
+weekday,12,dublin,94,HEUSTON STATION (CAR PARK),4,4,0,0,2027-01-01T12:53Z
+weekday,12,dublin,95,ROYAL HOSPITAL,4,117,0,0,2027-01-01T12:53Z
+weekday,12,dublin,96,KILMAINHAM LANE,4,48,0,0,2027-01-01T12:53Z
+weekday,12,dublin,97,KILMAINHAM GAOL,4,69,0,0,2027-01-01T12:53Z
+weekday,12,dublin,98,FREDERICK STREET SOUTH,4,32,0,0,2027-01-01T12:53Z
+weekday,12,dublin,99,CITY QUAY,4,0,4,0,2027-01-01T12:53Z
+weekday,13,belfast,8270,Victoria Square,4,4,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8271,Linenhall/Donegall Square South,4,0,4,0,2027-01-01T13:52Z
+weekday,13,belfast,8272,Arthur Street/Chichester Street,4,8,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8273,City Hall,4,8,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8274,Waterworks,4,24,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8276,Gasworks (Lagan Towpath),4,12,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8277,Grove Wellbeing Centre,4,4,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8278,Gasworks (Cromac Street),4,7,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8279,Donegall Quay,4,8,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8280,Alfred Street,4,4,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8281,Royal Victoria Hospital,4,36,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8282,Elms Village,4,6,1,0,2027-01-01T13:52Z
+weekday,13,belfast,8283,Lanyon Station Mays Meadow,4,4,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8284,Queens University/Botanic Gardens,4,48,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8285,Antrim Road/Duncairn Centre,4,4,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8286,Cotton Court,4,4,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8288,Millfield/Divis Street,4,14,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8289,Carrick Hill/St Patricks Church,4,16,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8290,Glencairn,4,20,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8291,Corporation Square,4,16,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8292,Ulster University,4,4,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8293,Olympia,4,22,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8294,Blackstaff Square,4,4,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8295,Falls Road,4,20,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8296,Titanic Belfast Met,4,32,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8297,Ormeau Park,4,50,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8298,Bradbury Place,4,5,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8299,Odyssey/Sydenham Road,4,32,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8300,Botanic Avenue,4,28,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8301,Ormeau Road/Rosetta Roundabout,4,39,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8302,Castle Place/Royal Avenue,4,0,4,0,2027-01-01T13:52Z
+weekday,13,belfast,8303,Drumglass,4,20,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8304,Belfast City Hospital,4,23,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8305,Great Victoria Street/Hope Street,4,8,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8306,Stranmillis,4,10,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8308,Titanic Walkway,4,24,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8309,Mater Hospital/Crumlin Road,4,20,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8310,AllState,4,27,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8312,Bankmore,4,11,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8313,Grosvenor Road/Servia Street,4,20,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8314,Royal Avenue/Castlecourt,4,4,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8315,Titanic Train Halt/Sydenham Road,4,32,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8316,York Street Station,4,52,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8317,Shankill Leisure Centre,4,8,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8318,Carlisle Circus,4,4,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8319,College Square East,4,4,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8321,Kennedy Centre,4,35,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8322,Sandown Road,4,16,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8323,Skainos,4,0,4,0,2027-01-01T13:52Z
+weekday,13,belfast,8324,Lisnasharragh Leisure Centre,4,46,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8325,CS Lewis,4,64,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8326,Castlereagh Road,4,60,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8327,Falls Road/Colaiste Feirste,4,28,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8328,Connswater,4,8,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8329,Waterfront,4,16,0,0,2027-01-01T13:52Z
+weekday,13,belfast,8376,Queens Students Union,4,5,0,0,2027-01-01T13:52Z
+weekday,13,belfast,9535,Loftlines,4,6,0,0,2027-01-01T13:52Z
+weekday,13,belfast,9556,Grand Central Stn - Saltwater Square,4,22,0,0,2027-01-01T13:52Z
+weekday,13,dublin,1,CLARENDON ROW,4,77,0,0,2027-01-01T13:52Z
+weekday,13,dublin,10,DAME STREET,4,61,0,2,2027-01-01T13:52Z
+weekday,13,dublin,100,HEUSTON BRIDGE (SOUTH),4,92,0,0,2027-01-01T13:52Z
+weekday,13,dublin,101,KING STREET NORTH,4,32,0,0,2027-01-01T13:52Z
+weekday,13,dublin,102,WESTERN WAY,4,31,0,0,2027-01-01T13:52Z
+weekday,13,dublin,103,GRANGEGORMAN LOWER (SOUTH),4,28,0,0,2027-01-01T13:52Z
+weekday,13,dublin,104,GRANGEGORMAN LOWER (CENTRAL),4,12,0,0,2027-01-01T13:52Z
+weekday,13,dublin,105,GRANGEGORMAN LOWER (NORTH),4,64,0,0,2027-01-01T13:52Z
+weekday,13,dublin,106,RATHDOWN ROAD,4,45,0,0,2027-01-01T13:52Z
+weekday,13,dublin,107,CHARLEVILLE ROAD,4,0,4,0,2027-01-01T13:52Z
+weekday,13,dublin,108,AVONDALE ROAD,4,65,0,0,2027-01-01T13:52Z
+weekday,13,dublin,109,BUCKINGHAM STREET LOWER,4,16,0,0,2027-01-01T13:52Z
+weekday,13,dublin,11,EARLSFORT TERRACE,4,64,0,0,2027-01-01T13:52Z
+weekday,13,dublin,110,PHIBSBOROUGH ROAD,4,36,0,0,2027-01-01T13:52Z
+weekday,13,dublin,111,MOUNTJOY SQUARE EAST,4,3,1,0,2027-01-01T13:52Z
+weekday,13,dublin,112,NORTH CIRCULAR ROAD (O'CONNELL'S),4,1,3,0,2027-01-01T13:52Z
+weekday,13,dublin,113,MERRION SQUARE SOUTH,4,22,0,0,2027-01-01T13:52Z
+weekday,13,dublin,114,WILTON TERRACE (PARK),4,61,0,0,2027-01-01T13:52Z
+weekday,13,dublin,115,KILLARNEY STREET,4,105,0,0,2027-01-01T13:52Z
+weekday,13,dublin,116,BROADSTONE,4,24,0,0,2027-01-01T13:52Z
+weekday,13,dublin,117,HANOVER QUAY EAST,4,12,0,0,2027-01-01T13:52Z
+weekday,13,dublin,12,ECCLES STREET,4,12,0,0,2027-01-01T13:52Z
+weekday,13,dublin,13,FITZWILLIAM SQUARE WEST,4,104,0,0,2027-01-01T13:52Z
+weekday,13,dublin,14,FOWNES STREET UPPER,4,112,0,1,2027-01-01T13:52Z
+weekday,13,dublin,15,HARDWICKE STREET,4,5,2,0,2027-01-01T13:52Z
+weekday,13,dublin,16,GEORGES QUAY,4,35,0,0,2027-01-01T13:52Z
+weekday,13,dublin,17,GOLDEN LANE,4,36,0,0,2027-01-01T13:52Z
+weekday,13,dublin,18,GRANTHAM STREET,4,20,0,0,2027-01-01T13:52Z
+weekday,13,dublin,19,HERBERT PLACE,4,86,0,0,2027-01-01T13:52Z
+weekday,13,dublin,2,BLESSINGTON STREET,4,1,3,0,2027-01-01T13:52Z
+weekday,13,dublin,20,JAMES STREET EAST,4,16,0,0,2027-01-01T13:52Z
+weekday,13,dublin,21,LEINSTER STREET SOUTH,4,10,0,0,2027-01-01T13:52Z
+weekday,13,dublin,22,TOWNSEND STREET,4,26,0,0,2027-01-01T13:52Z
+weekday,13,dublin,23,CUSTOM HOUSE,4,48,0,0,2027-01-01T13:52Z
+weekday,13,dublin,24,CATHAL BRUGHA STREET,4,55,0,0,2027-01-01T13:52Z
+weekday,13,dublin,25,MERRION SQUARE EAST,4,46,0,0,2027-01-01T13:52Z
+weekday,13,dublin,26,MERRION SQUARE WEST,4,80,0,4,2027-01-01T13:52Z
+weekday,13,dublin,27,MOLESWORTH STREET,4,28,0,0,2027-01-01T13:52Z
+weekday,13,dublin,28,MOUNTJOY SQUARE WEST,4,0,4,0,2027-01-01T13:52Z
+weekday,13,dublin,29,ORMOND QUAY UPPER,4,98,0,0,2027-01-01T13:52Z
+weekday,13,dublin,3,BOLTON STREET,4,0,4,0,2027-01-01T13:52Z
+weekday,13,dublin,31,PARNELL STREET,4,51,0,0,2027-01-01T13:52Z
+weekday,13,dublin,32,PEARSE STREET,4,107,0,0,2027-01-01T13:52Z
+weekday,13,dublin,33,PRINCES STREET / O'CONNELL STREET,4,3,2,0,2027-01-01T13:52Z
+weekday,13,dublin,34,LENNOX STREET,4,18,0,0,2027-01-01T13:52Z
+weekday,13,dublin,35,SMITHFIELD,4,74,0,0,2027-01-01T13:52Z
+weekday,13,dublin,36,ST. STEPHEN'S GREEN EAST,4,124,0,0,2027-01-01T13:52Z
+weekday,13,dublin,37,ST. STEPHEN'S GREEN SOUTH,4,68,0,0,2027-01-01T13:52Z
+weekday,13,dublin,38,TALBOT STREET,4,62,0,0,2027-01-01T13:52Z
+weekday,13,dublin,39,WILTON TERRACE,4,42,0,0,2027-01-01T13:52Z
+weekday,13,dublin,4,GREEK STREET,4,39,0,0,2027-01-01T13:52Z
+weekday,13,dublin,40,JERVIS STREET,4,57,0,0,2027-01-01T13:52Z
+weekday,13,dublin,41,HARCOURT TERRACE,4,0,4,0,2027-01-01T13:52Z
+weekday,13,dublin,42,SMITHFIELD NORTH,4,72,0,0,2027-01-01T13:52Z
+weekday,13,dublin,43,PORTOBELLO ROAD,4,3,1,0,2027-01-01T13:52Z
+weekday,13,dublin,44,UPPER SHERRARD STREET,4,0,4,0,2027-01-01T13:52Z
+weekday,13,dublin,45,DEVERELL PLACE,4,40,0,0,2027-01-01T13:52Z
+weekday,13,dublin,47,HERBERT STREET,4,4,0,0,2027-01-01T13:52Z
+weekday,13,dublin,48,EXCISE WALK,4,11,0,0,2027-01-01T13:52Z
+weekday,13,dublin,49,GUILD STREET,4,24,0,0,2027-01-01T13:52Z
+weekday,13,dublin,5,CHARLEMONT PLACE,4,71,0,0,2027-01-01T13:52Z
+weekday,13,dublin,50,GEORGES LANE,4,78,0,0,2027-01-01T13:52Z
+weekday,13,dublin,51,YORK STREET WEST,4,101,0,0,2027-01-01T13:52Z
+weekday,13,dublin,52,YORK STREET EAST,4,40,0,0,2027-01-01T13:52Z
+weekday,13,dublin,53,NEWMAN HOUSE,4,68,0,0,2027-01-01T13:52Z
+weekday,13,dublin,54,CLONMEL STREET,4,27,0,0,2027-01-01T13:52Z
+weekday,13,dublin,55,HATCH STREET,4,6,0,0,2027-01-01T13:52Z
+weekday,13,dublin,56,MOUNT STREET LOWER,4,46,0,0,2027-01-01T13:52Z
+weekday,13,dublin,57,GRATTAN STREET,4,12,0,0,2027-01-01T13:52Z
+weekday,13,dublin,58,SIR PATRICK DUN'S,4,133,0,0,2027-01-01T13:52Z
+weekday,13,dublin,59,DENMARK STREET GREAT,4,7,0,0,2027-01-01T13:52Z
+weekday,13,dublin,6,CHRISTCHURCH PLACE,4,50,0,0,2027-01-01T13:52Z
+weekday,13,dublin,60,NORTH CIRCULAR ROAD,4,39,0,0,2027-01-01T13:52Z
+weekday,13,dublin,61,HARDWICKE PLACE,4,0,4,0,2027-01-01T13:52Z
+weekday,13,dublin,62,LIME STREET,4,14,0,0,2027-01-01T13:52Z
+weekday,13,dublin,63,FENIAN STREET,4,80,0,0,2027-01-01T13:52Z
+weekday,13,dublin,64,SANDWITH STREET,4,60,0,0,2027-01-01T13:52Z
+weekday,13,dublin,65,CONVENTION CENTRE,4,16,0,0,2027-01-01T13:52Z
+weekday,13,dublin,66,NEW CENTRAL BANK,4,4,1,0,2027-01-01T13:52Z
+weekday,13,dublin,67,THE POINT,4,157,0,2,2027-01-01T13:52Z
+weekday,13,dublin,68,HANOVER QUAY,4,62,0,0,2027-01-01T13:52Z
+weekday,13,dublin,69,GRAND CANAL DOCK,4,155,0,1,2027-01-01T13:52Z
+weekday,13,dublin,7,HIGH STREET,4,0,4,0,2027-01-01T13:52Z
+weekday,13,dublin,70,BARROW STREET,4,84,0,4,2027-01-01T13:52Z
+weekday,13,dublin,71,KEVIN STREET,4,89,0,0,2027-01-01T13:52Z
+weekday,13,dublin,72,JOHN STREET WEST,4,80,0,0,2027-01-01T13:52Z
+weekday,13,dublin,73,FRANCIS STREET,4,27,0,0,2027-01-01T13:52Z
+weekday,13,dublin,74,OLIVER BOND STREET,4,80,0,0,2027-01-01T13:52Z
+weekday,13,dublin,75,JAMES STREET,4,80,0,0,2027-01-01T13:52Z
+weekday,13,dublin,76,MARKET STREET SOUTH,4,71,0,0,2027-01-01T13:52Z
+weekday,13,dublin,77,WOLFE TONE STREET,4,21,0,0,2027-01-01T13:52Z
+weekday,13,dublin,78,MATER HOSPITAL,4,16,0,0,2027-01-01T13:52Z
+weekday,13,dublin,79,ECCLES STREET EAST,4,4,0,0,2027-01-01T13:52Z
+weekday,13,dublin,8,CUSTOM HOUSE QUAY,4,62,0,0,2027-01-01T13:52Z
+weekday,13,dublin,80,ST JAMES HOSPITAL (LUAS),4,100,0,0,2027-01-01T13:52Z
+weekday,13,dublin,82,MOUNT BROWN,4,10,0,0,2027-01-01T13:52Z
+weekday,13,dublin,83,EMMET ROAD,4,150,0,0,2027-01-01T13:52Z
+weekday,13,dublin,84,BROOKFIELD ROAD,4,77,0,0,2027-01-01T13:52Z
+weekday,13,dublin,85,ROTHE ABBEY,4,60,0,0,2027-01-01T13:52Z
+weekday,13,dublin,86,PARKGATE STREET,4,73,0,0,2027-01-01T13:52Z
+weekday,13,dublin,87,COLLINS BARRACKS MUSEUM,4,81,0,0,2027-01-01T13:52Z
+weekday,13,dublin,88,BLACKHALL PLACE,4,16,0,0,2027-01-01T13:52Z
+weekday,13,dublin,89,FITZWILLIAM SQUARE EAST,4,4,0,0,2027-01-01T13:52Z
+weekday,13,dublin,9,EXCHEQUER STREET,4,52,0,0,2027-01-01T13:52Z
+weekday,13,dublin,90,BENSON STREET,4,35,0,0,2027-01-01T13:52Z
+weekday,13,dublin,91,SOUTH DOCK ROAD,4,16,0,0,2027-01-01T13:52Z
+weekday,13,dublin,93,HEUSTON STATION (CENTRAL),4,68,0,0,2027-01-01T13:52Z
+weekday,13,dublin,94,HEUSTON STATION (CAR PARK),4,4,0,0,2027-01-01T13:52Z
+weekday,13,dublin,95,ROYAL HOSPITAL,4,102,0,0,2027-01-01T13:52Z
+weekday,13,dublin,96,KILMAINHAM LANE,4,44,0,0,2027-01-01T13:52Z
+weekday,13,dublin,97,KILMAINHAM GAOL,4,74,0,0,2027-01-01T13:52Z
+weekday,13,dublin,98,FREDERICK STREET SOUTH,4,30,0,0,2027-01-01T13:52Z
+weekday,13,dublin,99,CITY QUAY,4,0,4,0,2027-01-01T13:52Z
+weekday,14,belfast,8270,Victoria Square,4,4,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8271,Linenhall/Donegall Square South,4,0,4,0,2027-01-01T14:52Z
+weekday,14,belfast,8272,Arthur Street/Chichester Street,4,12,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8273,City Hall,4,5,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8274,Waterworks,4,26,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8276,Gasworks (Lagan Towpath),4,12,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8277,Grove Wellbeing Centre,4,4,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8278,Gasworks (Cromac Street),4,4,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8279,Donegall Quay,4,10,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8280,Alfred Street,4,4,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8281,Royal Victoria Hospital,4,38,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8282,Elms Village,4,0,4,0,2027-01-01T14:52Z
+weekday,14,belfast,8283,Lanyon Station Mays Meadow,4,6,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8284,Queens University/Botanic Gardens,4,49,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8285,Antrim Road/Duncairn Centre,4,4,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8286,Cotton Court,4,4,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8288,Millfield/Divis Street,4,16,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8289,Carrick Hill/St Patricks Church,4,5,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8290,Glencairn,4,20,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8291,Corporation Square,4,16,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8292,Ulster University,4,4,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8293,Olympia,4,24,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8294,Blackstaff Square,4,4,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8295,Falls Road,4,20,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8296,Titanic Belfast Met,4,28,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8297,Ormeau Park,4,59,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8298,Bradbury Place,4,11,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8299,Odyssey/Sydenham Road,4,26,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8300,Botanic Avenue,4,31,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8301,Ormeau Road/Rosetta Roundabout,4,37,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8302,Castle Place/Royal Avenue,4,4,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8303,Drumglass,4,11,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8304,Belfast City Hospital,4,19,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8305,Great Victoria Street/Hope Street,4,9,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8306,Stranmillis,4,8,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8308,Titanic Walkway,4,24,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8309,Mater Hospital/Crumlin Road,4,16,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8310,AllState,4,26,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8312,Bankmore,4,8,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8313,Grosvenor Road/Servia Street,4,20,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8314,Royal Avenue/Castlecourt,4,1,3,0,2027-01-01T14:52Z
+weekday,14,belfast,8315,Titanic Train Halt/Sydenham Road,4,32,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8316,York Street Station,4,53,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8317,Shankill Leisure Centre,4,6,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8318,Carlisle Circus,4,4,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8319,College Square East,4,4,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8321,Kennedy Centre,4,33,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8322,Sandown Road,4,16,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8323,Skainos,4,0,4,0,2027-01-01T14:52Z
+weekday,14,belfast,8324,Lisnasharragh Leisure Centre,4,44,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8325,CS Lewis,4,66,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8326,Castlereagh Road,4,60,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8327,Falls Road/Colaiste Feirste,4,28,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8328,Connswater,4,8,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8329,Waterfront,4,17,0,0,2027-01-01T14:52Z
+weekday,14,belfast,8376,Queens Students Union,4,7,0,0,2027-01-01T14:52Z
+weekday,14,belfast,9535,Loftlines,4,4,0,0,2027-01-01T14:52Z
+weekday,14,belfast,9556,Grand Central Stn - Saltwater Square,4,24,0,0,2027-01-01T14:52Z
+weekday,14,dublin,1,CLARENDON ROW,4,80,0,0,2027-01-01T14:52Z
+weekday,14,dublin,10,DAME STREET,4,60,0,2,2027-01-01T14:52Z
+weekday,14,dublin,100,HEUSTON BRIDGE (SOUTH),4,91,0,0,2027-01-01T14:52Z
+weekday,14,dublin,101,KING STREET NORTH,4,32,0,0,2027-01-01T14:52Z
+weekday,14,dublin,102,WESTERN WAY,4,27,0,0,2027-01-01T14:52Z
+weekday,14,dublin,103,GRANGEGORMAN LOWER (SOUTH),4,28,0,0,2027-01-01T14:52Z
+weekday,14,dublin,104,GRANGEGORMAN LOWER (CENTRAL),4,12,0,0,2027-01-01T14:52Z
+weekday,14,dublin,105,GRANGEGORMAN LOWER (NORTH),4,64,0,0,2027-01-01T14:52Z
+weekday,14,dublin,106,RATHDOWN ROAD,4,38,0,0,2027-01-01T14:52Z
+weekday,14,dublin,107,CHARLEVILLE ROAD,4,0,4,0,2027-01-01T14:52Z
+weekday,14,dublin,108,AVONDALE ROAD,4,57,0,0,2027-01-01T14:52Z
+weekday,14,dublin,109,BUCKINGHAM STREET LOWER,4,18,0,0,2027-01-01T14:52Z
+weekday,14,dublin,11,EARLSFORT TERRACE,4,64,0,0,2027-01-01T14:52Z
+weekday,14,dublin,110,PHIBSBOROUGH ROAD,4,36,0,0,2027-01-01T14:52Z
+weekday,14,dublin,111,MOUNTJOY SQUARE EAST,4,4,0,0,2027-01-01T14:52Z
+weekday,14,dublin,112,NORTH CIRCULAR ROAD (O'CONNELL'S),4,0,4,0,2027-01-01T14:52Z
+weekday,14,dublin,113,MERRION SQUARE SOUTH,4,22,0,0,2027-01-01T14:52Z
+weekday,14,dublin,114,WILTON TERRACE (PARK),4,63,0,0,2027-01-01T14:52Z
+weekday,14,dublin,115,KILLARNEY STREET,4,100,0,0,2027-01-01T14:52Z
+weekday,14,dublin,116,BROADSTONE,4,24,0,0,2027-01-01T14:52Z
+weekday,14,dublin,117,HANOVER QUAY EAST,4,12,0,0,2027-01-01T14:52Z
+weekday,14,dublin,12,ECCLES STREET,4,10,0,0,2027-01-01T14:52Z
+weekday,14,dublin,13,FITZWILLIAM SQUARE WEST,4,104,0,0,2027-01-01T14:52Z
+weekday,14,dublin,14,FOWNES STREET UPPER,4,111,0,0,2027-01-01T14:52Z
+weekday,14,dublin,15,HARDWICKE STREET,4,0,4,0,2027-01-01T14:52Z
+weekday,14,dublin,16,GEORGES QUAY,4,34,0,0,2027-01-01T14:52Z
+weekday,14,dublin,17,GOLDEN LANE,4,41,0,0,2027-01-01T14:52Z
+weekday,14,dublin,18,GRANTHAM STREET,4,11,0,0,2027-01-01T14:52Z
+weekday,14,dublin,19,HERBERT PLACE,4,97,0,0,2027-01-01T14:52Z
+weekday,14,dublin,2,BLESSINGTON STREET,4,1,3,0,2027-01-01T14:52Z
+weekday,14,dublin,20,JAMES STREET EAST,4,16,0,0,2027-01-01T14:52Z
+weekday,14,dublin,21,LEINSTER STREET SOUTH,4,6,0,0,2027-01-01T14:52Z
+weekday,14,dublin,22,TOWNSEND STREET,4,32,0,0,2027-01-01T14:52Z
+weekday,14,dublin,23,CUSTOM HOUSE,4,48,0,0,2027-01-01T14:52Z
+weekday,14,dublin,24,CATHAL BRUGHA STREET,4,53,0,0,2027-01-01T14:52Z
+weekday,14,dublin,25,MERRION SQUARE EAST,4,44,0,0,2027-01-01T14:52Z
+weekday,14,dublin,26,MERRION SQUARE WEST,4,80,0,4,2027-01-01T14:52Z
+weekday,14,dublin,27,MOLESWORTH STREET,4,33,0,0,2027-01-01T14:52Z
+weekday,14,dublin,28,MOUNTJOY SQUARE WEST,4,0,4,0,2027-01-01T14:52Z
+weekday,14,dublin,29,ORMOND QUAY UPPER,4,99,0,0,2027-01-01T14:52Z
+weekday,14,dublin,3,BOLTON STREET,4,0,4,0,2027-01-01T14:52Z
+weekday,14,dublin,31,PARNELL STREET,4,53,0,0,2027-01-01T14:52Z
+weekday,14,dublin,32,PEARSE STREET,4,57,0,0,2027-01-01T14:52Z
+weekday,14,dublin,33,PRINCES STREET / O'CONNELL STREET,4,15,0,0,2027-01-01T14:52Z
+weekday,14,dublin,34,LENNOX STREET,4,14,0,0,2027-01-01T14:52Z
+weekday,14,dublin,35,SMITHFIELD,4,73,0,0,2027-01-01T14:52Z
+weekday,14,dublin,36,ST. STEPHEN'S GREEN EAST,4,125,0,0,2027-01-01T14:52Z
+weekday,14,dublin,37,ST. STEPHEN'S GREEN SOUTH,4,68,0,0,2027-01-01T14:52Z
+weekday,14,dublin,38,TALBOT STREET,4,64,0,0,2027-01-01T14:52Z
+weekday,14,dublin,39,WILTON TERRACE,4,32,0,0,2027-01-01T14:52Z
+weekday,14,dublin,4,GREEK STREET,4,39,0,0,2027-01-01T14:52Z
+weekday,14,dublin,40,JERVIS STREET,4,55,0,0,2027-01-01T14:52Z
+weekday,14,dublin,41,HARCOURT TERRACE,4,0,4,0,2027-01-01T14:52Z
+weekday,14,dublin,42,SMITHFIELD NORTH,4,77,0,0,2027-01-01T14:52Z
+weekday,14,dublin,43,PORTOBELLO ROAD,4,3,2,0,2027-01-01T14:52Z
+weekday,14,dublin,44,UPPER SHERRARD STREET,4,3,2,0,2027-01-01T14:52Z
+weekday,14,dublin,45,DEVERELL PLACE,4,40,0,0,2027-01-01T14:52Z
+weekday,14,dublin,47,HERBERT STREET,4,4,0,0,2027-01-01T14:52Z
+weekday,14,dublin,48,EXCISE WALK,4,8,0,0,2027-01-01T14:52Z
+weekday,14,dublin,49,GUILD STREET,4,22,0,0,2027-01-01T14:52Z
+weekday,14,dublin,5,CHARLEMONT PLACE,4,77,0,0,2027-01-01T14:52Z
+weekday,14,dublin,50,GEORGES LANE,4,79,0,0,2027-01-01T14:52Z
+weekday,14,dublin,51,YORK STREET WEST,4,104,0,0,2027-01-01T14:52Z
+weekday,14,dublin,52,YORK STREET EAST,4,40,0,0,2027-01-01T14:52Z
+weekday,14,dublin,53,NEWMAN HOUSE,4,68,0,0,2027-01-01T14:52Z
+weekday,14,dublin,54,CLONMEL STREET,4,28,0,0,2027-01-01T14:52Z
+weekday,14,dublin,55,HATCH STREET,4,4,0,0,2027-01-01T14:52Z
+weekday,14,dublin,56,MOUNT STREET LOWER,4,47,0,0,2027-01-01T14:52Z
+weekday,14,dublin,57,GRATTAN STREET,4,13,0,0,2027-01-01T14:52Z
+weekday,14,dublin,58,SIR PATRICK DUN'S,4,132,0,0,2027-01-01T14:52Z
+weekday,14,dublin,59,DENMARK STREET GREAT,4,2,2,0,2027-01-01T14:52Z
+weekday,14,dublin,6,CHRISTCHURCH PLACE,4,54,0,0,2027-01-01T14:52Z
+weekday,14,dublin,60,NORTH CIRCULAR ROAD,4,32,0,0,2027-01-01T14:52Z
+weekday,14,dublin,61,HARDWICKE PLACE,4,0,4,0,2027-01-01T14:52Z
+weekday,14,dublin,62,LIME STREET,4,3,1,0,2027-01-01T14:52Z
+weekday,14,dublin,63,FENIAN STREET,4,84,0,0,2027-01-01T14:52Z
+weekday,14,dublin,64,SANDWITH STREET,4,60,0,0,2027-01-01T14:52Z
+weekday,14,dublin,65,CONVENTION CENTRE,4,16,0,0,2027-01-01T14:52Z
+weekday,14,dublin,66,NEW CENTRAL BANK,4,9,0,0,2027-01-01T14:52Z
+weekday,14,dublin,67,THE POINT,4,148,0,0,2027-01-01T14:52Z
+weekday,14,dublin,68,HANOVER QUAY,4,61,0,0,2027-01-01T14:52Z
+weekday,14,dublin,69,GRAND CANAL DOCK,4,154,0,0,2027-01-01T14:52Z
+weekday,14,dublin,7,HIGH STREET,4,1,3,0,2027-01-01T14:52Z
+weekday,14,dublin,70,BARROW STREET,4,80,0,0,2027-01-01T14:52Z
+weekday,14,dublin,71,KEVIN STREET,4,70,0,0,2027-01-01T14:52Z
+weekday,14,dublin,72,JOHN STREET WEST,4,80,0,0,2027-01-01T14:52Z
+weekday,14,dublin,73,FRANCIS STREET,4,40,0,0,2027-01-01T14:52Z
+weekday,14,dublin,74,OLIVER BOND STREET,4,80,0,0,2027-01-01T14:52Z
+weekday,14,dublin,75,JAMES STREET,4,74,0,0,2027-01-01T14:52Z
+weekday,14,dublin,76,MARKET STREET SOUTH,4,59,0,0,2027-01-01T14:52Z
+weekday,14,dublin,77,WOLFE TONE STREET,4,20,0,0,2027-01-01T14:52Z
+weekday,14,dublin,78,MATER HOSPITAL,4,16,0,0,2027-01-01T14:52Z
+weekday,14,dublin,79,ECCLES STREET EAST,4,4,0,0,2027-01-01T14:52Z
+weekday,14,dublin,8,CUSTOM HOUSE QUAY,4,64,0,0,2027-01-01T14:52Z
+weekday,14,dublin,80,ST JAMES HOSPITAL (LUAS),4,102,0,0,2027-01-01T14:52Z
+weekday,14,dublin,82,MOUNT BROWN,4,4,0,0,2027-01-01T14:52Z
+weekday,14,dublin,83,EMMET ROAD,4,150,0,0,2027-01-01T14:52Z
+weekday,14,dublin,84,BROOKFIELD ROAD,4,79,0,0,2027-01-01T14:52Z
+weekday,14,dublin,85,ROTHE ABBEY,4,58,0,0,2027-01-01T14:52Z
+weekday,14,dublin,86,PARKGATE STREET,4,119,0,0,2027-01-01T14:52Z
+weekday,14,dublin,87,COLLINS BARRACKS MUSEUM,4,87,0,0,2027-01-01T14:52Z
+weekday,14,dublin,88,BLACKHALL PLACE,4,16,0,0,2027-01-01T14:52Z
+weekday,14,dublin,89,FITZWILLIAM SQUARE EAST,4,4,0,0,2027-01-01T14:52Z
+weekday,14,dublin,9,EXCHEQUER STREET,4,71,0,0,2027-01-01T14:52Z
+weekday,14,dublin,90,BENSON STREET,4,49,0,0,2027-01-01T14:52Z
+weekday,14,dublin,91,SOUTH DOCK ROAD,4,18,0,0,2027-01-01T14:52Z
+weekday,14,dublin,93,HEUSTON STATION (CENTRAL),4,68,0,0,2027-01-01T14:52Z
+weekday,14,dublin,94,HEUSTON STATION (CAR PARK),4,4,0,0,2027-01-01T14:52Z
+weekday,14,dublin,95,ROYAL HOSPITAL,4,99,0,0,2027-01-01T14:52Z
+weekday,14,dublin,96,KILMAINHAM LANE,4,44,0,0,2027-01-01T14:52Z
+weekday,14,dublin,97,KILMAINHAM GAOL,4,68,0,0,2027-01-01T14:52Z
+weekday,14,dublin,98,FREDERICK STREET SOUTH,4,28,0,0,2027-01-01T14:52Z
+weekday,14,dublin,99,CITY QUAY,4,0,4,0,2027-01-01T14:52Z
+weekday,15,belfast,8270,Victoria Square,4,2,2,0,2027-01-01T15:52Z
+weekday,15,belfast,8271,Linenhall/Donegall Square South,4,0,4,0,2027-01-01T15:52Z
+weekday,15,belfast,8272,Arthur Street/Chichester Street,4,12,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8273,City Hall,4,4,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8274,Waterworks,4,28,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8276,Gasworks (Lagan Towpath),4,12,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8277,Grove Wellbeing Centre,4,4,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8278,Gasworks (Cromac Street),4,4,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8279,Donegall Quay,4,6,2,0,2027-01-01T15:52Z
+weekday,15,belfast,8280,Alfred Street,4,4,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8281,Royal Victoria Hospital,4,39,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8282,Elms Village,4,0,4,0,2027-01-01T15:52Z
+weekday,15,belfast,8283,Lanyon Station Mays Meadow,4,8,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8284,Queens University/Botanic Gardens,4,52,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8285,Antrim Road/Duncairn Centre,4,4,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8286,Cotton Court,4,9,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8288,Millfield/Divis Street,4,16,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8289,Carrick Hill/St Patricks Church,4,4,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8290,Glencairn,4,20,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8291,Corporation Square,4,16,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8292,Ulster University,4,8,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8293,Olympia,4,24,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8294,Blackstaff Square,4,4,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8295,Falls Road,4,28,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8296,Titanic Belfast Met,4,32,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8297,Ormeau Park,4,57,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8298,Bradbury Place,4,16,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8299,Odyssey/Sydenham Road,4,24,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8300,Botanic Avenue,4,28,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8301,Ormeau Road/Rosetta Roundabout,4,36,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8302,Castle Place/Royal Avenue,4,6,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8303,Drumglass,4,8,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8304,Belfast City Hospital,4,16,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8305,Great Victoria Street/Hope Street,4,9,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8306,Stranmillis,4,8,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8308,Titanic Walkway,4,24,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8309,Mater Hospital/Crumlin Road,4,16,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8310,AllState,4,20,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8312,Bankmore,4,5,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8313,Grosvenor Road/Servia Street,4,20,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8314,Royal Avenue/Castlecourt,4,4,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8315,Titanic Train Halt/Sydenham Road,4,32,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8316,York Street Station,4,56,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8317,Shankill Leisure Centre,4,6,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8318,Carlisle Circus,4,4,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8319,College Square East,4,4,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8321,Kennedy Centre,4,36,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8322,Sandown Road,4,16,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8323,Skainos,4,0,4,0,2027-01-01T15:52Z
+weekday,15,belfast,8324,Lisnasharragh Leisure Centre,4,43,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8325,CS Lewis,4,68,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8326,Castlereagh Road,4,63,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8327,Falls Road/Colaiste Feirste,4,28,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8328,Connswater,4,8,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8329,Waterfront,4,16,0,0,2027-01-01T15:52Z
+weekday,15,belfast,8376,Queens Students Union,4,6,0,0,2027-01-01T15:52Z
+weekday,15,belfast,9535,Loftlines,4,4,0,0,2027-01-01T15:52Z
+weekday,15,belfast,9556,Grand Central Stn - Saltwater Square,4,20,0,0,2027-01-01T15:52Z
+weekday,15,dublin,1,CLARENDON ROW,4,91,0,0,2027-01-01T15:52Z
+weekday,15,dublin,10,DAME STREET,4,59,0,0,2027-01-01T15:52Z
+weekday,15,dublin,100,HEUSTON BRIDGE (SOUTH),4,93,0,1,2027-01-01T15:52Z
+weekday,15,dublin,101,KING STREET NORTH,4,32,0,0,2027-01-01T15:52Z
+weekday,15,dublin,102,WESTERN WAY,4,24,0,0,2027-01-01T15:52Z
+weekday,15,dublin,103,GRANGEGORMAN LOWER (SOUTH),4,28,0,0,2027-01-01T15:52Z
+weekday,15,dublin,104,GRANGEGORMAN LOWER (CENTRAL),4,12,0,0,2027-01-01T15:52Z
+weekday,15,dublin,105,GRANGEGORMAN LOWER (NORTH),4,62,0,0,2027-01-01T15:52Z
+weekday,15,dublin,106,RATHDOWN ROAD,4,36,0,0,2027-01-01T15:52Z
+weekday,15,dublin,107,CHARLEVILLE ROAD,4,1,3,0,2027-01-01T15:52Z
+weekday,15,dublin,108,AVONDALE ROAD,4,48,0,0,2027-01-01T15:52Z
+weekday,15,dublin,109,BUCKINGHAM STREET LOWER,4,16,0,0,2027-01-01T15:52Z
+weekday,15,dublin,11,EARLSFORT TERRACE,4,68,0,0,2027-01-01T15:52Z
+weekday,15,dublin,110,PHIBSBOROUGH ROAD,4,36,0,0,2027-01-01T15:52Z
+weekday,15,dublin,111,MOUNTJOY SQUARE EAST,4,0,4,0,2027-01-01T15:52Z
+weekday,15,dublin,112,NORTH CIRCULAR ROAD (O'CONNELL'S),4,0,4,0,2027-01-01T15:52Z
+weekday,15,dublin,113,MERRION SQUARE SOUTH,4,24,0,0,2027-01-01T15:52Z
+weekday,15,dublin,114,WILTON TERRACE (PARK),4,68,0,0,2027-01-01T15:52Z
+weekday,15,dublin,115,KILLARNEY STREET,4,94,0,0,2027-01-01T15:52Z
+weekday,15,dublin,116,BROADSTONE,4,21,0,0,2027-01-01T15:52Z
+weekday,15,dublin,117,HANOVER QUAY EAST,4,14,0,0,2027-01-01T15:52Z
+weekday,15,dublin,12,ECCLES STREET,4,6,0,0,2027-01-01T15:52Z
+weekday,15,dublin,13,FITZWILLIAM SQUARE WEST,4,104,0,0,2027-01-01T15:52Z
+weekday,15,dublin,14,FOWNES STREET UPPER,4,117,0,1,2027-01-01T15:52Z
+weekday,15,dublin,15,HARDWICKE STREET,4,3,1,0,2027-01-01T15:52Z
+weekday,15,dublin,16,GEORGES QUAY,4,35,0,0,2027-01-01T15:52Z
+weekday,15,dublin,17,GOLDEN LANE,4,34,0,0,2027-01-01T15:52Z
+weekday,15,dublin,18,GRANTHAM STREET,4,12,0,0,2027-01-01T15:52Z
+weekday,15,dublin,19,HERBERT PLACE,4,108,0,0,2027-01-01T15:52Z
+weekday,15,dublin,2,BLESSINGTON STREET,4,0,4,0,2027-01-01T15:52Z
+weekday,15,dublin,20,JAMES STREET EAST,4,18,0,0,2027-01-01T15:52Z
+weekday,15,dublin,21,LEINSTER STREET SOUTH,4,3,2,0,2027-01-01T15:52Z
+weekday,15,dublin,22,TOWNSEND STREET,4,32,0,0,2027-01-01T15:52Z
+weekday,15,dublin,23,CUSTOM HOUSE,4,49,0,0,2027-01-01T15:52Z
+weekday,15,dublin,24,CATHAL BRUGHA STREET,4,59,0,0,2027-01-01T15:52Z
+weekday,15,dublin,25,MERRION SQUARE EAST,4,44,0,0,2027-01-01T15:52Z
+weekday,15,dublin,26,MERRION SQUARE WEST,4,78,0,2,2027-01-01T15:52Z
+weekday,15,dublin,27,MOLESWORTH STREET,4,24,0,0,2027-01-01T15:52Z
+weekday,15,dublin,28,MOUNTJOY SQUARE WEST,4,63,0,0,2027-01-01T15:52Z
+weekday,15,dublin,29,ORMOND QUAY UPPER,4,112,0,0,2027-01-01T15:52Z
+weekday,15,dublin,3,BOLTON STREET,4,10,0,0,2027-01-01T15:52Z
+weekday,15,dublin,31,PARNELL STREET,4,66,0,0,2027-01-01T15:52Z
+weekday,15,dublin,32,PEARSE STREET,4,36,0,0,2027-01-01T15:52Z
+weekday,15,dublin,33,PRINCES STREET / O'CONNELL STREET,4,19,0,0,2027-01-01T15:52Z
+weekday,15,dublin,34,LENNOX STREET,4,6,0,0,2027-01-01T15:52Z
+weekday,15,dublin,35,SMITHFIELD,4,76,0,0,2027-01-01T15:52Z
+weekday,15,dublin,36,ST. STEPHEN'S GREEN EAST,4,123,0,0,2027-01-01T15:52Z
+weekday,15,dublin,37,ST. STEPHEN'S GREEN SOUTH,4,80,0,0,2027-01-01T15:52Z
+weekday,15,dublin,38,TALBOT STREET,4,64,0,0,2027-01-01T15:52Z
+weekday,15,dublin,39,WILTON TERRACE,4,32,0,0,2027-01-01T15:52Z
+weekday,15,dublin,4,GREEK STREET,4,36,0,0,2027-01-01T15:52Z
+weekday,15,dublin,40,JERVIS STREET,4,51,0,0,2027-01-01T15:52Z
+weekday,15,dublin,41,HARCOURT TERRACE,4,0,4,0,2027-01-01T15:52Z
+weekday,15,dublin,42,SMITHFIELD NORTH,4,82,0,0,2027-01-01T15:52Z
+weekday,15,dublin,43,PORTOBELLO ROAD,4,1,3,0,2027-01-01T15:52Z
+weekday,15,dublin,44,UPPER SHERRARD STREET,4,8,0,0,2027-01-01T15:52Z
+weekday,15,dublin,45,DEVERELL PLACE,4,40,0,0,2027-01-01T15:52Z
+weekday,15,dublin,47,HERBERT STREET,4,4,0,0,2027-01-01T15:52Z
+weekday,15,dublin,48,EXCISE WALK,4,8,0,0,2027-01-01T15:52Z
+weekday,15,dublin,49,GUILD STREET,4,22,0,0,2027-01-01T15:52Z
+weekday,15,dublin,5,CHARLEMONT PLACE,4,83,0,0,2027-01-01T15:52Z
+weekday,15,dublin,50,GEORGES LANE,4,88,0,0,2027-01-01T15:52Z
+weekday,15,dublin,51,YORK STREET WEST,4,106,0,0,2027-01-01T15:52Z
+weekday,15,dublin,52,YORK STREET EAST,4,40,0,0,2027-01-01T15:52Z
+weekday,15,dublin,53,NEWMAN HOUSE,4,68,0,0,2027-01-01T15:52Z
+weekday,15,dublin,54,CLONMEL STREET,4,28,0,0,2027-01-01T15:52Z
+weekday,15,dublin,55,HATCH STREET,4,4,0,0,2027-01-01T15:52Z
+weekday,15,dublin,56,MOUNT STREET LOWER,4,47,0,0,2027-01-01T15:52Z
+weekday,15,dublin,57,GRATTAN STREET,4,16,0,0,2027-01-01T15:52Z
+weekday,15,dublin,58,SIR PATRICK DUN'S,4,137,0,0,2027-01-01T15:52Z
+weekday,15,dublin,59,DENMARK STREET GREAT,4,0,4,0,2027-01-01T15:52Z
+weekday,15,dublin,6,CHRISTCHURCH PLACE,4,45,0,0,2027-01-01T15:52Z
+weekday,15,dublin,60,NORTH CIRCULAR ROAD,4,13,0,0,2027-01-01T15:52Z
+weekday,15,dublin,61,HARDWICKE PLACE,4,0,4,0,2027-01-01T15:52Z
+weekday,15,dublin,62,LIME STREET,4,0,4,0,2027-01-01T15:52Z
+weekday,15,dublin,63,FENIAN STREET,4,84,0,0,2027-01-01T15:52Z
+weekday,15,dublin,64,SANDWITH STREET,4,56,0,0,2027-01-01T15:52Z
+weekday,15,dublin,65,CONVENTION CENTRE,4,16,0,0,2027-01-01T15:52Z
+weekday,15,dublin,66,NEW CENTRAL BANK,4,8,0,0,2027-01-01T15:52Z
+weekday,15,dublin,67,THE POINT,4,147,0,0,2027-01-01T15:52Z
+weekday,15,dublin,68,HANOVER QUAY,4,66,0,0,2027-01-01T15:52Z
+weekday,15,dublin,69,GRAND CANAL DOCK,4,139,0,0,2027-01-01T15:52Z
+weekday,15,dublin,7,HIGH STREET,4,4,0,0,2027-01-01T15:52Z
+weekday,15,dublin,70,BARROW STREET,4,81,0,1,2027-01-01T15:52Z
+weekday,15,dublin,71,KEVIN STREET,4,60,0,0,2027-01-01T15:52Z
+weekday,15,dublin,72,JOHN STREET WEST,4,80,0,0,2027-01-01T15:52Z
+weekday,15,dublin,73,FRANCIS STREET,4,38,0,0,2027-01-01T15:52Z
+weekday,15,dublin,74,OLIVER BOND STREET,4,80,0,0,2027-01-01T15:52Z
+weekday,15,dublin,75,JAMES STREET,4,71,0,0,2027-01-01T15:52Z
+weekday,15,dublin,76,MARKET STREET SOUTH,4,60,0,0,2027-01-01T15:52Z
+weekday,15,dublin,77,WOLFE TONE STREET,4,14,0,0,2027-01-01T15:52Z
+weekday,15,dublin,78,MATER HOSPITAL,4,9,0,0,2027-01-01T15:52Z
+weekday,15,dublin,79,ECCLES STREET EAST,4,4,0,0,2027-01-01T15:52Z
+weekday,15,dublin,8,CUSTOM HOUSE QUAY,4,62,0,0,2027-01-01T15:52Z
+weekday,15,dublin,80,ST JAMES HOSPITAL (LUAS),4,104,0,0,2027-01-01T15:52Z
+weekday,15,dublin,82,MOUNT BROWN,4,6,0,0,2027-01-01T15:52Z
+weekday,15,dublin,83,EMMET ROAD,4,146,0,0,2027-01-01T15:52Z
+weekday,15,dublin,84,BROOKFIELD ROAD,4,76,0,0,2027-01-01T15:52Z
+weekday,15,dublin,85,ROTHE ABBEY,4,62,0,0,2027-01-01T15:52Z
+weekday,15,dublin,86,PARKGATE STREET,4,127,0,1,2027-01-01T15:52Z
+weekday,15,dublin,87,COLLINS BARRACKS MUSEUM,4,88,0,0,2027-01-01T15:52Z
+weekday,15,dublin,88,BLACKHALL PLACE,4,16,0,0,2027-01-01T15:52Z
+weekday,15,dublin,89,FITZWILLIAM SQUARE EAST,4,4,0,0,2027-01-01T15:52Z
+weekday,15,dublin,9,EXCHEQUER STREET,4,81,0,0,2027-01-01T15:52Z
+weekday,15,dublin,90,BENSON STREET,4,55,0,0,2027-01-01T15:52Z
+weekday,15,dublin,91,SOUTH DOCK ROAD,4,24,0,0,2027-01-01T15:52Z
+weekday,15,dublin,93,HEUSTON STATION (CENTRAL),4,68,0,0,2027-01-01T15:52Z
+weekday,15,dublin,94,HEUSTON STATION (CAR PARK),4,4,0,0,2027-01-01T15:52Z
+weekday,15,dublin,95,ROYAL HOSPITAL,4,98,0,0,2027-01-01T15:52Z
+weekday,15,dublin,96,KILMAINHAM LANE,4,44,0,0,2027-01-01T15:52Z
+weekday,15,dublin,97,KILMAINHAM GAOL,4,71,0,0,2027-01-01T15:52Z
+weekday,15,dublin,98,FREDERICK STREET SOUTH,4,28,0,0,2027-01-01T15:52Z
+weekday,15,dublin,99,CITY QUAY,4,0,4,0,2027-01-01T15:52Z
+weekday,16,belfast,8270,Victoria Square,4,6,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8271,Linenhall/Donegall Square South,4,2,2,0,2027-01-01T16:52Z
+weekday,16,belfast,8272,Arthur Street/Chichester Street,4,12,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8273,City Hall,4,12,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8274,Waterworks,4,32,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8276,Gasworks (Lagan Towpath),4,12,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8277,Grove Wellbeing Centre,4,4,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8278,Gasworks (Cromac Street),4,4,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8279,Donegall Quay,4,1,3,0,2027-01-01T16:52Z
+weekday,16,belfast,8280,Alfred Street,4,4,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8281,Royal Victoria Hospital,4,36,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8282,Elms Village,4,0,4,0,2027-01-01T16:52Z
+weekday,16,belfast,8283,Lanyon Station Mays Meadow,4,9,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8284,Queens University/Botanic Gardens,4,48,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8285,Antrim Road/Duncairn Centre,4,4,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8286,Cotton Court,4,10,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8288,Millfield/Divis Street,4,16,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8289,Carrick Hill/St Patricks Church,4,4,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8290,Glencairn,4,20,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8291,Corporation Square,4,16,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8292,Ulster University,4,20,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8293,Olympia,4,24,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8294,Blackstaff Square,4,4,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8295,Falls Road,4,26,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8296,Titanic Belfast Met,4,32,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8297,Ormeau Park,4,53,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8298,Bradbury Place,4,16,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8299,Odyssey/Sydenham Road,4,30,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8300,Botanic Avenue,4,26,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8301,Ormeau Road/Rosetta Roundabout,4,36,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8302,Castle Place/Royal Avenue,4,5,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8303,Drumglass,4,8,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8304,Belfast City Hospital,4,16,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8305,Great Victoria Street/Hope Street,4,10,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8306,Stranmillis,4,6,1,0,2027-01-01T16:52Z
+weekday,16,belfast,8308,Titanic Walkway,4,24,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8309,Mater Hospital/Crumlin Road,4,15,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8310,AllState,4,20,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8312,Bankmore,4,4,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8313,Grosvenor Road/Servia Street,4,20,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8314,Royal Avenue/Castlecourt,4,0,4,0,2027-01-01T16:52Z
+weekday,16,belfast,8315,Titanic Train Halt/Sydenham Road,4,29,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8316,York Street Station,4,60,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8317,Shankill Leisure Centre,4,8,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8318,Carlisle Circus,4,4,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8319,College Square East,4,4,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8321,Kennedy Centre,4,36,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8322,Sandown Road,4,16,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8323,Skainos,4,0,4,0,2027-01-01T16:52Z
+weekday,16,belfast,8324,Lisnasharragh Leisure Centre,4,40,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8325,CS Lewis,4,68,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8326,Castlereagh Road,4,64,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8327,Falls Road/Colaiste Feirste,4,28,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8328,Connswater,4,9,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8329,Waterfront,4,14,0,0,2027-01-01T16:52Z
+weekday,16,belfast,8376,Queens Students Union,4,4,0,0,2027-01-01T16:52Z
+weekday,16,belfast,9535,Loftlines,4,4,0,0,2027-01-01T16:52Z
+weekday,16,belfast,9556,Grand Central Stn - Saltwater Square,4,17,0,0,2027-01-01T16:52Z
+weekday,16,dublin,1,CLARENDON ROW,4,82,0,0,2027-01-01T16:52Z
+weekday,16,dublin,10,DAME STREET,4,46,0,0,2027-01-01T16:52Z
+weekday,16,dublin,100,HEUSTON BRIDGE (SOUTH),4,92,0,0,2027-01-01T16:52Z
+weekday,16,dublin,101,KING STREET NORTH,4,38,0,0,2027-01-01T16:52Z
+weekday,16,dublin,102,WESTERN WAY,4,21,0,0,2027-01-01T16:52Z
+weekday,16,dublin,103,GRANGEGORMAN LOWER (SOUTH),4,28,0,0,2027-01-01T16:52Z
+weekday,16,dublin,104,GRANGEGORMAN LOWER (CENTRAL),4,12,0,0,2027-01-01T16:52Z
+weekday,16,dublin,105,GRANGEGORMAN LOWER (NORTH),4,60,0,0,2027-01-01T16:52Z
+weekday,16,dublin,106,RATHDOWN ROAD,4,31,0,0,2027-01-01T16:52Z
+weekday,16,dublin,107,CHARLEVILLE ROAD,4,0,4,0,2027-01-01T16:52Z
+weekday,16,dublin,108,AVONDALE ROAD,4,52,0,0,2027-01-01T16:52Z
+weekday,16,dublin,109,BUCKINGHAM STREET LOWER,4,16,0,0,2027-01-01T16:52Z
+weekday,16,dublin,11,EARLSFORT TERRACE,4,64,0,0,2027-01-01T16:52Z
+weekday,16,dublin,110,PHIBSBOROUGH ROAD,4,37,0,0,2027-01-01T16:52Z
+weekday,16,dublin,111,MOUNTJOY SQUARE EAST,4,0,4,0,2027-01-01T16:52Z
+weekday,16,dublin,112,NORTH CIRCULAR ROAD (O'CONNELL'S),4,0,4,0,2027-01-01T16:52Z
+weekday,16,dublin,113,MERRION SQUARE SOUTH,4,24,0,0,2027-01-01T16:52Z
+weekday,16,dublin,114,WILTON TERRACE (PARK),4,75,0,0,2027-01-01T16:52Z
+weekday,16,dublin,115,KILLARNEY STREET,4,98,0,0,2027-01-01T16:52Z
+weekday,16,dublin,116,BROADSTONE,4,17,0,0,2027-01-01T16:52Z
+weekday,16,dublin,117,HANOVER QUAY EAST,4,16,0,0,2027-01-01T16:52Z
+weekday,16,dublin,12,ECCLES STREET,4,4,0,0,2027-01-01T16:52Z
+weekday,16,dublin,13,FITZWILLIAM SQUARE WEST,4,104,0,0,2027-01-01T16:52Z
+weekday,16,dublin,14,FOWNES STREET UPPER,4,118,0,2,2027-01-01T16:52Z
+weekday,16,dublin,15,HARDWICKE STREET,4,4,0,0,2027-01-01T16:52Z
+weekday,16,dublin,16,GEORGES QUAY,4,34,0,0,2027-01-01T16:52Z
+weekday,16,dublin,17,GOLDEN LANE,4,42,0,0,2027-01-01T16:52Z
+weekday,16,dublin,18,GRANTHAM STREET,4,12,0,0,2027-01-01T16:52Z
+weekday,16,dublin,19,HERBERT PLACE,4,108,0,0,2027-01-01T16:52Z
+weekday,16,dublin,2,BLESSINGTON STREET,4,1,3,0,2027-01-01T16:52Z
+weekday,16,dublin,20,JAMES STREET EAST,4,22,0,0,2027-01-01T16:52Z
+weekday,16,dublin,21,LEINSTER STREET SOUTH,4,0,4,0,2027-01-01T16:52Z
+weekday,16,dublin,22,TOWNSEND STREET,4,32,0,0,2027-01-01T16:52Z
+weekday,16,dublin,23,CUSTOM HOUSE,4,50,0,0,2027-01-01T16:52Z
+weekday,16,dublin,24,CATHAL BRUGHA STREET,4,58,0,0,2027-01-01T16:52Z
+weekday,16,dublin,25,MERRION SQUARE EAST,4,41,0,0,2027-01-01T16:52Z
+weekday,16,dublin,26,MERRION SQUARE WEST,4,75,0,0,2027-01-01T16:52Z
+weekday,16,dublin,27,MOLESWORTH STREET,4,14,0,0,2027-01-01T16:52Z
+weekday,16,dublin,28,MOUNTJOY SQUARE WEST,4,50,0,0,2027-01-01T16:52Z
+weekday,16,dublin,29,ORMOND QUAY UPPER,4,106,0,0,2027-01-01T16:52Z
+weekday,16,dublin,3,BOLTON STREET,4,12,0,0,2027-01-01T16:52Z
+weekday,16,dublin,31,PARNELL STREET,4,71,0,0,2027-01-01T16:52Z
+weekday,16,dublin,32,PEARSE STREET,4,34,0,0,2027-01-01T16:52Z
+weekday,16,dublin,33,PRINCES STREET / O'CONNELL STREET,4,42,0,0,2027-01-01T16:52Z
+weekday,16,dublin,34,LENNOX STREET,4,11,0,0,2027-01-01T16:52Z
+weekday,16,dublin,35,SMITHFIELD,4,77,0,0,2027-01-01T16:52Z
+weekday,16,dublin,36,ST. STEPHEN'S GREEN EAST,4,118,0,0,2027-01-01T16:52Z
+weekday,16,dublin,37,ST. STEPHEN'S GREEN SOUTH,4,80,0,0,2027-01-01T16:52Z
+weekday,16,dublin,38,TALBOT STREET,4,64,0,0,2027-01-01T16:52Z
+weekday,16,dublin,39,WILTON TERRACE,4,28,0,0,2027-01-01T16:52Z
+weekday,16,dublin,4,GREEK STREET,4,40,0,0,2027-01-01T16:52Z
+weekday,16,dublin,40,JERVIS STREET,4,68,0,0,2027-01-01T16:52Z
+weekday,16,dublin,41,HARCOURT TERRACE,4,0,4,0,2027-01-01T16:52Z
+weekday,16,dublin,42,SMITHFIELD NORTH,4,90,0,0,2027-01-01T16:52Z
+weekday,16,dublin,43,PORTOBELLO ROAD,4,1,3,0,2027-01-01T16:52Z
+weekday,16,dublin,44,UPPER SHERRARD STREET,4,8,0,0,2027-01-01T16:52Z
+weekday,16,dublin,45,DEVERELL PLACE,4,40,0,0,2027-01-01T16:52Z
+weekday,16,dublin,47,HERBERT STREET,4,4,0,0,2027-01-01T16:52Z
+weekday,16,dublin,48,EXCISE WALK,4,8,0,0,2027-01-01T16:52Z
+weekday,16,dublin,49,GUILD STREET,4,25,0,0,2027-01-01T16:52Z
+weekday,16,dublin,5,CHARLEMONT PLACE,4,88,0,0,2027-01-01T16:52Z
+weekday,16,dublin,50,GEORGES LANE,4,87,0,0,2027-01-01T16:52Z
+weekday,16,dublin,51,YORK STREET WEST,4,104,0,0,2027-01-01T16:52Z
+weekday,16,dublin,52,YORK STREET EAST,4,43,0,0,2027-01-01T16:52Z
+weekday,16,dublin,53,NEWMAN HOUSE,4,68,0,0,2027-01-01T16:52Z
+weekday,16,dublin,54,CLONMEL STREET,4,28,0,0,2027-01-01T16:52Z
+weekday,16,dublin,55,HATCH STREET,4,4,0,0,2027-01-01T16:52Z
+weekday,16,dublin,56,MOUNT STREET LOWER,4,49,0,0,2027-01-01T16:52Z
+weekday,16,dublin,57,GRATTAN STREET,4,16,0,0,2027-01-01T16:52Z
+weekday,16,dublin,58,SIR PATRICK DUN'S,4,133,0,0,2027-01-01T16:52Z
+weekday,16,dublin,59,DENMARK STREET GREAT,4,0,4,0,2027-01-01T16:52Z
+weekday,16,dublin,6,CHRISTCHURCH PLACE,4,41,0,0,2027-01-01T16:52Z
+weekday,16,dublin,60,NORTH CIRCULAR ROAD,4,8,0,0,2027-01-01T16:52Z
+weekday,16,dublin,61,HARDWICKE PLACE,4,0,4,0,2027-01-01T16:52Z
+weekday,16,dublin,62,LIME STREET,4,5,0,0,2027-01-01T16:52Z
+weekday,16,dublin,63,FENIAN STREET,4,84,0,0,2027-01-01T16:52Z
+weekday,16,dublin,64,SANDWITH STREET,4,60,0,0,2027-01-01T16:52Z
+weekday,16,dublin,65,CONVENTION CENTRE,4,16,0,0,2027-01-01T16:52Z
+weekday,16,dublin,66,NEW CENTRAL BANK,4,12,0,0,2027-01-01T16:52Z
+weekday,16,dublin,67,THE POINT,4,145,0,0,2027-01-01T16:52Z
+weekday,16,dublin,68,HANOVER QUAY,4,68,0,0,2027-01-01T16:52Z
+weekday,16,dublin,69,GRAND CANAL DOCK,4,140,0,0,2027-01-01T16:52Z
+weekday,16,dublin,7,HIGH STREET,4,4,0,0,2027-01-01T16:52Z
+weekday,16,dublin,70,BARROW STREET,4,79,0,1,2027-01-01T16:52Z
+weekday,16,dublin,71,KEVIN STREET,4,60,0,0,2027-01-01T16:52Z
+weekday,16,dublin,72,JOHN STREET WEST,4,80,0,0,2027-01-01T16:52Z
+weekday,16,dublin,73,FRANCIS STREET,4,36,0,0,2027-01-01T16:52Z
+weekday,16,dublin,74,OLIVER BOND STREET,4,83,0,0,2027-01-01T16:52Z
+weekday,16,dublin,75,JAMES STREET,4,68,0,0,2027-01-01T16:52Z
+weekday,16,dublin,76,MARKET STREET SOUTH,4,60,0,0,2027-01-01T16:52Z
+weekday,16,dublin,77,WOLFE TONE STREET,4,18,0,0,2027-01-01T16:52Z
+weekday,16,dublin,78,MATER HOSPITAL,4,8,0,0,2027-01-01T16:52Z
+weekday,16,dublin,79,ECCLES STREET EAST,4,4,0,0,2027-01-01T16:52Z
+weekday,16,dublin,8,CUSTOM HOUSE QUAY,4,59,0,0,2027-01-01T16:52Z
+weekday,16,dublin,80,ST JAMES HOSPITAL (LUAS),4,104,0,0,2027-01-01T16:52Z
+weekday,16,dublin,82,MOUNT BROWN,4,11,0,0,2027-01-01T16:52Z
+weekday,16,dublin,83,EMMET ROAD,4,148,0,0,2027-01-01T16:52Z
+weekday,16,dublin,84,BROOKFIELD ROAD,4,72,0,0,2027-01-01T16:52Z
+weekday,16,dublin,85,ROTHE ABBEY,4,68,0,0,2027-01-01T16:52Z
+weekday,16,dublin,86,PARKGATE STREET,4,80,0,0,2027-01-01T16:52Z
+weekday,16,dublin,87,COLLINS BARRACKS MUSEUM,4,93,0,0,2027-01-01T16:52Z
+weekday,16,dublin,88,BLACKHALL PLACE,4,16,0,0,2027-01-01T16:52Z
+weekday,16,dublin,89,FITZWILLIAM SQUARE EAST,4,4,0,0,2027-01-01T16:52Z
+weekday,16,dublin,9,EXCHEQUER STREET,4,89,0,1,2027-01-01T16:52Z
+weekday,16,dublin,90,BENSON STREET,4,58,0,0,2027-01-01T16:52Z
+weekday,16,dublin,91,SOUTH DOCK ROAD,4,29,0,0,2027-01-01T16:52Z
+weekday,16,dublin,93,HEUSTON STATION (CENTRAL),4,68,0,0,2027-01-01T16:52Z
+weekday,16,dublin,94,HEUSTON STATION (CAR PARK),4,4,0,0,2027-01-01T16:52Z
+weekday,16,dublin,95,ROYAL HOSPITAL,4,96,0,0,2027-01-01T16:52Z
+weekday,16,dublin,96,KILMAINHAM LANE,4,44,0,0,2027-01-01T16:52Z
+weekday,16,dublin,97,KILMAINHAM GAOL,4,79,0,0,2027-01-01T16:52Z
+weekday,16,dublin,98,FREDERICK STREET SOUTH,4,24,0,0,2027-01-01T16:52Z
+weekday,16,dublin,99,CITY QUAY,4,0,4,0,2027-01-01T16:52Z
+weekday,17,belfast,8270,Victoria Square,4,4,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8271,Linenhall/Donegall Square South,4,4,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8272,Arthur Street/Chichester Street,4,1,3,0,2027-01-01T17:52Z
+weekday,17,belfast,8273,City Hall,4,14,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8274,Waterworks,4,36,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8276,Gasworks (Lagan Towpath),4,6,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8277,Grove Wellbeing Centre,4,4,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8278,Gasworks (Cromac Street),4,4,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8279,Donegall Quay,4,0,4,0,2027-01-01T17:52Z
+weekday,17,belfast,8280,Alfred Street,4,4,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8281,Royal Victoria Hospital,4,36,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8282,Elms Village,4,0,4,0,2027-01-01T17:52Z
+weekday,17,belfast,8283,Lanyon Station Mays Meadow,4,5,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8284,Queens University/Botanic Gardens,4,44,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8285,Antrim Road/Duncairn Centre,4,4,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8286,Cotton Court,4,10,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8288,Millfield/Divis Street,4,16,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8289,Carrick Hill/St Patricks Church,4,4,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8290,Glencairn,4,20,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8291,Corporation Square,4,16,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8292,Ulster University,4,15,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8293,Olympia,4,20,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8294,Blackstaff Square,4,4,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8295,Falls Road,4,28,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8296,Titanic Belfast Met,4,32,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8297,Ormeau Park,4,55,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8298,Bradbury Place,4,21,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8299,Odyssey/Sydenham Road,4,29,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8300,Botanic Avenue,4,27,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8301,Ormeau Road/Rosetta Roundabout,4,36,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8302,Castle Place/Royal Avenue,4,12,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8303,Drumglass,4,8,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8304,Belfast City Hospital,4,15,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8305,Great Victoria Street/Hope Street,4,12,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8306,Stranmillis,4,10,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8308,Titanic Walkway,4,24,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8309,Mater Hospital/Crumlin Road,4,9,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8310,AllState,4,28,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8312,Bankmore,4,4,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8313,Grosvenor Road/Servia Street,4,20,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8314,Royal Avenue/Castlecourt,4,0,4,0,2027-01-01T17:52Z
+weekday,17,belfast,8315,Titanic Train Halt/Sydenham Road,4,30,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8316,York Street Station,4,60,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8317,Shankill Leisure Centre,4,8,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8318,Carlisle Circus,4,4,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8319,College Square East,4,4,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8321,Kennedy Centre,4,36,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8322,Sandown Road,4,16,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8323,Skainos,4,0,4,0,2027-01-01T17:52Z
+weekday,17,belfast,8324,Lisnasharragh Leisure Centre,4,37,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8325,CS Lewis,4,72,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8326,Castlereagh Road,4,64,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8327,Falls Road/Colaiste Feirste,4,28,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8328,Connswater,4,9,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8329,Waterfront,4,12,0,0,2027-01-01T17:52Z
+weekday,17,belfast,8376,Queens Students Union,4,4,0,0,2027-01-01T17:52Z
+weekday,17,belfast,9535,Loftlines,4,4,0,0,2027-01-01T17:52Z
+weekday,17,belfast,9556,Grand Central Stn - Saltwater Square,4,16,0,0,2027-01-01T17:52Z
+weekday,17,dublin,1,CLARENDON ROW,4,89,0,0,2027-01-01T17:52Z
+weekday,17,dublin,10,DAME STREET,4,40,0,0,2027-01-01T17:52Z
+weekday,17,dublin,100,HEUSTON BRIDGE (SOUTH),4,85,0,0,2027-01-01T17:52Z
+weekday,17,dublin,101,KING STREET NORTH,4,40,0,0,2027-01-01T17:52Z
+weekday,17,dublin,102,WESTERN WAY,4,10,0,0,2027-01-01T17:52Z
+weekday,17,dublin,103,GRANGEGORMAN LOWER (SOUTH),4,28,0,0,2027-01-01T17:52Z
+weekday,17,dublin,104,GRANGEGORMAN LOWER (CENTRAL),4,12,0,0,2027-01-01T17:52Z
+weekday,17,dublin,105,GRANGEGORMAN LOWER (NORTH),4,59,0,0,2027-01-01T17:52Z
+weekday,17,dublin,106,RATHDOWN ROAD,4,24,0,0,2027-01-01T17:52Z
+weekday,17,dublin,107,CHARLEVILLE ROAD,4,3,1,0,2027-01-01T17:52Z
+weekday,17,dublin,108,AVONDALE ROAD,4,52,0,0,2027-01-01T17:52Z
+weekday,17,dublin,109,BUCKINGHAM STREET LOWER,4,16,0,0,2027-01-01T17:52Z
+weekday,17,dublin,11,EARLSFORT TERRACE,4,64,0,0,2027-01-01T17:52Z
+weekday,17,dublin,110,PHIBSBOROUGH ROAD,4,40,0,0,2027-01-01T17:52Z
+weekday,17,dublin,111,MOUNTJOY SQUARE EAST,4,2,2,0,2027-01-01T17:52Z
+weekday,17,dublin,112,NORTH CIRCULAR ROAD (O'CONNELL'S),4,4,0,0,2027-01-01T17:52Z
+weekday,17,dublin,113,MERRION SQUARE SOUTH,4,24,0,0,2027-01-01T17:52Z
+weekday,17,dublin,114,WILTON TERRACE (PARK),4,76,0,0,2027-01-01T17:52Z
+weekday,17,dublin,115,KILLARNEY STREET,4,109,0,0,2027-01-01T17:52Z
+weekday,17,dublin,116,BROADSTONE,4,12,0,0,2027-01-01T17:52Z
+weekday,17,dublin,117,HANOVER QUAY EAST,4,16,0,0,2027-01-01T17:52Z
+weekday,17,dublin,12,ECCLES STREET,4,4,0,0,2027-01-01T17:52Z
+weekday,17,dublin,13,FITZWILLIAM SQUARE WEST,4,104,0,0,2027-01-01T17:52Z
+weekday,17,dublin,14,FOWNES STREET UPPER,4,117,0,2,2027-01-01T17:52Z
+weekday,17,dublin,15,HARDWICKE STREET,4,1,3,0,2027-01-01T17:52Z
+weekday,17,dublin,16,GEORGES QUAY,4,36,0,0,2027-01-01T17:52Z
+weekday,17,dublin,17,GOLDEN LANE,4,44,0,0,2027-01-01T17:52Z
+weekday,17,dublin,18,GRANTHAM STREET,4,12,0,0,2027-01-01T17:52Z
+weekday,17,dublin,19,HERBERT PLACE,4,108,0,0,2027-01-01T17:52Z
+weekday,17,dublin,2,BLESSINGTON STREET,4,1,3,0,2027-01-01T17:52Z
+weekday,17,dublin,20,JAMES STREET EAST,4,20,0,0,2027-01-01T17:52Z
+weekday,17,dublin,21,LEINSTER STREET SOUTH,4,2,2,0,2027-01-01T17:52Z
+weekday,17,dublin,22,TOWNSEND STREET,4,32,0,0,2027-01-01T17:52Z
+weekday,17,dublin,23,CUSTOM HOUSE,4,52,0,0,2027-01-01T17:52Z
+weekday,17,dublin,24,CATHAL BRUGHA STREET,4,58,0,0,2027-01-01T17:52Z
+weekday,17,dublin,25,MERRION SQUARE EAST,4,38,0,0,2027-01-01T17:52Z
+weekday,17,dublin,26,MERRION SQUARE WEST,4,72,0,0,2027-01-01T17:52Z
+weekday,17,dublin,27,MOLESWORTH STREET,4,8,0,0,2027-01-01T17:52Z
+weekday,17,dublin,28,MOUNTJOY SQUARE WEST,4,46,0,0,2027-01-01T17:52Z
+weekday,17,dublin,29,ORMOND QUAY UPPER,4,97,0,0,2027-01-01T17:52Z
+weekday,17,dublin,3,BOLTON STREET,4,12,0,0,2027-01-01T17:52Z
+weekday,17,dublin,31,PARNELL STREET,4,75,0,1,2027-01-01T17:52Z
+weekday,17,dublin,32,PEARSE STREET,4,32,0,0,2027-01-01T17:52Z
+weekday,17,dublin,33,PRINCES STREET / O'CONNELL STREET,4,45,0,0,2027-01-01T17:52Z
+weekday,17,dublin,34,LENNOX STREET,4,12,0,0,2027-01-01T17:52Z
+weekday,17,dublin,35,SMITHFIELD,4,86,0,0,2027-01-01T17:52Z
+weekday,17,dublin,36,ST. STEPHEN'S GREEN EAST,4,108,0,0,2027-01-01T17:52Z
+weekday,17,dublin,37,ST. STEPHEN'S GREEN SOUTH,4,80,0,0,2027-01-01T17:52Z
+weekday,17,dublin,38,TALBOT STREET,4,61,0,0,2027-01-01T17:52Z
+weekday,17,dublin,39,WILTON TERRACE,4,40,0,0,2027-01-01T17:52Z
+weekday,17,dublin,4,GREEK STREET,4,61,0,0,2027-01-01T17:52Z
+weekday,17,dublin,40,JERVIS STREET,4,71,0,0,2027-01-01T17:52Z
+weekday,17,dublin,41,HARCOURT TERRACE,4,0,4,0,2027-01-01T17:52Z
+weekday,17,dublin,42,SMITHFIELD NORTH,4,99,0,0,2027-01-01T17:52Z
+weekday,17,dublin,43,PORTOBELLO ROAD,4,0,4,0,2027-01-01T17:52Z
+weekday,17,dublin,44,UPPER SHERRARD STREET,4,13,0,0,2027-01-01T17:52Z
+weekday,17,dublin,45,DEVERELL PLACE,4,40,0,0,2027-01-01T17:52Z
+weekday,17,dublin,47,HERBERT STREET,4,8,0,0,2027-01-01T17:52Z
+weekday,17,dublin,48,EXCISE WALK,4,13,0,0,2027-01-01T17:52Z
+weekday,17,dublin,49,GUILD STREET,4,24,0,0,2027-01-01T17:52Z
+weekday,17,dublin,5,CHARLEMONT PLACE,4,84,0,0,2027-01-01T17:52Z
+weekday,17,dublin,50,GEORGES LANE,4,86,0,0,2027-01-01T17:52Z
+weekday,17,dublin,51,YORK STREET WEST,4,104,0,0,2027-01-01T17:52Z
+weekday,17,dublin,52,YORK STREET EAST,4,44,0,0,2027-01-01T17:52Z
+weekday,17,dublin,53,NEWMAN HOUSE,4,68,0,0,2027-01-01T17:52Z
+weekday,17,dublin,54,CLONMEL STREET,4,28,0,0,2027-01-01T17:52Z
+weekday,17,dublin,55,HATCH STREET,4,4,0,0,2027-01-01T17:52Z
+weekday,17,dublin,56,MOUNT STREET LOWER,4,49,0,0,2027-01-01T17:52Z
+weekday,17,dublin,57,GRATTAN STREET,4,14,0,0,2027-01-01T17:52Z
+weekday,17,dublin,58,SIR PATRICK DUN'S,4,132,0,0,2027-01-01T17:52Z
+weekday,17,dublin,59,DENMARK STREET GREAT,4,3,1,0,2027-01-01T17:52Z
+weekday,17,dublin,6,CHRISTCHURCH PLACE,4,51,0,0,2027-01-01T17:52Z
+weekday,17,dublin,60,NORTH CIRCULAR ROAD,4,25,0,0,2027-01-01T17:52Z
+weekday,17,dublin,61,HARDWICKE PLACE,4,3,1,0,2027-01-01T17:52Z
+weekday,17,dublin,62,LIME STREET,4,13,0,0,2027-01-01T17:52Z
+weekday,17,dublin,63,FENIAN STREET,4,84,0,0,2027-01-01T17:52Z
+weekday,17,dublin,64,SANDWITH STREET,4,60,0,0,2027-01-01T17:52Z
+weekday,17,dublin,65,CONVENTION CENTRE,4,20,0,0,2027-01-01T17:52Z
+weekday,17,dublin,66,NEW CENTRAL BANK,4,19,0,0,2027-01-01T17:52Z
+weekday,17,dublin,67,THE POINT,4,146,0,0,2027-01-01T17:52Z
+weekday,17,dublin,68,HANOVER QUAY,4,61,0,0,2027-01-01T17:52Z
+weekday,17,dublin,69,GRAND CANAL DOCK,4,146,0,0,2027-01-01T17:52Z
+weekday,17,dublin,7,HIGH STREET,4,3,1,0,2027-01-01T17:52Z
+weekday,17,dublin,70,BARROW STREET,4,81,0,1,2027-01-01T17:52Z
+weekday,17,dublin,71,KEVIN STREET,4,62,0,0,2027-01-01T17:52Z
+weekday,17,dublin,72,JOHN STREET WEST,4,79,0,0,2027-01-01T17:52Z
+weekday,17,dublin,73,FRANCIS STREET,4,38,0,0,2027-01-01T17:52Z
+weekday,17,dublin,74,OLIVER BOND STREET,4,88,0,0,2027-01-01T17:52Z
+weekday,17,dublin,75,JAMES STREET,4,56,0,0,2027-01-01T17:52Z
+weekday,17,dublin,76,MARKET STREET SOUTH,4,56,0,0,2027-01-01T17:52Z
+weekday,17,dublin,77,WOLFE TONE STREET,4,16,0,0,2027-01-01T17:52Z
+weekday,17,dublin,78,MATER HOSPITAL,4,6,0,0,2027-01-01T17:52Z
+weekday,17,dublin,79,ECCLES STREET EAST,4,4,0,0,2027-01-01T17:52Z
+weekday,17,dublin,8,CUSTOM HOUSE QUAY,4,59,0,0,2027-01-01T17:52Z
+weekday,17,dublin,80,ST JAMES HOSPITAL (LUAS),4,104,0,0,2027-01-01T17:52Z
+weekday,17,dublin,82,MOUNT BROWN,4,12,0,0,2027-01-01T17:52Z
+weekday,17,dublin,83,EMMET ROAD,4,148,0,0,2027-01-01T17:52Z
+weekday,17,dublin,84,BROOKFIELD ROAD,4,69,0,0,2027-01-01T17:52Z
+weekday,17,dublin,85,ROTHE ABBEY,4,66,0,0,2027-01-01T17:52Z
+weekday,17,dublin,86,PARKGATE STREET,4,76,0,0,2027-01-01T17:52Z
+weekday,17,dublin,87,COLLINS BARRACKS MUSEUM,4,96,0,0,2027-01-01T17:52Z
+weekday,17,dublin,88,BLACKHALL PLACE,4,16,0,0,2027-01-01T17:52Z
+weekday,17,dublin,89,FITZWILLIAM SQUARE EAST,4,4,0,0,2027-01-01T17:52Z
+weekday,17,dublin,9,EXCHEQUER STREET,4,96,0,4,2027-01-01T17:52Z
+weekday,17,dublin,90,BENSON STREET,4,57,0,0,2027-01-01T17:52Z
+weekday,17,dublin,91,SOUTH DOCK ROAD,4,14,0,0,2027-01-01T17:52Z
+weekday,17,dublin,93,HEUSTON STATION (CENTRAL),4,68,0,0,2027-01-01T17:52Z
+weekday,17,dublin,94,HEUSTON STATION (CAR PARK),4,4,0,0,2027-01-01T17:52Z
+weekday,17,dublin,95,ROYAL HOSPITAL,4,93,0,0,2027-01-01T17:52Z
+weekday,17,dublin,96,KILMAINHAM LANE,4,44,0,0,2027-01-01T17:52Z
+weekday,17,dublin,97,KILMAINHAM GAOL,4,76,0,0,2027-01-01T17:52Z
+weekday,17,dublin,98,FREDERICK STREET SOUTH,4,24,0,0,2027-01-01T17:52Z
+weekday,17,dublin,99,CITY QUAY,4,1,3,0,2027-01-01T17:52Z
+weekday,18,belfast,8270,Victoria Square,4,4,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8271,Linenhall/Donegall Square South,4,4,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8272,Arthur Street/Chichester Street,4,0,4,0,2027-01-01T18:52Z
+weekday,18,belfast,8273,City Hall,4,15,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8274,Waterworks,4,36,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8276,Gasworks (Lagan Towpath),4,4,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8277,Grove Wellbeing Centre,4,4,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8278,Gasworks (Cromac Street),4,4,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8279,Donegall Quay,4,2,2,0,2027-01-01T18:52Z
+weekday,18,belfast,8280,Alfred Street,4,6,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8281,Royal Victoria Hospital,4,36,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8282,Elms Village,4,0,4,0,2027-01-01T18:52Z
+weekday,18,belfast,8283,Lanyon Station Mays Meadow,4,4,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8284,Queens University/Botanic Gardens,4,48,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8285,Antrim Road/Duncairn Centre,4,4,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8286,Cotton Court,4,12,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8288,Millfield/Divis Street,4,16,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8289,Carrick Hill/St Patricks Church,4,4,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8290,Glencairn,4,20,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8291,Corporation Square,4,16,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8292,Ulster University,4,12,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8293,Olympia,4,24,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8294,Blackstaff Square,4,4,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8295,Falls Road,4,26,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8296,Titanic Belfast Met,4,29,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8297,Ormeau Park,4,61,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8298,Bradbury Place,4,18,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8299,Odyssey/Sydenham Road,4,28,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8300,Botanic Avenue,4,29,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8301,Ormeau Road/Rosetta Roundabout,4,40,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8302,Castle Place/Royal Avenue,4,16,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8303,Drumglass,4,8,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8304,Belfast City Hospital,4,12,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8305,Great Victoria Street/Hope Street,4,12,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8306,Stranmillis,4,16,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8308,Titanic Walkway,4,24,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8309,Mater Hospital/Crumlin Road,4,8,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8310,AllState,4,28,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8312,Bankmore,4,4,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8313,Grosvenor Road/Servia Street,4,20,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8314,Royal Avenue/Castlecourt,4,0,4,0,2027-01-01T18:52Z
+weekday,18,belfast,8315,Titanic Train Halt/Sydenham Road,4,32,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8316,York Street Station,4,60,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8317,Shankill Leisure Centre,4,8,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8318,Carlisle Circus,4,4,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8319,College Square East,4,4,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8321,Kennedy Centre,4,30,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8322,Sandown Road,4,16,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8323,Skainos,4,0,4,0,2027-01-01T18:52Z
+weekday,18,belfast,8324,Lisnasharragh Leisure Centre,4,36,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8325,CS Lewis,4,72,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8326,Castlereagh Road,4,64,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8327,Falls Road/Colaiste Feirste,4,28,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8328,Connswater,4,8,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8329,Waterfront,4,12,0,0,2027-01-01T18:52Z
+weekday,18,belfast,8376,Queens Students Union,4,4,0,0,2027-01-01T18:52Z
+weekday,18,belfast,9535,Loftlines,4,4,0,0,2027-01-01T18:52Z
+weekday,18,belfast,9556,Grand Central Stn - Saltwater Square,4,12,0,0,2027-01-01T18:52Z
+weekday,18,dublin,1,CLARENDON ROW,4,92,0,0,2027-01-01T18:52Z
+weekday,18,dublin,10,DAME STREET,4,54,0,0,2027-01-01T18:52Z
+weekday,18,dublin,100,HEUSTON BRIDGE (SOUTH),4,88,0,0,2027-01-01T18:52Z
+weekday,18,dublin,101,KING STREET NORTH,4,38,0,0,2027-01-01T18:52Z
+weekday,18,dublin,102,WESTERN WAY,4,4,2,0,2027-01-01T18:52Z
+weekday,18,dublin,103,GRANGEGORMAN LOWER (SOUTH),4,28,0,0,2027-01-01T18:52Z
+weekday,18,dublin,104,GRANGEGORMAN LOWER (CENTRAL),4,12,0,0,2027-01-01T18:52Z
+weekday,18,dublin,105,GRANGEGORMAN LOWER (NORTH),4,56,0,0,2027-01-01T18:52Z
+weekday,18,dublin,106,RATHDOWN ROAD,4,24,0,0,2027-01-01T18:52Z
+weekday,18,dublin,107,CHARLEVILLE ROAD,4,7,0,0,2027-01-01T18:52Z
+weekday,18,dublin,108,AVONDALE ROAD,4,56,0,0,2027-01-01T18:52Z
+weekday,18,dublin,109,BUCKINGHAM STREET LOWER,4,16,0,0,2027-01-01T18:52Z
+weekday,18,dublin,11,EARLSFORT TERRACE,4,61,0,0,2027-01-01T18:52Z
+weekday,18,dublin,110,PHIBSBOROUGH ROAD,4,40,0,0,2027-01-01T18:52Z
+weekday,18,dublin,111,MOUNTJOY SQUARE EAST,4,3,1,0,2027-01-01T18:52Z
+weekday,18,dublin,112,NORTH CIRCULAR ROAD (O'CONNELL'S),4,5,0,0,2027-01-01T18:52Z
+weekday,18,dublin,113,MERRION SQUARE SOUTH,4,24,0,0,2027-01-01T18:52Z
+weekday,18,dublin,114,WILTON TERRACE (PARK),4,79,0,0,2027-01-01T18:52Z
+weekday,18,dublin,115,KILLARNEY STREET,4,108,0,0,2027-01-01T18:52Z
+weekday,18,dublin,116,BROADSTONE,4,16,0,0,2027-01-01T18:52Z
+weekday,18,dublin,117,HANOVER QUAY EAST,4,16,0,0,2027-01-01T18:52Z
+weekday,18,dublin,12,ECCLES STREET,4,4,0,0,2027-01-01T18:52Z
+weekday,18,dublin,13,FITZWILLIAM SQUARE WEST,4,104,0,0,2027-01-01T18:52Z
+weekday,18,dublin,14,FOWNES STREET UPPER,4,116,0,0,2027-01-01T18:52Z
+weekday,18,dublin,15,HARDWICKE STREET,4,0,4,0,2027-01-01T18:52Z
+weekday,18,dublin,16,GEORGES QUAY,4,36,0,0,2027-01-01T18:52Z
+weekday,18,dublin,17,GOLDEN LANE,4,44,0,0,2027-01-01T18:52Z
+weekday,18,dublin,18,GRANTHAM STREET,4,14,0,0,2027-01-01T18:52Z
+weekday,18,dublin,19,HERBERT PLACE,4,108,0,0,2027-01-01T18:52Z
+weekday,18,dublin,2,BLESSINGTON STREET,4,2,2,0,2027-01-01T18:52Z
+weekday,18,dublin,20,JAMES STREET EAST,4,20,0,0,2027-01-01T18:52Z
+weekday,18,dublin,21,LEINSTER STREET SOUTH,4,2,2,0,2027-01-01T18:52Z
+weekday,18,dublin,22,TOWNSEND STREET,4,30,0,0,2027-01-01T18:52Z
+weekday,18,dublin,23,CUSTOM HOUSE,4,52,0,0,2027-01-01T18:52Z
+weekday,18,dublin,24,CATHAL BRUGHA STREET,4,64,0,0,2027-01-01T18:52Z
+weekday,18,dublin,25,MERRION SQUARE EAST,4,36,0,0,2027-01-01T18:52Z
+weekday,18,dublin,26,MERRION SQUARE WEST,4,72,0,0,2027-01-01T18:52Z
+weekday,18,dublin,27,MOLESWORTH STREET,4,12,0,0,2027-01-01T18:52Z
+weekday,18,dublin,28,MOUNTJOY SQUARE WEST,4,33,0,0,2027-01-01T18:52Z
+weekday,18,dublin,29,ORMOND QUAY UPPER,4,110,0,0,2027-01-01T18:52Z
+weekday,18,dublin,3,BOLTON STREET,4,15,0,0,2027-01-01T18:52Z
+weekday,18,dublin,31,PARNELL STREET,4,78,0,2,2027-01-01T18:52Z
+weekday,18,dublin,32,PEARSE STREET,4,32,0,0,2027-01-01T18:52Z
+weekday,18,dublin,33,PRINCES STREET / O'CONNELL STREET,4,38,0,0,2027-01-01T18:52Z
+weekday,18,dublin,34,LENNOX STREET,4,12,0,0,2027-01-01T18:52Z
+weekday,18,dublin,35,SMITHFIELD,4,89,0,0,2027-01-01T18:52Z
+weekday,18,dublin,36,ST. STEPHEN'S GREEN EAST,4,108,0,0,2027-01-01T18:52Z
+weekday,18,dublin,37,ST. STEPHEN'S GREEN SOUTH,4,80,0,0,2027-01-01T18:52Z
+weekday,18,dublin,38,TALBOT STREET,4,50,0,0,2027-01-01T18:52Z
+weekday,18,dublin,39,WILTON TERRACE,4,33,0,0,2027-01-01T18:52Z
+weekday,18,dublin,4,GREEK STREET,4,64,0,0,2027-01-01T18:52Z
+weekday,18,dublin,40,JERVIS STREET,4,72,0,0,2027-01-01T18:52Z
+weekday,18,dublin,41,HARCOURT TERRACE,4,0,4,0,2027-01-01T18:52Z
+weekday,18,dublin,42,SMITHFIELD NORTH,4,96,0,0,2027-01-01T18:52Z
+weekday,18,dublin,43,PORTOBELLO ROAD,4,0,4,0,2027-01-01T18:52Z
+weekday,18,dublin,44,UPPER SHERRARD STREET,4,16,0,0,2027-01-01T18:52Z
+weekday,18,dublin,45,DEVERELL PLACE,4,43,0,0,2027-01-01T18:52Z
+weekday,18,dublin,47,HERBERT STREET,4,7,0,0,2027-01-01T18:52Z
+weekday,18,dublin,48,EXCISE WALK,4,22,0,0,2027-01-01T18:52Z
+weekday,18,dublin,49,GUILD STREET,4,26,0,0,2027-01-01T18:52Z
+weekday,18,dublin,5,CHARLEMONT PLACE,4,80,0,0,2027-01-01T18:52Z
+weekday,18,dublin,50,GEORGES LANE,4,88,0,0,2027-01-01T18:52Z
+weekday,18,dublin,51,YORK STREET WEST,4,101,0,0,2027-01-01T18:52Z
+weekday,18,dublin,52,YORK STREET EAST,4,44,0,0,2027-01-01T18:52Z
+weekday,18,dublin,53,NEWMAN HOUSE,4,68,0,0,2027-01-01T18:52Z
+weekday,18,dublin,54,CLONMEL STREET,4,28,0,0,2027-01-01T18:52Z
+weekday,18,dublin,55,HATCH STREET,4,4,0,0,2027-01-01T18:52Z
+weekday,18,dublin,56,MOUNT STREET LOWER,4,48,0,0,2027-01-01T18:52Z
+weekday,18,dublin,57,GRATTAN STREET,4,12,0,0,2027-01-01T18:52Z
+weekday,18,dublin,58,SIR PATRICK DUN'S,4,133,0,0,2027-01-01T18:52Z
+weekday,18,dublin,59,DENMARK STREET GREAT,4,4,0,0,2027-01-01T18:52Z
+weekday,18,dublin,6,CHRISTCHURCH PLACE,4,43,0,0,2027-01-01T18:52Z
+weekday,18,dublin,60,NORTH CIRCULAR ROAD,4,24,0,0,2027-01-01T18:52Z
+weekday,18,dublin,61,HARDWICKE PLACE,4,4,0,0,2027-01-01T18:52Z
+weekday,18,dublin,62,LIME STREET,4,12,0,0,2027-01-01T18:52Z
+weekday,18,dublin,63,FENIAN STREET,4,84,0,0,2027-01-01T18:52Z
+weekday,18,dublin,64,SANDWITH STREET,4,60,0,0,2027-01-01T18:52Z
+weekday,18,dublin,65,CONVENTION CENTRE,4,20,0,0,2027-01-01T18:52Z
+weekday,18,dublin,66,NEW CENTRAL BANK,4,20,0,0,2027-01-01T18:52Z
+weekday,18,dublin,67,THE POINT,4,144,0,0,2027-01-01T18:52Z
+weekday,18,dublin,68,HANOVER QUAY,4,66,0,0,2027-01-01T18:52Z
+weekday,18,dublin,69,GRAND CANAL DOCK,4,141,0,0,2027-01-01T18:52Z
+weekday,18,dublin,7,HIGH STREET,4,0,4,0,2027-01-01T18:52Z
+weekday,18,dublin,70,BARROW STREET,4,80,0,1,2027-01-01T18:52Z
+weekday,18,dublin,71,KEVIN STREET,4,66,0,0,2027-01-01T18:52Z
+weekday,18,dublin,72,JOHN STREET WEST,4,79,0,0,2027-01-01T18:52Z
+weekday,18,dublin,73,FRANCIS STREET,4,37,0,0,2027-01-01T18:52Z
+weekday,18,dublin,74,OLIVER BOND STREET,4,88,0,0,2027-01-01T18:52Z
+weekday,18,dublin,75,JAMES STREET,4,58,0,0,2027-01-01T18:52Z
+weekday,18,dublin,76,MARKET STREET SOUTH,4,48,0,0,2027-01-01T18:52Z
+weekday,18,dublin,77,WOLFE TONE STREET,4,17,0,0,2027-01-01T18:52Z
+weekday,18,dublin,78,MATER HOSPITAL,4,11,0,0,2027-01-01T18:52Z
+weekday,18,dublin,79,ECCLES STREET EAST,4,4,0,0,2027-01-01T18:52Z
+weekday,18,dublin,8,CUSTOM HOUSE QUAY,4,52,0,0,2027-01-01T18:52Z
+weekday,18,dublin,80,ST JAMES HOSPITAL (LUAS),4,104,0,0,2027-01-01T18:52Z
+weekday,18,dublin,82,MOUNT BROWN,4,8,0,0,2027-01-01T18:52Z
+weekday,18,dublin,83,EMMET ROAD,4,148,0,0,2027-01-01T18:52Z
+weekday,18,dublin,84,BROOKFIELD ROAD,4,72,0,0,2027-01-01T18:52Z
+weekday,18,dublin,85,ROTHE ABBEY,4,64,0,0,2027-01-01T18:52Z
+weekday,18,dublin,86,PARKGATE STREET,4,76,0,0,2027-01-01T18:52Z
+weekday,18,dublin,87,COLLINS BARRACKS MUSEUM,4,96,0,0,2027-01-01T18:52Z
+weekday,18,dublin,88,BLACKHALL PLACE,4,16,0,0,2027-01-01T18:52Z
+weekday,18,dublin,89,FITZWILLIAM SQUARE EAST,4,4,0,0,2027-01-01T18:52Z
+weekday,18,dublin,9,EXCHEQUER STREET,4,95,0,3,2027-01-01T18:52Z
+weekday,18,dublin,90,BENSON STREET,4,65,0,0,2027-01-01T18:52Z
+weekday,18,dublin,91,SOUTH DOCK ROAD,4,15,0,0,2027-01-01T18:52Z
+weekday,18,dublin,93,HEUSTON STATION (CENTRAL),4,68,0,0,2027-01-01T18:52Z
+weekday,18,dublin,94,HEUSTON STATION (CAR PARK),4,4,0,0,2027-01-01T18:52Z
+weekday,18,dublin,95,ROYAL HOSPITAL,4,98,0,0,2027-01-01T18:52Z
+weekday,18,dublin,96,KILMAINHAM LANE,4,44,0,0,2027-01-01T18:52Z
+weekday,18,dublin,97,KILMAINHAM GAOL,4,76,0,0,2027-01-01T18:52Z
+weekday,18,dublin,98,FREDERICK STREET SOUTH,4,24,0,0,2027-01-01T18:52Z
+weekday,18,dublin,99,CITY QUAY,4,4,0,0,2027-01-01T18:52Z
+weekday,19,belfast,8270,Victoria Square,4,1,3,0,2027-01-01T19:52Z
+weekday,19,belfast,8271,Linenhall/Donegall Square South,4,4,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8272,Arthur Street/Chichester Street,4,0,4,0,2027-01-01T19:52Z
+weekday,19,belfast,8273,City Hall,4,1,3,0,2027-01-01T19:52Z
+weekday,19,belfast,8274,Waterworks,4,36,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8276,Gasworks (Lagan Towpath),4,4,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8277,Grove Wellbeing Centre,4,4,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8278,Gasworks (Cromac Street),4,4,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8279,Donegall Quay,4,4,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8280,Alfred Street,4,8,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8281,Royal Victoria Hospital,4,36,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8282,Elms Village,4,0,4,0,2027-01-01T19:52Z
+weekday,19,belfast,8283,Lanyon Station Mays Meadow,4,4,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8284,Queens University/Botanic Gardens,4,48,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8285,Antrim Road/Duncairn Centre,4,4,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8286,Cotton Court,4,15,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8288,Millfield/Divis Street,4,16,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8289,Carrick Hill/St Patricks Church,4,4,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8290,Glencairn,4,20,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8291,Corporation Square,4,16,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8292,Ulster University,4,14,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8293,Olympia,4,24,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8294,Blackstaff Square,4,4,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8295,Falls Road,4,20,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8296,Titanic Belfast Met,4,28,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8297,Ormeau Park,4,64,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8298,Bradbury Place,4,16,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8299,Odyssey/Sydenham Road,4,34,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8300,Botanic Avenue,4,32,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8301,Ormeau Road/Rosetta Roundabout,4,40,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8302,Castle Place/Royal Avenue,4,14,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8303,Drumglass,4,8,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8304,Belfast City Hospital,4,20,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8305,Great Victoria Street/Hope Street,4,13,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8306,Stranmillis,4,14,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8308,Titanic Walkway,4,24,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8309,Mater Hospital/Crumlin Road,4,8,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8310,AllState,4,28,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8312,Bankmore,4,4,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8313,Grosvenor Road/Servia Street,4,20,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8314,Royal Avenue/Castlecourt,4,0,4,0,2027-01-01T19:52Z
+weekday,19,belfast,8315,Titanic Train Halt/Sydenham Road,4,32,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8316,York Street Station,4,60,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8317,Shankill Leisure Centre,4,7,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8318,Carlisle Circus,4,4,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8319,College Square East,4,4,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8321,Kennedy Centre,4,31,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8322,Sandown Road,4,16,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8323,Skainos,4,0,4,0,2027-01-01T19:52Z
+weekday,19,belfast,8324,Lisnasharragh Leisure Centre,4,36,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8325,CS Lewis,4,72,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8326,Castlereagh Road,4,64,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8327,Falls Road/Colaiste Feirste,4,26,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8328,Connswater,4,8,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8329,Waterfront,4,12,0,0,2027-01-01T19:52Z
+weekday,19,belfast,8376,Queens Students Union,4,4,0,0,2027-01-01T19:52Z
+weekday,19,belfast,9535,Loftlines,4,4,0,0,2027-01-01T19:52Z
+weekday,19,belfast,9556,Grand Central Stn - Saltwater Square,4,12,0,0,2027-01-01T19:52Z
+weekday,19,dublin,1,CLARENDON ROW,4,88,0,0,2027-01-01T19:52Z
+weekday,19,dublin,10,DAME STREET,4,59,0,3,2027-01-01T19:52Z
+weekday,19,dublin,100,HEUSTON BRIDGE (SOUTH),4,88,0,0,2027-01-01T19:52Z
+weekday,19,dublin,101,KING STREET NORTH,4,32,0,0,2027-01-01T19:52Z
+weekday,19,dublin,102,WESTERN WAY,4,5,0,0,2027-01-01T19:52Z
+weekday,19,dublin,103,GRANGEGORMAN LOWER (SOUTH),4,28,0,0,2027-01-01T19:52Z
+weekday,19,dublin,104,GRANGEGORMAN LOWER (CENTRAL),4,12,0,0,2027-01-01T19:52Z
+weekday,19,dublin,105,GRANGEGORMAN LOWER (NORTH),4,59,0,0,2027-01-01T19:52Z
+weekday,19,dublin,106,RATHDOWN ROAD,4,24,0,0,2027-01-01T19:52Z
+weekday,19,dublin,107,CHARLEVILLE ROAD,4,8,0,0,2027-01-01T19:52Z
+weekday,19,dublin,108,AVONDALE ROAD,4,57,0,0,2027-01-01T19:52Z
+weekday,19,dublin,109,BUCKINGHAM STREET LOWER,4,15,0,0,2027-01-01T19:52Z
+weekday,19,dublin,11,EARLSFORT TERRACE,4,60,0,0,2027-01-01T19:52Z
+weekday,19,dublin,110,PHIBSBOROUGH ROAD,4,40,0,0,2027-01-01T19:52Z
+weekday,19,dublin,111,MOUNTJOY SQUARE EAST,4,0,4,0,2027-01-01T19:52Z
+weekday,19,dublin,112,NORTH CIRCULAR ROAD (O'CONNELL'S),4,5,0,0,2027-01-01T19:52Z
+weekday,19,dublin,113,MERRION SQUARE SOUTH,4,24,0,0,2027-01-01T19:52Z
+weekday,19,dublin,114,WILTON TERRACE (PARK),4,76,0,0,2027-01-01T19:52Z
+weekday,19,dublin,115,KILLARNEY STREET,4,111,0,0,2027-01-01T19:52Z
+weekday,19,dublin,116,BROADSTONE,4,16,0,0,2027-01-01T19:52Z
+weekday,19,dublin,117,HANOVER QUAY EAST,4,16,0,0,2027-01-01T19:52Z
+weekday,19,dublin,12,ECCLES STREET,4,4,0,0,2027-01-01T19:52Z
+weekday,19,dublin,13,FITZWILLIAM SQUARE WEST,4,104,0,0,2027-01-01T19:52Z
+weekday,19,dublin,14,FOWNES STREET UPPER,4,116,0,0,2027-01-01T19:52Z
+weekday,19,dublin,15,HARDWICKE STREET,4,0,4,0,2027-01-01T19:52Z
+weekday,19,dublin,16,GEORGES QUAY,4,36,0,0,2027-01-01T19:52Z
+weekday,19,dublin,17,GOLDEN LANE,4,44,0,0,2027-01-01T19:52Z
+weekday,19,dublin,18,GRANTHAM STREET,4,20,0,0,2027-01-01T19:52Z
+weekday,19,dublin,19,HERBERT PLACE,4,108,0,0,2027-01-01T19:52Z
+weekday,19,dublin,2,BLESSINGTON STREET,4,3,1,0,2027-01-01T19:52Z
+weekday,19,dublin,20,JAMES STREET EAST,4,20,0,0,2027-01-01T19:52Z
+weekday,19,dublin,21,LEINSTER STREET SOUTH,4,0,4,0,2027-01-01T19:52Z
+weekday,19,dublin,22,TOWNSEND STREET,4,27,0,0,2027-01-01T19:52Z
+weekday,19,dublin,23,CUSTOM HOUSE,4,52,0,0,2027-01-01T19:52Z
+weekday,19,dublin,24,CATHAL BRUGHA STREET,4,60,0,0,2027-01-01T19:52Z
+weekday,19,dublin,25,MERRION SQUARE EAST,4,37,0,0,2027-01-01T19:52Z
+weekday,19,dublin,26,MERRION SQUARE WEST,4,72,0,0,2027-01-01T19:52Z
+weekday,19,dublin,27,MOLESWORTH STREET,4,9,0,0,2027-01-01T19:52Z
+weekday,19,dublin,28,MOUNTJOY SQUARE WEST,4,22,0,0,2027-01-01T19:52Z
+weekday,19,dublin,29,ORMOND QUAY UPPER,4,111,0,1,2027-01-01T19:52Z
+weekday,19,dublin,3,BOLTON STREET,4,18,0,0,2027-01-01T19:52Z
+weekday,19,dublin,31,PARNELL STREET,4,80,0,4,2027-01-01T19:52Z
+weekday,19,dublin,32,PEARSE STREET,4,32,0,0,2027-01-01T19:52Z
+weekday,19,dublin,33,PRINCES STREET / O'CONNELL STREET,4,41,0,0,2027-01-01T19:52Z
+weekday,19,dublin,34,LENNOX STREET,4,11,0,0,2027-01-01T19:52Z
+weekday,19,dublin,35,SMITHFIELD,4,91,0,0,2027-01-01T19:52Z
+weekday,19,dublin,36,ST. STEPHEN'S GREEN EAST,4,108,0,0,2027-01-01T19:52Z
+weekday,19,dublin,37,ST. STEPHEN'S GREEN SOUTH,4,80,0,0,2027-01-01T19:52Z
+weekday,19,dublin,38,TALBOT STREET,4,50,0,0,2027-01-01T19:52Z
+weekday,19,dublin,39,WILTON TERRACE,4,31,0,0,2027-01-01T19:52Z
+weekday,19,dublin,4,GREEK STREET,4,63,0,0,2027-01-01T19:52Z
+weekday,19,dublin,40,JERVIS STREET,4,78,0,0,2027-01-01T19:52Z
+weekday,19,dublin,41,HARCOURT TERRACE,4,0,4,0,2027-01-01T19:52Z
+weekday,19,dublin,42,SMITHFIELD NORTH,4,98,0,0,2027-01-01T19:52Z
+weekday,19,dublin,43,PORTOBELLO ROAD,4,0,4,0,2027-01-01T19:52Z
+weekday,19,dublin,44,UPPER SHERRARD STREET,4,15,0,0,2027-01-01T19:52Z
+weekday,19,dublin,45,DEVERELL PLACE,4,40,0,0,2027-01-01T19:52Z
+weekday,19,dublin,47,HERBERT STREET,4,4,0,0,2027-01-01T19:52Z
+weekday,19,dublin,48,EXCISE WALK,4,20,0,0,2027-01-01T19:52Z
+weekday,19,dublin,49,GUILD STREET,4,32,0,0,2027-01-01T19:52Z
+weekday,19,dublin,5,CHARLEMONT PLACE,4,80,0,0,2027-01-01T19:52Z
+weekday,19,dublin,50,GEORGES LANE,4,89,0,0,2027-01-01T19:52Z
+weekday,19,dublin,51,YORK STREET WEST,4,100,0,0,2027-01-01T19:52Z
+weekday,19,dublin,52,YORK STREET EAST,4,41,0,0,2027-01-01T19:52Z
+weekday,19,dublin,53,NEWMAN HOUSE,4,68,0,0,2027-01-01T19:52Z
+weekday,19,dublin,54,CLONMEL STREET,4,28,0,0,2027-01-01T19:52Z
+weekday,19,dublin,55,HATCH STREET,4,4,0,0,2027-01-01T19:52Z
+weekday,19,dublin,56,MOUNT STREET LOWER,4,47,0,0,2027-01-01T19:52Z
+weekday,19,dublin,57,GRATTAN STREET,4,12,0,0,2027-01-01T19:52Z
+weekday,19,dublin,58,SIR PATRICK DUN'S,4,134,0,0,2027-01-01T19:52Z
+weekday,19,dublin,59,DENMARK STREET GREAT,4,7,0,0,2027-01-01T19:52Z
+weekday,19,dublin,6,CHRISTCHURCH PLACE,4,44,0,0,2027-01-01T19:52Z
+weekday,19,dublin,60,NORTH CIRCULAR ROAD,4,24,0,0,2027-01-01T19:52Z
+weekday,19,dublin,61,HARDWICKE PLACE,4,4,0,0,2027-01-01T19:52Z
+weekday,19,dublin,62,LIME STREET,4,16,0,0,2027-01-01T19:52Z
+weekday,19,dublin,63,FENIAN STREET,4,84,0,0,2027-01-01T19:52Z
+weekday,19,dublin,64,SANDWITH STREET,4,60,0,0,2027-01-01T19:52Z
+weekday,19,dublin,65,CONVENTION CENTRE,4,20,0,0,2027-01-01T19:52Z
+weekday,19,dublin,66,NEW CENTRAL BANK,4,33,0,0,2027-01-01T19:52Z
+weekday,19,dublin,67,THE POINT,4,149,0,0,2027-01-01T19:52Z
+weekday,19,dublin,68,HANOVER QUAY,4,69,0,0,2027-01-01T19:52Z
+weekday,19,dublin,69,GRAND CANAL DOCK,4,143,0,0,2027-01-01T19:52Z
+weekday,19,dublin,7,HIGH STREET,4,0,4,0,2027-01-01T19:52Z
+weekday,19,dublin,70,BARROW STREET,4,73,0,0,2027-01-01T19:52Z
+weekday,19,dublin,71,KEVIN STREET,4,72,0,0,2027-01-01T19:52Z
+weekday,19,dublin,72,JOHN STREET WEST,4,84,0,0,2027-01-01T19:52Z
+weekday,19,dublin,73,FRANCIS STREET,4,39,0,0,2027-01-01T19:52Z
+weekday,19,dublin,74,OLIVER BOND STREET,4,90,0,0,2027-01-01T19:52Z
+weekday,19,dublin,75,JAMES STREET,4,48,0,0,2027-01-01T19:52Z
+weekday,19,dublin,76,MARKET STREET SOUTH,4,36,0,0,2027-01-01T19:52Z
+weekday,19,dublin,77,WOLFE TONE STREET,4,20,0,0,2027-01-01T19:52Z
+weekday,19,dublin,78,MATER HOSPITAL,4,7,0,0,2027-01-01T19:52Z
+weekday,19,dublin,79,ECCLES STREET EAST,4,4,0,0,2027-01-01T19:52Z
+weekday,19,dublin,8,CUSTOM HOUSE QUAY,4,52,0,0,2027-01-01T19:52Z
+weekday,19,dublin,80,ST JAMES HOSPITAL (LUAS),4,104,0,0,2027-01-01T19:52Z
+weekday,19,dublin,82,MOUNT BROWN,4,4,0,0,2027-01-01T19:52Z
+weekday,19,dublin,83,EMMET ROAD,4,146,0,0,2027-01-01T19:52Z
+weekday,19,dublin,84,BROOKFIELD ROAD,4,74,0,0,2027-01-01T19:52Z
+weekday,19,dublin,85,ROTHE ABBEY,4,64,0,0,2027-01-01T19:52Z
+weekday,19,dublin,86,PARKGATE STREET,4,73,0,0,2027-01-01T19:52Z
+weekday,19,dublin,87,COLLINS BARRACKS MUSEUM,4,100,0,0,2027-01-01T19:52Z
+weekday,19,dublin,88,BLACKHALL PLACE,4,16,0,0,2027-01-01T19:52Z
+weekday,19,dublin,89,FITZWILLIAM SQUARE EAST,4,4,0,0,2027-01-01T19:52Z
+weekday,19,dublin,9,EXCHEQUER STREET,4,96,0,4,2027-01-01T19:52Z
+weekday,19,dublin,90,BENSON STREET,4,68,0,0,2027-01-01T19:52Z
+weekday,19,dublin,91,SOUTH DOCK ROAD,4,18,0,0,2027-01-01T19:52Z
+weekday,19,dublin,93,HEUSTON STATION (CENTRAL),4,68,0,0,2027-01-01T19:52Z
+weekday,19,dublin,94,HEUSTON STATION (CAR PARK),4,4,0,0,2027-01-01T19:52Z
+weekday,19,dublin,95,ROYAL HOSPITAL,4,97,0,0,2027-01-01T19:52Z
+weekday,19,dublin,96,KILMAINHAM LANE,4,42,0,0,2027-01-01T19:52Z
+weekday,19,dublin,97,KILMAINHAM GAOL,4,76,0,0,2027-01-01T19:52Z
+weekday,19,dublin,98,FREDERICK STREET SOUTH,4,20,0,0,2027-01-01T19:52Z
+weekday,19,dublin,99,CITY QUAY,4,4,0,0,2027-01-01T19:52Z
+weekday,20,belfast,8270,Victoria Square,4,0,4,0,2027-01-01T20:52Z
+weekday,20,belfast,8271,Linenhall/Donegall Square South,4,4,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8272,Arthur Street/Chichester Street,4,0,4,0,2027-01-01T20:52Z
+weekday,20,belfast,8273,City Hall,4,0,4,0,2027-01-01T20:52Z
+weekday,20,belfast,8274,Waterworks,4,36,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8276,Gasworks (Lagan Towpath),4,4,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8277,Grove Wellbeing Centre,4,4,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8278,Gasworks (Cromac Street),4,4,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8279,Donegall Quay,4,4,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8280,Alfred Street,4,4,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8281,Royal Victoria Hospital,4,36,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8282,Elms Village,4,0,4,0,2027-01-01T20:52Z
+weekday,20,belfast,8283,Lanyon Station Mays Meadow,4,4,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8284,Queens University/Botanic Gardens,4,48,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8285,Antrim Road/Duncairn Centre,4,4,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8286,Cotton Court,4,12,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8288,Millfield/Divis Street,4,16,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8289,Carrick Hill/St Patricks Church,4,7,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8290,Glencairn,4,20,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8291,Corporation Square,4,16,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8292,Ulster University,4,16,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8293,Olympia,4,21,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8294,Blackstaff Square,4,4,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8295,Falls Road,4,20,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8296,Titanic Belfast Met,4,28,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8297,Ormeau Park,4,64,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8298,Bradbury Place,4,18,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8299,Odyssey/Sydenham Road,4,40,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8300,Botanic Avenue,4,32,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8301,Ormeau Road/Rosetta Roundabout,4,40,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8302,Castle Place/Royal Avenue,4,16,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8303,Drumglass,4,8,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8304,Belfast City Hospital,4,24,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8305,Great Victoria Street/Hope Street,4,16,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8306,Stranmillis,4,12,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8308,Titanic Walkway,4,24,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8309,Mater Hospital/Crumlin Road,4,8,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8310,AllState,4,30,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8312,Bankmore,4,4,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8313,Grosvenor Road/Servia Street,4,20,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8314,Royal Avenue/Castlecourt,4,0,4,0,2027-01-01T20:52Z
+weekday,20,belfast,8315,Titanic Train Halt/Sydenham Road,4,31,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8316,York Street Station,4,60,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8317,Shankill Leisure Centre,4,4,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8318,Carlisle Circus,4,4,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8319,College Square East,4,4,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8321,Kennedy Centre,4,29,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8322,Sandown Road,4,16,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8323,Skainos,4,0,4,0,2027-01-01T20:52Z
+weekday,20,belfast,8324,Lisnasharragh Leisure Centre,4,36,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8325,CS Lewis,4,68,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8326,Castlereagh Road,4,64,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8327,Falls Road/Colaiste Feirste,4,24,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8328,Connswater,4,10,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8329,Waterfront,4,12,0,0,2027-01-01T20:52Z
+weekday,20,belfast,8376,Queens Students Union,4,4,0,0,2027-01-01T20:52Z
+weekday,20,belfast,9535,Loftlines,4,4,0,0,2027-01-01T20:52Z
+weekday,20,belfast,9556,Grand Central Stn - Saltwater Square,4,16,0,0,2027-01-01T20:52Z
+weekday,20,dublin,1,CLARENDON ROW,4,88,0,0,2027-01-01T20:52Z
+weekday,20,dublin,10,DAME STREET,4,51,0,0,2027-01-01T20:52Z
+weekday,20,dublin,100,HEUSTON BRIDGE (SOUTH),4,88,0,0,2027-01-01T20:52Z
+weekday,20,dublin,101,KING STREET NORTH,4,32,0,0,2027-01-01T20:52Z
+weekday,20,dublin,102,WESTERN WAY,4,8,0,0,2027-01-01T20:52Z
+weekday,20,dublin,103,GRANGEGORMAN LOWER (SOUTH),4,28,0,0,2027-01-01T20:52Z
+weekday,20,dublin,104,GRANGEGORMAN LOWER (CENTRAL),4,12,0,0,2027-01-01T20:52Z
+weekday,20,dublin,105,GRANGEGORMAN LOWER (NORTH),4,60,0,0,2027-01-01T20:52Z
+weekday,20,dublin,106,RATHDOWN ROAD,4,24,0,0,2027-01-01T20:52Z
+weekday,20,dublin,107,CHARLEVILLE ROAD,4,9,0,0,2027-01-01T20:52Z
+weekday,20,dublin,108,AVONDALE ROAD,4,60,0,0,2027-01-01T20:52Z
+weekday,20,dublin,109,BUCKINGHAM STREET LOWER,4,16,0,0,2027-01-01T20:52Z
+weekday,20,dublin,11,EARLSFORT TERRACE,4,60,0,0,2027-01-01T20:52Z
+weekday,20,dublin,110,PHIBSBOROUGH ROAD,4,40,0,0,2027-01-01T20:52Z
+weekday,20,dublin,111,MOUNTJOY SQUARE EAST,4,0,4,0,2027-01-01T20:52Z
+weekday,20,dublin,112,NORTH CIRCULAR ROAD (O'CONNELL'S),4,4,0,0,2027-01-01T20:52Z
+weekday,20,dublin,113,MERRION SQUARE SOUTH,4,24,0,0,2027-01-01T20:52Z
+weekday,20,dublin,114,WILTON TERRACE (PARK),4,80,0,0,2027-01-01T20:52Z
+weekday,20,dublin,115,KILLARNEY STREET,4,116,0,1,2027-01-01T20:52Z
+weekday,20,dublin,116,BROADSTONE,4,16,0,0,2027-01-01T20:52Z
+weekday,20,dublin,117,HANOVER QUAY EAST,4,16,0,0,2027-01-01T20:52Z
+weekday,20,dublin,12,ECCLES STREET,4,4,0,0,2027-01-01T20:52Z
+weekday,20,dublin,13,FITZWILLIAM SQUARE WEST,4,104,0,0,2027-01-01T20:52Z
+weekday,20,dublin,14,FOWNES STREET UPPER,4,116,0,1,2027-01-01T20:52Z
+weekday,20,dublin,15,HARDWICKE STREET,4,0,4,0,2027-01-01T20:52Z
+weekday,20,dublin,16,GEORGES QUAY,4,36,0,0,2027-01-01T20:52Z
+weekday,20,dublin,17,GOLDEN LANE,4,44,0,0,2027-01-01T20:52Z
+weekday,20,dublin,18,GRANTHAM STREET,4,20,0,0,2027-01-01T20:52Z
+weekday,20,dublin,19,HERBERT PLACE,4,105,0,0,2027-01-01T20:52Z
+weekday,20,dublin,2,BLESSINGTON STREET,4,2,2,0,2027-01-01T20:52Z
+weekday,20,dublin,20,JAMES STREET EAST,4,20,0,0,2027-01-01T20:52Z
+weekday,20,dublin,21,LEINSTER STREET SOUTH,4,0,4,0,2027-01-01T20:52Z
+weekday,20,dublin,22,TOWNSEND STREET,4,22,0,0,2027-01-01T20:52Z
+weekday,20,dublin,23,CUSTOM HOUSE,4,52,0,0,2027-01-01T20:52Z
+weekday,20,dublin,24,CATHAL BRUGHA STREET,4,64,0,0,2027-01-01T20:52Z
+weekday,20,dublin,25,MERRION SQUARE EAST,4,40,0,0,2027-01-01T20:52Z
+weekday,20,dublin,26,MERRION SQUARE WEST,4,72,0,0,2027-01-01T20:52Z
+weekday,20,dublin,27,MOLESWORTH STREET,4,12,0,0,2027-01-01T20:52Z
+weekday,20,dublin,28,MOUNTJOY SQUARE WEST,4,20,0,0,2027-01-01T20:52Z
+weekday,20,dublin,29,ORMOND QUAY UPPER,4,116,0,4,2027-01-01T20:52Z
+weekday,20,dublin,3,BOLTON STREET,4,19,0,0,2027-01-01T20:52Z
+weekday,20,dublin,31,PARNELL STREET,4,76,0,0,2027-01-01T20:52Z
+weekday,20,dublin,32,PEARSE STREET,4,28,0,0,2027-01-01T20:52Z
+weekday,20,dublin,33,PRINCES STREET / O'CONNELL STREET,4,44,0,0,2027-01-01T20:52Z
+weekday,20,dublin,34,LENNOX STREET,4,12,0,0,2027-01-01T20:52Z
+weekday,20,dublin,35,SMITHFIELD,4,92,0,0,2027-01-01T20:52Z
+weekday,20,dublin,36,ST. STEPHEN'S GREEN EAST,4,108,0,0,2027-01-01T20:52Z
+weekday,20,dublin,37,ST. STEPHEN'S GREEN SOUTH,4,78,0,0,2027-01-01T20:52Z
+weekday,20,dublin,38,TALBOT STREET,4,40,0,0,2027-01-01T20:52Z
+weekday,20,dublin,39,WILTON TERRACE,4,36,0,0,2027-01-01T20:52Z
+weekday,20,dublin,4,GREEK STREET,4,60,0,0,2027-01-01T20:52Z
+weekday,20,dublin,40,JERVIS STREET,4,76,0,0,2027-01-01T20:52Z
+weekday,20,dublin,41,HARCOURT TERRACE,4,0,4,0,2027-01-01T20:52Z
+weekday,20,dublin,42,SMITHFIELD NORTH,4,96,0,0,2027-01-01T20:52Z
+weekday,20,dublin,43,PORTOBELLO ROAD,4,1,3,0,2027-01-01T20:52Z
+weekday,20,dublin,44,UPPER SHERRARD STREET,4,15,0,0,2027-01-01T20:52Z
+weekday,20,dublin,45,DEVERELL PLACE,4,44,0,0,2027-01-01T20:52Z
+weekday,20,dublin,47,HERBERT STREET,4,4,0,0,2027-01-01T20:52Z
+weekday,20,dublin,48,EXCISE WALK,4,21,0,0,2027-01-01T20:52Z
+weekday,20,dublin,49,GUILD STREET,4,32,0,0,2027-01-01T20:52Z
+weekday,20,dublin,5,CHARLEMONT PLACE,4,80,0,0,2027-01-01T20:52Z
+weekday,20,dublin,50,GEORGES LANE,4,92,0,0,2027-01-01T20:52Z
+weekday,20,dublin,51,YORK STREET WEST,4,100,0,0,2027-01-01T20:52Z
+weekday,20,dublin,52,YORK STREET EAST,4,40,0,0,2027-01-01T20:52Z
+weekday,20,dublin,53,NEWMAN HOUSE,4,68,0,0,2027-01-01T20:52Z
+weekday,20,dublin,54,CLONMEL STREET,4,28,0,0,2027-01-01T20:52Z
+weekday,20,dublin,55,HATCH STREET,4,4,0,0,2027-01-01T20:52Z
+weekday,20,dublin,56,MOUNT STREET LOWER,4,44,0,0,2027-01-01T20:52Z
+weekday,20,dublin,57,GRATTAN STREET,4,12,0,0,2027-01-01T20:52Z
+weekday,20,dublin,58,SIR PATRICK DUN'S,4,130,0,0,2027-01-01T20:52Z
+weekday,20,dublin,59,DENMARK STREET GREAT,4,8,0,0,2027-01-01T20:52Z
+weekday,20,dublin,6,CHRISTCHURCH PLACE,4,44,0,0,2027-01-01T20:52Z
+weekday,20,dublin,60,NORTH CIRCULAR ROAD,4,27,0,0,2027-01-01T20:52Z
+weekday,20,dublin,61,HARDWICKE PLACE,4,4,0,0,2027-01-01T20:52Z
+weekday,20,dublin,62,LIME STREET,4,16,0,0,2027-01-01T20:52Z
+weekday,20,dublin,63,FENIAN STREET,4,84,0,0,2027-01-01T20:52Z
+weekday,20,dublin,64,SANDWITH STREET,4,58,0,0,2027-01-01T20:52Z
+weekday,20,dublin,65,CONVENTION CENTRE,4,22,0,0,2027-01-01T20:52Z
+weekday,20,dublin,66,NEW CENTRAL BANK,4,36,0,0,2027-01-01T20:52Z
+weekday,20,dublin,67,THE POINT,4,154,0,0,2027-01-01T20:52Z
+weekday,20,dublin,68,HANOVER QUAY,4,67,0,0,2027-01-01T20:52Z
+weekday,20,dublin,69,GRAND CANAL DOCK,4,136,0,0,2027-01-01T20:52Z
+weekday,20,dublin,7,HIGH STREET,4,0,4,0,2027-01-01T20:52Z
+weekday,20,dublin,70,BARROW STREET,4,76,0,0,2027-01-01T20:52Z
+weekday,20,dublin,71,KEVIN STREET,4,76,0,0,2027-01-01T20:52Z
+weekday,20,dublin,72,JOHN STREET WEST,4,88,0,0,2027-01-01T20:52Z
+weekday,20,dublin,73,FRANCIS STREET,4,42,0,0,2027-01-01T20:52Z
+weekday,20,dublin,74,OLIVER BOND STREET,4,92,0,0,2027-01-01T20:52Z
+weekday,20,dublin,75,JAMES STREET,4,48,0,0,2027-01-01T20:52Z
+weekday,20,dublin,76,MARKET STREET SOUTH,4,36,0,0,2027-01-01T20:52Z
+weekday,20,dublin,77,WOLFE TONE STREET,4,24,0,0,2027-01-01T20:52Z
+weekday,20,dublin,78,MATER HOSPITAL,4,2,2,0,2027-01-01T20:52Z
+weekday,20,dublin,79,ECCLES STREET EAST,4,3,1,0,2027-01-01T20:52Z
+weekday,20,dublin,8,CUSTOM HOUSE QUAY,4,52,0,0,2027-01-01T20:52Z
+weekday,20,dublin,80,ST JAMES HOSPITAL (LUAS),4,104,0,0,2027-01-01T20:52Z
+weekday,20,dublin,82,MOUNT BROWN,4,4,0,0,2027-01-01T20:52Z
+weekday,20,dublin,83,EMMET ROAD,4,144,0,0,2027-01-01T20:52Z
+weekday,20,dublin,84,BROOKFIELD ROAD,4,80,0,0,2027-01-01T20:52Z
+weekday,20,dublin,85,ROTHE ABBEY,4,64,0,0,2027-01-01T20:52Z
+weekday,20,dublin,86,PARKGATE STREET,4,72,0,0,2027-01-01T20:52Z
+weekday,20,dublin,87,COLLINS BARRACKS MUSEUM,4,110,0,0,2027-01-01T20:52Z
+weekday,20,dublin,88,BLACKHALL PLACE,4,19,0,0,2027-01-01T20:52Z
+weekday,20,dublin,89,FITZWILLIAM SQUARE EAST,4,4,0,0,2027-01-01T20:52Z
+weekday,20,dublin,9,EXCHEQUER STREET,4,96,0,4,2027-01-01T20:52Z
+weekday,20,dublin,90,BENSON STREET,4,68,0,0,2027-01-01T20:52Z
+weekday,20,dublin,91,SOUTH DOCK ROAD,4,19,0,0,2027-01-01T20:52Z
+weekday,20,dublin,93,HEUSTON STATION (CENTRAL),4,68,0,0,2027-01-01T20:52Z
+weekday,20,dublin,94,HEUSTON STATION (CAR PARK),4,4,0,0,2027-01-01T20:52Z
+weekday,20,dublin,95,ROYAL HOSPITAL,4,92,0,0,2027-01-01T20:52Z
+weekday,20,dublin,96,KILMAINHAM LANE,4,40,0,0,2027-01-01T20:52Z
+weekday,20,dublin,97,KILMAINHAM GAOL,4,76,0,0,2027-01-01T20:52Z
+weekday,20,dublin,98,FREDERICK STREET SOUTH,4,20,0,0,2027-01-01T20:52Z
+weekday,20,dublin,99,CITY QUAY,4,4,0,0,2027-01-01T20:52Z
+weekday,21,belfast,8270,Victoria Square,4,0,4,0,2027-01-01T21:53Z
+weekday,21,belfast,8271,Linenhall/Donegall Square South,4,4,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8272,Arthur Street/Chichester Street,4,0,4,0,2027-01-01T21:53Z
+weekday,21,belfast,8273,City Hall,4,0,4,0,2027-01-01T21:53Z
+weekday,21,belfast,8274,Waterworks,4,34,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8276,Gasworks (Lagan Towpath),4,4,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8277,Grove Wellbeing Centre,4,4,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8278,Gasworks (Cromac Street),4,4,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8279,Donegall Quay,4,5,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8280,Alfred Street,4,4,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8281,Royal Victoria Hospital,4,28,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8282,Elms Village,4,0,4,0,2027-01-01T21:53Z
+weekday,21,belfast,8283,Lanyon Station Mays Meadow,4,4,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8284,Queens University/Botanic Gardens,4,48,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8285,Antrim Road/Duncairn Centre,4,4,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8286,Cotton Court,4,16,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8288,Millfield/Divis Street,4,16,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8289,Carrick Hill/St Patricks Church,4,7,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8290,Glencairn,4,20,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8291,Corporation Square,4,16,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8292,Ulster University,4,16,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8293,Olympia,4,18,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8294,Blackstaff Square,4,4,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8295,Falls Road,4,20,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8296,Titanic Belfast Met,4,25,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8297,Ormeau Park,4,64,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8298,Bradbury Place,4,20,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8299,Odyssey/Sydenham Road,4,40,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8300,Botanic Avenue,4,31,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8301,Ormeau Road/Rosetta Roundabout,4,40,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8302,Castle Place/Royal Avenue,4,13,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8303,Drumglass,4,10,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8304,Belfast City Hospital,4,22,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8305,Great Victoria Street/Hope Street,4,16,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8306,Stranmillis,4,12,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8308,Titanic Walkway,4,24,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8309,Mater Hospital/Crumlin Road,4,11,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8310,AllState,4,32,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8312,Bankmore,4,4,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8313,Grosvenor Road/Servia Street,4,19,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8314,Royal Avenue/Castlecourt,4,0,4,0,2027-01-01T21:53Z
+weekday,21,belfast,8315,Titanic Train Halt/Sydenham Road,4,29,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8316,York Street Station,4,59,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8317,Shankill Leisure Centre,4,4,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8318,Carlisle Circus,4,4,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8319,College Square East,4,4,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8321,Kennedy Centre,4,29,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8322,Sandown Road,4,16,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8323,Skainos,4,6,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8324,Lisnasharragh Leisure Centre,4,36,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8325,CS Lewis,4,65,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8326,Castlereagh Road,4,64,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8327,Falls Road/Colaiste Feirste,4,24,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8328,Connswater,4,12,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8329,Waterfront,4,12,0,0,2027-01-01T21:53Z
+weekday,21,belfast,8376,Queens Students Union,4,4,0,0,2027-01-01T21:53Z
+weekday,21,belfast,9535,Loftlines,4,2,2,0,2027-01-01T21:53Z
+weekday,21,belfast,9556,Grand Central Stn - Saltwater Square,4,13,0,0,2027-01-01T21:53Z
+weekday,21,dublin,1,CLARENDON ROW,4,88,0,0,2027-01-01T21:53Z
+weekday,21,dublin,10,DAME STREET,4,54,0,0,2027-01-01T21:53Z
+weekday,21,dublin,100,HEUSTON BRIDGE (SOUTH),4,84,0,0,2027-01-01T21:53Z
+weekday,21,dublin,101,KING STREET NORTH,4,35,0,0,2027-01-01T21:53Z
+weekday,21,dublin,102,WESTERN WAY,4,8,0,0,2027-01-01T21:53Z
+weekday,21,dublin,103,GRANGEGORMAN LOWER (SOUTH),4,28,0,0,2027-01-01T21:53Z
+weekday,21,dublin,104,GRANGEGORMAN LOWER (CENTRAL),4,12,0,0,2027-01-01T21:53Z
+weekday,21,dublin,105,GRANGEGORMAN LOWER (NORTH),4,60,0,0,2027-01-01T21:53Z
+weekday,21,dublin,106,RATHDOWN ROAD,4,28,0,0,2027-01-01T21:53Z
+weekday,21,dublin,107,CHARLEVILLE ROAD,4,12,0,0,2027-01-01T21:53Z
+weekday,21,dublin,108,AVONDALE ROAD,4,60,0,0,2027-01-01T21:53Z
+weekday,21,dublin,109,BUCKINGHAM STREET LOWER,4,16,0,0,2027-01-01T21:53Z
+weekday,21,dublin,11,EARLSFORT TERRACE,4,57,0,0,2027-01-01T21:53Z
+weekday,21,dublin,110,PHIBSBOROUGH ROAD,4,40,0,0,2027-01-01T21:53Z
+weekday,21,dublin,111,MOUNTJOY SQUARE EAST,4,0,4,0,2027-01-01T21:53Z
+weekday,21,dublin,112,NORTH CIRCULAR ROAD (O'CONNELL'S),4,8,0,0,2027-01-01T21:53Z
+weekday,21,dublin,113,MERRION SQUARE SOUTH,4,24,0,0,2027-01-01T21:53Z
+weekday,21,dublin,114,WILTON TERRACE (PARK),4,80,0,0,2027-01-01T21:53Z
+weekday,21,dublin,115,KILLARNEY STREET,4,120,0,4,2027-01-01T21:53Z
+weekday,21,dublin,116,BROADSTONE,4,16,0,0,2027-01-01T21:53Z
+weekday,21,dublin,117,HANOVER QUAY EAST,4,16,0,0,2027-01-01T21:53Z
+weekday,21,dublin,12,ECCLES STREET,4,4,0,0,2027-01-01T21:53Z
+weekday,21,dublin,13,FITZWILLIAM SQUARE WEST,4,104,0,0,2027-01-01T21:53Z
+weekday,21,dublin,14,FOWNES STREET UPPER,4,107,0,0,2027-01-01T21:53Z
+weekday,21,dublin,15,HARDWICKE STREET,4,0,4,0,2027-01-01T21:53Z
+weekday,21,dublin,16,GEORGES QUAY,4,36,0,0,2027-01-01T21:53Z
+weekday,21,dublin,17,GOLDEN LANE,4,44,0,0,2027-01-01T21:53Z
+weekday,21,dublin,18,GRANTHAM STREET,4,20,0,0,2027-01-01T21:53Z
+weekday,21,dublin,19,HERBERT PLACE,4,101,0,0,2027-01-01T21:53Z
+weekday,21,dublin,2,BLESSINGTON STREET,4,4,0,0,2027-01-01T21:53Z
+weekday,21,dublin,20,JAMES STREET EAST,4,20,0,0,2027-01-01T21:53Z
+weekday,21,dublin,21,LEINSTER STREET SOUTH,4,0,4,0,2027-01-01T21:53Z
+weekday,21,dublin,22,TOWNSEND STREET,4,28,0,0,2027-01-01T21:53Z
+weekday,21,dublin,23,CUSTOM HOUSE,4,56,0,0,2027-01-01T21:53Z
+weekday,21,dublin,24,CATHAL BRUGHA STREET,4,61,0,0,2027-01-01T21:53Z
+weekday,21,dublin,25,MERRION SQUARE EAST,4,40,0,0,2027-01-01T21:53Z
+weekday,21,dublin,26,MERRION SQUARE WEST,4,70,0,0,2027-01-01T21:53Z
+weekday,21,dublin,27,MOLESWORTH STREET,4,12,0,0,2027-01-01T21:53Z
+weekday,21,dublin,28,MOUNTJOY SQUARE WEST,4,20,0,0,2027-01-01T21:53Z
+weekday,21,dublin,29,ORMOND QUAY UPPER,4,115,0,3,2027-01-01T21:53Z
+weekday,21,dublin,3,BOLTON STREET,4,22,0,0,2027-01-01T21:53Z
+weekday,21,dublin,31,PARNELL STREET,4,78,0,2,2027-01-01T21:53Z
+weekday,21,dublin,32,PEARSE STREET,4,26,0,0,2027-01-01T21:53Z
+weekday,21,dublin,33,PRINCES STREET / O'CONNELL STREET,4,44,0,0,2027-01-01T21:53Z
+weekday,21,dublin,34,LENNOX STREET,4,11,0,0,2027-01-01T21:53Z
+weekday,21,dublin,35,SMITHFIELD,4,92,0,0,2027-01-01T21:53Z
+weekday,21,dublin,36,ST. STEPHEN'S GREEN EAST,4,106,0,0,2027-01-01T21:53Z
+weekday,21,dublin,37,ST. STEPHEN'S GREEN SOUTH,4,76,0,0,2027-01-01T21:53Z
+weekday,21,dublin,38,TALBOT STREET,4,41,0,0,2027-01-01T21:53Z
+weekday,21,dublin,39,WILTON TERRACE,4,38,0,0,2027-01-01T21:53Z
+weekday,21,dublin,4,GREEK STREET,4,60,0,0,2027-01-01T21:53Z
+weekday,21,dublin,40,JERVIS STREET,4,76,0,0,2027-01-01T21:53Z
+weekday,21,dublin,41,HARCOURT TERRACE,4,0,4,0,2027-01-01T21:53Z
+weekday,21,dublin,42,SMITHFIELD NORTH,4,92,0,0,2027-01-01T21:53Z
+weekday,21,dublin,43,PORTOBELLO ROAD,4,4,0,0,2027-01-01T21:53Z
+weekday,21,dublin,44,UPPER SHERRARD STREET,4,8,0,0,2027-01-01T21:53Z
+weekday,21,dublin,45,DEVERELL PLACE,4,41,0,0,2027-01-01T21:53Z
+weekday,21,dublin,47,HERBERT STREET,4,3,1,0,2027-01-01T21:53Z
+weekday,21,dublin,48,EXCISE WALK,4,22,0,0,2027-01-01T21:53Z
+weekday,21,dublin,49,GUILD STREET,4,32,0,0,2027-01-01T21:53Z
+weekday,21,dublin,5,CHARLEMONT PLACE,4,79,0,0,2027-01-01T21:53Z
+weekday,21,dublin,50,GEORGES LANE,4,92,0,0,2027-01-01T21:53Z
+weekday,21,dublin,51,YORK STREET WEST,4,100,0,0,2027-01-01T21:53Z
+weekday,21,dublin,52,YORK STREET EAST,4,38,0,0,2027-01-01T21:53Z
+weekday,21,dublin,53,NEWMAN HOUSE,4,68,0,0,2027-01-01T21:53Z
+weekday,21,dublin,54,CLONMEL STREET,4,28,0,0,2027-01-01T21:53Z
+weekday,21,dublin,55,HATCH STREET,4,4,0,0,2027-01-01T21:53Z
+weekday,21,dublin,56,MOUNT STREET LOWER,4,44,0,0,2027-01-01T21:53Z
+weekday,21,dublin,57,GRATTAN STREET,4,12,0,0,2027-01-01T21:53Z
+weekday,21,dublin,58,SIR PATRICK DUN'S,4,128,0,0,2027-01-01T21:53Z
+weekday,21,dublin,59,DENMARK STREET GREAT,4,4,0,0,2027-01-01T21:53Z
+weekday,21,dublin,6,CHRISTCHURCH PLACE,4,44,0,0,2027-01-01T21:53Z
+weekday,21,dublin,60,NORTH CIRCULAR ROAD,4,30,0,0,2027-01-01T21:53Z
+weekday,21,dublin,61,HARDWICKE PLACE,4,4,0,0,2027-01-01T21:53Z
+weekday,21,dublin,62,LIME STREET,4,8,0,0,2027-01-01T21:53Z
+weekday,21,dublin,63,FENIAN STREET,4,84,0,0,2027-01-01T21:53Z
+weekday,21,dublin,64,SANDWITH STREET,4,56,0,0,2027-01-01T21:53Z
+weekday,21,dublin,65,CONVENTION CENTRE,4,28,0,0,2027-01-01T21:53Z
+weekday,21,dublin,66,NEW CENTRAL BANK,4,47,0,0,2027-01-01T21:53Z
+weekday,21,dublin,67,THE POINT,4,149,0,0,2027-01-01T21:53Z
+weekday,21,dublin,68,HANOVER QUAY,4,65,0,0,2027-01-01T21:53Z
+weekday,21,dublin,69,GRAND CANAL DOCK,4,137,0,0,2027-01-01T21:53Z
+weekday,21,dublin,7,HIGH STREET,4,0,4,0,2027-01-01T21:53Z
+weekday,21,dublin,70,BARROW STREET,4,76,0,0,2027-01-01T21:53Z
+weekday,21,dublin,71,KEVIN STREET,4,76,0,0,2027-01-01T21:53Z
+weekday,21,dublin,72,JOHN STREET WEST,4,85,0,0,2027-01-01T21:53Z
+weekday,21,dublin,73,FRANCIS STREET,4,44,0,0,2027-01-01T21:53Z
+weekday,21,dublin,74,OLIVER BOND STREET,4,92,0,0,2027-01-01T21:53Z
+weekday,21,dublin,75,JAMES STREET,4,48,0,0,2027-01-01T21:53Z
+weekday,21,dublin,76,MARKET STREET SOUTH,4,39,0,0,2027-01-01T21:53Z
+weekday,21,dublin,77,WOLFE TONE STREET,4,24,0,0,2027-01-01T21:53Z
+weekday,21,dublin,78,MATER HOSPITAL,4,0,4,0,2027-01-01T21:53Z
+weekday,21,dublin,79,ECCLES STREET EAST,4,0,4,0,2027-01-01T21:53Z
+weekday,21,dublin,8,CUSTOM HOUSE QUAY,4,52,0,0,2027-01-01T21:53Z
+weekday,21,dublin,80,ST JAMES HOSPITAL (LUAS),4,104,0,0,2027-01-01T21:53Z
+weekday,21,dublin,82,MOUNT BROWN,4,7,0,0,2027-01-01T21:53Z
+weekday,21,dublin,83,EMMET ROAD,4,147,0,0,2027-01-01T21:53Z
+weekday,21,dublin,84,BROOKFIELD ROAD,4,84,0,0,2027-01-01T21:53Z
+weekday,21,dublin,85,ROTHE ABBEY,4,64,0,0,2027-01-01T21:53Z
+weekday,21,dublin,86,PARKGATE STREET,4,72,0,0,2027-01-01T21:53Z
+weekday,21,dublin,87,COLLINS BARRACKS MUSEUM,4,114,0,0,2027-01-01T21:53Z
+weekday,21,dublin,88,BLACKHALL PLACE,4,20,0,0,2027-01-01T21:53Z
+weekday,21,dublin,89,FITZWILLIAM SQUARE EAST,4,7,0,0,2027-01-01T21:53Z
+weekday,21,dublin,9,EXCHEQUER STREET,4,90,0,0,2027-01-01T21:53Z
+weekday,21,dublin,90,BENSON STREET,4,66,0,0,2027-01-01T21:53Z
+weekday,21,dublin,91,SOUTH DOCK ROAD,4,16,0,0,2027-01-01T21:53Z
+weekday,21,dublin,93,HEUSTON STATION (CENTRAL),4,68,0,0,2027-01-01T21:53Z
+weekday,21,dublin,94,HEUSTON STATION (CAR PARK),4,4,0,0,2027-01-01T21:53Z
+weekday,21,dublin,95,ROYAL HOSPITAL,4,95,0,0,2027-01-01T21:53Z
+weekday,21,dublin,96,KILMAINHAM LANE,4,40,0,0,2027-01-01T21:53Z
+weekday,21,dublin,97,KILMAINHAM GAOL,4,76,0,0,2027-01-01T21:53Z
+weekday,21,dublin,98,FREDERICK STREET SOUTH,4,20,0,0,2027-01-01T21:53Z
+weekday,21,dublin,99,CITY QUAY,4,4,0,0,2027-01-01T21:53Z
+weekday,22,belfast,8270,Victoria Square,4,0,4,0,2027-01-01T22:53Z
+weekday,22,belfast,8271,Linenhall/Donegall Square South,4,2,2,0,2027-01-01T22:53Z
+weekday,22,belfast,8272,Arthur Street/Chichester Street,4,0,4,0,2027-01-01T22:53Z
+weekday,22,belfast,8273,City Hall,4,0,4,0,2027-01-01T22:53Z
+weekday,22,belfast,8274,Waterworks,4,28,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8276,Gasworks (Lagan Towpath),4,4,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8277,Grove Wellbeing Centre,4,4,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8278,Gasworks (Cromac Street),4,4,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8279,Donegall Quay,4,8,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8280,Alfred Street,4,4,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8281,Royal Victoria Hospital,4,30,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8282,Elms Village,4,0,4,0,2027-01-01T22:53Z
+weekday,22,belfast,8283,Lanyon Station Mays Meadow,4,3,1,0,2027-01-01T22:53Z
+weekday,22,belfast,8284,Queens University/Botanic Gardens,4,48,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8285,Antrim Road/Duncairn Centre,4,4,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8286,Cotton Court,4,17,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8288,Millfield/Divis Street,4,16,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8289,Carrick Hill/St Patricks Church,4,8,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8290,Glencairn,4,20,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8291,Corporation Square,4,16,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8292,Ulster University,4,13,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8293,Olympia,4,16,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8294,Blackstaff Square,4,4,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8295,Falls Road,4,20,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8296,Titanic Belfast Met,4,30,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8297,Ormeau Park,4,57,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8298,Bradbury Place,4,21,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8299,Odyssey/Sydenham Road,4,40,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8300,Botanic Avenue,4,34,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8301,Ormeau Road/Rosetta Roundabout,4,40,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8302,Castle Place/Royal Avenue,4,8,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8303,Drumglass,4,16,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8304,Belfast City Hospital,4,26,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8305,Great Victoria Street/Hope Street,4,16,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8306,Stranmillis,4,12,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8308,Titanic Walkway,4,21,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8309,Mater Hospital/Crumlin Road,4,16,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8310,AllState,4,32,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8312,Bankmore,4,4,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8313,Grosvenor Road/Servia Street,4,16,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8314,Royal Avenue/Castlecourt,4,3,1,0,2027-01-01T22:53Z
+weekday,22,belfast,8315,Titanic Train Halt/Sydenham Road,4,32,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8316,York Street Station,4,56,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8317,Shankill Leisure Centre,4,8,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8318,Carlisle Circus,4,4,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8319,College Square East,4,4,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8321,Kennedy Centre,4,34,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8322,Sandown Road,4,16,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8323,Skainos,4,8,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8324,Lisnasharragh Leisure Centre,4,36,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8325,CS Lewis,4,65,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8326,Castlereagh Road,4,64,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8327,Falls Road/Colaiste Feirste,4,24,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8328,Connswater,4,6,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8329,Waterfront,4,12,0,0,2027-01-01T22:53Z
+weekday,22,belfast,8376,Queens Students Union,4,7,0,0,2027-01-01T22:53Z
+weekday,22,belfast,9535,Loftlines,4,2,2,0,2027-01-01T22:53Z
+weekday,22,belfast,9556,Grand Central Stn - Saltwater Square,4,11,0,0,2027-01-01T22:53Z
+weekday,22,dublin,1,CLARENDON ROW,4,88,0,0,2027-01-01T22:53Z
+weekday,22,dublin,10,DAME STREET,4,52,0,0,2027-01-01T22:53Z
+weekday,22,dublin,100,HEUSTON BRIDGE (SOUTH),4,84,0,0,2027-01-01T22:53Z
+weekday,22,dublin,101,KING STREET NORTH,4,40,0,0,2027-01-01T22:53Z
+weekday,22,dublin,102,WESTERN WAY,4,8,0,0,2027-01-01T22:53Z
+weekday,22,dublin,103,GRANGEGORMAN LOWER (SOUTH),4,28,0,0,2027-01-01T22:53Z
+weekday,22,dublin,104,GRANGEGORMAN LOWER (CENTRAL),4,12,0,0,2027-01-01T22:53Z
+weekday,22,dublin,105,GRANGEGORMAN LOWER (NORTH),4,60,0,0,2027-01-01T22:53Z
+weekday,22,dublin,106,RATHDOWN ROAD,4,28,0,0,2027-01-01T22:53Z
+weekday,22,dublin,107,CHARLEVILLE ROAD,4,12,0,0,2027-01-01T22:53Z
+weekday,22,dublin,108,AVONDALE ROAD,4,60,0,0,2027-01-01T22:53Z
+weekday,22,dublin,109,BUCKINGHAM STREET LOWER,4,18,0,0,2027-01-01T22:53Z
+weekday,22,dublin,11,EARLSFORT TERRACE,4,56,0,0,2027-01-01T22:53Z
+weekday,22,dublin,110,PHIBSBOROUGH ROAD,4,40,0,0,2027-01-01T22:53Z
+weekday,22,dublin,111,MOUNTJOY SQUARE EAST,4,0,4,0,2027-01-01T22:53Z
+weekday,22,dublin,112,NORTH CIRCULAR ROAD (O'CONNELL'S),4,13,0,0,2027-01-01T22:53Z
+weekday,22,dublin,113,MERRION SQUARE SOUTH,4,24,0,0,2027-01-01T22:53Z
+weekday,22,dublin,114,WILTON TERRACE (PARK),4,81,0,0,2027-01-01T22:53Z
+weekday,22,dublin,115,KILLARNEY STREET,4,120,0,4,2027-01-01T22:53Z
+weekday,22,dublin,116,BROADSTONE,4,16,0,0,2027-01-01T22:53Z
+weekday,22,dublin,117,HANOVER QUAY EAST,4,16,0,0,2027-01-01T22:53Z
+weekday,22,dublin,12,ECCLES STREET,4,4,0,0,2027-01-01T22:53Z
+weekday,22,dublin,13,FITZWILLIAM SQUARE WEST,4,104,0,0,2027-01-01T22:53Z
+weekday,22,dublin,14,FOWNES STREET UPPER,4,105,0,0,2027-01-01T22:53Z
+weekday,22,dublin,15,HARDWICKE STREET,4,0,4,0,2027-01-01T22:53Z
+weekday,22,dublin,16,GEORGES QUAY,4,36,0,0,2027-01-01T22:53Z
+weekday,22,dublin,17,GOLDEN LANE,4,44,0,0,2027-01-01T22:53Z
+weekday,22,dublin,18,GRANTHAM STREET,4,19,0,0,2027-01-01T22:53Z
+weekday,22,dublin,19,HERBERT PLACE,4,92,0,0,2027-01-01T22:53Z
+weekday,22,dublin,2,BLESSINGTON STREET,4,4,0,0,2027-01-01T22:53Z
+weekday,22,dublin,20,JAMES STREET EAST,4,20,0,0,2027-01-01T22:53Z
+weekday,22,dublin,21,LEINSTER STREET SOUTH,4,0,4,0,2027-01-01T22:53Z
+weekday,22,dublin,22,TOWNSEND STREET,4,28,0,0,2027-01-01T22:53Z
+weekday,22,dublin,23,CUSTOM HOUSE,4,60,0,0,2027-01-01T22:53Z
+weekday,22,dublin,24,CATHAL BRUGHA STREET,4,55,0,0,2027-01-01T22:53Z
+weekday,22,dublin,25,MERRION SQUARE EAST,4,40,0,0,2027-01-01T22:53Z
+weekday,22,dublin,26,MERRION SQUARE WEST,4,70,0,0,2027-01-01T22:53Z
+weekday,22,dublin,27,MOLESWORTH STREET,4,10,0,0,2027-01-01T22:53Z
+weekday,22,dublin,28,MOUNTJOY SQUARE WEST,4,22,0,0,2027-01-01T22:53Z
+weekday,22,dublin,29,ORMOND QUAY UPPER,4,114,0,2,2027-01-01T22:53Z
+weekday,22,dublin,3,BOLTON STREET,4,20,0,0,2027-01-01T22:53Z
+weekday,22,dublin,31,PARNELL STREET,4,80,0,4,2027-01-01T22:53Z
+weekday,22,dublin,32,PEARSE STREET,4,24,0,0,2027-01-01T22:53Z
+weekday,22,dublin,33,PRINCES STREET / O'CONNELL STREET,4,51,0,0,2027-01-01T22:53Z
+weekday,22,dublin,34,LENNOX STREET,4,8,0,0,2027-01-01T22:53Z
+weekday,22,dublin,35,SMITHFIELD,4,92,0,0,2027-01-01T22:53Z
+weekday,22,dublin,36,ST. STEPHEN'S GREEN EAST,4,104,0,0,2027-01-01T22:53Z
+weekday,22,dublin,37,ST. STEPHEN'S GREEN SOUTH,4,76,0,0,2027-01-01T22:53Z
+weekday,22,dublin,38,TALBOT STREET,4,39,0,0,2027-01-01T22:53Z
+weekday,22,dublin,39,WILTON TERRACE,4,44,0,0,2027-01-01T22:53Z
+weekday,22,dublin,4,GREEK STREET,4,60,0,0,2027-01-01T22:53Z
+weekday,22,dublin,40,JERVIS STREET,4,76,0,0,2027-01-01T22:53Z
+weekday,22,dublin,41,HARCOURT TERRACE,4,0,4,0,2027-01-01T22:53Z
+weekday,22,dublin,42,SMITHFIELD NORTH,4,92,0,0,2027-01-01T22:53Z
+weekday,22,dublin,43,PORTOBELLO ROAD,4,4,0,0,2027-01-01T22:53Z
+weekday,22,dublin,44,UPPER SHERRARD STREET,4,7,0,0,2027-01-01T22:53Z
+weekday,22,dublin,45,DEVERELL PLACE,4,40,0,0,2027-01-01T22:53Z
+weekday,22,dublin,47,HERBERT STREET,4,0,4,0,2027-01-01T22:53Z
+weekday,22,dublin,48,EXCISE WALK,4,7,0,0,2027-01-01T22:53Z
+weekday,22,dublin,49,GUILD STREET,4,36,0,0,2027-01-01T22:53Z
+weekday,22,dublin,5,CHARLEMONT PLACE,4,78,0,0,2027-01-01T22:53Z
+weekday,22,dublin,50,GEORGES LANE,4,92,0,0,2027-01-01T22:53Z
+weekday,22,dublin,51,YORK STREET WEST,4,100,0,0,2027-01-01T22:53Z
+weekday,22,dublin,52,YORK STREET EAST,4,32,0,0,2027-01-01T22:53Z
+weekday,22,dublin,53,NEWMAN HOUSE,4,68,0,0,2027-01-01T22:53Z
+weekday,22,dublin,54,CLONMEL STREET,4,24,0,0,2027-01-01T22:53Z
+weekday,22,dublin,55,HATCH STREET,4,4,0,0,2027-01-01T22:53Z
+weekday,22,dublin,56,MOUNT STREET LOWER,4,42,0,0,2027-01-01T22:53Z
+weekday,22,dublin,57,GRATTAN STREET,4,13,0,0,2027-01-01T22:53Z
+weekday,22,dublin,58,SIR PATRICK DUN'S,4,120,0,0,2027-01-01T22:53Z
+weekday,22,dublin,59,DENMARK STREET GREAT,4,4,0,0,2027-01-01T22:53Z
+weekday,22,dublin,6,CHRISTCHURCH PLACE,4,39,0,0,2027-01-01T22:53Z
+weekday,22,dublin,60,NORTH CIRCULAR ROAD,4,35,0,0,2027-01-01T22:53Z
+weekday,22,dublin,61,HARDWICKE PLACE,4,4,0,0,2027-01-01T22:53Z
+weekday,22,dublin,62,LIME STREET,4,10,0,0,2027-01-01T22:53Z
+weekday,22,dublin,63,FENIAN STREET,4,84,0,0,2027-01-01T22:53Z
+weekday,22,dublin,64,SANDWITH STREET,4,56,0,0,2027-01-01T22:53Z
+weekday,22,dublin,65,CONVENTION CENTRE,4,28,0,0,2027-01-01T22:53Z
+weekday,22,dublin,66,NEW CENTRAL BANK,4,48,0,0,2027-01-01T22:53Z
+weekday,22,dublin,67,THE POINT,4,152,0,0,2027-01-01T22:53Z
+weekday,22,dublin,68,HANOVER QUAY,4,63,0,0,2027-01-01T22:53Z
+weekday,22,dublin,69,GRAND CANAL DOCK,4,144,0,0,2027-01-01T22:53Z
+weekday,22,dublin,7,HIGH STREET,4,0,4,0,2027-01-01T22:53Z
+weekday,22,dublin,70,BARROW STREET,4,73,0,0,2027-01-01T22:53Z
+weekday,22,dublin,71,KEVIN STREET,4,78,0,0,2027-01-01T22:53Z
+weekday,22,dublin,72,JOHN STREET WEST,4,87,0,0,2027-01-01T22:53Z
+weekday,22,dublin,73,FRANCIS STREET,4,52,0,0,2027-01-01T22:53Z
+weekday,22,dublin,74,OLIVER BOND STREET,4,92,0,0,2027-01-01T22:53Z
+weekday,22,dublin,75,JAMES STREET,4,48,0,0,2027-01-01T22:53Z
+weekday,22,dublin,76,MARKET STREET SOUTH,4,44,0,0,2027-01-01T22:53Z
+weekday,22,dublin,77,WOLFE TONE STREET,4,24,0,0,2027-01-01T22:53Z
+weekday,22,dublin,78,MATER HOSPITAL,4,3,1,0,2027-01-01T22:53Z
+weekday,22,dublin,79,ECCLES STREET EAST,4,0,4,0,2027-01-01T22:53Z
+weekday,22,dublin,8,CUSTOM HOUSE QUAY,4,52,0,0,2027-01-01T22:53Z
+weekday,22,dublin,80,ST JAMES HOSPITAL (LUAS),4,104,0,0,2027-01-01T22:53Z
+weekday,22,dublin,82,MOUNT BROWN,4,8,0,0,2027-01-01T22:53Z
+weekday,22,dublin,83,EMMET ROAD,4,148,0,0,2027-01-01T22:53Z
+weekday,22,dublin,84,BROOKFIELD ROAD,4,84,0,0,2027-01-01T22:53Z
+weekday,22,dublin,85,ROTHE ABBEY,4,64,0,0,2027-01-01T22:53Z
+weekday,22,dublin,86,PARKGATE STREET,4,70,0,0,2027-01-01T22:53Z
+weekday,22,dublin,87,COLLINS BARRACKS MUSEUM,4,116,0,0,2027-01-01T22:53Z
+weekday,22,dublin,88,BLACKHALL PLACE,4,24,0,0,2027-01-01T22:53Z
+weekday,22,dublin,89,FITZWILLIAM SQUARE EAST,4,8,0,0,2027-01-01T22:53Z
+weekday,22,dublin,9,EXCHEQUER STREET,4,91,0,0,2027-01-01T22:53Z
+weekday,22,dublin,90,BENSON STREET,4,64,0,0,2027-01-01T22:53Z
+weekday,22,dublin,91,SOUTH DOCK ROAD,4,18,0,0,2027-01-01T22:53Z
+weekday,22,dublin,93,HEUSTON STATION (CENTRAL),4,68,0,0,2027-01-01T22:53Z
+weekday,22,dublin,94,HEUSTON STATION (CAR PARK),4,4,0,0,2027-01-01T22:53Z
+weekday,22,dublin,95,ROYAL HOSPITAL,4,97,0,0,2027-01-01T22:53Z
+weekday,22,dublin,96,KILMAINHAM LANE,4,41,0,0,2027-01-01T22:53Z
+weekday,22,dublin,97,KILMAINHAM GAOL,4,76,0,0,2027-01-01T22:53Z
+weekday,22,dublin,98,FREDERICK STREET SOUTH,4,20,0,0,2027-01-01T22:53Z
+weekday,22,dublin,99,CITY QUAY,4,4,0,0,2027-01-01T22:53Z
+weekday,23,belfast,8270,Victoria Square,4,0,4,0,2027-01-01T23:52Z
+weekday,23,belfast,8271,Linenhall/Donegall Square South,4,0,4,0,2027-01-01T23:52Z
+weekday,23,belfast,8272,Arthur Street/Chichester Street,4,0,4,0,2027-01-01T23:52Z
+weekday,23,belfast,8273,City Hall,4,0,4,0,2027-01-01T23:52Z
+weekday,23,belfast,8274,Waterworks,4,28,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8276,Gasworks (Lagan Towpath),4,4,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8277,Grove Wellbeing Centre,4,4,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8278,Gasworks (Cromac Street),4,4,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8279,Donegall Quay,4,8,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8280,Alfred Street,4,4,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8281,Royal Victoria Hospital,4,32,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8282,Elms Village,4,0,4,0,2027-01-01T23:52Z
+weekday,23,belfast,8283,Lanyon Station Mays Meadow,4,17,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8284,Queens University/Botanic Gardens,4,52,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8285,Antrim Road/Duncairn Centre,4,4,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8286,Cotton Court,4,19,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8288,Millfield/Divis Street,4,16,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8289,Carrick Hill/St Patricks Church,4,8,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8290,Glencairn,4,20,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8291,Corporation Square,4,16,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8292,Ulster University,4,14,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8293,Olympia,4,16,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8294,Blackstaff Square,4,4,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8295,Falls Road,4,20,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8296,Titanic Belfast Met,4,32,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8297,Ormeau Park,4,55,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8298,Bradbury Place,4,26,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8299,Odyssey/Sydenham Road,4,37,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8300,Botanic Avenue,4,34,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8301,Ormeau Road/Rosetta Roundabout,4,37,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8302,Castle Place/Royal Avenue,4,6,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8303,Drumglass,4,17,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8304,Belfast City Hospital,4,30,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8305,Great Victoria Street/Hope Street,4,15,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8306,Stranmillis,4,12,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8308,Titanic Walkway,4,20,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8309,Mater Hospital/Crumlin Road,4,16,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8310,AllState,4,32,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8312,Bankmore,4,4,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8313,Grosvenor Road/Servia Street,4,16,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8314,Royal Avenue/Castlecourt,4,4,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8315,Titanic Train Halt/Sydenham Road,4,32,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8316,York Street Station,4,56,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8317,Shankill Leisure Centre,4,5,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8318,Carlisle Circus,4,7,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8319,College Square East,4,4,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8321,Kennedy Centre,4,34,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8322,Sandown Road,4,16,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8323,Skainos,4,0,4,0,2027-01-01T23:52Z
+weekday,23,belfast,8324,Lisnasharragh Leisure Centre,4,36,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8325,CS Lewis,4,56,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8326,Castlereagh Road,4,68,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8327,Falls Road/Colaiste Feirste,4,24,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8328,Connswater,4,16,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8329,Waterfront,4,12,0,0,2027-01-01T23:52Z
+weekday,23,belfast,8376,Queens Students Union,4,9,0,0,2027-01-01T23:52Z
+weekday,23,belfast,9535,Loftlines,4,4,0,0,2027-01-01T23:52Z
+weekday,23,belfast,9556,Grand Central Stn - Saltwater Square,4,7,0,0,2027-01-01T23:52Z
+weekday,23,dublin,1,CLARENDON ROW,4,86,0,0,2027-01-01T23:52Z
+weekday,23,dublin,10,DAME STREET,4,56,0,0,2027-01-01T23:52Z
+weekday,23,dublin,100,HEUSTON BRIDGE (SOUTH),4,84,0,0,2027-01-01T23:52Z
+weekday,23,dublin,101,KING STREET NORTH,4,40,0,0,2027-01-01T23:52Z
+weekday,23,dublin,102,WESTERN WAY,4,8,0,0,2027-01-01T23:52Z
+weekday,23,dublin,103,GRANGEGORMAN LOWER (SOUTH),4,28,0,0,2027-01-01T23:52Z
+weekday,23,dublin,104,GRANGEGORMAN LOWER (CENTRAL),4,12,0,0,2027-01-01T23:52Z
+weekday,23,dublin,105,GRANGEGORMAN LOWER (NORTH),4,60,0,0,2027-01-01T23:52Z
+weekday,23,dublin,106,RATHDOWN ROAD,4,28,0,0,2027-01-01T23:52Z
+weekday,23,dublin,107,CHARLEVILLE ROAD,4,12,0,0,2027-01-01T23:52Z
+weekday,23,dublin,108,AVONDALE ROAD,4,60,0,0,2027-01-01T23:52Z
+weekday,23,dublin,109,BUCKINGHAM STREET LOWER,4,27,0,0,2027-01-01T23:52Z
+weekday,23,dublin,11,EARLSFORT TERRACE,4,56,0,0,2027-01-01T23:52Z
+weekday,23,dublin,110,PHIBSBOROUGH ROAD,4,40,0,0,2027-01-01T23:52Z
+weekday,23,dublin,111,MOUNTJOY SQUARE EAST,4,0,4,0,2027-01-01T23:52Z
+weekday,23,dublin,112,NORTH CIRCULAR ROAD (O'CONNELL'S),4,17,0,0,2027-01-01T23:52Z
+weekday,23,dublin,113,MERRION SQUARE SOUTH,4,24,0,0,2027-01-01T23:52Z
+weekday,23,dublin,114,WILTON TERRACE (PARK),4,84,0,0,2027-01-01T23:52Z
+weekday,23,dublin,115,KILLARNEY STREET,4,119,0,3,2027-01-01T23:52Z
+weekday,23,dublin,116,BROADSTONE,4,16,0,0,2027-01-01T23:52Z
+weekday,23,dublin,117,HANOVER QUAY EAST,4,10,0,0,2027-01-01T23:52Z
+weekday,23,dublin,12,ECCLES STREET,4,5,0,0,2027-01-01T23:52Z
+weekday,23,dublin,13,FITZWILLIAM SQUARE WEST,4,104,0,0,2027-01-01T23:52Z
+weekday,23,dublin,14,FOWNES STREET UPPER,4,99,0,0,2027-01-01T23:52Z
+weekday,23,dublin,15,HARDWICKE STREET,4,0,4,0,2027-01-01T23:52Z
+weekday,23,dublin,16,GEORGES QUAY,4,36,0,0,2027-01-01T23:52Z
+weekday,23,dublin,17,GOLDEN LANE,4,44,0,0,2027-01-01T23:52Z
+weekday,23,dublin,18,GRANTHAM STREET,4,19,0,0,2027-01-01T23:52Z
+weekday,23,dublin,19,HERBERT PLACE,4,79,0,0,2027-01-01T23:52Z
+weekday,23,dublin,2,BLESSINGTON STREET,4,2,2,0,2027-01-01T23:52Z
+weekday,23,dublin,20,JAMES STREET EAST,4,20,0,0,2027-01-01T23:52Z
+weekday,23,dublin,21,LEINSTER STREET SOUTH,4,1,3,0,2027-01-01T23:52Z
+weekday,23,dublin,22,TOWNSEND STREET,4,29,0,0,2027-01-01T23:52Z
+weekday,23,dublin,23,CUSTOM HOUSE,4,59,0,0,2027-01-01T23:52Z
+weekday,23,dublin,24,CATHAL BRUGHA STREET,4,53,0,0,2027-01-01T23:52Z
+weekday,23,dublin,25,MERRION SQUARE EAST,4,40,0,0,2027-01-01T23:52Z
+weekday,23,dublin,26,MERRION SQUARE WEST,4,72,0,0,2027-01-01T23:52Z
+weekday,23,dublin,27,MOLESWORTH STREET,4,5,0,0,2027-01-01T23:52Z
+weekday,23,dublin,28,MOUNTJOY SQUARE WEST,4,28,0,0,2027-01-01T23:52Z
+weekday,23,dublin,29,ORMOND QUAY UPPER,4,116,0,4,2027-01-01T23:52Z
+weekday,23,dublin,3,BOLTON STREET,4,19,0,0,2027-01-01T23:52Z
+weekday,23,dublin,31,PARNELL STREET,4,77,0,1,2027-01-01T23:52Z
+weekday,23,dublin,32,PEARSE STREET,4,24,0,0,2027-01-01T23:52Z
+weekday,23,dublin,33,PRINCES STREET / O'CONNELL STREET,4,56,0,0,2027-01-01T23:52Z
+weekday,23,dublin,34,LENNOX STREET,4,4,2,0,2027-01-01T23:52Z
+weekday,23,dublin,35,SMITHFIELD,4,96,0,0,2027-01-01T23:52Z
+weekday,23,dublin,36,ST. STEPHEN'S GREEN EAST,4,104,0,0,2027-01-01T23:52Z
+weekday,23,dublin,37,ST. STEPHEN'S GREEN SOUTH,4,76,0,0,2027-01-01T23:52Z
+weekday,23,dublin,38,TALBOT STREET,4,38,0,0,2027-01-01T23:52Z
+weekday,23,dublin,39,WILTON TERRACE,4,40,0,0,2027-01-01T23:52Z
+weekday,23,dublin,4,GREEK STREET,4,60,0,0,2027-01-01T23:52Z
+weekday,23,dublin,40,JERVIS STREET,4,76,0,0,2027-01-01T23:52Z
+weekday,23,dublin,41,HARCOURT TERRACE,4,0,4,0,2027-01-01T23:52Z
+weekday,23,dublin,42,SMITHFIELD NORTH,4,90,0,0,2027-01-01T23:52Z
+weekday,23,dublin,43,PORTOBELLO ROAD,4,4,0,0,2027-01-01T23:52Z
+weekday,23,dublin,44,UPPER SHERRARD STREET,4,13,0,0,2027-01-01T23:52Z
+weekday,23,dublin,45,DEVERELL PLACE,4,40,0,0,2027-01-01T23:52Z
+weekday,23,dublin,47,HERBERT STREET,4,3,1,0,2027-01-01T23:52Z
+weekday,23,dublin,48,EXCISE WALK,4,4,0,0,2027-01-01T23:52Z
+weekday,23,dublin,49,GUILD STREET,4,36,0,0,2027-01-01T23:52Z
+weekday,23,dublin,5,CHARLEMONT PLACE,4,74,0,0,2027-01-01T23:52Z
+weekday,23,dublin,50,GEORGES LANE,4,93,0,0,2027-01-01T23:52Z
+weekday,23,dublin,51,YORK STREET WEST,4,100,0,0,2027-01-01T23:52Z
+weekday,23,dublin,52,YORK STREET EAST,4,32,0,0,2027-01-01T23:52Z
+weekday,23,dublin,53,NEWMAN HOUSE,4,68,0,0,2027-01-01T23:52Z
+weekday,23,dublin,54,CLONMEL STREET,4,24,0,0,2027-01-01T23:52Z
+weekday,23,dublin,55,HATCH STREET,4,4,0,0,2027-01-01T23:52Z
+weekday,23,dublin,56,MOUNT STREET LOWER,4,48,0,0,2027-01-01T23:52Z
+weekday,23,dublin,57,GRATTAN STREET,4,18,0,0,2027-01-01T23:52Z
+weekday,23,dublin,58,SIR PATRICK DUN'S,4,112,0,0,2027-01-01T23:52Z
+weekday,23,dublin,59,DENMARK STREET GREAT,4,4,0,0,2027-01-01T23:52Z
+weekday,23,dublin,6,CHRISTCHURCH PLACE,4,36,0,0,2027-01-01T23:52Z
+weekday,23,dublin,60,NORTH CIRCULAR ROAD,4,38,0,0,2027-01-01T23:52Z
+weekday,23,dublin,61,HARDWICKE PLACE,4,4,0,0,2027-01-01T23:52Z
+weekday,23,dublin,62,LIME STREET,4,12,0,0,2027-01-01T23:52Z
+weekday,23,dublin,63,FENIAN STREET,4,84,0,0,2027-01-01T23:52Z
+weekday,23,dublin,64,SANDWITH STREET,4,56,0,0,2027-01-01T23:52Z
+weekday,23,dublin,65,CONVENTION CENTRE,4,28,0,0,2027-01-01T23:52Z
+weekday,23,dublin,66,NEW CENTRAL BANK,4,45,0,0,2027-01-01T23:52Z
+weekday,23,dublin,67,THE POINT,4,154,0,0,2027-01-01T23:52Z
+weekday,23,dublin,68,HANOVER QUAY,4,60,0,0,2027-01-01T23:52Z
+weekday,23,dublin,69,GRAND CANAL DOCK,4,148,0,0,2027-01-01T23:52Z
+weekday,23,dublin,7,HIGH STREET,4,0,4,0,2027-01-01T23:52Z
+weekday,23,dublin,70,BARROW STREET,4,69,0,0,2027-01-01T23:52Z
+weekday,23,dublin,71,KEVIN STREET,4,80,0,0,2027-01-01T23:52Z
+weekday,23,dublin,72,JOHN STREET WEST,4,88,0,0,2027-01-01T23:52Z
+weekday,23,dublin,73,FRANCIS STREET,4,52,0,0,2027-01-01T23:52Z
+weekday,23,dublin,74,OLIVER BOND STREET,4,92,0,0,2027-01-01T23:52Z
+weekday,23,dublin,75,JAMES STREET,4,48,0,0,2027-01-01T23:52Z
+weekday,23,dublin,76,MARKET STREET SOUTH,4,46,0,0,2027-01-01T23:52Z
+weekday,23,dublin,77,WOLFE TONE STREET,4,20,0,0,2027-01-01T23:52Z
+weekday,23,dublin,78,MATER HOSPITAL,4,4,0,0,2027-01-01T23:52Z
+weekday,23,dublin,79,ECCLES STREET EAST,4,0,4,0,2027-01-01T23:52Z
+weekday,23,dublin,8,CUSTOM HOUSE QUAY,4,48,0,0,2027-01-01T23:52Z
+weekday,23,dublin,80,ST JAMES HOSPITAL (LUAS),4,104,0,0,2027-01-01T23:52Z
+weekday,23,dublin,82,MOUNT BROWN,4,8,0,0,2027-01-01T23:52Z
+weekday,23,dublin,83,EMMET ROAD,4,152,0,0,2027-01-01T23:52Z
+weekday,23,dublin,84,BROOKFIELD ROAD,4,84,0,0,2027-01-01T23:52Z
+weekday,23,dublin,85,ROTHE ABBEY,4,68,0,0,2027-01-01T23:52Z
+weekday,23,dublin,86,PARKGATE STREET,4,71,0,0,2027-01-01T23:52Z
+weekday,23,dublin,87,COLLINS BARRACKS MUSEUM,4,116,0,0,2027-01-01T23:52Z
+weekday,23,dublin,88,BLACKHALL PLACE,4,26,0,0,2027-01-01T23:52Z
+weekday,23,dublin,89,FITZWILLIAM SQUARE EAST,4,8,0,0,2027-01-01T23:52Z
+weekday,23,dublin,9,EXCHEQUER STREET,4,86,0,0,2027-01-01T23:52Z
+weekday,23,dublin,90,BENSON STREET,4,63,0,0,2027-01-01T23:52Z
+weekday,23,dublin,91,SOUTH DOCK ROAD,4,20,0,0,2027-01-01T23:52Z
+weekday,23,dublin,93,HEUSTON STATION (CENTRAL),4,68,0,0,2027-01-01T23:52Z
+weekday,23,dublin,94,HEUSTON STATION (CAR PARK),4,4,0,0,2027-01-01T23:52Z
+weekday,23,dublin,95,ROYAL HOSPITAL,4,96,0,0,2027-01-01T23:52Z
+weekday,23,dublin,96,KILMAINHAM LANE,4,44,0,0,2027-01-01T23:52Z
+weekday,23,dublin,97,KILMAINHAM GAOL,4,76,0,0,2027-01-01T23:52Z
+weekday,23,dublin,98,FREDERICK STREET SOUTH,4,18,0,0,2027-01-01T23:52Z
+weekday,23,dublin,99,CITY QUAY,4,4,0,0,2027-01-01T23:52Z
+weekend,00,belfast,8270,Victoria Square,1,0,1,0,2027-01-02T00:07Z
+weekend,00,belfast,8271,Linenhall/Donegall Square South,1,0,1,0,2027-01-02T00:07Z
+weekend,00,belfast,8272,Arthur Street/Chichester Street,1,0,1,0,2027-01-02T00:07Z
+weekend,00,belfast,8273,City Hall,1,0,1,0,2027-01-02T00:07Z
+weekend,00,belfast,8274,Waterworks,1,7,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8276,Gasworks (Lagan Towpath),1,1,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8277,Grove Wellbeing Centre,1,1,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8278,Gasworks (Cromac Street),1,1,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8279,Donegall Quay,1,2,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8280,Alfred Street,1,1,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8281,Royal Victoria Hospital,1,8,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8282,Elms Village,1,0,1,0,2027-01-02T00:07Z
+weekend,00,belfast,8283,Lanyon Station Mays Meadow,1,5,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8284,Queens University/Botanic Gardens,1,14,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8285,Antrim Road/Duncairn Centre,1,1,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8286,Cotton Court,1,4,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8288,Millfield/Divis Street,1,4,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8289,Carrick Hill/St Patricks Church,1,2,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8290,Glencairn,1,5,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8291,Corporation Square,1,4,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8292,Ulster University,1,4,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8293,Olympia,1,4,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8294,Blackstaff Square,1,1,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8295,Falls Road,1,5,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8296,Titanic Belfast Met,1,8,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8297,Ormeau Park,1,14,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8298,Bradbury Place,1,9,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8299,Odyssey/Sydenham Road,1,9,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8300,Botanic Avenue,1,8,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8301,Ormeau Road/Rosetta Roundabout,1,9,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8302,Castle Place/Royal Avenue,1,1,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8303,Drumglass,1,5,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8304,Belfast City Hospital,1,8,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8305,Great Victoria Street/Hope Street,1,4,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8306,Stranmillis,1,3,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8308,Titanic Walkway,1,5,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8309,Mater Hospital/Crumlin Road,1,4,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8310,AllState,1,8,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8312,Bankmore,1,1,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8313,Grosvenor Road/Servia Street,1,4,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8314,Royal Avenue/Castlecourt,1,1,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8315,Titanic Train Halt/Sydenham Road,1,8,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8316,York Street Station,1,14,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8317,Shankill Leisure Centre,1,1,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8318,Carlisle Circus,1,2,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8319,College Square East,1,1,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8321,Kennedy Centre,1,9,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8322,Sandown Road,1,4,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8323,Skainos,1,0,1,0,2027-01-02T00:07Z
+weekend,00,belfast,8324,Lisnasharragh Leisure Centre,1,9,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8325,CS Lewis,1,14,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8326,Castlereagh Road,1,17,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8327,Falls Road/Colaiste Feirste,1,6,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8328,Connswater,1,5,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8329,Waterfront,1,3,0,0,2027-01-02T00:07Z
+weekend,00,belfast,8376,Queens Students Union,1,3,0,0,2027-01-02T00:07Z
+weekend,00,belfast,9535,Loftlines,1,1,0,0,2027-01-02T00:07Z
+weekend,00,belfast,9556,Grand Central Stn - Saltwater Square,1,1,0,0,2027-01-02T00:07Z
+weekend,00,dublin,1,CLARENDON ROW,1,21,0,0,2027-01-02T00:07Z
+weekend,00,dublin,10,DAME STREET,1,15,0,0,2027-01-02T00:07Z
+weekend,00,dublin,100,HEUSTON BRIDGE (SOUTH),1,21,0,0,2027-01-02T00:07Z
+weekend,00,dublin,101,KING STREET NORTH,1,10,0,0,2027-01-02T00:07Z
+weekend,00,dublin,102,WESTERN WAY,1,1,0,0,2027-01-02T00:07Z
+weekend,00,dublin,103,GRANGEGORMAN LOWER (SOUTH),1,7,0,0,2027-01-02T00:07Z
+weekend,00,dublin,104,GRANGEGORMAN LOWER (CENTRAL),1,3,0,0,2027-01-02T00:07Z
+weekend,00,dublin,105,GRANGEGORMAN LOWER (NORTH),1,15,0,0,2027-01-02T00:07Z
+weekend,00,dublin,106,RATHDOWN ROAD,1,7,0,0,2027-01-02T00:07Z
+weekend,00,dublin,107,CHARLEVILLE ROAD,1,3,0,0,2027-01-02T00:07Z
+weekend,00,dublin,108,AVONDALE ROAD,1,15,0,0,2027-01-02T00:07Z
+weekend,00,dublin,109,BUCKINGHAM STREET LOWER,1,9,0,0,2027-01-02T00:07Z
+weekend,00,dublin,11,EARLSFORT TERRACE,1,14,0,0,2027-01-02T00:07Z
+weekend,00,dublin,110,PHIBSBOROUGH ROAD,1,10,0,0,2027-01-02T00:07Z
+weekend,00,dublin,111,MOUNTJOY SQUARE EAST,1,0,1,0,2027-01-02T00:07Z
+weekend,00,dublin,112,NORTH CIRCULAR ROAD (O'CONNELL'S),1,5,0,0,2027-01-02T00:07Z
+weekend,00,dublin,113,MERRION SQUARE SOUTH,1,6,0,0,2027-01-02T00:07Z
+weekend,00,dublin,114,WILTON TERRACE (PARK),1,21,0,0,2027-01-02T00:07Z
+weekend,00,dublin,115,KILLARNEY STREET,1,30,0,1,2027-01-02T00:07Z
+weekend,00,dublin,116,BROADSTONE,1,4,0,0,2027-01-02T00:07Z
+weekend,00,dublin,117,HANOVER QUAY EAST,1,2,0,0,2027-01-02T00:07Z
+weekend,00,dublin,12,ECCLES STREET,1,2,0,0,2027-01-02T00:07Z
+weekend,00,dublin,13,FITZWILLIAM SQUARE WEST,1,26,0,0,2027-01-02T00:07Z
+weekend,00,dublin,14,FOWNES STREET UPPER,1,22,0,0,2027-01-02T00:07Z
+weekend,00,dublin,15,HARDWICKE STREET,1,0,1,0,2027-01-02T00:07Z
+weekend,00,dublin,16,GEORGES QUAY,1,9,0,0,2027-01-02T00:07Z
+weekend,00,dublin,17,GOLDEN LANE,1,11,0,0,2027-01-02T00:07Z
+weekend,00,dublin,18,GRANTHAM STREET,1,5,0,0,2027-01-02T00:07Z
+weekend,00,dublin,19,HERBERT PLACE,1,19,0,0,2027-01-02T00:07Z
+weekend,00,dublin,2,BLESSINGTON STREET,1,1,0,0,2027-01-02T00:07Z
+weekend,00,dublin,20,JAMES STREET EAST,1,5,0,0,2027-01-02T00:07Z
+weekend,00,dublin,21,LEINSTER STREET SOUTH,1,1,0,0,2027-01-02T00:07Z
+weekend,00,dublin,22,TOWNSEND STREET,1,8,0,0,2027-01-02T00:07Z
+weekend,00,dublin,23,CUSTOM HOUSE,1,14,0,0,2027-01-02T00:07Z
+weekend,00,dublin,24,CATHAL BRUGHA STREET,1,14,0,0,2027-01-02T00:07Z
+weekend,00,dublin,25,MERRION SQUARE EAST,1,10,0,0,2027-01-02T00:07Z
+weekend,00,dublin,26,MERRION SQUARE WEST,1,18,0,0,2027-01-02T00:07Z
+weekend,00,dublin,27,MOLESWORTH STREET,1,1,0,0,2027-01-02T00:07Z
+weekend,00,dublin,28,MOUNTJOY SQUARE WEST,1,7,0,0,2027-01-02T00:07Z
+weekend,00,dublin,29,ORMOND QUAY UPPER,1,29,0,1,2027-01-02T00:07Z
+weekend,00,dublin,3,BOLTON STREET,1,5,0,0,2027-01-02T00:07Z
+weekend,00,dublin,31,PARNELL STREET,1,19,0,0,2027-01-02T00:07Z
+weekend,00,dublin,32,PEARSE STREET,1,6,0,0,2027-01-02T00:07Z
+weekend,00,dublin,33,PRINCES STREET / O'CONNELL STREET,1,16,0,0,2027-01-02T00:07Z
+weekend,00,dublin,34,LENNOX STREET,1,0,1,0,2027-01-02T00:07Z
+weekend,00,dublin,35,SMITHFIELD,1,24,0,0,2027-01-02T00:07Z
+weekend,00,dublin,36,ST. STEPHEN'S GREEN EAST,1,26,0,0,2027-01-02T00:07Z
+weekend,00,dublin,37,ST. STEPHEN'S GREEN SOUTH,1,19,0,0,2027-01-02T00:07Z
+weekend,00,dublin,38,TALBOT STREET,1,10,0,0,2027-01-02T00:07Z
+weekend,00,dublin,39,WILTON TERRACE,1,10,0,0,2027-01-02T00:07Z
+weekend,00,dublin,4,GREEK STREET,1,15,0,0,2027-01-02T00:07Z
+weekend,00,dublin,40,JERVIS STREET,1,19,0,0,2027-01-02T00:07Z
+weekend,00,dublin,41,HARCOURT TERRACE,1,1,0,0,2027-01-02T00:07Z
+weekend,00,dublin,42,SMITHFIELD NORTH,1,22,0,0,2027-01-02T00:07Z
+weekend,00,dublin,43,PORTOBELLO ROAD,1,1,0,0,2027-01-02T00:07Z
+weekend,00,dublin,44,UPPER SHERRARD STREET,1,4,0,0,2027-01-02T00:07Z
+weekend,00,dublin,45,DEVERELL PLACE,1,10,0,0,2027-01-02T00:07Z
+weekend,00,dublin,47,HERBERT STREET,1,1,0,0,2027-01-02T00:07Z
+weekend,00,dublin,48,EXCISE WALK,1,0,1,0,2027-01-02T00:07Z
+weekend,00,dublin,49,GUILD STREET,1,9,0,0,2027-01-02T00:07Z
+weekend,00,dublin,5,CHARLEMONT PLACE,1,18,0,0,2027-01-02T00:07Z
+weekend,00,dublin,50,GEORGES LANE,1,24,0,0,2027-01-02T00:07Z
+weekend,00,dublin,51,YORK STREET WEST,1,25,0,0,2027-01-02T00:07Z
+weekend,00,dublin,52,YORK STREET EAST,1,8,0,0,2027-01-02T00:07Z
+weekend,00,dublin,53,NEWMAN HOUSE,1,17,0,0,2027-01-02T00:07Z
+weekend,00,dublin,54,CLONMEL STREET,1,6,0,0,2027-01-02T00:07Z
+weekend,00,dublin,55,HATCH STREET,1,1,0,0,2027-01-02T00:07Z
+weekend,00,dublin,56,MOUNT STREET LOWER,1,12,0,0,2027-01-02T00:07Z
+weekend,00,dublin,57,GRATTAN STREET,1,5,0,0,2027-01-02T00:07Z
+weekend,00,dublin,58,SIR PATRICK DUN'S,1,27,0,0,2027-01-02T00:07Z
+weekend,00,dublin,59,DENMARK STREET GREAT,1,1,0,0,2027-01-02T00:07Z
+weekend,00,dublin,6,CHRISTCHURCH PLACE,1,9,0,0,2027-01-02T00:07Z
+weekend,00,dublin,60,NORTH CIRCULAR ROAD,1,10,0,0,2027-01-02T00:07Z
+weekend,00,dublin,61,HARDWICKE PLACE,1,1,0,0,2027-01-02T00:07Z
+weekend,00,dublin,62,LIME STREET,1,5,0,0,2027-01-02T00:07Z
+weekend,00,dublin,63,FENIAN STREET,1,21,0,0,2027-01-02T00:07Z
+weekend,00,dublin,64,SANDWITH STREET,1,14,0,0,2027-01-02T00:07Z
+weekend,00,dublin,65,CONVENTION CENTRE,1,7,0,0,2027-01-02T00:07Z
+weekend,00,dublin,66,NEW CENTRAL BANK,1,11,0,0,2027-01-02T00:07Z
+weekend,00,dublin,67,THE POINT,1,39,0,0,2027-01-02T00:07Z
+weekend,00,dublin,68,HANOVER QUAY,1,15,0,0,2027-01-02T00:07Z
+weekend,00,dublin,69,GRAND CANAL DOCK,1,37,0,0,2027-01-02T00:07Z
+weekend,00,dublin,7,HIGH STREET,1,0,1,0,2027-01-02T00:07Z
+weekend,00,dublin,70,BARROW STREET,1,17,0,0,2027-01-02T00:07Z
+weekend,00,dublin,71,KEVIN STREET,1,20,0,0,2027-01-02T00:07Z
+weekend,00,dublin,72,JOHN STREET WEST,1,22,0,0,2027-01-02T00:07Z
+weekend,00,dublin,73,FRANCIS STREET,1,13,0,0,2027-01-02T00:07Z
+weekend,00,dublin,74,OLIVER BOND STREET,1,23,0,0,2027-01-02T00:07Z
+weekend,00,dublin,75,JAMES STREET,1,12,0,0,2027-01-02T00:07Z
+weekend,00,dublin,76,MARKET STREET SOUTH,1,12,0,0,2027-01-02T00:07Z
+weekend,00,dublin,77,WOLFE TONE STREET,1,4,0,0,2027-01-02T00:07Z
+weekend,00,dublin,78,MATER HOSPITAL,1,1,0,0,2027-01-02T00:07Z
+weekend,00,dublin,79,ECCLES STREET EAST,1,0,1,0,2027-01-02T00:07Z
+weekend,00,dublin,8,CUSTOM HOUSE QUAY,1,12,0,0,2027-01-02T00:07Z
+weekend,00,dublin,80,ST JAMES HOSPITAL (LUAS),1,26,0,0,2027-01-02T00:07Z
+weekend,00,dublin,82,MOUNT BROWN,1,2,0,0,2027-01-02T00:07Z
+weekend,00,dublin,83,EMMET ROAD,1,38,0,0,2027-01-02T00:07Z
+weekend,00,dublin,84,BROOKFIELD ROAD,1,21,0,0,2027-01-02T00:07Z
+weekend,00,dublin,85,ROTHE ABBEY,1,17,0,0,2027-01-02T00:07Z
+weekend,00,dublin,86,PARKGATE STREET,1,17,0,0,2027-01-02T00:07Z
+weekend,00,dublin,87,COLLINS BARRACKS MUSEUM,1,29,0,0,2027-01-02T00:07Z
+weekend,00,dublin,88,BLACKHALL PLACE,1,7,0,0,2027-01-02T00:07Z
+weekend,00,dublin,89,FITZWILLIAM SQUARE EAST,1,2,0,0,2027-01-02T00:07Z
+weekend,00,dublin,9,EXCHEQUER STREET,1,14,0,0,2027-01-02T00:07Z
+weekend,00,dublin,90,BENSON STREET,1,15,0,0,2027-01-02T00:07Z
+weekend,00,dublin,91,SOUTH DOCK ROAD,1,5,0,0,2027-01-02T00:07Z
+weekend,00,dublin,93,HEUSTON STATION (CENTRAL),1,17,0,0,2027-01-02T00:07Z
+weekend,00,dublin,94,HEUSTON STATION (CAR PARK),1,1,0,0,2027-01-02T00:07Z
+weekend,00,dublin,95,ROYAL HOSPITAL,1,24,0,0,2027-01-02T00:07Z
+weekend,00,dublin,96,KILMAINHAM LANE,1,11,0,0,2027-01-02T00:07Z
+weekend,00,dublin,97,KILMAINHAM GAOL,1,19,0,0,2027-01-02T00:07Z
+weekend,00,dublin,98,FREDERICK STREET SOUTH,1,4,0,0,2027-01-02T00:07Z
+weekend,00,dublin,99,CITY QUAY,1,1,0,0,2027-01-02T00:07Z

@@ -1,0 +1,104 @@
+date,area,station,stops,late,very_late
+2027-01-01,dublin,Adamstown,19,2,0
+2027-01-01,dublin,Ashtown,48,7,0
+2027-01-01,galway,Athenry,10,2,1
+2027-01-01,kildare,Athy,12,2,0
+2027-01-01,westmeath,Athlone,31,7,2
+2027-01-01,galway,Attymon,4,1,0
+2027-01-01,dublin,Broombridge,60,3,0
+2027-01-01,dublin,Balbriggan,30,4,2
+2027-01-01,laois,Ballybrophy,11,0,0
+2027-01-01,belfast,Belfast,3,0,0
+2027-01-01,sligo,Ballymote,12,2,0
+2027-01-01,roscommon,Boyle,12,4,0
+2027-01-01,wicklow,Bray,84,0,0
+2027-01-01,dublin,Blackrock,79,2,0
+2027-01-01,galway,Ballinasloe,20,7,2
+2027-01-01,dublin,Booterstown,79,2,0
+2027-01-01,dublin,Bayside,41,0,0
+2027-01-01,dublin,Park West and Cherry Orchard,19,2,1
+2027-01-01,roscommon,Carrick on Shannon,12,5,0
+2027-01-01,offaly,Clara,18,3,0
+2027-01-01,dublin,Clondalkin,19,2,1
+2027-01-01,dublin,Clonsilla,78,11,1
+2027-01-01,dublin,Coolmine,48,8,0
+2027-01-01,dublin,Dublin Connolly,188,19,1
+2027-01-01,dublin,Castleknock,48,8,0
+2027-01-01,cork,Cork,16,1,1
+2027-01-01,carlow,Carlow,5,0,0
+2027-01-01,dublin,Clontarf Road,78,3,0
+2027-01-01,cork,Charleville,8,0,0
+2027-01-01,dublin,Donabate,30,3,1
+2027-01-01,meath,Dunboyne,31,4,1
+2027-01-01,dublin,Drumcondra,60,11,0
+2027-01-01,louth,Dundalk,15,2,2
+2027-01-01,louth,Drogheda,42,7,4
+2027-01-01,dublin,Dun Laoghaire,84,2,0
+2027-01-01,dublin,Dalkey,78,2,0
+2027-01-01,leitrim,Dromod,12,5,0
+2027-01-01,meath,Enfield,12,6,0
+2027-01-01,clare,Ennis,4,0,0
+2027-01-01,longford,Edgeworthstown,12,4,0
+2027-01-01,galway,Galway,14,1,0
+2027-01-01,dublin,Grand Canal Dock,80,1,0
+2027-01-01,dublin,Glenageary,78,2,0
+2027-01-01,dublin,Clongriffin,67,6,0
+2027-01-01,wicklow,Greystones,38,0,0
+2027-01-01,meath,Gormanston,30,4,2
+2027-01-01,dublin,Hansfield,30,4,1
+2027-01-01,dublin,Howth,42,0,0
+2027-01-01,dublin,Dublin Heuston,67,1,0
+2027-01-01,dublin,Harmonstown,78,4,0
+2027-01-01,dublin,Howth Junction,108,8,0
+2027-01-01,kildare,Hazelhatch,19,2,0
+2027-01-01,dublin,Kilbarrack,79,4,0
+2027-01-01,kildare,Kildare,37,2,0
+2027-01-01,dublin,Killiney,78,2,0
+2027-01-01,dublin,Kishoge,19,2,1
+2027-01-01,kilkenny,Kilkenny,3,0,0
+2027-01-01,dublin,Killester,78,3,0
+2027-01-01,dublin,Lansdowne Road,79,1,0
+2027-01-01,longford,Longford,12,3,0
+2027-01-01,limerick,Limerick,15,0,0
+2027-01-01,tipperary,Limerick Junction,48,3,1
+2027-01-01,meath,Laytown,30,4,2
+2027-01-01,kildare,Leixlip (Confey),48,6,0
+2027-01-01,kildare,Leixlip (Louisa Bridge),49,7,0
+2027-01-01,meath,M3 Parkway,30,4,2
+2027-01-01,dublin,Malahide,66,5,1
+2027-01-01,westmeath,Mullingar,12,5,0
+2027-01-01,cork,Mallow,40,3,1
+2027-01-01,carlow,Muine Bheag,5,0,0
+2027-01-01,kildare,Monasterevin,19,0,0
+2027-01-01,kildare,Maynooth,59,13,1
+2027-01-01,kildare,Newbridge,30,2,0
+2027-01-01,galway,Oranmore,8,1,0
+2027-01-01,dublin,Pelletstown,48,5,0
+2027-01-01,dublin,Dublin Pearse,87,2,0
+2027-01-01,dublin,Navan Road Parkway,48,2,0
+2027-01-01,dublin,Portmarnock,67,8,0
+2027-01-01,laois,Portlaoise,40,5,0
+2027-01-01,laois,Portarlington,45,5,0
+2027-01-01,dublin,Raheny,79,4,0
+2027-01-01,wexford,Rosslare Europort,3,0,0
+2027-01-01,dublin,Rush and Lusk,30,3,0
+2027-01-01,kildare,Sallins,23,2,0
+2027-01-01,dublin,Sandycove,78,2,0
+2027-01-01,dublin,Seapoint,79,2,0
+2027-01-01,dublin,Salthill and Monkstown,79,2,0
+2027-01-01,dublin,Sydney Parade,79,2,0
+2027-01-01,dublin,Shankill,78,2,0
+2027-01-01,dublin,Skerries,30,3,1
+2027-01-01,sligo,Sligo,12,2,0
+2027-01-01,dublin,Sandymount,79,2,0
+2027-01-01,dublin,Sutton,42,0,0
+2027-01-01,dublin,Tara Street,87,2,0
+2027-01-01,tipperary,Thurles,27,2,0
+2027-01-01,kilkenny,Thomastown,3,0,0
+2027-01-01,offaly,Tullamore,26,6,1
+2027-01-01,tipperary,Templemore,10,0,0
+2027-01-01,kerry,Tralee,8,3,0
+2027-01-01,dublin,Woodbrook,78,1,0
+2027-01-01,waterford,Waterford,7,0,0
+2027-01-01,galway,Woodlawn,8,3,0
+2027-01-01,mayo,Westport,6,0,0

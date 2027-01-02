@@ -1,0 +1,2 @@
+source,id,level,levels_seen,type,headline,counties,sea_areas,issued,onset,expiry,valid_text,first_seen_utc,last_seen_utc,checks
+met-office,https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=ac5cb89b-f68a-4c30-83d1-42aa38a9b33f&referrer=rss&region=Northern Ireland,yellow,yellow,ice,,Antrim;Armagh;Down;Fermanagh;Londonderry;Tyrone,,,,,1800 Fri 01 Jan to 1100 Sat 02 Jan,2027-01-01T11:07+00:00,2027-01-02T00:07+00:00,69

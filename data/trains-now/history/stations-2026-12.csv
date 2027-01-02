@@ -311,105 +311,60 @@ date,area,station,stops,late,very_late
 2026-12-30,dublin,Sutton,2,0,0
 2026-12-30,dublin,Tara Street,6,0,0
 2026-12-30,dublin,Woodbrook,4,0,0
-2026-12-31,dublin,Adamstown,83,10,3
-2026-12-31,dublin,Ashtown,63,18,5
-2026-12-31,galway,Athenry,9,3,0
-2026-12-31,kildare,Athy,18,3,0
-2026-12-31,westmeath,Athlone,35,6,3
-2026-12-31,galway,Attymon,4,0,0
-2026-12-31,dublin,Broombridge,75,17,7
-2026-12-31,dublin,Balbriggan,42,3,0
-2026-12-31,laois,Ballybrophy,16,2,1
-2026-12-31,sligo,Ballymote,12,3,2
-2026-12-31,roscommon,Boyle,12,4,3
-2026-12-31,wicklow,Bray,137,5,0
-2026-12-31,dublin,Blackrock,128,5,1
-2026-12-31,galway,Ballinasloe,19,3,2
-2026-12-31,dublin,Booterstown,127,6,1
-2026-12-31,dublin,Bayside,66,5,0
-2026-12-31,dublin,Park West and Cherry Orchard,86,11,3
-2026-12-31,roscommon,Carrick on Shannon,12,7,4
-2026-12-31,offaly,Clara,21,2,1
-2026-12-31,dublin,Clondalkin,85,11,3
-2026-12-31,dublin,Clonsilla,98,27,7
-2026-12-31,dublin,Coolmine,63,18,5
-2026-12-31,dublin,Dublin Connolly,318,38,9
-2026-12-31,dublin,Castleknock,63,19,5
-2026-12-31,cork,Cork,20,0,0
-2026-12-31,carlow,Carlow,7,0,0
-2026-12-31,dublin,Clontarf Road,128,3,1
-2026-12-31,cork,Charleville,11,1,0
-2026-12-31,dublin,Donabate,42,3,0
-2026-12-31,meath,Dunboyne,34,6,2
-2026-12-31,dublin,Drumcondra,112,27,9
-2026-12-31,louth,Dundalk,27,1,0
-2026-12-31,louth,Drogheda,68,3,0
-2026-12-31,dublin,Dun Laoghaire,134,4,1
-2026-12-31,dublin,Dalkey,127,7,1
-2026-12-31,leitrim,Dromod,12,7,4
-2026-12-31,meath,Enfield,13,8,5
-2026-12-31,clare,Ennis,2,0,0
-2026-12-31,longford,Edgeworthstown,13,7,4
-2026-12-31,galway,Galway,15,0,0
-2026-12-31,dublin,Grand Canal Dock,164,18,5
-2026-12-31,dublin,Glenageary,126,6,1
-2026-12-31,dublin,Clongriffin,106,5,1
-2026-12-31,wicklow,Greystones,38,2,0
-2026-12-31,meath,Gormanston,42,3,0
-2026-12-31,dublin,Hansfield,35,5,2
-2026-12-31,dublin,Howth,66,0,0
-2026-12-31,dublin,Dublin Heuston,91,4,1
-2026-12-31,dublin,Harmonstown,128,4,1
-2026-12-31,dublin,Howth Junction,170,10,2
-2026-12-31,kildare,Hazelhatch,92,8,3
-2026-12-31,dublin,Kilbarrack,130,7,1
-2026-12-31,kildare,Kildare,66,6,2
-2026-12-31,dublin,Killiney,128,6,1
-2026-12-31,dublin,Kishoge,83,11,3
-2026-12-31,kilkenny,Kilkenny,4,1,0
-2026-12-31,dublin,Killester,128,4,1
-2026-12-31,dublin,Lansdowne Road,129,8,3
-2026-12-31,longford,Longford,13,7,4
-2026-12-31,limerick,Limerick,15,0,0
-2026-12-31,tipperary,Limerick Junction,53,3,0
-2026-12-31,meath,Laytown,42,3,0
-2026-12-31,kildare,Leixlip (Confey),63,16,4
-2026-12-31,kildare,Leixlip (Louisa Bridge),63,19,5
-2026-12-31,meath,M3 Parkway,34,4,2
-2026-12-31,dublin,Malahide,107,5,0
-2026-12-31,westmeath,Mullingar,13,8,4
-2026-12-31,cork,Mallow,53,3,0
-2026-12-31,carlow,Muine Bheag,4,0,0
-2026-12-31,kildare,Monasterevin,39,2,0
-2026-12-31,kildare,Maynooth,74,22,14
-2026-12-31,kildare,Newbridge,82,7,2
-2026-12-31,galway,Oranmore,7,1,0
-2026-12-31,dublin,Pelletstown,63,14,5
-2026-12-31,dublin,Dublin Pearse,170,17,5
-2026-12-31,dublin,Navan Road Parkway,63,14,5
-2026-12-31,dublin,Portmarnock,106,5,1
-2026-12-31,laois,Portlaoise,59,5,1
-2026-12-31,laois,Portarlington,67,12,2
-2026-12-31,dublin,Raheny,128,4,1
-2026-12-31,wexford,Rosslare Europort,4,0,0
-2026-12-31,dublin,Rush and Lusk,42,2,0
-2026-12-31,kildare,Sallins,69,9,3
-2026-12-31,dublin,Sandycove,127,5,1
-2026-12-31,dublin,Seapoint,127,5,1
-2026-12-31,dublin,Salthill and Monkstown,127,4,1
-2026-12-31,dublin,Sydney Parade,127,6,2
-2026-12-31,dublin,Shankill,127,5,1
-2026-12-31,dublin,Skerries,42,3,0
-2026-12-31,sligo,Sligo,12,2,2
-2026-12-31,dublin,Sandymount,127,6,2
-2026-12-31,dublin,Sutton,67,6,1
-2026-12-31,dublin,Tara Street,170,15,5
-2026-12-31,tipperary,Thurles,29,2,0
-2026-12-31,kilkenny,Thomastown,3,1,1
-2026-12-31,offaly,Tullamore,30,5,2
-2026-12-31,tipperary,Templemore,12,0,0
-2026-12-31,kerry,Tralee,9,3,0
-2026-12-31,dublin,Woodbrook,126,5,0
-2026-12-31,waterford,Waterford,5,0,0
-2026-12-31,galway,Woodlawn,8,1,0
-2026-12-31,mayo,Westport,4,0,0
+2026-12-31,dublin,Adamstown,1,0,0
+2026-12-31,dublin,Ashtown,1,1,0
+2026-12-31,dublin,Broombridge,1,1,0
+2026-12-31,dublin,Balbriggan,1,0,0
+2026-12-31,wicklow,Bray,1,0,0
+2026-12-31,dublin,Blackrock,1,0,0
+2026-12-31,dublin,Booterstown,1,0,0
+2026-12-31,dublin,Bayside,1,0,0
+2026-12-31,dublin,Clondalkin,1,0,0
+2026-12-31,dublin,Clonsilla,2,2,0
+2026-12-31,dublin,Coolmine,1,1,0
+2026-12-31,dublin,Dublin Connolly,6,1,0
+2026-12-31,dublin,Castleknock,1,1,0
+2026-12-31,dublin,Clontarf Road,2,0,0
+2026-12-31,dublin,Donabate,1,0,0
+2026-12-31,meath,Dunboyne,1,1,0
+2026-12-31,dublin,Drumcondra,3,1,0
+2026-12-31,louth,Dundalk,1,0,0
+2026-12-31,louth,Drogheda,1,0,0
+2026-12-31,dublin,Dun Laoghaire,1,0,0
+2026-12-31,dublin,Dalkey,1,0,0
+2026-12-31,dublin,Grand Canal Dock,2,0,0
+2026-12-31,dublin,Clongriffin,2,0,0
+2026-12-31,wicklow,Greystones,1,0,0
+2026-12-31,meath,Gormanston,1,0,0
+2026-12-31,dublin,Hansfield,1,1,0
+2026-12-31,dublin,Howth,1,0,0
+2026-12-31,dublin,Harmonstown,2,0,0
+2026-12-31,dublin,Howth Junction,3,0,0
+2026-12-31,kildare,Hazelhatch,1,0,0
+2026-12-31,dublin,Kilbarrack,2,0,0
+2026-12-31,dublin,Killiney,1,0,0
+2026-12-31,dublin,Kishoge,1,0,0
+2026-12-31,dublin,Killester,2,0,0
+2026-12-31,dublin,Lansdowne Road,1,0,0
+2026-12-31,meath,Laytown,1,0,0
+2026-12-31,kildare,Leixlip (Confey),1,1,0
+2026-12-31,kildare,Leixlip (Louisa Bridge),1,1,0
+2026-12-31,meath,M3 Parkway,1,1,0
+2026-12-31,dublin,Malahide,2,0,0
+2026-12-31,kildare,Maynooth,1,1,0
+2026-12-31,dublin,Pelletstown,1,1,0
+2026-12-31,dublin,Dublin Pearse,3,0,0
+2026-12-31,dublin,Navan Road Parkway,1,1,0
+2026-12-31,dublin,Portmarnock,2,0,0
+2026-12-31,dublin,Raheny,2,0,0
+2026-12-31,dublin,Rush and Lusk,1,0,0
+2026-12-31,dublin,Sandycove,1,0,0
+2026-12-31,dublin,Seapoint,1,0,0
+2026-12-31,dublin,Salthill and Monkstown,1,0,0
+2026-12-31,dublin,Sydney Parade,1,0,0
+2026-12-31,dublin,Shankill,1,0,0
+2026-12-31,dublin,Skerries,1,0,0
+2026-12-31,dublin,Sandymount,1,0,0
+2026-12-31,dublin,Sutton,1,0,0
+2026-12-31,dublin,Tara Street,3,0,0
+2026-12-31,dublin,Woodbrook,1,0,0

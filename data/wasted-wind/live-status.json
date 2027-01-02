@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2027-01-01T00:07:28+00:00",
-  "ok": true,
-  "error": null
+  "checked_utc": "2027-01-02T00:07:30+00:00",
+  "ok": false,
+  "error": "no overlapping wind and demand readings for yesterday or today"
 }

@@ -1,25 +1,25 @@
 {
-  "generated_utc": "2027-01-01T00:07:26+00:00",
+  "generated_utc": "2027-01-01T23:22:30+00:00",
   "source": {
     "name": "EirGrid and SONI Smart Grid Dashboard",
     "url": "https://www.smartgriddashboard.com/"
   },
   "regions": {
     "ireland": {
-      "latest_time_local": "31-Dec-2026 23:45:00",
-      "wind_mw": 688,
-      "demand_mw": 4217,
-      "wind_share_pct": 16.3,
-      "today_avg_wind_share_pct": 56.6,
-      "readings_today": 96
+      "latest_time_local": "01-Jan-2027 23:15:00",
+      "wind_mw": 1299,
+      "demand_mw": 4258,
+      "wind_share_pct": 30.5,
+      "today_avg_wind_share_pct": 28.7,
+      "readings_today": 94
     },
     "northern_ireland": {
-      "latest_time_local": "31-Dec-2026 23:45:00",
-      "wind_mw": 185,
-      "demand_mw": 703,
-      "wind_share_pct": 26.3,
-      "today_avg_wind_share_pct": 53.8,
-      "readings_today": 96
+      "latest_time_local": "01-Jan-2027 23:00:00",
+      "wind_mw": 255,
+      "demand_mw": 711,
+      "wind_share_pct": 35.9,
+      "today_avg_wind_share_pct": 22.7,
+      "readings_today": 93
     }
   }
 }

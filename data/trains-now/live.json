@@ -1,6 +1,6 @@
 {
- "generated_utc": "2027-01-01T00:07:29+00:00",
- "time_local": "2027-01-01T00:07+00:00",
+ "generated_utc": "2027-01-02T00:07:32+00:00",
+ "time_local": "2027-01-02T00:07+00:00",
  "source": {
   "name": "Irish Rail real-time API",
   "url": "http://api.irishrail.ie/realtime/"
@@ -10,12 +10,12 @@
   "very_late_mins": 10
  },
  "overall": {
-  "running": 8,
-  "on_time": 6,
-  "late": 2,
+  "running": 7,
+  "on_time": 7,
+  "late": 0,
   "very_late": 0,
-  "avg_late_mins": 1.8,
-  "max_late_mins": 7
+  "avg_late_mins": 1.4,
+  "max_late_mins": 3
  },
  "by_type": {
   "DART": {
@@ -23,122 +23,109 @@
    "on_time": 4,
    "late": 0,
    "very_late": 0,
-   "avg_late_mins": 0.2,
-   "max_late_mins": 1
+   "avg_late_mins": 1.0,
+   "max_late_mins": 3
   },
   "Commuter": {
-   "running": 4,
-   "on_time": 2,
-   "late": 2,
+   "running": 3,
+   "on_time": 3,
+   "late": 0,
    "very_late": 0,
-   "avg_late_mins": 3.2,
-   "max_late_mins": 7
+   "avg_late_mins": 2.0,
+   "max_late_mins": 3
   }
  },
  "trains": [
   {
-   "code": "D935",
+   "code": "E242",
+   "type": "D",
+   "status": "R",
+   "origin": "Howth",
+   "destination": "Bray",
+   "departs": "23:15",
+   "late_mins": 3,
+   "where": "Departed Salthill and Monkstown next stop Dun Laoghaire",
+   "lat": 53.2954,
+   "lon": -6.15206,
+   "direction": "Southbound"
+  },
+  {
+   "code": "D927",
    "type": "S",
    "status": "R",
    "origin": "Dublin Connolly",
    "destination": "Maynooth",
    "departs": "23:27",
-   "late_mins": 7,
-   "where": "Arrived Leixlip (Confey) next stop Leixlip (Louisa Bridge)",
-   "lat": 53.3743,
-   "lon": -6.48624,
+   "late_mins": 3,
+   "where": "Arrived Leixlip (Louisa Bridge) next stop Maynooth",
+   "lat": 53.3704,
+   "lon": -6.50598,
    "direction": "Northbound"
   },
   {
-   "code": "D347",
+   "code": "D385",
    "type": "S",
    "status": "R",
    "origin": "Clonsilla",
    "destination": "M3 Parkway",
    "departs": "23:57",
-   "late_mins": 6,
-   "where": "Arrived Hansfield next stop Dunboyne",
-   "lat": 53.3853,
-   "lon": -6.44205,
+   "late_mins": 2,
+   "where": "Arrived Dunboyne next stop M3 Parkway",
+   "lat": 53.4175,
+   "lon": -6.46483,
    "direction": "Northbound"
   },
   {
-   "code": "E713",
+   "code": "E923",
+   "type": "D",
+   "status": "R",
+   "origin": "Greystones",
+   "destination": "Howth",
+   "departs": "22:54",
+   "late_mins": 1,
+   "where": "Arrived Kilbarrack next stop Howth Junction",
+   "lat": 53.387,
+   "lon": -6.16163,
+   "direction": "Northbound"
+  },
+  {
+   "code": "D828",
+   "type": "S",
+   "status": "R",
+   "origin": "Grand Canal Dock",
+   "destination": "Dundalk",
+   "departs": "23:40",
+   "late_mins": 1,
+   "where": "Departed Portmarnock next stop Malahide",
+   "lat": 53.4169,
+   "lon": -6.1512,
+   "direction": "To Dundalk"
+  },
+  {
+   "code": "E725",
+   "type": "D",
+   "status": "R",
+   "origin": "Bray",
+   "destination": "Dublin Connolly",
+   "departs": "23:31",
+   "late_mins": 0,
+   "where": "Departed Lansdowne Road next stop Grand Canal Dock",
+   "lat": 53.3347,
+   "lon": -6.22979,
+   "direction": "Northbound"
+  },
+  {
+   "code": "E722",
    "type": "D",
    "status": "R",
    "origin": "Howth",
    "destination": "Dublin Connolly",
-   "departs": "23:59",
-   "late_mins": 1,
-   "where": "Departed Bayside next stop Howth Junction",
-   "lat": 53.3917,
-   "lon": -6.13678,
+   "departs": "23:55",
+   "late_mins": 0,
+   "where": "Arrived Raheny next stop Harmonstown",
+   "lat": 53.3815,
+   "lon": -6.17699,
    "direction": "Southbound"
-  },
-  {
-   "code": "E118",
-   "type": "D",
-   "status": "R",
-   "origin": "Malahide",
-   "destination": "Greystones",
-   "departs": "23:03",
-   "late_mins": 0,
-   "where": "Arrived Killiney next stop Shankill",
-   "lat": 53.2557,
-   "lon": -6.11317,
-   "direction": "Southbound"
-  },
-  {
-   "code": "E933",
-   "type": "D",
-   "status": "R",
-   "origin": "Bray",
-   "destination": "Howth",
-   "departs": "22:57",
-   "late_mins": 0,
-   "where": "Departed Sutton next stop Howth",
-   "lat": 53.392,
-   "lon": -6.11448,
-   "direction": "Northbound"
-  },
-  {
-   "code": "D426",
-   "type": "S",
-   "status": "R",
-   "origin": "Grand Canal Dock",
-   "destination": "Hazelhatch",
-   "departs": "23:30",
-   "late_mins": 0,
-   "where": "Departed Clondalkin next stop Kishoge",
-   "lat": 53.3334,
-   "lon": -6.40628,
-   "direction": "Southbound"
-  },
-  {
-   "code": "D831",
-   "type": "S",
-   "status": "R",
-   "origin": "Dublin Connolly",
-   "destination": "Dundalk",
-   "departs": "22:55",
-   "late_mins": 0,
-   "where": "Departed Drogheda next stop Dundalk",
-   "lat": 53.712,
-   "lon": -6.33538,
-   "direction": "Northbound"
-  },
-  {
-   "code": "E714",
-   "type": "D",
-   "status": "R",
-   "origin": "Greystones",
-   "destination": "Dublin Connolly",
-   "departs": "23:20",
-   "late_mins": -2,
-   "where": "Departed Grand Canal Dock next stop Dublin Pearse",
-   "lat": 53.3397,
-   "lon": -6.23773,
-   "direction": "Northbound"
   }
  ],
  "excluded": []
